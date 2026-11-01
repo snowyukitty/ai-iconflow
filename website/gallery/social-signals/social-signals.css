@@ -1,6 +1,6 @@
 .signals-body { background: #111216; }
 .signals-hero { display: grid; min-height: 860px; grid-template-columns: 1.12fr .88fr; align-items: center; gap: clamp(50px,8vw,115px); padding-top: 135px; padding-bottom: 95px; }
-.signals-copy h1 { margin: 18px 0 32px; font-size: clamp(4rem,7.4vw,7.8rem); line-height: .86; letter-spacing: var(--track-display); }
+.signals-copy h1 { margin: 18px 0 32px; font-size: clamp(4rem,7.4vw,7.8rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .signals-copy h1 em { color: var(--coral); font-style: normal; }
 .signals-copy > p:not(.section-kicker) { max-width: 720px; color: var(--text-tertiary); font-size: clamp(1rem,1.35vw,1.2rem); }
 .signals-copy .signals-disclaimer { margin-top: 25px; padding-left: 18px; border-left: 2px solid var(--coral); color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; }
@@ -12,14 +12,14 @@
 
 .signals-method { padding-block: 110px; color: var(--ink); background: var(--paper); }
 .signals-method-grid { display: grid; grid-template-columns: 170px .8fr 1fr; align-items: start; gap: 42px; }
-.signals-method h2 { margin: 0; font-size: clamp(3rem,5vw,5.2rem); line-height: .9; letter-spacing: var(--track-display); }
+.signals-method h2 { margin: 0; font-size: clamp(3rem,5vw,5.2rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .signals-method ol { margin: 0; padding: 0; list-style: none; }
 .signals-method li { display: grid; grid-template-columns: 44px 1fr; gap: 12px; padding: 15px 0; border-bottom: 1px solid rgba(25,26,32,.16); color: var(--text-secondary); }
 .signals-method li span { color: var(--coral); font-family: var(--mono); font-size: .7rem; }
 
 .signals-browser { padding-block: 135px; }
 .signals-heading { display: grid; grid-template-columns: 1fr .5fr; align-items: end; gap: 55px; margin-bottom: 62px; }
-.signals-heading h2 { margin: 10px 0 0; font-size: clamp(3.4rem,6vw,6.4rem); line-height: .88; letter-spacing: var(--track-display); }
+.signals-heading h2 { margin: 10px 0 0; font-size: clamp(3.4rem,6vw,6.4rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .signals-heading h2 span { color: var(--text-tertiary); }
 #signals-status { color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; text-align: right; text-transform: uppercase; }
 .signals-list { display: grid; gap: 18px; }

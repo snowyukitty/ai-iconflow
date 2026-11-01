@@ -1,6 +1,6 @@
 .gallery-body { background: #111216; }
 .gallery-hero { display: grid; min-height: 790px; grid-template-columns: 1.15fr .85fr; align-items: center; gap: clamp(50px,8vw,120px); padding-top: 135px; padding-bottom: 90px; }
-.gallery-hero h1 { margin: 18px 0 30px; font-size: clamp(4.2rem,7.5vw,8rem); line-height: .86; letter-spacing: var(--track-display); }
+.gallery-hero h1 { margin: 18px 0 30px; font-size: clamp(4.2rem,7.5vw,8rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .gallery-hero h1 em { color: var(--coral); font-style: normal; }
 .gallery-hero-copy > p:last-child { max-width: 710px; color: var(--text-tertiary); font-size: clamp(1rem,1.4vw,1.22rem); }
 .gallery-proof-key { display: grid; gap: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #18191f; }
@@ -11,7 +11,7 @@
 
 .gallery-method { padding-block: 105px; color: var(--ink); background: var(--paper); }
 .gallery-method-grid { display: grid; grid-template-columns: 180px 1fr 1fr; gap: 45px; align-items: start; }
-.gallery-method h2 { margin: 0; font-size: clamp(3rem,5vw,5.3rem); line-height: .9; letter-spacing: var(--track-display); }
+.gallery-method h2 { margin: 0; font-size: clamp(3rem,5vw,5.3rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .gallery-method-grid > p:last-child { margin: 10px 0 0; color: var(--text-tertiary); font-size: 1.02rem; }
 
 .gallery-studies { padding-block: 135px 20px; }
@@ -27,7 +27,7 @@
 
 .gallery-browser { padding-block: 135px; }
 .gallery-browser-head { display: grid; grid-template-columns: 1fr .5fr; align-items: end; gap: 60px; }
-.gallery-browser-head h2 { margin: 10px 0 0; font-size: clamp(3.4rem,6vw,6.4rem); line-height: .88; letter-spacing: var(--track-display); }
+.gallery-browser-head h2 { margin: 10px 0 0; font-size: clamp(3.4rem,6vw,6.4rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .gallery-browser-head h2 span { color: var(--text-tertiary); }
 #gallery-status { color: var(--text-tertiary); font-family: var(--mono); font-size: .7rem; text-align: right; text-transform: uppercase; }
 .gallery-controls { position: sticky; z-index: 20; top: 92px; display: grid; grid-template-columns: 290px 1fr; gap: 16px; margin: 55px 0 30px; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: rgba(25,26,32,.9); }
@@ -67,7 +67,7 @@
 .case-pixel-proof img { width: 16px; height: 16px; max-width: none; object-fit: none; background: #fff; }
 .case-detail-art figure { margin: 0; text-align: center; }.case-detail-art figure img { width: 128px; height: 128px; }.case-detail-art figcaption { margin-top: 8px; }
 .case-detail-copy { display: flex; flex-direction: column; justify-content: center; padding: 60px; }
-.case-detail-copy h2 { margin: 0; font-size: clamp(3.4rem,6vw,6.4rem); line-height: .86; letter-spacing: var(--track-display); }
+.case-detail-copy h2 { margin: 0; font-size: clamp(3.4rem,6vw,6.4rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .case-detail-job { margin: 28px 0; color: var(--text-tertiary); font-size: 1rem; }
 .case-detail-copy dl { margin: 0; border-top: 1px solid var(--line); }
 .case-detail-copy dl div { display: grid; grid-template-columns: 90px 1fr; gap: 15px; padding-block: 11px; border-bottom: 1px solid var(--line); }

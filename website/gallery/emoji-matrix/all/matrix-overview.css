@@ -1,6 +1,6 @@
 .overview-body { --matrix-label: .8125rem; --matrix-axis-label: .8125rem; overflow-x: hidden; background: #111216; }
 .overview-hero { display: grid; min-height: 780px; grid-template-columns: minmax(0,1fr) 330px; align-content: center; gap: 45px 80px; padding-top: 150px; padding-bottom: 90px; }
-.overview-hero-copy h1 { margin: 18px 0 30px; font-size: clamp(4.4rem,8.6vw,9.2rem); line-height: .82; letter-spacing: var(--track-display); }
+.overview-hero-copy h1 { margin: 18px 0 30px; font-size: clamp(4.4rem,8.6vw,9.2rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .overview-hero-copy h1 em { color: var(--coral); font-style: normal; }
 .overview-hero-copy > p:not(.section-kicker) { max-width: 760px; color: var(--text-tertiary); font-size: clamp(1rem,1.35vw,1.2rem); }
 .overview-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
@@ -13,7 +13,7 @@
 
 .full-matrix { padding-block: 125px 140px; }
 .overview-section-head { display: grid; grid-template-columns: 1fr minmax(260px,.48fr); align-items: end; gap: 50px; margin-bottom: 50px; }
-.overview-section-head h2 { margin: 10px 0 0; font-size: clamp(3.6rem,6.4vw,6.8rem); line-height: .86; letter-spacing: var(--track-display); }
+.overview-section-head h2 { margin: 10px 0 0; font-size: clamp(3.6rem,6.4vw,6.8rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .overview-section-head h2 span { color: var(--text-tertiary); }
 .overview-section-head > p { max-width: 500px; margin: 0; color: var(--text-tertiary); }
 #overview-status { font-family: var(--mono); font-size: var(--matrix-label); text-align: right; text-transform: uppercase; }

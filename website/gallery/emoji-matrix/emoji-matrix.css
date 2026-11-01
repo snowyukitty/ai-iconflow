@@ -1,6 +1,6 @@
 .matrix-body { --matrix-label: .8125rem; background: #111216; }
 .matrix-hero { display: grid; min-height: 860px; grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(50px,8vw,115px); padding-top: 135px; padding-bottom: 95px; }
-.matrix-copy h1 { margin: 18px 0 32px; font-size: clamp(4rem,7.4vw,7.8rem); line-height: .86; letter-spacing: var(--track-display); }
+.matrix-copy h1 { margin: 18px 0 32px; font-size: clamp(4rem,7.4vw,7.8rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .matrix-copy h1 em { color: var(--coral); font-style: normal; }
 .matrix-copy > p:not(.section-kicker) { max-width: 730px; color: var(--text-tertiary); font-size: clamp(1rem,1.35vw,1.2rem); }
 .matrix-copy .matrix-note { margin-top: 25px; padding-left: 18px; border-left: 2px solid var(--coral); color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; }
@@ -14,12 +14,12 @@
 
 .matrix-method { padding-block: 110px; color: var(--ink); background: var(--paper); }
 .matrix-method-grid { display: grid; grid-template-columns: 170px 1.15fr .85fr; align-items: start; gap: 42px; }
-.matrix-method h2 { margin: 0; font-size: clamp(2.9rem,4.7vw,5rem); line-height: .92; letter-spacing: var(--track-display); }
+.matrix-method h2 { margin: 0; font-size: clamp(2.9rem,4.7vw,5rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .matrix-method-grid > p:last-child { margin: 8px 0 0; color: var(--text-tertiary); }
 
 .matrix-explorer { padding-block: 135px; }
 .matrix-heading { display: grid; grid-template-columns: 1fr .5fr; align-items: end; gap: 55px; }
-.matrix-heading h2 { margin: 10px 0 0; font-size: clamp(3.3rem,6vw,6.3rem); line-height: .88; letter-spacing: var(--track-display); }
+.matrix-heading h2 { margin: 10px 0 0; font-size: clamp(3.3rem,6vw,6.3rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .matrix-heading h2 span { color: var(--text-tertiary); }
 #matrix-status { color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); text-align: right; text-transform: uppercase; }
 .matrix-controls { position: sticky; z-index: 20; top: 92px; display: grid; grid-template-columns: 1fr 1fr auto; gap: 12px; margin: 50px 0 24px; padding: 13px; border: 1px solid var(--line); border-radius: var(--radius-md); background: rgba(25,26,32,.93); }

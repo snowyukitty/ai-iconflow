@@ -59,7 +59,7 @@ html.js .archive-row-3 .archive-track { animation-duration: 105s; }
 .tile-6 { grid-column: span 2; grid-row: span 2; } .tile-6 img { width: 60%; }
 .archive-filters { grid-area: filters; }
 @media (prefers-reduced-motion: reduce) { .hero-mosaic-tile { animation: none; } }
-.archive-hero h1 { margin: 0; font-size: clamp(3rem, 6.4vw, 6rem); line-height: .95; letter-spacing: var(--track-display); }
+.archive-hero h1 { margin: 0; font-size: clamp(3rem, 6.4vw, 6rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .archive-hero h1 em { font-style: normal; color: var(--coral); }
 .archive-hero .hero-lede { max-width: 760px; }
 .archive-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }

@@ -5,7 +5,7 @@
 .forge-body { padding-bottom: 40px; }
 
 .forge-intro { padding-top: 128px; padding-bottom: 26px; }
-.forge-intro h1 { margin: 0; font-size: clamp(2.4rem, 5.6vw, 4.4rem); font-weight: var(--weight-display); letter-spacing: var(--track-display); line-height: .95; }
+.forge-intro h1 { margin: 0; font-size: clamp(2.4rem, 5.6vw, 4.4rem); font-weight: var(--weight-display); letter-spacing: var(--track-display); line-height: 1.02; }
 .forge-intro h1 em { color: var(--coral); font-style: normal; }
 .forge-lede { max-width: 760px; margin: 22px 0 0; color: var(--text-secondary); font-size: clamp(1rem, 1.5vw, 1.15rem); }
 

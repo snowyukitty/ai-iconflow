@@ -42,6 +42,7 @@ Three tests decide any change:
 | Token family | Rule |
 |---|---|
 | Tracking | `--track-display`, `--track-title`, `--track-head`. The stack falls back to system faces, so tracking is set for those, never tighter than the display token. CJK stays at 0. |
+| Leading | Display and titles at 1.02 or more. Descenders must clear the next line's ascenders. |
 | Weight | 400 for reading, 600 for labels and UI, 800 for display. |
 | Text colour | Three tokens: primary, secondary, tertiary. Tertiary must still meet 4.5:1 on its ground. |
 | Radius | Small, medium, large, plus a full pill. |
