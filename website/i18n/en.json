@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 740,
+  "count": 737,
   "strings": {
     "iconflow-local-icon-toolkit-one-svg-to-favic.19b4724d": {
       "text": "IconFlow — Local icon toolkit: one SVG to favicon, app, and tray assets, proven at 16px",
@@ -170,30 +170,6 @@
         "index.html",
         "how-icons-are-made/index.html",
         "archive/index.html"
-      ]
-    },
-    "proof.5f174de1": {
-      "text": "Proof",
-      "kind": "text",
-      "where": "body header.site-header nav#site-nav",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "remix.eb322a59": {
-      "text": "Remix",
-      "kind": "text",
-      "where": "body header.site-header nav#site-nav",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "archive.2621c6fd": {
-      "text": "Archive",
-      "kind": "text",
-      "where": "body header.site-header nav#site-nav",
-      "pages": [
-        "index.html"
       ]
     },
     "gallery.9c30a348": {

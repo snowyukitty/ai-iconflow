@@ -403,6 +403,31 @@
     catch { say(lines); }
   });
 
+  // The one surface no preview can fake is the tab this page is open in. The
+  // icon stays on this device: a data URL, set locally, gone on reload.
+  const tabButton = q('[data-xray-tab]');
+  const tabLinks = Array.from(document.querySelectorAll('link[rel~="icon"]'));
+  let wornLink = null;
+  const takeOffTab = () => {
+    if (!wornLink) return;
+    wornLink.remove();
+    wornLink = null;
+    tabLinks.forEach((link) => document.head.append(link));
+    tabButton?.setAttribute('aria-pressed', 'false');
+  };
+  tabButton?.addEventListener('click', () => {
+    if (!current) return;
+    if (wornLink) { takeOffTab(); say('The tab is back to the IconFlow mark.'); return; }
+    tabLinks.forEach((link) => link.remove());
+    wornLink = document.createElement('link');
+    wornLink.rel = 'icon';
+    wornLink.type = 'image/png';
+    wornLink.href = current.c16.toDataURL('image/png');
+    document.head.append(wornLink);
+    tabButton.setAttribute('aria-pressed', 'true');
+    say('Look up: this tab is now wearing your 16px pixels. Press again to take it off.');
+  });
+
   // ---------- input ----------
 
   input.addEventListener('change', () => readFile(input.files?.[0]));

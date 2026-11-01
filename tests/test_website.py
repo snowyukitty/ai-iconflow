@@ -160,6 +160,7 @@ class WebsiteContractTests(unittest.TestCase):
             "404.html",
             "styles.css",
             "app.js",
+            "hero.js",
             "site.webmanifest",
             "robots.txt",
             "llms.txt",
@@ -1393,8 +1394,8 @@ class InternationalisationContractTests(unittest.TestCase):
         """Every visitor-facing script string reads a data-label with a fallback."""
         for name, labels in (
             ("app.js", ("labelClose", "labelOpen", "labelStaleTitle", "labelApprovedCopy",
-                        "labelNative", "labelGate", "labelPixels", "labelVector",
                         "labelCopied", "labelSelected", "labelCopy")),
+            ("hero.js", ("labelNative", "labelGate", "labelPixels", "labelVector")),
             ("archive.js", ("labelResume", "labelPause", "labelShown", "labelAxes")),
             ("playground.js", ("labelCardOn", "labelCardOff")),
         ):

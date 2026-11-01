@@ -98,3 +98,4 @@
   .xray-hero { padding-top: 104px; }
   .xray-drop { padding: 36px 16px; }
 }
+.xray-share [data-xray-tab][aria-pressed="true"] { border-color: var(--coral); }

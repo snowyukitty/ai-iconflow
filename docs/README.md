@@ -49,6 +49,7 @@ NAME` prints one, so an agent without a checkout reads exactly this.
 | document | answers |
 |---|---|
 | [`BRAND_SYSTEM.md`](BRAND_SYSTEM.md) | IconFlow's own identity |
+| [`DESIGN_DIRECTION.md`](DESIGN_DIRECTION.md) | the design bar for IconFlow's own site, Review Lab and proof sheets |
 | [`EMOTES.md`](EMOTES.md) | the CC0 emote family and how it was judged |
 | [`GALLERY.md`](GALLERY.md) | the 100-case public gallery |
 | [`EMOJI_MATRIX.md`](EMOJI_MATRIX.md) | twenty emoji meanings through twenty grammars |
