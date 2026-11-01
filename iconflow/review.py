@@ -336,9 +336,7 @@ def contact_sheet(master_svg: str | Path, out: str | Path, *,
 
     sheet = Image.new("RGBA", (grid_w, grid_h), _SHEET_BG)
     d = ImageDraw.Draw(sheet)
-    d.rounded_rectangle([_PAD, 10, _PAD + 28, 38], radius=8, fill=_SIGNAL)
-    d.rectangle([_PAD + 11, 17, _PAD + 23, 31], fill=_SHEET_BG)
-    d.text((_PAD + 40, 8), "IconFlow Review — actual size, pixel proof, silhouettes, adaptive crops",
+    d.text((_PAD, 8), "IconFlow Review — actual size, pixel proof, silhouettes, adaptive crops",
            font=f, fill=_TXT)
 
     y = 44
@@ -427,8 +425,8 @@ def contact_sheet(master_svg: str | Path, out: str | Path, *,
     return out
 
 
-def _data_url(png: bytes) -> str:
-    return "data:image/png;base64," + base64.b64encode(png).decode("ascii")
+def _data_url(png: bytes, mime: str = "image/png") -> str:
+    return f"data:{mime};base64," + base64.b64encode(png).decode("ascii")
 
 
 def receipt_seed(master_svg: str | Path, *,
@@ -783,99 +781,105 @@ def interactive_review(master_svg: str | Path, out: str | Path, *,
 <title>IconFlow Review Lab — {product}</title>
 <style>
 :root {{ color-scheme: dark; --ink:#17181c; --panel:#212228; --panel-2:#292b32; --line:#3a3c45; --app-theme:{build_contract["theme_color"]};
-  --paper:#f5f1e8; --coral:#ff5b3d; --coral-dark:#da3f25; --muted:#a9abb4;
+  --paper:#fff4e8; --coral:#ff5a4f; --coral-dark:#da3f25;
+  --text-primary:#fff4e8; --text-secondary:#c8c2bc; --text-tertiary:#a5a6ad; --muted:var(--text-tertiary);
+  --weight-reading:400; --weight-ui:600; --weight-display:800;
+  --radius-sm:4px; --radius-md:12px; --radius-lg:24px; --radius-pill:999px;
+  --track-display:-.045em; --track-title:-.035em; --track-head:-.02em;
   --pass:#5fd08a; --warn:#f4bd56; --test-bg:#fff; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }}
 * {{ box-sizing:border-box; }}
-body {{ margin:0; background:var(--ink); color:#f7f5ef; }}
+body {{ margin:0; background:var(--ink); color:var(--text-primary); font-weight:var(--weight-reading); }}
 button,input,textarea {{ font:inherit; }}
 .topbar {{ position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:16px; min-height:64px;
   padding:10px max(24px,calc((100vw - 1440px)/2)); background:rgba(23,24,28,.96); border-bottom:1px solid var(--line); backdrop-filter:blur(16px); }}
-.brand {{ display:flex; align-items:center; gap:10px; font-weight:760; letter-spacing:-.02em; }}
-.brand-mark {{ width:30px; height:30px; border-radius:9px; overflow:hidden; }} .brand-mark svg {{ display:block; width:100%; height:100%; }}
+.brand {{ display:flex; align-items:center; gap:10px; font-weight:var(--weight-ui); letter-spacing:var(--track-head); }}
+.brand-mark {{ width:30px; height:30px; border-radius:var(--radius-md); overflow:hidden; }} .brand-mark img {{ display:block; width:100%; height:100%; }}
 .steps {{ display:flex; flex:1; justify-content:center; gap:4px; }}
-.steps span {{ padding:6px 10px; border-radius:999px; color:#858892; font:650 11px/1 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.06em; text-transform:uppercase; }}
+.steps span {{ padding:6px 10px; border-radius:var(--radius-pill); color:var(--text-tertiary); font:var(--weight-ui) 11px/1 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.06em; text-transform:uppercase; }}
 .steps .active {{ color:#fff; background:#30323a; }}
 .scheme-switch,.bg-controls {{ display:flex; gap:6px; align-items:center; }}
-button {{ border:1px solid var(--line); border-radius:8px; background:#282a31; color:#efede7; padding:7px 10px; cursor:pointer; }}
+button {{ border:1px solid var(--line); border-radius:var(--radius-sm); background:#282a31; color:#efede7; padding:7px 10px; cursor:pointer; }}
 button:hover,button[aria-pressed="true"] {{ border-color:var(--coral); background:#342a29; }}
 main {{ max-width:1440px; margin:0 auto; padding:28px 24px 80px; }}
 .hero {{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(320px,.8fr); gap:18px; margin-bottom:24px; }}
-.hero-card,.panel {{ border:1px solid var(--line); border-radius:16px; background:linear-gradient(145deg,#23242a,#1e1f24); box-shadow:0 22px 70px rgba(0,0,0,.18); }}
+.hero-card,.panel {{ border:1px solid var(--line); border-radius:var(--radius-md); background:var(--panel); }}
 .hero-card {{ position:relative; min-height:260px; padding:28px; overflow:hidden; }}
-.hero-card::after {{ content:""; position:absolute; width:270px; height:270px; right:-80px; top:-130px; border:64px solid rgba(255,91,61,.12); border-radius:52px; transform:rotate(10deg); }}
-.eyebrow {{ margin:0 0 10px; color:var(--coral); font:700 12px/1 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.09em; text-transform:uppercase; }}
-h1 {{ max-width:800px; margin:0; font-size:clamp(34px,5vw,68px); line-height:.98; letter-spacing:-.055em; }}
+
+.eyebrow {{ margin:0 0 10px; color:var(--coral); font:var(--weight-ui) 12px/1 ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.09em; text-transform:uppercase; }}
+h1 {{ font-weight:var(--weight-display); max-width:800px; margin:0; font-size:clamp(34px,5vw,68px); line-height:.98; letter-spacing:var(--track-display); }}
 .source-line {{ margin-top:22px; color:var(--muted); font:13px ui-monospace,SFMono-Regular,Consolas,monospace; }}
 .source-line b {{ color:#fff; }}
 .gate-card {{ display:flex; flex-direction:column; justify-content:space-between; padding:22px; }}
 .gate-status {{ display:flex; justify-content:space-between; align-items:center; gap:12px; }}
-.gate-pill {{ padding:7px 10px; border-radius:999px; color:#d8d9de; background:#30323a; font-weight:700; font-size:12px; }}
+.gate-pill {{ padding:7px 10px; border-radius:var(--radius-pill); color:var(--text-secondary); background:#30323a; font-weight:var(--weight-ui); font-size:12px; }}
 .gate-pill.ready {{ color:#102318; background:var(--pass); }}
 .gate-pill.blocked {{ color:#281b07; background:var(--warn); }}
-.gate-card ul {{ margin:18px 0 0; padding-left:20px; color:#d7d5cf; font-size:14px; }}
+.gate-card ul {{ margin:18px 0 0; padding-left:20px; color:var(--text-secondary); font-size:14px; }}
 .gate-card li+li {{ margin-top:7px; }} .gate-card .clean {{ color:var(--pass); }}
 .panel {{ margin-top:18px; padding:22px; }}
 .panel-head {{ display:flex; justify-content:space-between; gap:16px; align-items:end; margin-bottom:18px; }}
-.panel-head h2 {{ margin:0; font-size:22px; letter-spacing:-.025em; }}
+.panel-head h2 {{ margin:0; font-size:22px; letter-spacing:var(--track-head); }}
 .panel-head p {{ margin:4px 0 0; max-width:700px; color:var(--muted); font-size:13px; }}
-.brief {{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; padding:1px; background:var(--line); border-radius:12px; overflow:hidden; }}
+.brief {{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; padding:1px; background:var(--line); border-radius:var(--radius-md); overflow:hidden; }}
 .brief div {{ min-height:82px; padding:15px; background:#24262c; }}
-.brief dt {{ color:#8f929c; font:650 11px ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.07em; text-transform:uppercase; }}
+.brief dt {{ color:var(--text-tertiary); font:var(--weight-ui) 11px ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.07em; text-transform:uppercase; }}
 .brief dd {{ margin:8px 0 0; color:#f4f2ec; font-size:14px; line-height:1.35; }}
 .grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(132px,1fr)); gap:14px; }}
 figure {{ margin:0; }} figcaption {{ margin-top:7px; color:var(--muted); font-size:12px; }}
 figcaption strong {{ color:#fff; font-family:ui-monospace,SFMono-Regular,Consolas,monospace; }}
-.cell {{ min-height:142px; display:grid; place-items:center; background:var(--test-bg); border:1px solid #474a53; border-radius:10px; }}
+.cell {{ min-height:142px; display:grid; place-items:center; background:var(--test-bg); border:1px solid #474a53; border-radius:var(--radius-md); }}
 .scheme-image {{ display:block; max-width:100%; object-fit:contain; }}
-.preview {{ width:132px; height:132px; object-fit:contain; background:#fff; border:1px solid #474a53; border-radius:10px; }}
+.preview {{ width:132px; height:132px; object-fit:contain; background:#fff; border:1px solid #474a53; border-radius:var(--radius-md); }}
 .zoom-grid {{ grid-template-columns:repeat(2,minmax(240px,1fr)); }}
-.zoom-cell {{ height:264px; display:grid; place-items:center; background:var(--test-bg); border:1px solid #474a53; border-radius:10px; overflow:hidden; }}
+.zoom-cell {{ height:264px; display:grid; place-items:center; background:var(--test-bg); border:1px solid #474a53; border-radius:var(--radius-md); overflow:hidden; }}
 .zoom:nth-child(1) img {{ width:192px; height:192px; }} .zoom:nth-child(2) img {{ width:256px; height:256px; }}
 .zoom img {{ image-rendering:pixelated; }}
 .target-grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }}
-.target-card {{ min-height:220px; padding:14px; background:#26282e; border:1px solid var(--line); border-radius:12px; overflow:hidden; }}
+.target-card {{ min-height:220px; padding:14px; background:#26282e; border:1px solid var(--line); border-radius:var(--radius-md); overflow:hidden; }}
 .target-label {{ display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; }}
-.target-label span {{ color:#fff; font:700 11px ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.08em; }}
-.target-label small {{ color:#8e919b; }}
-.browser-context {{ height:42px; display:flex; align-items:center; gap:9px; padding:8px 12px; color:#25262b; background:#f7f5ef; border-radius:8px 8px 2px 2px; font-size:12px; box-shadow:inset 0 3px var(--app-theme); }}
+.target-label span {{ color:#fff; font:var(--weight-ui) 11px ui-monospace,SFMono-Regular,Consolas,monospace; letter-spacing:.08em; }}
+.target-label small {{ color:var(--text-tertiary); }}
+.browser-context {{ height:42px; display:flex; align-items:center; gap:9px; padding:8px 12px; color:#25262b; background:#f7f5ef; border-radius:var(--radius-sm) var(--radius-sm) var(--radius-sm) var(--radius-sm); font-size:12px; border-top:3px solid var(--app-theme); }}
 .browser-context img {{ width:18px; height:18px; }}
-.target-art {{ display:grid; place-items:center; height:130px; margin-top:8px; border-radius:7px; background:#e6e1d7; }} .target-art img {{ width:94px; height:94px; }}
-.dock-context {{ height:164px; display:flex; align-items:end; justify-content:center; gap:10px; padding:18px; border-radius:10px; background:radial-gradient(circle at 50% 10%,#817d80,#292a30 72%); }}
-.dock-context span {{ width:46px; height:46px; border-radius:12px; background:rgba(255,255,255,.22); }} .dock-context img {{ width:96px; height:96px; }}
-.start-context {{ height:164px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:10px; color:#eee; border-radius:10px; background:#111216; }}
-.start-context img {{ width:96px; height:96px; }} .start-context b {{ font-size:12px; font-weight:600; }}
-.menu-context {{ height:90px; display:flex; justify-content:flex-end; align-items:center; gap:10px; padding:16px; color:#24252a; background:#f5f2ec; border-radius:10px; font-size:11px; }}
+.target-art {{ display:grid; place-items:center; height:130px; margin-top:8px; border-radius:var(--radius-sm); background:#e6e1d7; }} .target-art img {{ width:94px; height:94px; }}
+.dock-context {{ height:164px; display:flex; align-items:end; justify-content:center; gap:10px; padding:18px; border-radius:var(--radius-md); background:radial-gradient(circle at 50% 10%,#817d80,#292a30 72%); }}
+.dock-context span {{ width:46px; height:46px; border-radius:var(--radius-md); background:rgba(255,255,255,.22); }} .dock-context img {{ width:96px; height:96px; }}
+.start-context {{ height:164px; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:10px; color:#eee; border-radius:var(--radius-md); background:#111216; }}
+.start-context img {{ width:96px; height:96px; }} .start-context b {{ font-size:12px; font-weight:var(--weight-ui); }}
+.menu-context {{ height:90px; display:flex; justify-content:flex-end; align-items:center; gap:10px; padding:16px; color:#24252a; background:#f5f2ec; border-radius:var(--radius-md); font-size:11px; }}
 .menu-context img {{ width:18px; height:18px; }} .menu-context .template-image {{ width:22px; height:22px; }}
-.android-context {{ display:grid; grid-template-columns:repeat(4,1fr); gap:10px; padding:12px; background:radial-gradient(circle at 50% 10%,#7d8a96,#3a4049 75%); border-radius:10px; }}
+.android-context {{ display:grid; grid-template-columns:repeat(4,1fr); gap:10px; padding:12px; background:radial-gradient(circle at 50% 10%,#7d8a96,#3a4049 75%); border-radius:var(--radius-md); }}
 .android-context figure {{ margin:0; text-align:center; }} .android-context img {{ width:100%; max-width:96px; height:auto; }} .android-context figcaption {{ color:#eef0f2; font-size:11px; }}
 [data-ui-scheme="dark"] .browser-context,[data-ui-scheme="dark"] .menu-context {{ color:#f3f1eb; background:#17181c; }}
 [data-ui-scheme="dark"] .template-image {{ filter:invert(1); }}
 .review-layout {{ display:grid; grid-template-columns:minmax(0,1.2fr) minmax(300px,.8fr); gap:18px; }}
-.rubric {{ display:grid; gap:8px; }} .rubric-row {{ display:grid; grid-template-columns:145px 1fr 28px; gap:10px; align-items:center; color:#e9e7e1; font-size:13px; }}
-.rubric-row input {{ accent-color:var(--coral); }} .rubric-row output {{ color:var(--coral); font:700 14px ui-monospace,SFMono-Regular,Consolas,monospace; text-align:right; }}
-textarea {{ width:100%; min-height:152px; resize:vertical; border:1px solid var(--line); border-radius:10px; padding:12px; color:#f4f2ed; background:#1d1e23; line-height:1.5; }}
+.rubric {{ display:grid; gap:8px; }} .rubric-row {{ display:grid; grid-template-columns:145px 1fr 28px; gap:10px; align-items:center; color:var(--text-secondary); font-size:13px; }}
+.rubric-row input {{ accent-color:var(--coral); }} .rubric-row output {{ color:var(--coral); font:var(--weight-ui) 14px ui-monospace,SFMono-Regular,Consolas,monospace; text-align:right; }}
+textarea {{ width:100%; min-height:152px; resize:vertical; border:1px solid var(--line); border-radius:var(--radius-md); padding:12px; color:#f4f2ed; background:#1d1e23; line-height:1.5; }}
 .emote-context {{ display:grid; gap:8px; }}
-.emote-row {{ display:flex; flex-wrap:wrap; gap:16px; align-items:flex-end; padding:12px 14px; border-radius:10px; }}
+.emote-row {{ display:flex; flex-wrap:wrap; gap:16px; align-items:flex-end; padding:12px 14px; border-radius:var(--radius-md); }}
 .emote-row.light {{ background:#ffffff; }} .emote-row.dark {{ background:#313338; }}
-.ios-context {{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; padding:12px; background:linear-gradient(160deg,#6d7fa6,#2f3a55); border-radius:10px; }}
+.ios-context {{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; padding:12px; background:linear-gradient(160deg,#6d7fa6,#2f3a55); border-radius:var(--radius-md); }}
 .ios-context figure {{ margin:0; text-align:center; }} .ios-context img {{ display:block; margin:0 auto 6px; max-width:100%; height:auto; }}
-.ios-context figcaption {{ color:#eef0f2; font-size:11px; }} .ios-context .system {{ display:flex; align-items:center; justify-content:center; width:100%; max-width:90px; aspect-ratio:1; margin:0 auto 6px; border:1px dashed #c9cfdb; border-radius:22px; color:#eef0f2; font-size:11px; }}
+.ios-context figcaption {{ color:#eef0f2; font-size:11px; }} .ios-context .system {{ display:flex; align-items:center; justify-content:center; width:100%; max-width:90px; aspect-ratio:1; margin:0 auto 6px; border:1px dashed #c9cfdb; border-radius:var(--radius-lg); color:#eef0f2; font-size:11px; }}
 .emote-row figure {{ margin:0; display:flex; flex-direction:column; align-items:center; gap:4px; }}
 .emote-row img {{ flex:none; max-width:none; width:auto; height:auto; }}
-.emote-row figcaption {{ font-size:11px; color:#8a8f98; }}
+.emote-row figcaption {{ font-size:11px; color:var(--text-tertiary); }}
 .reviewer-line {{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:12px; }}
 .reviewer-line label {{ flex-basis:100%; }}
-.reviewer-line input, .reviewer-line select {{ border:1px solid var(--line); border-radius:10px; padding:8px 10px; color:#f4f2ed; background:#1d1e23; }}
+.reviewer-line input, .reviewer-line select {{ border:1px solid var(--line); border-radius:var(--radius-md); padding:8px 10px; color:#f4f2ed; background:#1d1e23; }}
 .reviewer-line input {{ flex:1 1 220px; min-width:0; }}
-.review-actions {{ display:flex; gap:8px; justify-content:flex-end; margin-top:12px; }} .primary {{ border-color:var(--coral-dark); background:var(--coral); color:#22130f; font-weight:750; }}
+.review-actions {{ display:flex; gap:8px; justify-content:flex-end; margin-top:12px; }} .primary {{ border-color:var(--coral-dark); background:var(--coral); color:#22130f; font-weight:var(--weight-ui); }}
 .empty {{ color:var(--muted); }}
 @media (max-width:900px) {{ .hero,.review-layout {{ grid-template-columns:1fr; }} .steps {{ display:none; }} .brief {{ grid-template-columns:1fr 1fr; }} }}
 @media (max-width:560px) {{ .topbar {{ flex-wrap:wrap; }} main {{ padding:18px 12px 60px; }} .brief {{ grid-template-columns:1fr; }} .zoom-grid {{ grid-template-columns:1fr; }} }}
+h2,h3,strong,b,label {{ font-weight:var(--weight-ui); }}
+.emote-row.light figcaption {{ color:#55545a; }}
 </style>
 </head>
 <body>
 <header class="topbar">
-  <div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="220" fill="#191a20"/><path d="M256 288H640V448H448V640H576V704H704V768" fill="none" stroke="#fff4e8" stroke-width="128" stroke-linecap="square" stroke-linejoin="round"/><rect x="512" y="320" width="256" height="256" rx="32" fill="#ff5a4f"/><rect x="576" y="384" width="128" height="128" rx="12" fill="#191a20"/></svg></span>IconFlow</div>
+  <div class="brand"><span class="brand-mark" aria-hidden="true"><img src="{_data_url(agentkit.resource('demo', 'master.svg').read_bytes(), 'image/svg+xml')}" width="30" height="30" alt=""></span>IconFlow</div>
   <nav class="steps" aria-label="IconFlow stages"><span>Brief</span><span>Explore</span><span>Compare</span><span class="active">Inspect</span><span>Ship</span><span>Learn</span></nav>
   <div class="scheme-switch" aria-label="Rendered SVG color scheme">
     <button type="button" data-scheme="light" aria-pressed="true">Light SVG</button>
@@ -1002,8 +1006,7 @@ def compare_sheet(candidates: list[tuple[str, str | Path]], out: str | Path) -> 
 
     sheet = Image.new("RGBA", (grid_w, grid_h), _SHEET_BG)
     d = ImageDraw.Draw(sheet)
-    d.rounded_rectangle([_PAD, 12, _PAD + 26, 38], radius=7, fill=_SIGNAL)
-    d.text((_PAD + 38, 10), "IconFlow Bake-off — pick the most DISTINCTIVE mark that still reads at 16px",
+    d.text((_PAD, 10), "IconFlow Bake-off — pick the most DISTINCTIVE mark that still reads at 16px",
            font=f, fill=_TXT)
     # column headers
     hx = _PAD
@@ -1062,11 +1065,9 @@ def style_gallery(sources: list[tuple[StyleSpec, str]], out: str | Path) -> Path
     label_font = _font(16)
     meta_font = _font(12)
 
-    draw.rounded_rectangle([_PAD, 20, _PAD + 28, 48], radius=8, fill=_SIGNAL)
-    draw.rectangle([_PAD + 11, 27, _PAD + 23, 41], fill=_SHEET_BG)
-    draw.text((_PAD + 40, 18), "IconFlow technique scaffolds", font=title_font, fill=_TXT)
+    draw.text((_PAD, 18), "IconFlow technique scaffolds", font=title_font, fill=_TXT)
     draw.text(
-        (_PAD + 40, 47),
+        (_PAD, 47),
         f"One semantic house rail, {len(sources)} structurally different execution grammars",
         font=meta_font,
         fill=_LABEL,
@@ -1194,10 +1195,8 @@ def ladder_sheet(master_svg: str | Path, out: str | Path, *,
 
     sheet = Image.new("RGBA", (width, height), _SHEET_BG)
     draw = ImageDraw.Draw(sheet)
-    draw.rounded_rectangle([_PAD, 10, _PAD + 28, 38], radius=8, fill=_SIGNAL)
-    draw.rectangle([_PAD + 11, 17, _PAD + 23, 31], fill=_SHEET_BG)
     state = "annotated" if ladder.has_ladder(svg) else "flat (no data-lod yet)"
-    draw.text((_PAD + 40, 8),
+    draw.text((_PAD, 8),
               f"IconFlow detail ladder — {Path(master_svg).name} — {state}",
               font=title, fill=_TXT)
 
@@ -1364,10 +1363,8 @@ def neighbour_sheet(hood: neighbours.Neighbourhood, out: str | Path, *,
     height = 46 + 26 + len(rows) * _NEIGHBOUR_ROW + _PAD
     sheet = Image.new("RGBA", (width, height), _SHEET_BG)
     draw = ImageDraw.Draw(sheet)
-    draw.rounded_rectangle([_PAD, 10, _PAD + 28, 38], radius=8, fill=_SIGNAL)
-    draw.rectangle([_PAD + 11, 17, _PAD + 23, 31], fill=_SHEET_BG)
     draw.text(
-        (_PAD + 40, 8),
+        (_PAD, 8),
         f"IconFlow neighbourhood — {Path(hood.candidate.source).name} — "
         f"radius {hood.radius:.2f} at 16px",
         font=title, fill=_TXT,

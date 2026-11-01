@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 737,
+  "count": 738,
   "strings": {
     "iconflow-local-icon-toolkit-one-svg-to-favic.19b4724d": {
       "text": "IconFlow — Local icon toolkit: one SVG to favicon, app, and tray assets, proven at 16px",
@@ -79,7 +79,8 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
-        "archive/index.html"
+        "archive/index.html",
+        "404.html"
       ]
     },
     "iconflow.105aba0a": {
@@ -102,7 +103,8 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
-        "archive/index.html"
+        "archive/index.html",
+        "404.html"
       ]
     },
     "close-navigation.917c4cbb": {
@@ -113,7 +115,8 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
-        "archive/index.html"
+        "archive/index.html",
+        "404.html"
       ]
     },
     "toggle-navigation.1ec0b00d": {
@@ -124,7 +127,8 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
-        "archive/index.html"
+        "archive/index.html",
+        "404.html"
       ]
     },
     "primary-navigation.d36dad20": {
@@ -135,7 +139,8 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
-        "archive/index.html"
+        "archive/index.html",
+        "404.html"
       ]
     },
     "16px-x-ray.322974ed": {
@@ -143,7 +148,11 @@
       "kind": "text",
       "where": "body header.site-header nav#site-nav",
       "pages": [
-        "index.html"
+        "index.html",
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
+        "archive/index.html",
+        "404.html"
       ]
     },
     "icon-forge.755946ef": {
@@ -151,7 +160,11 @@
       "kind": "text",
       "where": "body header.site-header nav#site-nav",
       "pages": [
-        "index.html"
+        "index.html",
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
+        "archive/index.html",
+        "404.html"
       ]
     },
     "emotes.87349b0a": {
@@ -159,7 +172,11 @@
       "kind": "text",
       "where": "body header.site-header nav#site-nav",
       "pages": [
-        "index.html"
+        "index.html",
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
+        "archive/index.html",
+        "404.html"
       ]
     },
     "get-started.90e40d50": {
@@ -168,8 +185,10 @@
       "where": "body header.site-header nav#site-nav",
       "pages": [
         "index.html",
+        "getting-started/index.html",
         "how-icons-are-made/index.html",
-        "archive/index.html"
+        "archive/index.html",
+        "404.html"
       ]
     },
     "gallery.9c30a348": {
@@ -180,7 +199,8 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
-        "archive/index.html"
+        "archive/index.html",
+        "404.html"
       ]
     },
     "method.88306943": {
@@ -190,7 +210,9 @@
       "pages": [
         "index.html",
         "getting-started/index.html",
-        "archive/index.html"
+        "how-icons-are-made/index.html",
+        "archive/index.html",
+        "404.html"
       ]
     },
     "github-0-0.4ca1c442": {
@@ -200,7 +222,9 @@
       "pages": [
         "index.html",
         "getting-started/index.html",
-        "archive/index.html"
+        "how-icons-are-made/index.html",
+        "archive/index.html",
+        "404.html"
       ]
     },
     "language.89b86ab0": {
@@ -2511,10 +2535,20 @@
         "getting-started/index.html"
       ]
     },
+    "on-this-page.7e439c35": {
+      "text": "On this page",
+      "kind": "attr:aria-label",
+      "where": "html body.guide-body",
+      "pages": [
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
+        "archive/index.html"
+      ]
+    },
     "choose-a-path.b08958f8": {
       "text": "Choose a path",
       "kind": "text",
-      "where": "body.guide-body header.site-header nav#site-nav",
+      "where": "html body.guide-body nav.page-nav",
       "pages": [
         "getting-started/index.html"
       ]
@@ -2522,7 +2556,7 @@
     "install.fd6c3ebf": {
       "text": "Install",
       "kind": "text",
-      "where": "body.guide-body header.site-header nav#site-nav",
+      "where": "html body.guide-body nav.page-nav",
       "pages": [
         "getting-started/index.html"
       ]
@@ -2530,7 +2564,7 @@
     "agent-brief.a825c9af": {
       "text": "Agent brief",
       "kind": "text",
-      "where": "body.guide-body header.site-header nav#site-nav",
+      "where": "html body.guide-body nav.page-nav",
       "pages": [
         "getting-started/index.html"
       ]
@@ -2538,7 +2572,7 @@
     "workflow.d7a48414": {
       "text": "Workflow",
       "kind": "text",
-      "where": "body.guide-body header.site-header nav#site-nav",
+      "where": "html body.guide-body nav.page-nav",
       "pages": [
         "getting-started/index.html"
       ]
@@ -2546,7 +2580,7 @@
     "outputs.7835db44": {
       "text": "Outputs",
       "kind": "text",
-      "where": "body.guide-body header.site-header nav#site-nav",
+      "where": "html body.guide-body nav.page-nav",
       "pages": [
         "getting-started/index.html"
       ]
@@ -3704,7 +3738,7 @@
     "pipeline.32b1d5a7": {
       "text": "Pipeline",
       "kind": "text",
-      "where": "body.method-body header.site-header nav#site-nav",
+      "where": "html body.method-body nav.page-nav",
       "pages": [
         "how-icons-are-made/index.html"
       ]
@@ -3712,7 +3746,7 @@
     "svg.50fce6d0": {
       "text": "SVG",
       "kind": "text",
-      "where": "body.method-body header.site-header nav#site-nav",
+      "where": "html body.method-body nav.page-nav",
       "pages": [
         "how-icons-are-made/index.html"
       ]
@@ -3720,7 +3754,7 @@
     "checks.5098dd19": {
       "text": "Checks",
       "kind": "text",
-      "where": "body.method-body header.site-header nav#site-nav",
+      "where": "html body.method-body nav.page-nav",
       "pages": [
         "how-icons-are-made/index.html"
       ]
@@ -3728,7 +3762,7 @@
     "review.e29a79fe": {
       "text": "Review",
       "kind": "text",
-      "where": "body.method-body header.site-header nav#site-nav",
+      "where": "html body.method-body nav.page-nav",
       "pages": [
         "how-icons-are-made/index.html"
       ]
@@ -3736,7 +3770,7 @@
     "cost.64ae43e8": {
       "text": "Cost",
       "kind": "text",
-      "where": "body.method-body header.site-header nav#site-nav",
+      "where": "html body.method-body nav.page-nav",
       "pages": [
         "how-icons-are-made/index.html"
       ]
@@ -5633,7 +5667,7 @@
     "passed-review.ebf0f1cf": {
       "text": "Passed review",
       "kind": "text",
-      "where": "body.archive-body header.site-header nav#site-nav",
+      "where": "html body.archive-body nav.page-nav",
       "pages": [
         "archive/index.html"
       ]
@@ -5641,7 +5675,7 @@
     "rounds.ceeac4ac": {
       "text": "Rounds",
       "kind": "text",
-      "where": "body.archive-body header.site-header nav#site-nav",
+      "where": "html body.archive-body nav.page-nav",
       "pages": [
         "archive/index.html"
       ]

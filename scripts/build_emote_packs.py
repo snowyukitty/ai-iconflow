@@ -30,7 +30,11 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts.site_chrome import primary_nav, write_text  # noqa: E402
+
 SOURCE = ROOT / "emotes"
 OUT = ROOT / "website" / "emotes"
 STAMP = (2026, 10, 5, 0, 0, 0)
@@ -203,8 +207,8 @@ def render_page(published: dict) -> str:
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css?v=20261001a">
-  <link rel="stylesheet" href="/emotes/emotes.css?v=20261005a">
+  <link rel="stylesheet" href="/styles.css?v=20261101a">
+  <link rel="stylesheet" href="/emotes/emotes.css?v=20261101a">
   <script src="/app.js?v=20261001a" defer></script>
   <script type="application/ld+json">{jsonld}</script>
 </head>
@@ -214,7 +218,7 @@ def render_page(published: dict) -> str:
   <header class="site-header" data-header>
     <a class="brand" href="/" aria-label="IconFlow home"><img src="/assets/iconflow-mark.svg" width="34" height="34" alt=""><span>IconFlow</span></a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu data-label-open="Open navigation" data-label-close="Close navigation"><span class="sr-only">Toggle navigation</span><span></span><span></span></button>
-    <nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="/emotes/" aria-current="page">Emotes</a><a href="/forge/">Icon Forge</a><a href="/xray/">16px X-ray</a><a href="/reference/icon-sizes/">Icon sizes</a><a href="/gallery/">Gallery</a><a href="/getting-started/">Get started</a></nav>
+    {primary_nav("/emotes/")}
   </header>
 
   <main id="main">
@@ -324,7 +328,11 @@ def check() -> int:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="verify without rendering")
+    parser.add_argument("--html-only", action="store_true", help="refresh the page without rebuilding artwork or packs")
     args = parser.parse_args(argv)
+    if args.html_only:
+        write_text(OUT / "index.html", render_page(json.loads((OUT / "catalog.json").read_text(encoding="utf-8"))))
+        return 0
     if args.check:
         return check()
     files = render()

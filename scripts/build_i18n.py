@@ -36,6 +36,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts.site_chrome import product_metadata, write_text  # noqa: E402
+
 SITE = ROOT / "website"
 I18N = SITE / "i18n"
 ORIGIN = "https://ai-iconflow.com"
@@ -753,12 +758,12 @@ def sync_source() -> list[str]:
     for page in PAGES:
         path = SITE / page.source
         original = path.read_text(encoding="utf-8")
-        text = original
+        text = product_metadata(original)
         if page.changefreq:
             text = replace_between(text, MARK_ALTERNATES, "\n" + alternates_block(page.route) + "\n  ")
         text = replace_between(text, MARK_SWITCH, switch_block(page.route))
         if text != original:
-            path.write_text(text, encoding="utf-8", newline="\n")
+            write_text(path, text)
             changed.append(page.source)
     return changed
 
@@ -923,9 +928,7 @@ def extract(write: bool = True) -> dict[str, Slot]:
         },
     }
     if write:
-        (I18N / "en.json").write_text(
-            json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n"
-        )
+        write_text(I18N / "en.json", json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     return found
 
 
@@ -968,12 +971,15 @@ def build(only: set[str] | None, *, write: bool = True) -> int:
                 print(f"  obsolete {key}", file=sys.stderr)
         if write:
             target = SITE / language.directory
+            endings = {p.relative_to(SITE).as_posix(): b"\r\n" in p.read_bytes()
+                       for p in target.rglob("*.html")} if target.is_dir() else {}
             if target.is_dir():
                 shutil.rmtree(target)
             for name, text in outputs.items():
                 path = SITE / name
                 path.parent.mkdir(parents=True, exist_ok=True)
-                path.write_text(text, encoding="utf-8", newline="\n")
+                newline = "\r\n" if endings.get(name) else "\n"
+                path.write_bytes(text.replace("\r\n", "\n").replace("\n", newline).encode("utf-8"))
         print(f"i18n {language.code}: {len(outputs)} page(s) -> website/{language.directory}/")
     return failures
 

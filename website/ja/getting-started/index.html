@@ -30,46 +30,30 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css?v=20260821c">
-  <link rel="stylesheet" href="/getting-started/getting-started.css?v=20260821c">
+  <link rel="stylesheet" href="/styles.css?v=20261101a">
+  <link rel="stylesheet" href="/getting-started/getting-started.css?v=20261101a">
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "Getting Started with IconFlow",
-      "description": "AI エージェントまたは IconFlow CLI で、各プラットフォーム向けのアイコンファミリーをデザイン、レビュー、リリースします。",
-      "url": "https://ai-iconflow.com/ja/getting-started/",
-      "about": {
-        "@id": "https://ai-iconflow.com/ja/#source"
-      },
-      "isPartOf": {
-        "@id": "https://ai-iconflow.com/ja/#website"
-      }
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Getting Started with IconFlow",
+    "description": "AI エージェントまたは IconFlow CLI で、各プラットフォーム向けのアイコンファミリーをデザイン、レビュー、リリースします。",
+    "url": "https://ai-iconflow.com/ja/getting-started/",
+    "about": {
+      "@id": "https://ai-iconflow.com/ja/#source"
+    },
+    "isPartOf": {
+      "@id": "https://ai-iconflow.com/ja/#website"
     }
-  </script>
+  }
+</script>
   <script src="/app.js?v=20260821c" defer></script>
 </head>
 <body class="guide-body">
   <a class="skip-link" href="#main">本文へスキップ</a>
 
-  <header class="site-header" data-header>
-    <a class="brand" href="/ja/" aria-label="IconFlow ホーム">
-      <img src="/assets/iconflow-mark.svg" width="34" height="34" alt="">
-      <span>IconFlow</span></a>
-    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu data-label-open="ナビゲーションを開く" data-label-close="ナビゲーションを閉じる">
-      <span class="sr-only">ナビゲーションを切り替える</span> <span></span><span></span></button>
-    <nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
-      <a href="#choose">進め方を選ぶ</a>
-      <a href="#install">インストール</a>
-      <a href="#agent">エージェント用ブリーフ</a>
-      <a href="#workflow">ワークフロー</a>
-      <a href="#outputs">出力</a>
-      <a href="/ja/how-icons-are-made/">手法</a>
-      <a href="/gallery/">ギャラリー</a>
-      <a href="https://github.com/snowyukitty/ai-iconflow" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-    </nav>
-    <!-- i18n:switch --><nav class="lang-switch" data-lang-switch aria-label="言語"><a lang="en" hreflang="en" translate="no" href="/getting-started/">EN</a><a lang="es" hreflang="es" translate="no" href="/es/getting-started/">ES</a><a lang="ja" hreflang="ja" translate="no" href="/ja/getting-started/" aria-current="true">日本語</a><a lang="zh-Hant" hreflang="zh-Hant" translate="no" href="/zh-hant/getting-started/">繁體</a><a lang="zh-Hans" hreflang="zh-Hans" translate="no" href="/zh-hans/getting-started/">简体</a></nav><!-- /i18n:switch -->
-  </header>
+  <header class="site-header" data-header><a class="brand" href="/ja/" aria-label="IconFlow ホーム"><img src="/assets/iconflow-mark.svg" width="34" height="34" alt=""><span>IconFlow</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu data-label-open="ナビゲーションを開く" data-label-close="ナビゲーションを閉じる"><span class="sr-only">ナビゲーションを切り替える</span><span></span><span></span></button><nav id="site-nav" class="site-nav" aria-label="メインナビゲーション"><a href="/xray/">16px X線</a><a href="/forge/">アイコン工房</a><a href="/emotes/">エモート</a><a href="/ja/getting-started/" aria-current="page">はじめる</a><a href="/gallery/">ギャラリー</a><a href="/ja/how-icons-are-made/">手法</a><a href="https://github.com/snowyukitty/ai-iconflow" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav><!-- i18n:switch --><nav class="lang-switch" data-lang-switch aria-label="言語"><a lang="en" hreflang="en" translate="no" href="/getting-started/">EN</a><a lang="es" hreflang="es" translate="no" href="/es/getting-started/">ES</a><a lang="ja" hreflang="ja" translate="no" href="/ja/getting-started/" aria-current="true">日本語</a><a lang="zh-Hant" hreflang="zh-Hant" translate="no" href="/zh-hant/getting-started/">繁體</a><a lang="zh-Hans" hreflang="zh-Hans" translate="no" href="/zh-hans/getting-started/">简体</a></nav><!-- /i18n:switch --></header>
+  <nav class="page-nav section-shell" aria-label="このページ"><a href="#choose">進め方を選ぶ</a><a href="#install">インストール</a><a href="#agent">エージェント用ブリーフ</a><a href="#workflow">ワークフロー</a><a href="#outputs">出力</a></nav>
 
   <main id="main">
     <section class="guide-hero section-shell">
@@ -81,11 +65,7 @@
           <a class="button button-primary" href="#install">5 分でプルーフを確認 <span aria-hidden="true">→</span></a>
           <a class="button button-quiet" href="#agent"><span class="button-pixel"></span> エージェント用ブリーフをコピー</a>
         </div>
-        <ul class="guide-requirements" aria-label="要件">
-          <li>Python 3.10+</li>
-          <li>pip / uv / pipx</li>
-          <li>初回のみネットワーク設定</li>
-        </ul>
+        <ul class="guide-requirements" aria-label="要件"><li>Python 3.10+</li><li>pip / uv / pipx</li><li>初回のみネットワーク設定</li></ul>
       </div>
 
       <div class="handoff-card reveal" aria-label="IconFlow エージェントへの引き継ぎ">

@@ -33,6 +33,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from scripts.site_chrome import primary_nav, write_text  # noqa: E402
+
 import iconflow  # noqa: E402
 from iconflow import htmlhead  # noqa: E402
 
@@ -44,7 +46,7 @@ SITE = ROOT / "website"
 PAGE = SITE / "reference" / "icon-sizes" / "index.html"
 ORIGIN = "https://ai-iconflow.com"
 ROUTE = "/reference/icon-sizes/"
-ASSET_VERSION = "20260821c"
+ASSET_VERSION = "20261101a"
 
 TITLE = "App icon and favicon sizes — every file each platform needs (2026)"
 DESCRIPTION = (
@@ -574,8 +576,9 @@ def render() -> str:
   <header class="site-header" data-header>
     <a class="brand" href="/" aria-label="IconFlow home"><img src="/assets/iconflow-mark.svg" width="34" height="34" alt=""><span>IconFlow</span></a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu data-label-open="Open navigation" data-label-close="Close navigation"><span class="sr-only">Toggle navigation</span><span></span><span></span></button>
-    <nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="#web">Favicon</a><a href="#pwa">PWA</a><a href="#tauri">Tauri</a><a href="#electron">Electron</a><a href="#tray">Tray</a><a href="#android">Android</a><a href="#ios">iOS</a><a href="#emote">Emotes</a><a href="/getting-started/">Get started</a></nav>
+    {primary_nav("/reference/icon-sizes/")}
   </header>
+  <nav class="page-nav section-shell" aria-label="On this page"><a href="#web">Favicon</a><a href="#pwa">PWA</a><a href="#tauri">Tauri</a><a href="#electron">Electron</a><a href="#tray">Tray</a><a href="#android">Android</a><a href="#ios">iOS</a><a href="#emote">Emotes</a></nav>
 
   <main id="main">
     <nav class="ref-breadcrumb section-shell" aria-label="Breadcrumb">
@@ -716,7 +719,7 @@ def main() -> int:
         return 0
 
     PAGE.parent.mkdir(parents=True, exist_ok=True)
-    PAGE.write_text(text, encoding="utf-8", newline="\n")
+    write_text(PAGE, text)
     print(f"wrote {PAGE.relative_to(ROOT)}")
     return 0
 

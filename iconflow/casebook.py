@@ -521,7 +521,7 @@ def stats(cases: list[Case]) -> dict:
     }
 
 
-def format_stats(s: dict) -> list[str]:
+def format_stats(s: dict, *, all_items: bool = False) -> list[str]:
     """Render stats() as the lines the CLI prints — written for an AI agent
     to act on, not just to read."""
     lines = [f"casebook: {s['cases']} case(s)"]
@@ -555,22 +555,25 @@ def format_stats(s: dict) -> list[str]:
         lines.append(f"mean review iterations to ship: {s['mean_iterations']:.1f}"
                      + (" — above 3: first drafts are weak; distill harder rules."
                         if s["mean_iterations"] > 3 else ""))
-    if s["devices"]:
-        top = sorted(s["devices"].items(), key=lambda kv: -kv[1])
-        lines.append("signature devices used: "
-                     + ", ".join(f"{k} x{v}" for k, v in top))
-    if s.get("device_families"):
-        top = sorted(s["device_families"].items(), key=lambda kv: (-kv[1], kv[0]))
-        lines.append("device families: " + ", ".join(f"{k} x{v}" for k, v in top))
-    if s.get("families"):
-        top = sorted(s["families"].items(), key=lambda kv: (-kv[1], kv[0]))
-        lines.append("style families: " + ", ".join(f"{k} x{v}" for k, v in top))
-    if s.get("concept_lenses"):
-        top = sorted(s["concept_lenses"].items(), key=lambda kv: (-kv[1], kv[0]))
-        lines.append("concept lenses: " + ", ".join(f"{k} x{v}" for k, v in top))
-    if s.get("statuses"):
-        top = sorted(s["statuses"].items(), key=lambda kv: (-kv[1], kv[0]))
-        lines.append("case status: " + ", ".join(f"{k} x{v}" for k, v in top))
+    for key, label in (("devices", "signature devices used"),
+                       ("device_families", "device families"),
+                       ("families", "style families"),
+                       ("concept_lenses", "concept lenses"),
+                       ("statuses", "case status")):
+        if not s.get(key):
+            continue
+        top = sorted(s[key].items(), key=(lambda kv: -kv[1]) if key == "devices"
+                     else (lambda kv: (-kv[1], kv[0])))
+        shown = top if all_items else top[:8]
+        rest = len(top) - len(shown)
+        if key == "devices" and not all_items:
+            lines.append(label + ":")
+            lines.extend(f"  {k} x{v}" for k, v in shown)
+            if rest:
+                lines.append(f"  (+{rest} more; use --all)")
+        else:
+            lines.append(label + ": " + ", ".join(f"{k} x{v}" for k, v in shown)
+                         + (f" (+{rest} more; use --all)" if rest else ""))
     if s["house_cliche"]:
         device, count = s["house_cliche"]
         lines.append(

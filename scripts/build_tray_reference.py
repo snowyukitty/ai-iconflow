@@ -23,6 +23,11 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts.site_chrome import primary_nav, write_text  # noqa: E402
+
 SCRIPTS = ROOT / "scripts"
 for path in (ROOT, SCRIPTS):
     if str(path) not in sys.path:
@@ -43,7 +48,7 @@ PAGE = SITE / "reference" / "tray-icons" / "index.html"
 ASSET_DIR = SITE / "assets" / "reference" / "tray-icons"
 ORIGIN = "https://ai-iconflow.com"
 ROUTE = "/reference/tray-icons/"
-ASSET_VERSION = "20260827a"
+ASSET_VERSION = "20261101a"
 
 APP_SOURCE = ROOT / "brand" / "build" / "icons" / "32x32.png"
 TRAY_SOURCE = ROOT / "brand" / "build" / "tray" / "tray.png"
@@ -248,8 +253,9 @@ def render(files: dict[str, bytes] | None = None) -> str:
   <header class="site-header" data-header>
     <a class="brand" href="/" aria-label="IconFlow home"><img src="/assets/iconflow-mark.svg" width="34" height="34" alt=""><span>IconFlow</span></a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu data-label-open="Open navigation" data-label-close="Close navigation"><span class="sr-only">Toggle navigation</span><span></span><span></span></button>
-    <nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="#failure">Failure</a><a href="#template">Template</a><a href="#files">Files</a><a href="#audit">Audit</a><a href="/reference/icon-sizes/">All sizes</a></nav>
+    {primary_nav("/reference/tray-icons/")}
   </header>
+  <nav class="page-nav section-shell" aria-label="On this page"><a href="#failure">Failure</a><a href="#template">Template</a><a href="#files">Files</a><a href="#audit">Audit</a></nav>
 
   <main id="main">
     <nav class="ref-breadcrumb section-shell" aria-label="Breadcrumb">
@@ -423,7 +429,7 @@ def main() -> int:
     files = artifacts()
     PAGE.parent.mkdir(parents=True, exist_ok=True)
     ASSET_DIR.mkdir(parents=True, exist_ok=True)
-    PAGE.write_text(render(files), encoding="utf-8", newline="\n")
+    write_text(PAGE, render(files))
     for name, payload in files.items():
         (ASSET_DIR / name).write_bytes(payload)
     print(f"wrote {PAGE.relative_to(ROOT)}")

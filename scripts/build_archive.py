@@ -26,6 +26,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts.site_chrome import primary_nav, write_text  # noqa: E402
+
 WORK = ROOT / "work" / "iconflow-logo-refresh"
 ASSETS = ROOT / "website" / "assets" / "archive"
 CATALOG = ASSETS / "catalog.json"
@@ -442,8 +447,12 @@ def archive_page(catalog: dict) -> str:
   <meta property="og:title" content="IconFlow Living Archive">
   <meta property="og:description" content="{counts["directions"]} original identity directions, {counts["gated"]} gated, one temporary mark — all drawn, rendered, and compared with the IconFlow method.">
   <meta property="og:url" content="https://ai-iconflow.com/archive/">
-  <meta property="og:image" content="https://ai-iconflow.com/assets/social-preview.png?v=petal">
+  <meta property="og:image" content="https://ai-iconflow.com/assets/marketing/many-worlds-1200x630.png?v=20260825">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Six reviewed IconFlow cases with exact native 16px proofs beside counts for the gallery, technique catalog, and Living Archive.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://ai-iconflow.com/assets/marketing/many-worlds-1200x630.png?v=20260825">
   <link rel="canonical" href="https://ai-iconflow.com/archive/">
   <!-- i18n:alternates -->
   <!-- /i18n:alternates -->
@@ -451,8 +460,8 @@ def archive_page(catalog: dict) -> str:
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css?v=20260821c">
-  <link rel="stylesheet" href="/archive.css?v=20260821c">
+  <link rel="stylesheet" href="/styles.css?v=20261101a">
+  <link rel="stylesheet" href="/archive.css?v=20261101a">
   <script type="application/ld+json">
   {{
    "@context": "https://schema.org",
@@ -477,16 +486,10 @@ def archive_page(catalog: dict) -> str:
       <span class="sr-only">Toggle navigation</span>
       <span></span><span></span>
     </button>
-    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-      <a href="#finalists">Passed review</a>
-      <a href="#rounds">Rounds</a>
-      <a href="/gallery/">Gallery</a>
-      <a href="/how-icons-are-made/">Method</a>
-      <a href="/getting-started/">Get started</a>
-      <a href="https://github.com/snowyukitty/ai-iconflow" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-    </nav>
+    {primary_nav("/archive/")}
     <!-- i18n:switch --><!-- /i18n:switch -->
   </header>
+  <nav class="page-nav section-shell" aria-label="On this page"><a href="#finalists">Passed review</a><a href="#rounds">Rounds</a></nav>
 
   <main id="main">
     <section class="archive-hero section-shell">
@@ -540,7 +543,7 @@ def archive_page(catalog: dict) -> str:
   <footer class="site-footer section-shell">
     <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>One master. Every surface.</span></div></div>
     <p>Apache-2.0 code · archive artwork is IconFlow identity material, subject to the trademark policy.</p>
-    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/gallery/">Gallery</a><a href="/how-icons-are-made/">How it's made</a><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/TRADEMARKS.md">Trademark</a><a href="https://github.com/snowyukitty/ai-iconflow">Source</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/gallery/">Gallery</a><a href="/how-icons-are-made/">How it's made</a><a href="/reference/icon-sizes/">Icon sizes</a><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/TRADEMARKS.md">Trademark</a><a href="https://github.com/snowyukitty/ai-iconflow">Source</a></nav>
     <!-- i18n:switch --><!-- /i18n:switch -->
   </footer>
 </body>
@@ -550,11 +553,11 @@ def archive_page(catalog: dict) -> str:
 
 def write_html(catalog: dict) -> None:
     ARCHIVE_PAGE.parent.mkdir(parents=True, exist_ok=True)
-    ARCHIVE_PAGE.write_text(archive_page(catalog), encoding="utf-8", newline="\n")
+    write_text(ARCHIVE_PAGE, archive_page(catalog))
     home = HOME_PAGE.read_text(encoding="utf-8")
     home = splice(home, MARQUEE_START, MARQUEE_END, marquee_html(catalog))
     home = splice(home, FINALISTS_START, FINALISTS_END, finalists_html(catalog))
-    HOME_PAGE.write_text(home, encoding="utf-8", newline="\n")
+    write_text(HOME_PAGE, home)
 
 
 # ------------------------------------------------------------------- verify
@@ -610,7 +613,11 @@ def verify() -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n", 1)[0])
     parser.add_argument("--verify-only", action="store_true", help="check tracked outputs without reading work/")
+    parser.add_argument("--html-only", action="store_true", help="refresh pages from the tracked catalog without touching artwork")
     args = parser.parse_args()
+    if args.html_only:
+        write_html(json.loads(CATALOG.read_text(encoding="utf-8")))
+        return 0
     if args.verify_only:
         return verify()
     if not WORK.is_dir():

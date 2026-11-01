@@ -228,9 +228,8 @@ def family_sheet(family: Family, out: str | Path, *, rasterizer=None) -> Path:
     sheet = Image.new("RGBA", (width, height), review._SHEET_BG)
     draw = ImageDraw.Draw(sheet)
     title, small = review._font(18), review._font(14)
-    draw.rounded_rectangle([review._PAD, 10, review._PAD + 28, 38], radius=8, fill=review._SIGNAL)
     groups = sum(1 for g in family.groups if len(g) > 1)
-    draw.text((review._PAD + 40, 8),
+    draw.text((review._PAD, 8),
               f"IconFlow family — {len(family.members)} members, {groups} carrier group(s), "
               f"twin floor {TWIN_FLOOR:.2f}", font=title, fill=review._TXT)
     x0 = review._PAD + label_w

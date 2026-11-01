@@ -5,10 +5,16 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts.site_chrome import primary_nav, write_text  # noqa: E402
+
 PAGE = ROOT / "website/gallery/index.html"
 
 
@@ -40,6 +46,7 @@ def render() -> str:
                         "name": item["title"],
                         "url": f"https://ai-iconflow.com/gallery/#case-{item['id']}"})
     template = (ROOT / "scripts/templates/gallery.html").read_text(encoding="utf-8")
+    template = template.replace("<!-- site:primary-nav -->", primary_nav("/gallery/"))
     return template.replace("<!-- gallery:cards -->", "\n".join(cards)).replace(
         '"itemListElement": []', '"itemListElement": ' + json.dumps(entries, ensure_ascii=False)
     )
@@ -55,7 +62,7 @@ def main() -> None:
             raise SystemExit("Gallery page is stale; run scripts/build_gallery_page.py")
         print("Gallery page is current: 100 static cases")
     else:
-        PAGE.write_text(document, encoding="utf-8", newline="\n")
+        write_text(PAGE, document)
         print("Rendered 100 static gallery cases")
 
 

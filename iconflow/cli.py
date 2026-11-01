@@ -2079,7 +2079,7 @@ def _cmd_case_stats(a) -> int:
         ]
         window = f"{since or 'start'} .. {until or 'today'}"
         print(f"window: {window} ({len(cases)} case(s) with a date in it)")
-    for line in format_stats(stats(cases)):
+    for line in format_stats(stats(cases), all_items=a.all):
         print(line)
     return 0
 
@@ -3001,6 +3001,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     cs = ca_sub.add_parser("stats", help="aggregate the casebook: weakest axis, house cliches, undistilled lessons")
     cs.add_argument("--dir", default=default_dir)
+    cs.add_argument("--all", action="store_true", help="show every entry in the frequency lists")
     cs.add_argument("--since", default="",
                     help="only cases dated on or after YYYY-MM-DD (measure a change's effect)")
     cs.add_argument("--until", default="", help="only cases dated on or before YYYY-MM-DD")

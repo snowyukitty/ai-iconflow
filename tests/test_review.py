@@ -2,6 +2,8 @@
 # SPDX-FileCopyrightText: 2026 snowyukitty · https://ai-iconflow.com
 from pathlib import Path
 import hashlib
+import base64
+import re
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -91,6 +93,10 @@ class ReviewTests(unittest.TestCase):
                     ),
                 )
             text = out.read_text(encoding="utf-8")
+        mark = re.search(r'class="brand-mark"[^>]*><img src="data:image/svg\+xml;base64,([^"]+)"', text)
+        self.assertIsNotNone(mark)
+        self.assertEqual(base64.b64decode(mark[1]),
+                         (Path(__file__).resolve().parents[1] / "brand/master.svg").read_bytes())
         self.assertIn("data:image/png;base64,", text)
         self.assertIn("Visual silhouette", text)
         self.assertIn("data-bg", text)
