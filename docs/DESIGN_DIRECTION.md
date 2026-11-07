@@ -28,10 +28,12 @@ Three tests decide any change:
 
 ## Signature moves
 
-- **The resolve.** The home hero opens on the mark's real 16px proof and steps
-  through every real rung to the vector, once. It registers exactly, so
-  sharpening is the only motion. It respects reduced motion, stays silent to
-  screen readers, and any touch of the rail ends it.
+- **The arrival.** The home hero shows the mark where a visitor knows it, at
+  its real 16px size in a tab, then climbs every rung at its own native size
+  and hands over to the vector at 128 in the same box. Nothing is magnified,
+  so nothing is blurry. It starts only when the stage is in view, runs once,
+  respects reduced motion, stays silent to screen readers, and any touch of
+  the rail ends it.
 - **The specimen.** A mark is shown on warm paper, like a plate in a catalogue.
   Dark tile on dark page was hiding the tile.
   Separate the plate from the tile by tone; register its hairline to the

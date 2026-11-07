@@ -410,6 +410,7 @@
   const tabLinks = Array.from(document.querySelectorAll('link[rel~="icon"]'));
   const tabLabel = q('[data-xray-tab-label]');
   const wornPreview = q('[data-xray-worn]');
+  const wearNote = q('[data-xray-wear-note]');
   let wornLinks = [];
   const wearTab = (r) => {
     wornLinks.forEach((link) => link.remove());
@@ -426,6 +427,7 @@
     wornPreview.src = wornLinks[0].href;
     wornPreview.srcset = `${wornLinks[1].href} 2x`;
     wornPreview.hidden = false;
+    if (wearNote) wearNote.hidden = false;
     tabLabel.textContent = 'Wearing it · take it off';
     tabButton.setAttribute('aria-pressed', 'true');
   };
@@ -434,6 +436,7 @@
     wornLinks = [];
     tabLinks.forEach((link) => document.head.append(link));
     wornPreview.hidden = true;
+    if (wearNote) wearNote.hidden = true;
     wornPreview.removeAttribute('src');
     wornPreview.removeAttribute('srcset');
     tabLabel.textContent = 'Wear it in this tab';

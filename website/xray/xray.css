@@ -102,4 +102,6 @@
 .xray-wear img { flex: none; width: 16px; height: 16px; }
 .xray-wear img[hidden] { display: none; }
 .xray-wear[aria-pressed="true"] { border-color: var(--coral); }
+.xray-wear-note { display: block; margin-top: 8px; color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; letter-spacing: .04em; }
+.xray-wear-note[hidden] { display: none; }
 @media (pointer: coarse) and (max-width: 767px) { .xray-wear { display: none; } }

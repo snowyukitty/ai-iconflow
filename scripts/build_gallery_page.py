@@ -46,7 +46,7 @@ def render() -> str:
             <h3>{value['title']}</h3>
             <span class="gallery-job">{value['user_job']}</span>
           </a>
-          <footer class="gallery-footer"><span class="gallery-device">Signature · {value['signature']}</span><a class="gallery-permalink" href="#case-{value['id']}">Link to this case <span aria-hidden="true">↗</span></a></footer>
+          <footer class="gallery-footer"><span class="gallery-device">Signature · {value['signature']}</span><a class="gallery-permalink" href="#case-{value['id']}">Link to this case <span aria-hidden="true">#</span></a></footer>
         </article>''')
         entries.append({"@type": "ListItem", "position": item["number"],
                         "name": item["title"],

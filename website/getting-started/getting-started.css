@@ -31,6 +31,7 @@
 .handoff-flow { display: grid; grid-template-columns: 1fr 1fr 86px 1fr 1fr; align-items: center; gap: 12px; min-height: 190px; }
 .handoff-flow > div:not(.handoff-mark) { display: flex; align-items: center; color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; }
 .handoff-flow b { flex: 1; height: 1px; margin-inline: 8px; background: linear-gradient(90deg, rgba(255,244,232,.18), var(--coral)); }
+.handoff-mark + div::before { width: 22px; height: 1px; margin-right: 10px; background: var(--coral); content: ""; }
 .handoff-mark { display: grid; width: 86px; height: 86px; place-items: center; border: 1px solid rgba(255,90,79,.32); border-radius: var(--radius-lg); background: rgba(255,90,79,.06); }
 .handoff-mark img { width: 76px; height: auto; border-radius: var(--radius-md); }
 .handoff-receipt { display: flex; align-items: center; gap: 13px; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--ink-2); }
