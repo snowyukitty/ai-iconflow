@@ -1521,7 +1521,7 @@
     "keepsake-knot-icon-with-teal-and-coral-bands.68afbc84": {
       "text": "Keepsake Knot icon with teal and coral bands woven around an offset opening",
       "kind": "attr:alt",
-      "where": "div.world-grid article.world-card div.world-visual",
+      "where": "article.world-card div.world-visual span.specimen-tile",
       "pages": [
         "index.html"
       ]
@@ -1569,7 +1569,7 @@
     "catnap-focus-icon-showing-a-clay-like-curled.f317ea4a": {
       "text": "Catnap Focus icon showing a clay-like curled sleeping cat",
       "kind": "attr:alt",
-      "where": "div.world-grid article.world-card div.world-visual",
+      "where": "article.world-card div.world-visual span.specimen-tile",
       "pages": [
         "index.html"
       ]
@@ -1609,7 +1609,7 @@
     "trail-tail-icon-drawn-as-one-continuous-side.d903dd5a": {
       "text": "Trail Tail icon drawn as one continuous side-view dog contour",
       "kind": "attr:alt",
-      "where": "div.world-grid article.world-card div.world-visual",
+      "where": "article.world-card div.world-visual span.specimen-tile",
       "pages": [
         "index.html"
       ]
@@ -1649,7 +1649,7 @@
     "koi-return-icon-with-a-stained-glass-side-vi.f16cc220": {
       "text": "Koi Return icon with a stained-glass side-view koi swimming upstream",
       "kind": "attr:alt",
-      "where": "div.world-grid article.world-card div.world-visual",
+      "where": "article.world-card div.world-visual span.specimen-tile",
       "pages": [
         "index.html"
       ]
@@ -1689,7 +1689,7 @@
     "quiet-hero-icon-showing-an-original-cel-shad.741351a9": {
       "text": "Quiet Hero icon showing an original cel-shaded character in asymmetric profile",
       "kind": "attr:alt",
-      "where": "div.world-grid article.world-card div.world-visual",
+      "where": "article.world-card div.world-visual span.specimen-tile",
       "pages": [
         "index.html"
       ]
@@ -1729,7 +1729,7 @@
     "sky-courier-icon-showing-an-ink-brush-messen.9ceb3fbc": {
       "text": "Sky Courier icon showing an ink-brush messenger satchel whose flap becomes a wing",
       "kind": "attr:alt",
-      "where": "div.world-grid article.world-card div.world-visual",
+      "where": "article.world-card div.world-visual span.specimen-tile",
       "pages": [
         "index.html"
       ]
@@ -1769,7 +1769,7 @@
     "co-op-lock-icon-with-two-unequal-glass-keyca.0df38a64": {
       "text": "Co-op Lock icon with two unequal glass keycaps sharing one opaque square counter",
       "kind": "attr:alt",
-      "where": "div.world-grid article.world-card div.world-visual",
+      "where": "article.world-card div.world-visual span.specimen-tile",
       "pages": [
         "index.html"
       ]
@@ -1809,7 +1809,7 @@
     "forest-familiar-icon-showing-a-horned-owl-ca.cf5a834e": {
       "text": "Forest Familiar icon showing a horned owl carved as a woodcut relief field",
       "kind": "attr:alt",
-      "where": "div.world-grid article.world-card div.world-visual",
+      "where": "article.world-card div.world-visual span.specimen-tile",
       "pages": [
         "index.html"
       ]
@@ -1849,7 +1849,7 @@
     "boss-helm-icon-with-hard-chrome-bands-ember.3fed3529": {
       "text": "Boss Helm icon with hard chrome bands, ember visor, and one broken horn",
       "kind": "attr:alt",
-      "where": "div.world-grid article.world-card div.world-visual",
+      "where": "article.world-card div.world-visual span.specimen-tile",
       "pages": [
         "index.html"
       ]

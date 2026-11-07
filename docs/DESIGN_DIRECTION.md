@@ -34,6 +34,9 @@ Three tests decide any change:
   screen readers, and any touch of the rail ends it.
 - **The specimen.** A mark is shown on warm paper, like a plate in a catalogue.
   Dark tile on dark page was hiding the tile.
+  Separate the plate from the tile by tone; register its hairline to the
+  source's inset and corner radius. Keep native-size proof in a neutral well,
+  outside the artwork. A resized image must retain its aspect ratio.
 - **The real tab.** The X-ray can wear the visitor's icon on the tab it is open
   in. It stays local and ends on reload.
 

@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import xml.etree.ElementTree as ET
 from html import escape
 from pathlib import Path
 
@@ -30,17 +31,22 @@ def render() -> str:
             "id", "title", "world", "technique", "noun", "user_job", "signature",
         )}
         asset = {key: escape(url, quote=True) for key, url in item["assets"].items()}
+        source = ET.parse(ROOT / "website" / item["assets"]["svg"].lstrip("/"))
+        has_tile = any(
+            rect.get("width") == "944" and rect.get("height") == "944"
+            for rect in source.getroot().findall("{http://www.w3.org/2000/svg}rect")
+        )
+        specimen_class = "specimen-tile" if has_tile or item["id"] == "trail-tail" else "gallery-glyph"
         cards.append(f'''<article id="case-{value['id']}" class="gallery-card" data-world="{value['world']}" data-case-id="{value['id']}">
           <a class="gallery-open" href="{asset['case']}" data-open-case="{value['id']}" aria-label="Open {value['title']} case">
-            <span class="gallery-number">{item['number']:03d}</span>
-            <span class="gallery-art"><img src="{asset['svg']}" data-color="{asset['svg']}" data-silhouette="{asset['silhouette']}" data-native="{asset['native']}" width="112" height="112" loading="lazy" alt="{value['noun']}"></span>
+            <span class="gallery-art"><span class="{specimen_class}"><img src="{asset['svg']}" data-color="{asset['svg']}" data-silhouette="{asset['silhouette']}" data-native="{asset['native']}" width="112" height="112" loading="lazy" alt="{value['noun']}"></span></span>
             <span class="gallery-native"><img src="{asset['native']}" width="16" height="16" alt="">actual 16×16</span>
+            <span class="gallery-number">{item['number']:03d}</span>
             <span class="gallery-coordinate">{value['world']} · {value['technique']}</span>
             <h3>{value['title']}</h3>
             <span class="gallery-job">{value['user_job']}</span>
-            <span class="gallery-device">Signature · {value['signature']}</span>
           </a>
-          <a class="gallery-permalink" href="#case-{value['id']}">Link to this case <span aria-hidden="true">↗</span></a>
+          <footer class="gallery-footer"><span class="gallery-device">Signature · {value['signature']}</span><a class="gallery-permalink" href="#case-{value['id']}">Link to this case <span aria-hidden="true">↗</span></a></footer>
         </article>''')
         entries.append({"@type": "ListItem", "position": item["number"],
                         "name": item["title"],

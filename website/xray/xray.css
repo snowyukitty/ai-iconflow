@@ -98,4 +98,8 @@
   .xray-hero { padding-top: 104px; }
   .xray-drop { padding: 36px 16px; }
 }
-.xray-share [data-xray-tab][aria-pressed="true"] { border-color: var(--coral); }
+.xray-wear { margin-top: 8px; padding-inline: 12px; color: var(--text-primary); font-size: .75rem; cursor: pointer; }
+.xray-wear img { flex: none; width: 16px; height: 16px; }
+.xray-wear img[hidden] { display: none; }
+.xray-wear[aria-pressed="true"] { border-color: var(--coral); }
+@media (pointer: coarse) and (max-width: 767px) { .xray-wear { display: none; } }

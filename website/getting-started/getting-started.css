@@ -12,7 +12,7 @@
   padding-top: 132px;
   padding-bottom: 90px;
 }
-.guide-hero h1 { margin: 0; font-size: clamp(3.25rem, 5.9vw, 5.4rem); font-weight: var(--weight-display); letter-spacing: var(--track-display); line-height: 1.02; }
+.guide-hero h1 { margin: 0; max-width: 14ch; font-size: clamp(3.25rem, 4.5vw, 4.2rem); font-weight: var(--weight-display); letter-spacing: var(--track-display); line-height: 1.02; text-wrap: balance; }
 .guide-hero h1 em { color: var(--coral); font-style: normal; }
 .guide-hero-copy > p:not(.eyebrow) { max-width: 650px; margin: 32px 0 0; color: var(--text-tertiary); font-size: clamp(1.05rem, 1.45vw, 1.22rem); }
 .guide-requirements { display: flex; flex-wrap: wrap; gap: 10px; margin: 48px 0 0; padding: 0; color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; list-style: none; }
@@ -28,16 +28,16 @@
 .handoff-brief p { max-width: 440px; margin: 10px 0 18px; font-size: clamp(1.15rem, 2vw, 1.55rem); font-weight: var(--weight-ui); letter-spacing: var(--track-title); line-height: 1.25; }
 .brief-chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .brief-chips span { padding: 6px 9px; border: 1px solid rgba(255,244,232,.11); border-radius: var(--radius-sm); color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; }
-.handoff-flow { display: grid; grid-template-columns: 1fr 1fr 86px 1fr 1fr; align-items: center; gap: 0; min-height: 190px; }
+.handoff-flow { display: grid; grid-template-columns: 1fr 1fr 86px 1fr 1fr; align-items: center; gap: 12px; min-height: 190px; }
 .handoff-flow > div:not(.handoff-mark) { display: flex; align-items: center; color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; }
 .handoff-flow b { flex: 1; height: 1px; margin-inline: 8px; background: linear-gradient(90deg, rgba(255,244,232,.18), var(--coral)); }
 .handoff-mark { display: grid; width: 86px; height: 86px; place-items: center; border: 1px solid rgba(255,90,79,.32); border-radius: var(--radius-lg); background: rgba(255,90,79,.06); }
-.handoff-mark img { width: 76px; border-radius: var(--radius-md); }
-.handoff-receipt { display: flex; align-items: center; gap: 13px; padding: 16px; border: 1px solid rgba(108,224,160,.24); border-radius: var(--radius-md); background: rgba(108,224,160,.07); }
+.handoff-mark img { width: 76px; height: auto; border-radius: var(--radius-md); }
+.handoff-receipt { display: flex; align-items: center; gap: 13px; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--ink-2); }
 .handoff-receipt strong,.handoff-receipt small { display: block; }
 .handoff-receipt strong { font-size: .75rem; }
 .handoff-receipt small { margin-top: 2px; color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; }
-.receipt-pulse { width: 10px; height: 10px; border-radius: var(--radius-pill); background: var(--mint); }
+.receipt-pulse { flex: none; width: 10px; height: 10px; border-radius: var(--radius-pill); background: var(--text-tertiary); }
 
 .guide-principle { border-block: 1px solid rgba(25,26,32,.12); color: var(--ink); background: var(--paper); }
 .principle-grid { display: grid; grid-template-columns: .72fr 1.1fr 1fr; align-items: center; gap: 50px; padding-block: 72px; }
@@ -165,7 +165,7 @@
 @media (max-width: 760px) {
 
   .guide-hero { min-height: auto; gap: 58px; padding-top: 126px; padding-bottom: 82px; }
-  .guide-hero h1 { font-size: clamp(3.1rem, 16vw, 5rem); }
+  .guide-hero h1 { font-size: clamp(2rem, 8.8vw, 4rem); }
   .handoff-card { padding: 17px; border-radius: var(--radius-lg); }
   .handoff-flow { grid-template-columns: 1fr 1fr 70px 1fr 1fr; min-height: 150px; }
   .handoff-mark { width: 70px; height: 70px; border-radius: var(--radius-lg); }

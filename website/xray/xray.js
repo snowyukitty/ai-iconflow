@@ -75,7 +75,7 @@
       const img = await loadUrl(url, name);
       current = analyse(img, name);
       paint(current);
-      say(`${name} — rendered and checked in your browser. Nothing was uploaded.`);
+      say(`${name} — rendered and checked in your browser. Nothing was uploaded.${wornLinks.length ? ' This tab is wearing it until reload.' : ''}`);
       results.hidden = false;
       if (!run.scrolled) { results.scrollIntoView({ behavior: 'smooth', block: 'start' }); run.scrolled = true; }
     } catch {
@@ -294,6 +294,7 @@
   };
 
   const paint = (r) => {
+    if (wornLinks.length) wearTab(r);
     original.src = r.img.src;
     drawZoom(zoom, r.c16);
     drawSilhouette(silhouette, r.c128);
@@ -407,25 +408,42 @@
   // icon stays on this device: a data URL, set locally, gone on reload.
   const tabButton = q('[data-xray-tab]');
   const tabLinks = Array.from(document.querySelectorAll('link[rel~="icon"]'));
-  let wornLink = null;
+  const tabLabel = q('[data-xray-tab-label]');
+  const wornPreview = q('[data-xray-worn]');
+  let wornLinks = [];
+  const wearTab = (r) => {
+    wornLinks.forEach((link) => link.remove());
+    tabLinks.forEach((link) => link.remove());
+    wornLinks = [r.c16, r.c32].map((canvas) => {
+      const link = document.createElement('link');
+      link.rel = 'icon';
+      link.type = 'image/png';
+      link.sizes = `${canvas.width}x${canvas.height}`;
+      link.href = canvas.toDataURL('image/png');
+      document.head.append(link);
+      return link;
+    });
+    wornPreview.src = wornLinks[0].href;
+    wornPreview.srcset = `${wornLinks[1].href} 2x`;
+    wornPreview.hidden = false;
+    tabLabel.textContent = 'Wearing it · take it off';
+    tabButton.setAttribute('aria-pressed', 'true');
+  };
   const takeOffTab = () => {
-    if (!wornLink) return;
-    wornLink.remove();
-    wornLink = null;
+    wornLinks.forEach((link) => link.remove());
+    wornLinks = [];
     tabLinks.forEach((link) => document.head.append(link));
+    wornPreview.hidden = true;
+    wornPreview.removeAttribute('src');
+    wornPreview.removeAttribute('srcset');
+    tabLabel.textContent = 'Wear it in this tab';
     tabButton?.setAttribute('aria-pressed', 'false');
   };
   tabButton?.addEventListener('click', () => {
     if (!current) return;
-    if (wornLink) { takeOffTab(); say('The tab is back to the IconFlow mark.'); return; }
-    tabLinks.forEach((link) => link.remove());
-    wornLink = document.createElement('link');
-    wornLink.rel = 'icon';
-    wornLink.type = 'image/png';
-    wornLink.href = current.c16.toDataURL('image/png');
-    document.head.append(wornLink);
-    tabButton.setAttribute('aria-pressed', 'true');
-    say('Look up: this tab is now wearing your 16px pixels. Press again to take it off.');
+    if (wornLinks.length) { takeOffTab(); say('The tab is back to the IconFlow mark.'); return; }
+    wearTab(current);
+    say('Look up: this tab is now wearing your icon at 16px or 32px for your screen. Press again to take it off. It is gone on reload.');
   });
 
   // ---------- input ----------
