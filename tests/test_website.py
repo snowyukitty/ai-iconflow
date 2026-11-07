@@ -159,6 +159,7 @@ class WebsiteContractTests(unittest.TestCase):
             "index.html",
             "404.html",
             "styles.css",
+            "home.css",
             "app.js",
             "hero.js",
             "site.webmanifest",
@@ -1406,7 +1407,7 @@ class InternationalisationContractTests(unittest.TestCase):
         home = (SITE / "index.html").read_text(encoding="utf-8")
         self.assertIn('data-label-open="Open navigation"', home)
         self.assertIn('data-label-rail="drag · 16px → source"', home)
-        self.assertIn("content: attr(data-label-rail)", (SITE / "styles.css").read_text(encoding="utf-8"))
+        self.assertIn("content: attr(data-label-rail)", (SITE / "home.css").read_text(encoding="utf-8"))
 
     def test_catalogs_are_complete_reviewed_and_free_of_english_leftovers(self) -> None:
         source = json.loads((SITE / "i18n" / "en.json").read_text(encoding="utf-8"))["strings"]
