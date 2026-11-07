@@ -106,6 +106,20 @@ button { color: inherit; }
 .loupe-actual { position: absolute; left: 50%; top: calc(100% + 14px); display: flex; align-items: center; gap: 8px; color: var(--stage-ink); font-family: var(--mono); font-size: .6875rem; letter-spacing: .05em; text-transform: uppercase; white-space: nowrap; transform: translateX(-50%); }
 .loupe-actual em { font-style: normal; }
 .loupe-actual img { image-rendering: pixelated; }
+/* Arrival: each rung at native size; the 16px one in a tab (hero.js). */
+.hero-grow { position: absolute; z-index: 3; top: 50%; left: 50%; image-rendering: pixelated; transform: translate(-50%,-50%); transition: left .26s cubic-bezier(.22,1,.36,1); }
+.hero-grow.in-tab { left: calc(50% - 72px); }
+.hero-grow-size { position: absolute; z-index: 3; top: calc(50% + var(--rung, 16px) / 2 + 12px); left: 50%; color: var(--stage-ink); font-family: var(--mono); font-size: .6875rem; letter-spacing: .06em; white-space: nowrap; transform: translateX(-50%); }
+.hero-tab { position: absolute; z-index: 2; top: 50%; left: 50%; width: 184px; height: 36px; border: 1px solid rgb(20 21 26 / .16); border-bottom: 0; border-radius: var(--radius-sm) var(--radius-sm) 0 0; background: color-mix(in oklab, var(--paper) 92%, var(--ink) 8%); transform: translate(-50%, -50%); transition: opacity .15s; }
+.hero-tab::before { position: absolute; top: 50%; left: 38px; width: 92px; height: 6px; border-radius: 3px; background: color-mix(in oklab, var(--paper) 70%, var(--ink) 30%); transform: translateY(-50%); content: ""; }
+.hero-tab::after { position: absolute; top: 50%; right: 12px; width: 8px; height: 8px; background: linear-gradient(45deg, transparent 45%, var(--stage-ink) 45% 55%, transparent 55%), linear-gradient(-45deg, transparent 45%, var(--stage-ink) 45% 55%, transparent 55%); transform: translateY(-50%); content: ""; }
+.hero-tab.is-leaving { opacity: 0; }
+.hero-stage.is-arriving .stage-label-bottom { opacity: 0; }
+.stage-label-bottom { transition: opacity .24s; }
+.stage-label-bottom.is-passed::before { display: inline-block; width: 6px; height: 6px; margin-right: 8px; border-radius: 50%; background: var(--mint); vertical-align: 1px; content: ""; }
+.hero-icon.is-growing { visibility: hidden; }
+.hero-icon.is-opening { animation: hero-open .48s cubic-bezier(.22,1,.36,1) both; }
+@keyframes hero-open { from { transform: scale(var(--grow-from, .3)); } to { transform: scale(1); } }
 
 .problem-band { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--paper); color: var(--ink); }
 .problem-grid { display: grid; grid-template-columns: .7fr 1.25fr 1fr 1.2fr; align-items: center; gap: 34px; padding-block: 72px; }
