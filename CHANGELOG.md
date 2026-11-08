@@ -6,7 +6,34 @@ first published release remains under `Unreleased`.
 
 ## Unreleased
 
-Nothing yet.
+### Website
+
+The site follows a written design bar, `docs/DESIGN_DIRECTION.md` ("quiet
+precision"): the product's real output is the decoration.
+
+- The home hero opens with the mark at its true 16px size in a tab, climbs
+  every native rung, and hands over to the vector at 128. Nothing is
+  magnified, it waits until the stage is in view, and it respects reduced
+  motion. Glows, orbits and floating ornaments are gone.
+- One seven-item primary navigation on every page; a page's own sections
+  sit in a quiet index rail. The navigation no longer wraps at desktop
+  widths in English or Spanish.
+- Shared tokens for tracking, leading, weight, text colour and radius,
+  tuned for the system faces the CSP actually serves.
+- Theme World cards show each icon's real tile on a tonally stepped card;
+  Gallery cards keep the case number, the exact 16px proof and the
+  permalink inside the card, and the study cards lead with real specimens.
+- The 16px X-ray can wear the visitor's icon in the very tab it is open in
+  (16 and 32px, local only, gone on reload).
+- Home-only styles load from `home.css`, so other pages fetch about 7 KB
+  less CSS, and the structured-data version is generated from the package.
+
+### Changed
+
+- The Review Lab draws the current mark in the site's design tokens, and
+  the review and family proof sheets drop the decorative signal block from
+  their headers.
+- `case stats` prints the top eight of each list unless `--all` is given.
 
 ## 0.10.1 - 2026-10-20
 
