@@ -7,7 +7,7 @@
 > remembered — which is the whole point, because the checklist this
 > replaces spent three days insisting the PyPI name was still free.
 
-Observed 2026-10-20 05:06 UTC.
+Observed 2026-11-08 11:02 UTC.
 
 `25 pass · 0 fail · 0 open gates · 0 unknown`
 
@@ -59,7 +59,7 @@ is worse than no tick at all.
 | `PASS` | Discovery topics are set | 20 of GitHub's 20 topic slots used |
 | `PASS` | Repository social preview is uploaded | custom Open Graph image set |
 | `PASS` | Discussions decision | enabled |
-| `PASS` | CI is green on main | latest main run: success (486871b) |
+| `PASS` | CI is green on main | latest main run: success (c9bd9ab) |
 
 ## Waiting on a person
 
