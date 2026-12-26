@@ -55,6 +55,20 @@ class Rounds(Base):
         rnd = choice.load(self.write())
         self.assertEqual(rnd.projects[0].options, ("original", "a", "b", "none"))
 
+    def test_a_later_round_names_the_earlier_pick_as_its_baseline(self) -> None:
+        source = self.write().read_text(encoding="utf-8")
+        path = self.dir / "second.toml"
+        path.write_text(source.replace('original = "original.svg"', 'original = "original.svg"\nbaseline = { en = "Your last pick", zh = "你上次選的" }'), encoding="utf-8")
+        rnd = choice.load(path)
+        fake = {(p.id, o): {"large": "", "16": "", "32": "", "60": "", "64": "", "120": ""} for p in rnd.projects for o in p.options}
+        html = choice.page(rnd, fake)
+        self.assertIn("Your last pick", html)
+        self.assertNotIn(">Original<", html)
+        self.assertEqual(rnd.projects[0].options[0], "original")
+        path.write_text(source.replace('original = "original.svg"', 'baseline = "Your last pick"'), encoding="utf-8")
+        with self.assertRaisesRegex(choice.ChoiceError, "needs an original"):
+            choice.load(path)
+
     def test_what_cannot_be_a_round_is_refused(self) -> None:
         bad = {
             "schema": self.write(head='schema = 2\nid = "r"\ntitle = "t"\n').read_text(encoding="utf-8"),

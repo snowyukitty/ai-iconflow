@@ -81,6 +81,9 @@ class Project:
     purpose: Text
     original: Path | None
     ideas: tuple[Idea, ...]
+    #: What the original card is called when it is not the icon in use, for
+    #: example the idea the owner took in an earlier round.
+    baseline: Text | None = None
 
     @property
     def options(self) -> tuple[str, ...]:
@@ -179,7 +182,10 @@ def load(path: str | Path) -> Round:
             purpose=_text(p.get("purpose"), f"{pid}: purpose"),
             original=_file(p["original"], base, f"{pid}: original") if p.get("original") else None,
             ideas=tuple(ideas),
+            baseline=_text(p["baseline"], f"{pid}: baseline") if p.get("baseline") else None,
         ))
+        if p.get("baseline") and not p.get("original"):
+            raise ChoiceError(f"{pid}: a baseline names the original card, so it needs an original")
     if not projects:
         raise ChoiceError("a round needs at least one project")
     if len({p.id for p in projects}) != len(projects):
@@ -307,7 +313,8 @@ def page(rnd: Round, pictures: dict[tuple[str, str], dict[str, str]]) -> str:
     for project in rnd.projects:
         cards, stories = [], []
         if project.original:
-            cards.append(_option(project, ORIGINAL, _w("Original", "原版"), "original", pictures[project.id, ORIGINAL]))
+            name = project.baseline or {"en": "Original", "zh": "原版"}
+            cards.append(_option(project, ORIGINAL, _t(name), name["en"].lower(), pictures[project.id, ORIGINAL]))
             stories.append('<div class="story"></div>')
         for n, idea in enumerate(project.ideas, 1):
             cards.append(_option(project, idea.id, _w(f"New {n}", f"新 {n}"), f"new {n}", pictures[project.id, idea.id]))

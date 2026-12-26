@@ -125,6 +125,20 @@ Read `stats` before the next brief. Look at what won over what, and at the
 notes. A handful of choices is one person's taste, not a rate to optimise.
 Keeping the original is a good outcome: it cost a page instead of an identity.
 
+**Ask what it resembles.** Give somebody who has not read the stories an
+untitled, numbered sheet, and ask one more question: "Which existing logo,
+mascot or character does any number remind you of?" The maker cannot see this
+about their own drawing. In one round two readers, asked separately, named the
+same two famous characters; both drawings were changed before the owner saw
+them, and so could not fall in love with a mark that belongs to someone else.
+
+**A second round.** When the owner takes an idea and asks for a better one, the
+thing to beat is their pick, not the old icon. Give that drawing as `original`
+and name it: `baseline = { en = "Your last pick", zh = "你上次選的" }`. The picks
+file still says `original`, which then means "I keep what I chose". Read what
+they passed over before drawing: a kind of picture they skipped every time is a
+stronger hint than any single note.
+
 ## 6. Then finish it
 
 A choice says which idea, not that the drawing is done. The picked mark goes on
