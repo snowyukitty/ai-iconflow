@@ -129,6 +129,10 @@ class Page(Base):
         for css in ("at-tab", "at-bar", "at-home"):
             self.assertEqual(html.count(f'class="{css}"'), 3)
 
+    def test_every_drawing_can_be_loved_or_passed_over(self) -> None:
+        html = self.html().split("<script>")[0]
+        self.assertEqual((html.count('data-feel="love"'), html.count('data-feel="pass"')), (3, 3))
+
     def test_stories_and_the_favourite_start_shut(self) -> None:
         html = self.html().split("<script>")[0]
         opened = html.split('<div class="stories"')[0]
@@ -161,6 +165,35 @@ class Ledger(Base):
         self.assertEqual(summary["history"][0]["won"], "Name a (squint)")
         self.assertEqual(summary["history"][0]["over"], ["Name b (fall)"])
         self.assertEqual(summary["history"][0]["note"], "keep the cap")
+
+    def test_hearts_are_kept_beside_the_pick_and_without_one(self) -> None:
+        data = json.loads(self.picks(self.rnd, "a"))
+        feelings = [{"project": "app", "loved": ["original", "b"], "passed": ["a"]}]
+        for picks, final in ((data["picks"], "a"), ([], None)):
+            with self.subTest(final=final):
+                self.file.write_text(json.dumps(data | {"picks": picks, "feelings": feelings}), encoding="utf-8")
+                row = choice.record(self.rnd, self.file, self.ledger)[0]
+                self.assertEqual((row["final"], row["loved"], row["passed"]), (final, ["original", "b"], ["a"]))
+        summary = choice.stats(choice.read_ledger(self.ledger))
+        self.assertEqual((summary["choices"], summary["none"], summary["loved"], summary["passed"]), (0, 0, 2, 1))
+        self.assertEqual(summary["history"][0]["loved"], ["original", "Name b (fall)"])
+
+    def test_hearts_for_what_was_not_shown_are_refused(self) -> None:
+        data = json.loads(self.picks(self.rnd, "a"))
+        for wrong in ([{"project": "app", "loved": ["none"]}], [{"project": "app", "loved": ["a"], "passed": ["a"]}],
+                      [{"project": "gone", "loved": ["a"]}], [{"project": "app", "loved": "a"}], {"app": 1}):
+            with self.subTest(wrong):
+                self.file.write_text(json.dumps(data | {"feelings": wrong}), encoding="utf-8")
+                with self.assertRaises(choice.ChoiceError):
+                    choice.record(self.rnd, self.file, self.ledger)
+        self.assertFalse(self.ledger.exists())
+
+    def test_a_ledger_from_before_the_hearts_still_reads(self) -> None:
+        self.answer("a")
+        old = json.loads(self.ledger.read_text(encoding="utf-8"))
+        del old["loved"], old["passed"]
+        self.ledger.write_text(json.dumps(old) + "\n", encoding="utf-8")
+        self.assertEqual(choice.stats(choice.read_ledger(self.ledger))["loved"], 0)
 
     def test_a_later_answer_wins_and_the_first_line_stays(self) -> None:
         self.answer("a")

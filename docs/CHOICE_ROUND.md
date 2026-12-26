@@ -108,6 +108,12 @@ mind afterwards, take none, keep the original, or say what to borrow from
 another. Do not tell them your favourite in the message that carries the page.
 Mix the order, too: a favourite that is always first is a hint.
 
+Under every option there are two more buttons: a heart, and a crossed heart for
+"not for me". They are separate from the pick and do not open the stories. Use
+them for the drawings that almost won: a loved drawing without a project is
+material for the next one, and a kind of picture that is passed over every time
+is a direction to leave.
+
 ## 5. Record the answer, and read it next time
 
 ```bash
@@ -118,7 +124,8 @@ iconflow choose stats --ledger owner/choices.jsonl
 `record` checks that the picks answer these exact drawings and appends one line
 per project: what was shown, the first pick, the final pick, whether it was
 made before the stories were open, and the owner's words. It never rewrites a
-line. The ledger is somebody's taste, so there is no default place for it, and
+line. Hearts are kept as `loved` and `passed`; a project with hearts and no pick
+is recorded as still open. The ledger is somebody's taste, so there is no default place for it, and
 it does not belong in a public repository unless that person says so.
 
 Read `stats` before the next brief. Look at what won over what, and at the

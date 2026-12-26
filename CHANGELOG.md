@@ -15,6 +15,8 @@ first published release remains under `Unreleased`.
   picked. It reports ideas that are not different ideas: `choice-same-verb`,
   `choice-twins`, `choice-unstated`. `choose record` appends the owner's answer
   to a ledger they keep, and `choose stats` reads it back before the next brief.
+  Every option also takes a heart or a crossed heart, recorded beside the pick
+  as `loved` and `passed`.
   `docs/CHOICE_ROUND.md`.
 - Concepting starts from the project's own world and gives every concept a
   verb; the review checklist asks three questions the axes cannot. L65, L66.

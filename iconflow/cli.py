@@ -1928,7 +1928,10 @@ def _cmd_choose(a) -> Report:
             print(f"  agreed with the maker's favourite: {summary['agreed_with_maker']} of "
                   f"{summary['maker_had_favourite']}; changed after the story: {summary['changed_after_story']}")
             for item in summary["history"]:
-                print(f"  {item['project']}: {item['won']}  over  {', '.join(item['over'])}"
+                won = "still open" if item["final"] is None else item["won"]
+                print(f"  {item['project']}: {won}  over  {', '.join(item['over'])}"
+                      + (f"\n      loved: {', '.join(item['loved'])}" if item["loved"] else "")
+                      + (f"\n      not for them: {', '.join(item['passed'])}" if item["passed"] else "")
                       + (f'\n      "{item["note"]}"' if item["note"] else ""))
             print("Read the notes, not the rates: this is one person's taste, and that person decides.")
             report.outputs = {"action": "stats", "ledger": _abs(a.ledger), **summary}
@@ -1937,7 +1940,9 @@ def _cmd_choose(a) -> Report:
         if a.choose_cmd == "record":
             rows = _CHOICE.record(rnd, a.picks, a.ledger)
             for row in rows:
-                print(f"  {row['project']}: {row['final']}" + (f"  ({row['note']})" if row["note"] else ""))
+                print(f"  {row['project']}: {row['final'] or 'still open'}" + (f"  ({row['note']})" if row["note"] else "")
+                      + (f"  loved {', '.join(row['loved'])}" if row["loved"] else "")
+                      + (f"  passed {', '.join(row['passed'])}" if row["passed"] else ""))
             print(f"{len(rows)} choice(s) -> {a.ledger}")
             print("A choice names the idea. Each picked mark still goes through check, review and ship.")
             report.outputs = {"action": "record", "ledger": _abs(a.ledger), "round": rnd.id, "recorded": rows}
