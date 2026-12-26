@@ -13,7 +13,7 @@ floor. The person whose opinion settles the matter was never asked, and never
 recorded.
 
 A choice round asks them. It shows the icon a project has now beside two to
-four new ones, at the sizes people really see, and keeps the answer.
+five new ones, at the sizes people really see, and keeps the answer.
 
 Use it when an existing icon is being replaced, when several projects are
 redrawn together, or whenever the owner is there to answer. Without an owner,
@@ -80,6 +80,7 @@ first = "A furry creature whose eyes do not match."
 second = "Each eye reflects a screen; the glaring one has shrunk its pupil to a dot."
 keep = "One dark eye, one bright eye."
 favourite = true                        # the maker's own; at most one, shown after the pick
+by = "Ada"                              # optional: who drew it, shown after the pick
 ```
 
 Every text is a string, or a table with `en` and `zh`. Paths are relative to

@@ -76,7 +76,7 @@ class Rounds(Base):
             "no such file": self.write().read_text(encoding="utf-8").replace('"b.svg"', '"gone.svg"'),
             "reserved": self.write().read_text(encoding="utf-8").replace('id = "a"', 'id = "none"'),
             "verb": self.write(verbs=("", "fall")).read_text(encoding="utf-8"),
-            "2 to 4": self.write().read_text(encoding="utf-8").split('[[project.idea]]\nid = "b"')[0],
+            "2 to 5": self.write().read_text(encoding="utf-8").split('[[project.idea]]\nid = "b"')[0],
             "share an id": self.write().read_text(encoding="utf-8").replace('id = "b"', 'id = "a"'),
             "unknown language": self.write().read_text(encoding="utf-8").replace('zh = "名字"', 'xx = "?"', 1),
         }
@@ -132,6 +132,16 @@ class Page(Base):
     def test_every_drawing_can_be_loved_or_passed_over(self) -> None:
         html = self.html().split("<script>")[0]
         self.assertEqual((html.count('data-feel="love"'), html.count('data-feel="pass"')), (3, 3))
+
+    def test_six_pictures_stand_in_two_rows_and_name_their_makers_inside_the_story(self) -> None:
+        for name in "de":
+            (self.dir / f"{name}.svg").write_text(SVG.format(t=name, b=DISC), encoding="utf-8")
+        more = "".join(IDEA.format(id=i, verb=f"verb {i}") + f'by = "Maker <{i}>"\n' for i in "cde")
+        rnd = choice.load(self.write(b=more))
+        page = choice.page(rnd, {("app", o): {k: "data:," for k in ("large", *(str(px * d) for _, px in choice.PLACES for d in (1, 2)))} for o in rnd.projects[0].options})
+        self.assertEqual(page.count('style="--n:3"'), 2)
+        self.assertGreater(page.index("Drawn by Maker &lt;c&gt;"), page.index('class="stories"'))
+        self.assertNotIn("Maker <c>", page)
 
     def test_stories_and_the_favourite_start_shut(self) -> None:
         html = self.html().split("<script>")[0]

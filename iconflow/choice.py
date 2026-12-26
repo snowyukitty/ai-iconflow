@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 # SPDX-FileCopyrightText: 2026 snowyukitty · https://ai-iconflow.com
-"""The choice round — the owner picks between the original and two to four ideas.
+"""The choice round — the owner picks between the original and two to five ideas.
 
 Everything else in IconFlow asks whether a mark *survives*. Nothing asked
 whether anyone would miss it. A maker scoring their own work against a floor of
@@ -51,7 +51,9 @@ from .rasterize import load_svg
 SCHEMA = 1
 LANGS = ("en", "zh")
 ORIGINAL, NONE = "original", "none"
-MIN_IDEAS, MAX_IDEAS = 2, 4
+MIN_IDEAS, MAX_IDEAS = 2, 5
+#: Six pictures in one line are too small to like, so they stand in two rows of three.
+COLUMNS = 5
 #: What every option is shown at: (key, css px). Each is rendered at 1x and 2x.
 PLACES = (("tab", 16), ("bar", 32), ("home", 60))
 LARGE = 640
@@ -74,6 +76,7 @@ class Idea:
     second: Text
     keep: Text
     favourite: bool = False
+    by: str = ""  # who drew it; shown with the story, after the pick
 
 
 @dataclass(frozen=True)
@@ -144,6 +147,12 @@ def _tables(value, where: str) -> list[dict]:
     return value
 
 
+def _by(value, at: str) -> str:
+    if not isinstance(value, str) or len(value) > 60:
+        raise ChoiceError(f"{at}: 'by' is a short name")
+    return value.strip()
+
+
 def load(path: str | Path) -> Round:
     """Read and validate a round. Paths are relative to the round file."""
     path = Path(path)
@@ -171,7 +180,7 @@ def load(path: str | Path) -> Round:
             ideas.append(Idea(
                 id=iid, svg=svg, name=_text(i.get("name"), f"{at}: name"), verb=i["verb"].strip(),
                 **{k: _text(i.get(k), f"{at}: {k}", required=False) for k in _LOOKS},
-                favourite=i.get("favourite") is True,
+                favourite=i.get("favourite") is True, by=_by(i.get("by", ""), at),
             ))
         if not MIN_IDEAS <= len(ideas) <= MAX_IDEAS:
             raise ChoiceError(f"{pid}: show {MIN_IDEAS} to {MAX_IDEAS} ideas, not {len(ideas)}")
@@ -315,7 +324,8 @@ def _story(idea: Idea) -> str:
             (_w("Stays when small", "縮小也留著"), idea.keep))
     lines = "".join(f"<dt>{k}</dt><dd>{_t(v)}</dd>" for k, v in rows if v["en"])
     star = f'<p class="maker">{_w("The maker would take this one.", "畫的人會選這一個。")}</p>' if idea.favourite else ""
-    return f'<div class="story"><h3>{_t(idea.name)}</h3><dl>{lines}</dl>{star}</div>'
+    by = f'<p class="by">{_w(f"Drawn by {idea.by}", f"作者：{idea.by}")}</p>' if idea.by else ""
+    return f'<div class="story"><h3>{_t(idea.name)}</h3><dl>{lines}</dl>{by}{star}</div>'
 
 
 def page(rnd: Round, pictures: dict[tuple[str, str], dict[str, str]]) -> str:
@@ -329,15 +339,16 @@ def page(rnd: Round, pictures: dict[tuple[str, str], dict[str, str]]) -> str:
         for n, idea in enumerate(project.ideas, 1):
             cards.append(_option(project, idea.id, _w(f"New {n}", f"新 {n}"), f"new {n}", pictures[project.id, idea.id]))
             stories.append(_story(idea))
+        columns = len(cards) if len(cards) <= COLUMNS else (len(cards) + 1) // 2
         sections.append(
             f'<section id="{project.id}" data-title="{html.escape(project.title, quote=True)}">'
             f'<header><h2>{html.escape(project.title)}</h2><p>{_t(project.purpose)}</p></header>'
-            f'<div class="row" style="--n:{len(cards)}" role="radiogroup" aria-label="{html.escape(project.title, quote=True)}">{"".join(cards)}</div>'
+            f'<div class="row" style="--n:{columns}" role="radiogroup" aria-label="{html.escape(project.title, quote=True)}">{"".join(cards)}</div>'
             f'<div class="after"><label class="none"><input type="radio" name="{project.id}" value="{NONE}">'
             f'<span>{_w("None of these", "都不要")}</span></label>'
             f'<label class="note"><span>{_w("Anything to keep, change or borrow from another?", "想保留、修改，或從別張借來的地方？")}</span>'
             f'<input type="text" maxlength="400"></label></div>'
-            f'<div class="stories" style="--n:{len(cards)}" hidden>{"".join(stories)}</div></section>'
+            f'<div class="stories" style="--n:{columns}" hidden>{"".join(stories)}</div></section>'
         )
     meta = json.dumps({
         "schema": SCHEMA, "round": rnd.id, "round_sha256": rnd.sha256,
@@ -414,7 +425,7 @@ def parse_picks(rnd: Round, raw: bytes) -> list[dict]:
             "first": first, "final": final, "blind": blind, "note": note,
             **feelings.get(project.id, {"loved": [], "passed": []}),
             "maker_favourite": next((i.id for i in project.ideas if i.favourite), None),
-            "shown": [{"id": i.id, "name": i.name["en"], "verb": i.verb,
+            "shown": [{"id": i.id, "name": i.name["en"], "verb": i.verb, **({"by": i.by} if i.by else {}),
                        "sha256": hashlib.sha256(i.svg.read_bytes()).hexdigest()} for i in project.ideas],
         }
 
@@ -560,7 +571,7 @@ input:checked~.label{background:var(--pick);color:#fff}
 .stories[hidden]{display:none}
 .story h3{font-size:17px;margin:0 0 8px}
 .story dl{margin:0}.story dt{font-size:13px;color:var(--soft);margin-top:8px}.story dd{margin:0}
-.maker{margin:12px 0 0;font-weight:650;color:var(--pick)}
+.by{margin:10px 0 0;font-size:14px;opacity:.75}.maker{margin:12px 0 0;font-weight:650;color:var(--pick)}
 .reply{position:sticky;bottom:0;margin-top:56px;background:var(--ink);color:#fff}
 .reply>div{max-width:1240px;margin:auto;padding:12px 28px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
 .reply output{flex:1 1 300px;font-size:15px;overflow-wrap:anywhere}

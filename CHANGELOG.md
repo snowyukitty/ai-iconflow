@@ -9,14 +9,15 @@ first published release remains under `Unreleased`.
 ### Added
 
 - **`iconflow choose`: the choice round.** `choose build` shows the icon a
-  project has beside two to four new ideas, on one self-contained page
+  project has beside two to five new ideas, on one self-contained page
   (English and Traditional Chinese) in the same tab, taskbar and home screen.
   The stories and the maker's favourite open only after a project has been
   picked. It reports ideas that are not different ideas: `choice-same-verb`,
   `choice-twins`, `choice-unstated`. `choose record` appends the owner's answer
   to a ledger they keep, and `choose stats` reads it back before the next brief.
   Every option also takes a heart or a crossed heart, recorded beside the pick
-  as `loved` and `passed`.
+  as `loved` and `passed`. An idea may say who drew it (`by`); the page tells after
+  the pick, and the ledger keeps it.
   `docs/CHOICE_ROUND.md`.
 - Concepting starts from the project's own world and gives every concept a
   verb; the review checklist asks three questions the axes cannot. L65, L66.
