@@ -6,6 +6,19 @@ first published release remains under `Unreleased`.
 
 ## Unreleased
 
+### Added
+
+- **`iconflow choose`: the choice round.** `choose build` shows the icon a
+  project has beside two to four new ideas, on one self-contained page
+  (English and Traditional Chinese) in the same tab, taskbar and home screen.
+  The stories and the maker's favourite open only after a project has been
+  picked. It reports ideas that are not different ideas: `choice-same-verb`,
+  `choice-twins`, `choice-unstated`. `choose record` appends the owner's answer
+  to a ledger they keep, and `choose stats` reads it back before the next brief.
+  `docs/CHOICE_ROUND.md`.
+- Concepting starts from the project's own world and gives every concept a
+  verb; the review checklist asks three questions the axes cannot. L65, L66.
+
 ### Website
 
 The site follows a written design bar, `docs/DESIGN_DIRECTION.md` ("quiet

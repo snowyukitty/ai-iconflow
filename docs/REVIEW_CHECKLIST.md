@@ -35,6 +35,22 @@ ship below 4 here even if every other axis is 5. The mechanical `check` now emit
 an advisory *generic-silhouette / monogram* warning to flag the most common
 offenders, but it is a hint, not the judge — you still score the axis by eye.
 
+## Three questions the scores do not ask
+
+The six axes find what is wrong. They cannot tell you whether anyone would miss
+the mark. Before scoring, ask someone who has not read the brief, and write
+down their words before you explain anything:
+
+1. What do you see first?
+2. Look again. What do you find?
+3. With the picture closed, which part do you remember?
+
+If the first answer is a different thing from the one you drew, fix the drawing,
+not the explanation. If nobody finds the second look, it is not there. Three
+people are a filter, not a market. When the owner can answer, their pick in a
+choice round (`CHOICE_ROUND.md`) settles which idea; the axes then settle
+whether it is finished.
+
 ## How to read the contact sheet
 
 - **Rows** = white / dark / mid-gray backgrounds. The mark must work on all three.

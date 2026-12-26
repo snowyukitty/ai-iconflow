@@ -39,7 +39,9 @@ toolkit docs and `work/<slug>/` drafts. See *Environment* for both modes.
    a neutral user-job verb rather than a sensitive category noun.
 2. **Diverge for distinctiveness** (`docs/CONCEPTING.md`) — DO NOT skip; this is
    why most AI icons look generic. Generate 4+ concepts via different lenses,
-   apply the cliché filter, add ONE signature device. Draft 2–3 finalist SVGs.
+   apply the cliché filter, add ONE signature device. Read the project's own
+   characters and pictures first, and give every concept a verb: something
+   happens in it. Draft 2–3 finalist SVGs.
 3. **Bake-off** the finalists:
    `python -m iconflow compare a.svg b.svg c.svg --out bake.png` →
    **Read `bake.png`** and the 16px budget `compare` prints under it (narrow
@@ -63,6 +65,12 @@ toolkit docs and `work/<slug>/` drafts. See *Environment* for both modes.
    `family-twins` (`docs/FAMILY.md`). Emotes are built with
    `--targets emote` and judged at 22–28px on light and dark
    (`docs/EMOTES.md`). Both need IconFlow 0.6 or later.
+   **When the owner can answer** — above all when an icon they already have is
+   being replaced — run a choice round before finishing one idea:
+   `python -m iconflow choose build round.toml --out work/<slug>/choice` shows
+   the original beside two to four new ideas. Let them pick before you say which
+   you prefer, never fill in `picks.json` for them, and keep their words with
+   `choose record` (`docs/CHOICE_ROUND.md`).
    (Shortcut for simple jobs: inspect the current catalog with
    `python -m iconflow styles`, start with
    `python -m iconflow new <preset>`, and still apply a signature device.)

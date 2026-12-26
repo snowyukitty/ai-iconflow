@@ -51,7 +51,7 @@ from .styles import PRESETS, STYLE_CATALOG
 # Commands whose result is a machine-readable Report (docs/AGENT_CONTRACT.md).
 JSON_COMMANDS = frozenset({
     "doctor", "check", "review", "ship", "demo", "ladder", "neighbours", "family",
-    "score", "budget", "brand",
+    "score", "budget", "brand", "choose",
 })
 DEMO_FILES = ("master.svg", "tray.svg", "maskable.svg", "iconflow.toml", "master-review.json")
 JSON_HELP = "emit one docs/AGENT_CONTRACT.md envelope on stdout; human lines go to stderr"
@@ -1915,6 +1915,55 @@ def _cmd_family(a) -> Report:
     return report
 
 
+def _cmd_choose(a) -> Report:
+    """``choose build`` / ``choose record`` / ``choose stats``."""
+    from . import choice as _CHOICE
+
+    report = Report("choose")
+    try:
+        if a.choose_cmd == "stats":
+            summary = _CHOICE.stats(_CHOICE.read_ledger(a.ledger))
+            print(f"{summary['choices']} choice(s): {summary['new']} new, {summary['kept_original']} kept the "
+                  f"original, {summary['none']} took none")
+            print(f"  agreed with the maker's favourite: {summary['agreed_with_maker']} of "
+                  f"{summary['maker_had_favourite']}; changed after the story: {summary['changed_after_story']}")
+            for item in summary["history"]:
+                print(f"  {item['project']}: {item['won']}  over  {', '.join(item['over'])}"
+                      + (f'\n      "{item["note"]}"' if item["note"] else ""))
+            print("Read the notes, not the rates: this is one person's taste, and that person decides.")
+            report.outputs = {"action": "stats", "ledger": _abs(a.ledger), **summary}
+            return report
+        rnd = _CHOICE.load(a.round)
+        if a.choose_cmd == "record":
+            rows = _CHOICE.record(rnd, a.picks, a.ledger)
+            for row in rows:
+                print(f"  {row['project']}: {row['final']}" + (f"  ({row['note']})" if row["note"] else ""))
+            print(f"{len(rows)} choice(s) -> {a.ledger}")
+            print("A choice names the idea. Each picked mark still goes through check, review and ship.")
+            report.outputs = {"action": "record", "ledger": _abs(a.ledger), "round": rnd.id, "recorded": rows}
+            return report
+        page, found = _CHOICE.build(rnd, a.out)
+    except (_CHOICE.ChoiceError, OSError, RuntimeError, ValueError) as exc:
+        print(f"iconflow choose: {exc}", file=sys.stderr)
+        report.error("config" if isinstance(exc, _CHOICE.ChoiceError) else "runtime", str(exc))
+        return report
+    for pid, pairs in found.pairs.items():
+        first, second, sep = pairs[0]
+        print(f"  {pid}: closest pair {first} / {second} at {sep.distance:.2f}")
+    for finding in found.findings:
+        print(f"  ! {finding}")
+        report.warn(finding.code, finding)
+    print(f"Choice page -> {page}")
+    print("Let the owner pick before you say which you prefer; then `iconflow choose record`.")
+    report.outputs = {
+        "action": "build", "round": rnd.id, "round_sha256": rnd.sha256, "page": _abs(page),
+        "projects": [{"id": p.id, "options": list(p.options),
+                      "closest": {"a": found.pairs[p.id][0][0], "b": found.pairs[p.id][0][1],
+                                  **found.pairs[p.id][0][2].as_dict()}} for p in rnd.projects],
+    }
+    return report
+
+
 def _cmd_new(a) -> int:
     try:
         src = _resource("presets", f"{a.preset}.svg")
@@ -2926,6 +2975,24 @@ def build_parser() -> argparse.ArgumentParser:
     fm.add_argument("--sheet", help="write the visual proof sheet here")
     fm.add_argument("--json", action="store_true", help=JSON_HELP)
     fm.set_defaults(func=_cmd_family)
+
+    ch = sub.add_parser(
+        "choose",
+        help="a choice round: original beside two to four new ideas, and the owner picks",
+    )
+    ch_sub = ch.add_subparsers(dest="choose_cmd", required=True)
+    cb = ch_sub.add_parser("build", help="check the ideas differ and write the page the owner picks on")
+    cb.add_argument("round", metavar="ROUND.toml", help="projects, originals and ideas (docs/CHOICE_ROUND.md)")
+    cb.add_argument("--out", required=True, help="directory for index.html")
+    cr = ch_sub.add_parser("record", help="append the owner's answers to a ledger")
+    cr.add_argument("round", metavar="ROUND.toml")
+    cr.add_argument("picks", metavar="picks.json", help="saved from the page")
+    cr.add_argument("--ledger", required=True, help="JSON Lines file to append to; keep it where the owner's notes may live")
+    ct = ch_sub.add_parser("stats", help="what the owner took, over what, and why; read it before the next brief")
+    ct.add_argument("--ledger", required=True)
+    for command in (cb, cr, ct):
+        command.add_argument("--json", action="store_true", help=JSON_HELP)
+        command.set_defaults(func=_cmd_choose)
 
     rn = sub.add_parser("render", help="rasterize a master SVG to exact pixel size(s)")
     rn.add_argument("master")

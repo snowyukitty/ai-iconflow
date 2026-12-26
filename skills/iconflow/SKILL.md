@@ -78,7 +78,9 @@ the project you are working on.
 
 3. **Diverge for distinctiveness.** Read `iconflow docs CONCEPTING`. Generate
    4+ concepts through different lenses, apply the cliché filter, add ONE
-   signature device. **Distinctiveness = specificity:** the mark must BE a
+   signature device. Look at the project's own characters and pictures first,
+   and give every concept a verb: something happens in it. Two concepts with one
+   verb are one concept. **Distinctiveness = specificity:** the mark must BE a
    specific object whose silhouette names a thing (a tag, a gem, a folded map, a
    cat), not a bare letter on a gradient tile (the *monogram trap*). Study
    CONCEPTING's exemplar gallery first. Draft 2–3 finalist SVGs into
@@ -124,6 +126,17 @@ the project you are working on.
    their colour. Emotes are built with `--targets emote` (Twitch 28/56/112,
    Discord/Slack 128, upload limits enforced) and judged at 22–28px on light
    and dark chat. `iconflow docs FAMILY`, `iconflow docs EMOTES`.
+
+4e. **Let the owner choose** when they are there to answer, above all when an
+   icon they already have is being replaced. Write a `round.toml` with the
+   original and two to four ideas, then
+   `iconflow choose build round.toml --out work/<slug>/choice`. The page shows
+   every option in the same tab, taskbar and home screen, and keeps the stories
+   and your favourite shut until they have picked. Send the page without saying
+   which you prefer, never write `picks.json` for them, and treat "keep the
+   original" as a good answer. `iconflow choose record` keeps what they took and
+   why; read `iconflow choose stats` before the next brief. The picked idea still
+   goes through steps 5 to 8. `iconflow docs CHOICE_ROUND`.
 
 5. **Author `master.svg`** using `iconflow docs SVG_TECHNIQUES` (§10 signature
    devices, §11 linked target compositions). **One bold idea, drawn on the 1024

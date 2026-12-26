@@ -21,6 +21,7 @@ NAME` prints one, so an agent without a checkout reads exactly this.
 | [`STYLE_CATALOG.md`](STYLE_CATALOG.md) | the twenty technique scaffolds and when to use each |
 | [`DETAIL_LADDER.md`](DETAIL_LADDER.md) | one source, three size regimes, and the gate that binds them |
 | [`NEIGHBOURHOOD.md`](NEIGHBOURHOOD.md) | is this mark the same shape as a known one at 16px? |
+| [`CHOICE_ROUND.md`](CHOICE_ROUND.md) | the original beside two to four new ideas, and the owner picks |
 | [`FAMILY.md`](FAMILY.md) | a set of marks that is coherent and still every member its own |
 | [`REVIEW_CHECKLIST.md`](REVIEW_CHECKLIST.md) | the six-axis rubric a receipt is scored on |
 

@@ -30,7 +30,7 @@ layer: `findings` (the one warning type), `styles` (preset metadata),
 | layer | modules | job |
 |---|---|---|
 | front doors | `cli`, `detect`, `brand` | parse a command, call the layers below, print one result; propose targets from a project's own files; propagate an approved mark into the brand kit |
-| decision records | `config`, `review`, `headless` | the `iconflow.toml` contract and its digest; the contact sheet, Review Lab and receipt template; the headless evidence directory and `score` |
+| decision records | `config`, `review`, `headless`, `choice` | the `iconflow.toml` contract and its digest; the choice round, its page and the owner's ledger; the contact sheet, Review Lab and receipt template; the headless evidence directory and `score` |
 | audit | `audit`, `qa`, `budget`, `shapefield`, `neighbours`, `family` | one set of audit inputs for `check`, `review` and `ship`; every probe, each speaking the one `Finding` type with its stable code |
 | plan | `plan` | every byte a build will write, computed once, compared, saved, replayed |
 | composition | `build`, `ios`, `ladder`, `assemble`, `htmlhead` | per-target file sets from rendered frames: detail-ladder rungs, `.ico`/`.icns` packing, maskable and Android composition, the iOS appearances, the web head and manifest |

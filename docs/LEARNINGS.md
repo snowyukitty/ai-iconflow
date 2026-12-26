@@ -1063,3 +1063,28 @@ family's weakest pair is a property of the whole set, not of the newest member.
 eyes, thumbs up) and the probe chose the card over a round sticker head; the
 nearest pair then fell from 0.50 at 24 members to 0.39 at 55.
 Folded into `FAMILY.md`.
+
+## L65 — Three options are three verbs, not three versions
+Before showing alternatives, name the one thing that *happens* in each: squint,
+fall, refuse to leave. If two share a verb, or are one shape at 16px, the owner
+is being asked to choose a costume.
+*Why:* a noun leads to the object every other icon already uses; an event leads
+to a picture with a face, a direction and a reason to look twice.
+*Evidence:* a redraw round of eight icons. Two advisers who had not seen each
+other's notes were shown the current icons and the projects' own pictures. For
+all four projects that had pictures, both chose a scene out of them over any
+category object.
+*Mechanized:* `iconflow choose build` reports `choice-same-verb`,
+`choice-twins` and `choice-unstated` (`tests/test_choice.py`). Folded into
+`CONCEPTING.md` and `CHOICE_ROUND.md`.
+
+## L66 — A maker's four out of five is not an answer from the owner
+Passing the axes means a mark is finished. It does not mean it is wanted. Where
+there is an owner, show the original beside the new ideas, let them pick before
+they read the reasons or your favourite, and write down what they took, over
+what, and their words.
+*Why:* a floor that the maker scores becomes the target. In the casebook the
+final averages of all six axes sit between 4.1 and 4.3, and an icon whose owner
+later called it far too low in quality and imagination had passed them all.
+*Evidence:* the casebook's own averages, and the round above. Folded into
+`CHOICE_ROUND.md` and `REVIEW_CHECKLIST.md`.

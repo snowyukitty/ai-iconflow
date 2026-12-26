@@ -35,10 +35,21 @@ below — it is the vocabulary of moves that actually shipped well here.
 
 ---
 
+## Step 0 — Read the project's own world
+
+Look at what the project already has before choosing a lens: its characters,
+its pictures, its jokes. Then write one line for **the moment** the user feels,
+one for **what happens in the picture** (who does what), and one for **what
+stays when small**. A noun gives you an object; a verb gives you a scene people
+remember. When the owner is there to answer, finish with a choice round —
+original beside new ideas, and they pick (`CHOICE_ROUND.md`).
+
 ## Step 1 — Diverge: generate 4+ concepts through different lenses
 
-For the same brief, sketch (in words, then SVG thumbnails) at least four ideas
-coming from *different* lenses. The point is range, not polish.
+For the same brief, sketch at least four ideas
+coming from *different* lenses. Words are a start, not the sketch: put them down as
+40px thumbnails, because some of the best relations between shapes only show
+when the shapes sit side by side. The point is range, not polish.
 
 | Lens | Question | Example (a "focus timer" app) |
 |---|---|---|
@@ -50,7 +61,8 @@ coming from *different* lenses. The point is range, not polish.
 | **Negative space / dual** | two readings in one shape | a clock face that's also a play ► |
 
 Aim for 4 genuinely different directions. If two concepts share a silhouette,
-they count as one — push for spread.
+they count as one — push for spread. The same goes for two that share a verb:
+one character in three outfits is one idea (L65).
 
 For a privacy-sensitive brief, start from the neutral user job (`reveal`,
 `route`, `discover`, `compare`) rather than the sensitive category noun. The

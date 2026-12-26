@@ -22,7 +22,7 @@ LAYERS = (
     ("build", "ios", "ladder", "assemble", "htmlhead"),
     ("plan",),
     ("audit", "qa", "budget", "shapefield", "neighbours", "family"),
-    ("config", "review", "headless"),
+    ("config", "review", "headless", "choice"),
     ("cli", "detect", "brand"),
 )
 # Import nothing of IconFlow's; any layer may use them.

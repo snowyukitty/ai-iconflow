@@ -200,6 +200,32 @@ is null for a pair whose group has only two members, which is judged on its
 raw distance instead (`docs/FAMILY.md`). Warning code: `family-twins`. Exit
 `1` only for twins.
 
+### `choose --json`
+
+```text
+iconflow choose build ROUND.toml --out DIR [--json]
+iconflow choose record ROUND.toml picks.json --ledger FILE.jsonl [--json]
+iconflow choose stats --ledger FILE.jsonl [--json]
+```
+
+`outputs.action` is `build`, `record` or `stats`.
+
+- `build`: `{"action", "round", "round_sha256", "page", "projects": [{"id",
+  "options": ["original", "<idea id>", ..., "none"], "closest": {"a", "b",
+  "distance", "same_topology", "components", "holes"}}]}`. Warning codes:
+  `choice-same-verb`, `choice-twins`, `choice-unstated`. Exit `1` when any is
+  present; the page is written either way.
+- `record`: `{"action", "ledger", "round", "recorded": [<ledger rows>]}`. A row
+  holds `round`, `project`, `first`, `final`, `blind`, `note`,
+  `maker_favourite`, `shown` and `recorded_at`. Picks for another round, or for
+  drawings that have changed since the page was built, exit `2` and write
+  nothing.
+- `stats`: `{"action", "ledger", "choices", "new", "kept_original", "none",
+  "agreed_with_maker", "maker_had_favourite", "changed_after_story",
+  "history": [{"project", "round", "final", "won", "over", "note"}]}`.
+
+An agent never fills in `picks.json` for the owner (`docs/CHOICE_ROUND.md`).
+
 ### `doctor --json`
 
 `outputs`: `{"checks": [{"name": "python", "status": "PASS|WARN|FAIL", "detail": "...", "fix": "<copy-paste command or null>"}], "chromium": "PASS|FAIL|SKIPPED"}`.
