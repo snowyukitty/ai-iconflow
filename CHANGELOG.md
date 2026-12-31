@@ -6,6 +6,13 @@ first published release remains under `Unreleased`.
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.10.2 - 2026-12-31
+
+`iconflow skill install` works again on Python 3.10 and 3.11. Built icon files
+are unchanged.
+
 ### Website
 
 The site follows a written design bar, `docs/DESIGN_DIRECTION.md` ("quiet
@@ -39,7 +46,8 @@ precision"): the product's real output is the decoration.
 
 - On Python 3.10 and 3.11, an installed IconFlow could not read the nested
   skill file `agents/openai.yaml`: `iconflow skill install` stopped with an
-  error and `iconflow doctor` reported an incomplete install.
+  error and `iconflow doctor` reported an incomplete install. CI now installs
+  the wheel on Python 3.10 as well; an editable install could not show this.
 
 ## 0.10.1 - 2026-10-20
 
