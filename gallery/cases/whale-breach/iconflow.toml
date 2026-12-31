@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,36 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for animals"
 user_job = "surface"
 essence = "breach"
-personality = ["specific", "clear", "crafted"]
+personality = ["weightless", "sweeping", "cool"]
 
 [design]
-palette = ["#315B78", "#E3A646"]
+palette = ["#3875EB", "#B6EFE5", "#0BB6BE"]
 cliches = ["generic whale tail"]
-signature_device = "asymmetric breach fin"
-device_family = "character-silhouette"
-device_detail = "asymmetric breach fin"
-concept_lens = "specific-object"
+signature_device = "The sea just manages to high-five a breaching whale"
+device_family = "path-relationship"
+device_detail = "One long flipper reaches the wave and a wedge of air separates water from flukes"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#315B78"
-background_color = "#E3A646"
+theme_color = "#3875EB"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+# maskable_scale = 0.8   # artwork share of the maskable/adaptive canvas
+# maskable_svg = ""     # a linked source drawn for the adaptive crop
+# monochrome_svg = ""   # mark-only source for Android's themed icon
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

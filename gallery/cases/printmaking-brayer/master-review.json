@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "377b851483ce4db41655bff44f2a2816414026eb3ac9822ff09cb3d1efec92f1",
-  "contract_sha256": "4f58fa43d113934fbe5a5a98fc8df465438780bcc94fa482f5f9d3765043b7c3",
+  "source_sha256": "b03ccfec8f9253f1ec41d488e2022d66fec3ff00fac11cc2cbe4a313be03aae7",
+  "contract_sha256": "93748ad2c883310668892933f424d1cf5b28d0fb5541c24fc220ab22a8a9707f",
   "project": "Printmaking Brayer",
   "user_job": "ink a block evenly for a shared poster run",
   "essence": "imprint",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 212-unit coral ink edge misregisters one end of the roller.",
+  "personality": "bold, graphic, brisk",
+  "signature_device": "The roller prints a sunset and keeps the reflection on its rubber",
   "cliches": [
     "a paint palette or pencil"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#F74547",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "3553254a0bd7fa9f85cbf4392645faaa30a701d800f0da659fdb84e9189fb162",
+    "artifact_digest": "5656cb180fc5f7a1af7d0cc81cd7b2617cce20c41d8aa9fed1d92cc1eaecab0d",
+    "provenance_digest": "910b05a03fb47b65541d4924b181bf55910f079fbd31800286d8bcb4d64d3915",
+    "files": {
+      "favicon.svg": {
+        "content": "b03ccfec8f9253f1ec41d488e2022d66fec3ff00fac11cc2cbe4a313be03aae7",
+        "sha256": "735d3ce9131659e987c9d9fc4657bb3140884aeb8d9d5ed986eed387680a11c1"
+      },
+      "favicon.ico": {
+        "content": "7390fc6dc4141e61c94d38eb989ed4b18295e45930edc2379c03228cfa19e123",
+        "sha256": "242713d42974f9bd87ec5a0def137fb5d6bef87cb1e86364561bc407791100f9"
+      },
+      "apple-touch-icon.png": {
+        "content": "3bd97f07a5e2f980594914c3e3813dddb4d145db9a479f8199d96df7527c5cfe",
+        "sha256": "ab4eac5631ee3bc1a3717c12602da8e6723791da6995788cc2830b4600619ae2"
+      },
+      "icon-192.png": {
+        "content": "72c0c2026c3f4ea2605dcb5029b9800b3e5cb196edb29a28b21bf6f58973fa9c",
+        "sha256": "803bf3930b0dae6115436dd0b2251d4992f27ddf348600f63db59542cba4b51d"
+      },
+      "icon-512.png": {
+        "content": "52c818ffa2e9bb1dfde7cc873b81224d3a581f11df42a23b90c682f20f2ac12f",
+        "sha256": "a47cf94fe3ddec285f6841f3357a7aac4999a35294492b03e64d03fa8596ad5e"
+      },
+      "icon-512-maskable.png": {
+        "content": "12effe98e3d17d4ffcab6f1f2fb98ba29e4a3d656a8697bc10b790276b73d7cf",
+        "sha256": "f21ca37d74f7078b8df3efc20cab26971ae4f83f54e5e4eb24956a0b1c7ef42a"
+      },
+      "site.webmanifest": {
+        "content": "e9e60c9c592a2006ccf3abee181cbc476db7bdbbd2fe42dd6085f58b0ca819a7",
+        "sha256": "34b4ce1eb10f5ead670199af997b25408fec20ee1611ef204c44b37296f915dc"
+      },
+      "favicon-head.html": {
+        "content": "d2f9325a8536a86ee794c6671b40ab12b62866e4eb2f138c580f07c53ad0f7e1",
+        "sha256": "2e4bf69b0d42d2a26e4d3dbc8a0244580774ce25c8d6b76236d112ac4114eac4"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color is weakest because the navy cylinder is dim on dark. The bright blue frame already holds the tool shape there, and a lighter cylinder edge would help further.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The blue frame, dark cylinder and orange grip read as a hand roller on both grounds.",
+    "distinctiveness": "A yellow sun on the red sheet appears second and turns the tool into a printing scene.",
+    "balance": "The tilted frame fills the square well and the handle hangs slightly right of centre.",
+    "color": "Red, yellow and orange stay vivid while the navy cylinder sinks toward charcoal.",
+    "scalability": "Sheet, sun, roller, frame and handle all persist from the 16 pixel glyph to the plate.",
+    "craft": "The frame has even corners and a clean open void, with one tiny yellow sliver at the sheet corner."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2026-12-31T20:29:39+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "f7602dc7b099c94e22cd2798418b467126f5231913d0a3681f00e2a47361e6a0",
+    "ladder_sha256": "ff22f50c7bfd53f69dcf9c77daf5e0647798e234a407b1682d1d2a9a78246796",
+    "targets_sha256": "2acc749b302f994f741d49d42dd96118da81abe4c331d51c32dfb62a9e7c90a1"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "fa37d63eda500cdac0461ee443a8424ea290eb53d7c1476e5809bb35c21a2a7b",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

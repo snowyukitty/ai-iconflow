@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "b6b0968bd24fbda61c96c9aee35008521057267de4eb757577389eb6481d4f89",
-  "contract_sha256": "de99ec31d28788ddb9ce1ef0382289a768f0caf241889af1a7106365d5e9333d",
+  "source_sha256": "c99ea939389232653e2a42e2b3b29449d3de619d0142df3851af3b30467b39c8",
+  "contract_sha256": "812d2993a7f91cf9873b9cf9b4d5afb2b8a373bcacea40d3c3c95672d3024f18",
   "project": "Tea Whisk",
   "user_job": "prepare a bowl of tea with a calm repeatable gesture",
   "essence": "presence",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 166-unit coral binding collar anchors the open bamboo tines.",
+  "personality": "calm, fluid, deliberate",
+  "signature_device": "A painted hare on the bowl races the wave from a bamboo whisk",
   "cliches": [
     "a steaming cup"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#89C529",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "07689a207c1a73bdf55afb0dd6d65bca1f15278d97cd7f1ec3084507174ab1c0",
+    "artifact_digest": "a56869906295d20a756155502f7d1c57a2625fc11711851eb6b3b9b8545ed001",
+    "provenance_digest": "e1c36725dd066c458e14f421dd3f1224d175ea07d6152b04ac05b2ae9ad8570f",
+    "files": {
+      "favicon.svg": {
+        "content": "c99ea939389232653e2a42e2b3b29449d3de619d0142df3851af3b30467b39c8",
+        "sha256": "3d4ff0d03c1c033e68eca39390e4ae5b5aa12f6880906d5a84d47c92a92557de"
+      },
+      "favicon.ico": {
+        "content": "72cd94e2fc564c49aa32805416e4655e53e369525e7533ce194ff25c36054aed",
+        "sha256": "c91b115286360f668d62e1a0149d453b2dceaf92ce2724a6ea77e45758b15a4b"
+      },
+      "apple-touch-icon.png": {
+        "content": "422548d19c0292fc9225798c19bc7528dbd9f8f4f794660c75e834feefa24603",
+        "sha256": "480e7a765c98928c92c64d75c2eada0d813a4eca170000a13b544f26d66f11bf"
+      },
+      "icon-192.png": {
+        "content": "bcb1a3ce3d0d583eb184b213f8e2fd1255da92635d0c00e724d388d6c42aec5a",
+        "sha256": "3a375ad87db338864ddf7211fe0f5631dfd4c461fcb61a23819f1fce0dc16444"
+      },
+      "icon-512.png": {
+        "content": "f8ce4a9ea0fee7080e590976299d46ab8a84509236830d6382f3bc61d33c6d1c",
+        "sha256": "0ca3325898f8278d9ee1cf833960d05151fdccd9e464ef2094105bc78a714355"
+      },
+      "icon-512-maskable.png": {
+        "content": "461c373316d82549642569879e2762b130e93f9a5634fce4bf58f0c18cfe0234",
+        "sha256": "442e6ade07fa938945d8c57491d21361d300bbf403dec6278e0e81524d56a2b2"
+      },
+      "site.webmanifest": {
+        "content": "347cee8567c195cc3f6f607f037fe7c8a6ca4cfee36eb3530c49747fc540c03b",
+        "sha256": "0d9d5a21c82d279a21ea9f96778b1ed99357aacda712421a006bf251bdc07fd8"
+      },
+      "favicon-head.html": {
+        "content": "34c2991acfea9557554ba894a2d00769b515971d9d318e8e5312e6506bfc5e3e",
+        "sha256": "d9e0db3d25b8597a9184988b56ca3e1b38f71bb6003bcda1677898667297e080"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is 16px legibility. Thicken the right glyph tine and shift the center tine left to equalize voids.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Both 16px grounds show an orange whisk frothing green tea in a blue bowl, with a thin right tine.",
+    "distinctiveness": "Open tines, tilted handle, and footed bowl stand apart, and large sizes reveal a leaping cream rabbit.",
+    "balance": "All cues fit unclipped inside the grey safe ring, close at top right and open at top left.",
+    "color": "Bamboo, crimson band, lime froth, and cyan base separate on white and charcoal, with dimmer cobalt flanks.",
+    "scalability": "Three rungs keep one whisk subject, dropping the rabbit below 49px and pinching right slits at 64px.",
+    "craft": "Bowl, froth, and rabbit curves stay smooth at 512px, with clumped center tines beside wider left voids."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2026-12-31T21:57:55+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "2d9084166c43b1772505bcc8e20c7b70d4265b0782d9cb58e809f488e3213066",
+    "ladder_sha256": "09f8faf60c9182502bf6b202ad12c66f70051bdf958ac845904ae9d73e4c61db",
+    "targets_sha256": "070a1b692817c373c761541db0bfd6cfecdc4012f403bf0d501ff5e3ae98a705"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "eeaf1e3cd9cc2c13182b3552ff1231d6a9c44f5c08076cbfe250f4f16543db95",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

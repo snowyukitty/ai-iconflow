@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "2ee4a44a11b3ca710ec87753fc6814ca923de152955a54c5209aa04c8bccf784",
-  "contract_sha256": "7423553929e9245a2034f684a460079327ebece35278d1f5080fada71059dee9",
+  "source_sha256": "83d5723475d3d030ac591966b2ae902aca25f661585745485c0329cc2a230cd0",
+  "contract_sha256": "246b10b7a1b2a6065ad3e2d4ff44cde30629ae7edc37a24e011b5d426ad8def5",
   "project": "Wooden Clothespin",
   "user_job": "secure family laundry on a line in changing weather",
   "essence": "hold",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 228-unit coral spring chamber separates the two wooden jaws.",
+  "personality": "breezy, bright, tactile",
+  "signature_device": "The peg holds the last corner of a towel against a gust of wind",
   "cliches": [
     "a washing machine drum"
   ],
@@ -15,14 +15,60 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#FFBF37",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "e5ca35ad90409c7b90b4b493c601ec60ed5e97f78000033df03480b773ca4e5c",
+    "artifact_digest": "d7a1a3dff5a3bfe617691c09f10701c53842e211f8488f1a301c1a9b6c359fd6",
+    "provenance_digest": "b734715a2e4e9548ca618df80338802e6dbb8390f2bfb83f91d2765cf28fffcc",
+    "files": {
+      "favicon.svg": {
+        "content": "83d5723475d3d030ac591966b2ae902aca25f661585745485c0329cc2a230cd0",
+        "sha256": "d4459d76ba6fa2a60952167686fa02678f1f38d28819af17d2e29d1457518f02"
+      },
+      "favicon.ico": {
+        "content": "5c2f444d25a1054e8f0d1e3b0acb5912ffd28c0aed9126f9a0ac38180265ac77",
+        "sha256": "efb45afed7bd3d88a1be6287195f5d968fe4df275ed6e543d7063c7a1d2f8906"
+      },
+      "apple-touch-icon.png": {
+        "content": "1237a12914b63b43d9210f9253614e44a6f0179a28edd0914848cbc24c6e9b3f",
+        "sha256": "0f8c9012d4a3651ae818f936332e0a38f214aad6ce890d6cdbe5a7e2f9719855"
+      },
+      "icon-192.png": {
+        "content": "f63b9f93d56f4e6e78afa290330aeed35722b7eff7a6afc9018f47abe08bb07a",
+        "sha256": "14c3e8862db7d7608a4d30d414d6870444eb5157b8c313f95e1e69d1effe7439"
+      },
+      "icon-512.png": {
+        "content": "1343e77d727df36a8533c95c71c8e44eb7b54b26c45fada33be6b447888728b1",
+        "sha256": "3b13f37d0e6756ff2f7c5d7eacceb9ba8e33ebc603452e12d09300ba14eee896"
+      },
+      "icon-512-maskable.png": {
+        "content": "d964476455559a13b12051a8dc33950d6315cc00f61c3d89751abf7d5e35d55d",
+        "sha256": "238bdbd0f5c9d2173fcdf6a266d81781e04059e353b21c40977838ba226b270d"
+      },
+      "site.webmanifest": {
+        "content": "6912af52734ce6740ebd887906dab362996497a209828e449ae8d8be2856b650",
+        "sha256": "6be229231bc6ebe1d66250d5be2ae64f4e957f6afd6f0ef04e808bdfd994d0ca"
+      },
+      "favicon-head.html": {
+        "content": "64400a550ab71d38c08b6e5c095d16416557c20062c1d41490e3631886cf6e94",
+        "sha256": "f58495fea5740f04180b22ca79839504d366a6724ed9575a060864503418facf"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +77,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is weakest because the fork can suggest ears at first glance. The cream centred spring ring is the decisive visible cue, and a wider gap between the prongs would strengthen it.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Yellow and orange prongs around a dark ring read as a peg holding teal cloth, with a brief rabbit ear hint.",
+    "distinctiveness": "The open fork and flying striped cloth make an unusual outline, and the line through the jaws is found second.",
+    "balance": "Tall prongs at left are countered by the cloth sweeping right, leaving some empty space at upper right.",
+    "color": "Warm wood and teal separate strongly on both grounds, while the purple spring arms fade on charcoal.",
+    "scalability": "Prongs, ring and cloth persist at every size, though the blue line shrinks to faint stubs at 16 pixels.",
+    "craft": "Prong edges are crisp and the cloth curve is fluid, with a slightly crowded jaw hole."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2026-12-31T20:36:55+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "2e1c16b8756ec26a7f850bac38a1fc7855185fe6bbdfdf5c35693409a69e64b6",
+    "ladder_sha256": "b8c60c277c7e611cc49482f922c5a6880475d439ef4f1ce63d75a301e76f7c05",
+    "targets_sha256": "81341561c5eac09b90dc0b5714d9c26ec58a24c312134c44495706d3e510fb37"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "f41fc67e633ea3af9fcb6227f5a28a6c812fd35351260daf804c170a00d27aae",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

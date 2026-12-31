@@ -462,18 +462,18 @@
       "noun": "tea whisk",
       "technique": "ink-brush",
       "cliche": "a steaming cup",
-      "signature": "A 166-unit coral binding collar anchors the open bamboo tines.",
+      "signature": "A painted hare on the bowl races the wave from a bamboo whisk",
       "concepts": [
-        "Object lens: a bamboo chasen seen upright.",
-        "Gesture lens: the flared tines imply rapid circular whisking.",
-        "Material lens: broad cut channels replace fragile hairline bristles.",
-        "Ritual lens: the binding collar marks the controlled grip zone."
+        "One bubble holds a tine",
+        "A ribbon wraps the bamboo",
+        "The foam becomes a hillside",
+        "The glaze races the whisk"
       ],
-      "source_sha256": "b6b0968bd24fbda61c96c9aee35008521057267de4eb757577389eb6481d4f89",
-      "contract_sha256": "de99ec31d28788ddb9ce1ef0382289a768f0caf241889af1a7106365d5e9333d",
+      "source_sha256": "c99ea939389232653e2a42e2b3b29449d3de619d0142df3851af3b30467b39c8",
+      "contract_sha256": "812d2993a7f91cf9873b9cf9b4d5afb2b8a373bcacea40d3c3c95672d3024f18",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
@@ -534,17 +534,17 @@
       "user_job": "close the evening safely without blowing wax",
       "essence": "closure",
       "noun": "candle snuffer",
-      "technique": "chrome",
+      "technique": "gradient-glow",
       "cliche": "a flame or crescent moon",
-      "signature": "A 228-unit coral pivot collar joins the long handle to the bell.",
+      "signature": "A candle goes out twice, once at the wick and once in the copper",
       "concepts": [
-        "Object lens: a diagonal long-handled bell snuffer.",
-        "Action lens: the cap approaches a wick from above.",
-        "Hardware lens: a hard pivot band distinguishes it from a ladle.",
-        "Silhouette lens: the flared bell terminates an otherwise narrow tool."
+        "Hide the flame under pierced metal",
+        "A last bead of wax catches the glow",
+        "The cup folds like a petal",
+        "The flame looks back from the snuffer"
       ],
-      "source_sha256": "85de46c3dac22f86a91a602910cb36ef9c6108b21134df48edd0d637320c6a9f",
-      "contract_sha256": "bc60e8cf8a2a832b079469b569b0c0ac68489a4cb4b77a6a08696588e3ab25bc",
+      "source_sha256": "01969e87d7b1e8f49369aaf6e458dee27c9f0b2f23754681c177f6e4093c535d",
+      "contract_sha256": "149e42b4913c33b8c6e03fac8c601b644d3c333a5da0cb28f770afa307ed01e4",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -758,15 +758,15 @@
       "noun": "clothespin",
       "technique": "flat-geometric",
       "cliche": "a washing machine drum",
-      "signature": "A 228-unit coral spring chamber separates the two wooden jaws.",
+      "signature": "The peg holds the last corner of a towel against a gust of wind",
       "concepts": [
-        "Object lens: a side-view wooden peg with split jaws.",
-        "Force lens: the center chamber shows where pressure pivots.",
-        "Routine lens: a single humble tool stands for repeated care work.",
-        "Silhouette lens: the diagonal stance avoids a generic rectangle."
+        "A dolly peg straddles a swallowtail",
+        "The spring unwinds into the line",
+        "The sock kicks up its toe",
+        "A towel pulls at the jaws"
       ],
-      "source_sha256": "2ee4a44a11b3ca710ec87753fc6814ca923de152955a54c5209aa04c8bccf784",
-      "contract_sha256": "7423553929e9245a2034f684a460079327ebece35278d1f5080fada71059dee9",
+      "source_sha256": "83d5723475d3d030ac591966b2ae902aca25f661585745485c0329cc2a230cd0",
+      "contract_sha256": "246b10b7a1b2a6065ad3e2d4ff44cde30629ae7edc37a24e011b5d426ad8def5",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -980,21 +980,21 @@
       "noun": "brayer",
       "technique": "risograph",
       "cliche": "a paint palette or pencil",
-      "signature": "A 212-unit coral ink edge misregisters one end of the roller.",
+      "signature": "The roller prints a sunset and keeps the reflection on its rubber",
       "concepts": [
-        "Object lens: a broad print roller with a bent central handle.",
-        "Process lens: the colored end records where ink first loaded.",
-        "Community lens: one hand tool enables many repeat impressions.",
-        "Silhouette lens: the T-shaped roller and low grip avoid a paintbrush reading."
+        "Two inks merge on the cylinder",
+        "The drum rolls over a cut without touching it",
+        "Sticky ink stretches as the tool lifts",
+        "The roller becomes the horizon it prints"
       ],
-      "source_sha256": "377b851483ce4db41655bff44f2a2816414026eb3ac9822ff09cb3d1efec92f1",
-      "contract_sha256": "4f58fa43d113934fbe5a5a98fc8df465438780bcc94fa482f5f9d3765043b7c3",
+      "source_sha256": "b03ccfec8f9253f1ec41d488e2022d66fec3ff00fac11cc2cbe4a313be03aae7",
+      "contract_sha256": "93748ad2c883310668892933f424d1cf5b28d0fb5541c24fc220ab22a8a9707f",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1239,22 +1239,22 @@
       "noun": "paper lantern",
       "technique": "gradient-glow",
       "cliche": "a generic map pin or starburst",
-      "signature": "A 184-unit coral light gate opens across the central ribs.",
+      "signature": "Two people sail across the folds of a paper lantern with the same lantern on the bow",
       "concepts": [
-        "Object lens: a ribbed hanging paper lantern.",
-        "Community lens: a repeated street object becomes a local meeting signal.",
-        "Light lens: the open gate shows contained light without an external glow halo.",
-        "Silhouette lens: compressed top and bottom caps preserve the lantern profile."
+        "A firework leaps off the paper",
+        "The lantern lights the rain over umbrellas",
+        "A moth supplies the missing petal",
+        "A boat sails on the pleats"
       ],
-      "source_sha256": "2c51dd3d28684ae1944d622f672cca4474a00df5fcb789a2839a652d9a8c0121",
-      "contract_sha256": "abe753db562b31a192ed060d0762e72e84f75dd60b752faeac8f44d6c5240bd3",
+      "source_sha256": "85792df444f1f9e3126969e02e46518fdf3f8ff6c17a2b40d282a020eaf10510",
+      "contract_sha256": "387c0a16ae36b2fbb0694a0645e27c72096e3153b80da31ddd79d6236bffd478",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
-        "craft": 4
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/festival-lantern/master.svg",
@@ -1496,23 +1496,23 @@
       "user_job": "play",
       "essence": "leap",
       "noun": "corgi",
-      "technique": "cel-shaded",
+      "technique": "mascot",
       "cliche": "generic puppy face",
-      "signature": "zigzag running legs",
+      "signature": "A corgi catches a tennis ball and the rest of the dog has yet to catch up",
       "concepts": [
-        "Object: full-body corgi bound",
-        "Metaphor: joyful momentum",
-        "Verb: paws launch in opposite directions",
-        "Color: saffron ear patch tags breed"
+        "The dog steals a sock",
+        "Its lead tangles",
+        "A paw hits the lens",
+        "The ball comes to a stop before the dog"
       ],
-      "source_sha256": "3a4ff213689726dfee096fd5846b1d723749c670415488d83d636e86e90acde6",
-      "contract_sha256": "78dce05e7c66276ac9d7b7642506f479674ad583bcd7c829d3d157b91db91046",
+      "source_sha256": "8eaedadd901d15170c0aa16fa2742f5e0f98fd8c978e6d8f1465297c531c3ad9",
+      "contract_sha256": "20f5ce76271d46618c2f3ead9f2f9af471ae4f6c15fd5bf06d09001b68c28924",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1607,23 +1607,23 @@
       "user_job": "inspect",
       "essence": "armor",
       "noun": "beetle",
-      "technique": "stencil-cut",
+      "technique": "gradient-glow",
       "cliche": "generic bug icon",
-      "signature": "split elytra seam",
+      "signature": "A stag beetle carries the sun between its jaws",
       "concepts": [
-        "Object: top-view beetle shell",
-        "Metaphor: engineered armor",
-        "Verb: shell opens along center",
-        "Geometry: inset red wing case"
+        "Reveal a folded fan under each wing",
+        "Open a single inspection hatch",
+        "Draw all six legs under the shell",
+        "Walk away with the sun"
       ],
-      "source_sha256": "6ab89a4c19b68296bb02f3890c5cb51d4fee4c48fa93b9e85b9689735e658852",
-      "contract_sha256": "bfc3beeb09dcd47c6ad1abe714b01e758eae499b153c290617d025be6b57d99e",
+      "source_sha256": "8291cb7922ab68e603732f40a3a43d7366d44bca3b2897ddc42360038167bba6",
+      "contract_sha256": "22a468cb9a33a77f0020334b540cf577ff179f0572a2c66aa3e8cf5c8827004d",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
-        "balance": 4,
+        "balance": 5,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1792,23 +1792,23 @@
       "user_job": "surface",
       "essence": "breach",
       "noun": "humpback whale",
-      "technique": "isometric",
+      "technique": "cut-paper",
       "cliche": "generic whale tail",
-      "signature": "asymmetric breach fin",
+      "signature": "The sea just manages to high-five a breaching whale",
       "concepts": [
-        "Object: humpback breaking water",
-        "Metaphor: emergence",
-        "Verb: body pivots around a tail",
-        "Accent: sun bead marks the breach"
+        "Lift scattered drops",
+        "Eclipse the sun",
+        "Jump over a calf",
+        "Catch a breaking wave on one flipper"
       ],
-      "source_sha256": "bb0612cec2b6d9b0f98813ccf78273021b9a68048faa1e158f89500eedc8d818",
-      "contract_sha256": "5071c9eb55e8647111088c39dc259973fdb1ad6b7a2a02317b7d46ace74abb89",
+      "source_sha256": "d83d185db9d25ea5793fc408168e7c6f6115cc4bc63d568559f01db2a2f6a0e9",
+      "contract_sha256": "2be83ae42c12be49db5963df2b86f2ff966a5c46320b2df3eb0eb961d439a776",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2458,19 +2458,19 @@
       "user_job": "track",
       "essence": "precision",
       "noun": "dragonfly",
-      "technique": "pixel-grid",
+      "technique": "stained-glass",
       "cliche": "generic butterfly",
-      "signature": "four-wing cross axis",
+      "signature": "Two wings flash as the dragonfly banks over a water lily",
       "concepts": [
-        "Object: dragonfly from above",
-        "Metaphor: aerial precision",
-        "Verb: wings lock into a cross",
-        "Accent: gold head offsets the body"
+        "Perch on a reed",
+        "Catch the sun in an eye",
+        "Chase a reflection on the water",
+        "Turn the near wings into stained glass"
       ],
-      "source_sha256": "01ee0f59485cd485274afe000e9da816dc00a12dfabe0b7c486fa25151088629",
-      "contract_sha256": "faee4de9409b456cac053319bd29225f1b4f683fc73a5b6ba442689f9fe4b5f5",
+      "source_sha256": "ba779df11deff507c7de882b5a9996840f28dff3186856b6b9be336217a29c3b",
+      "contract_sha256": "eab90046f66b8156c433b3b530c9a8c6bc93d02b31fb31539bb0b57fed67c0be",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
@@ -2902,20 +2902,20 @@
       "user_job": "remember which small promise powers an original companion character",
       "essence": "care",
       "noun": "compartment bento box",
-      "technique": "mascot",
+      "technique": "flat-geometric",
       "cliche": "generic chibi face, animal ears, robot head, franchise food mascot",
-      "signature": "one oversized winding tab drives a four-compartment lunch-box structure",
+      "signature": "The key winds up lunch and the rice ball springs out first",
       "concepts": [
-        "Object lens — a four-compartment bento box with an external winding tab.",
-        "Verb lens — the crank advances one prepared compartment at a time.",
-        "System lens — unequal food bays create a mechanical sequence without numerals.",
-        "Negative-space lens — the cross divider is the stable lunch-box skeleton."
+        "Chopsticks tell time on rice",
+        "A key doubles as a wrapping knot",
+        "An egg gear props the lid open",
+        "A spring lifts the first bite"
       ],
-      "source_sha256": "63d4a11f190ae6aaed98c1364b3c97dacd306872e180da778a1c93fadf6a96df",
-      "contract_sha256": "9e9ea5f4be0ba42b203e096e9e1c2c5aafb66d446313666859b2699564f2de51",
+      "source_sha256": "8abb325cebca066b1788d4b3c81dae66f44d04afd3fdf166b78adecdf650caad",
+      "contract_sha256": "ff587f16dc77ca3b212e86d15925293cc83f6d692aa448f9d80e999657519666",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,

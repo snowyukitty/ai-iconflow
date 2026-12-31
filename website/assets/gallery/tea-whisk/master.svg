@@ -1,5 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Tea whisk</title><desc>A bamboo chasen with a bold binding collar and four open tines.</desc>
-  <path fill="#25243A" fill-rule="evenodd" d="M384 112h256l44 310c18 130 64 285 118 466H222c54-181 100-336 118-466l44-310Zm12 438-40 242h72l30-242h-62Zm104 0-12 242h48l-12-242h-24Zm66 0 30 242h72l-40-242h-62Z"/>
-  <path d="M326 390h372v166H326Z" fill="#F05D52"/><path d="M390 430h244v86H390Z" fill="#25243A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>One last turn</title>
+  <desc>The last pass of a bamboo tea whisk sets a small white hare racing along a painted wave on the bowl.</desc>
+  <g fill="#e87711">
+    <path d="M429 371C226 375 90 485 127 730H225Q157 457 519 417Z"/>
+    <path d="M495 405C451 458 390 567 385 737H477Q453 556 597 450Z"/>
+    <path d="M550 430Q726 502 649 740L767 730C823 533 747 474 642 425Z"/>
+  </g>
+  <g>
+    <path data-lod="mark plate" fill="#f4a81b" d="M450 386Q143 415 166 700Q151 459 470 396ZM505 419Q375 541 413 722H383Q380 537 498 416ZM622 446Q738 533 679 709H715Q759 547 642 451Z"/>
+    <path fill="#c86108" d="M448 382Q248 419 205 634Q268 438 469 393ZM537 421Q388 542 429 711Q409 567 556 434ZM656 463Q751 539 727 696Q781 518 656 463Z"/>
+    <path data-lod="mark plate" fill="#eb9914" d="M455 397Q224 467 264 719H290Q258 481 484 404ZM598 435Q676 561 583 710H610Q715 549 626 438Z"/>
+    <path data-lod="mark plate" fill="#dd730c" d="M494 399Q288 472 322 727H347Q322 516 522 410ZM545 423Q573 550 503 726H530Q613 575 582 426Z"/>
+  </g>
+  <g transform="translate(551 424) rotate(22)">
+    <path data-lod="glyph mark plate" fill="#d76110" d="M-106 -367Q-10 -429 106 -367L88 -73L95 35H-95L-88 -86Z"/>
+    <path fill="#ffaf14" d="M-106 -367Q-55 -338 45 -351L34 -66H-88Z"/>
+    <g>
+      <ellipse fill="#ffce5b" cy="-367" rx="106" ry="37"/>
+      <ellipse fill="#9c3d14" cy="-367" rx="84" ry="21"/>
+      <path data-lod="mark plate" fill="#fff197" d="M-73 -314Q-55 -329 -44 -317L-45 -251L-68 -253Z"/>
+    </g>
+    <path fill="#a54a11" d="M-100 -231Q-5 -209 100 -231L98 -180Q0 -158 -98 -180Z"/>
+    <path fill="#d52854" d="M-127 -88Q12 -66 127 -88L149 29Q0 55 -149 29Z"/>
+    <path data-lod="mark plate" fill="#ffe061" d="M-135 -46Q-15 -17 135 -46L139 -25Q0 0 -139 -25Z"/>
+  </g>
+  <path fill="#2ea9dd" d="M92 702Q100 886 334 912L352 946Q355 954 366 954H658Q669 954 673 946L690 912Q930 876 936 700Q440 781 92 702Z"/>
+  <path fill="#2c71d5" d="M92 702Q461 781 936 700C926 802 850 862 700 884C560 902 420 896 300 876C176 854 100 794 92 702Z"/>
+  <path fill="#89c529" d="M92 702C154 722 244 654 400 688C470 706 540 712 600 694C690 664 770 620 882 652Q894 626 879 584C1000 652 967 752 772 770Q626 800 402 774Q102 806 92 702Z"/>
+  <path fill="#d7ee54" d="M158 744C270 706 380 712 480 728C620 750 760 716 862 690C760 770 590 780 440 758C330 742 240 742 158 744Z"/>
+
+  <g data-lod="mark plate">
+    <path fill="#5c9c18" d="M168 706Q213 712 250 699Q227 719 168 706ZM378 710Q416 718 454 712Q416 730 378 710ZM572 708Q618 706 660 684Q624 722 572 708Z"/>
+    <path fill="#e8fb9e" d="M640 706Q740 662 820 668Q748 682 700 712Z"/>
+    <path fill="#ffedb5" d="M190 808Q262 846 340 842Q262 868 190 808ZM590 876Q736 856 822 796Q772 868 590 876Z"/>
+    <g transform="translate(492 857) rotate(-4) scale(.81 .68)">
+      <g fill="#fff6df">
+        <path d="M-177 23Q-137 -3 -78 -10C-54 -65 3 -50 27 -35Q70 -49 92 -64Q147 -81 138 -29Q130 -13 99 -16L58 2Q122 -8 165 7Q121 24 39 19C-5 32 -31 28 -67 12Q-137 42 -177 23Z"/>
+        <path d="M82 -44Q16 -42 -29 -78Q15 -89 76 -59Q39 -76 22 -103Q75 -99 103 -52Z"/>
+        <circle cx="-81" cy="-13" r="16"/>
+      </g>
+    </g>
+    <path fill="#0f7fc4" d="M334 912Q512 930 690 912L685 922Q512 940 339 922Z"/>
+    <path fill="#a7efef" d="M378 934H452L457 945H383Z"/>
+  </g>
 </svg>

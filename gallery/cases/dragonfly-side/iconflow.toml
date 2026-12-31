@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,36 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for insects"
 user_job = "track"
 essence = "precision"
-personality = ["specific", "clear", "crafted"]
+personality = ["quick", "luminous", "precise"]
 
 [design]
-palette = ["#24535C", "#E6B64B"]
+palette = ["#2763B6", "#FF4930", "#FFCE34"]
 cliches = ["generic butterfly"]
-signature_device = "four-wing cross axis"
-device_family = "stepped-silhouette"
-device_detail = "four-wing cross axis"
-concept_lens = "specific-object"
+signature_device = "Two wings flash as the dragonfly banks over a water lily"
+device_family = "part-substitution"
+device_detail = "Two pairs of wings lift above a long red abdomen and a single round eye"
+concept_lens = "viewpoint"
 
 [build]
 targets = ["web"]
-theme_color = "#24535C"
-background_color = "#E6B64B"
+theme_color = "#2763B6"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+# maskable_scale = 0.8   # artwork share of the maskable/adaptive canvas
+# maskable_svg = ""     # a linked source drawn for the adaptive crop
+# monochrome_svg = ""   # mark-only source for Android's themed icon
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

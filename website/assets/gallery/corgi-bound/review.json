@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "3a4ff213689726dfee096fd5846b1d723749c670415488d83d636e86e90acde6",
-  "contract_sha256": "78dce05e7c66276ac9d7b7642506f479674ad583bcd7c829d3d157b91db91046",
+  "source_sha256": "8eaedadd901d15170c0aa16fa2742f5e0f98fd8c978e6d8f1465297c531c3ad9",
+  "contract_sha256": "20f5ce76271d46618c2f3ead9f2f9af471ae4f6c15fd5bf06d09001b68c28924",
   "project": "Bounding corgi",
   "user_job": "play",
   "essence": "leap",
-  "personality": "specific, clear, crafted",
-  "signature_device": "zigzag running legs",
+  "personality": "exuberant, warm, direct",
+  "signature_device": "A corgi catches a tennis ball and the rest of the dog has yet to catch up",
   "cliches": [
     "generic puppy face"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#A8432C",
-    "background_color": "#F4C15D",
+    "theme_color": "#EF8A16",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.7
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "0fba724f7298ac8140b9ce96bf797dcb7c345aa534535f9da1b5514f5e58f187",
+    "artifact_digest": "8a55b91bc54351ed8281ac8895ebfcac8110a9bad8e16cb3e8d7f4767080d572",
+    "provenance_digest": "0fd822871647f57b28c18e9915b278f37e9ab3505b1b9eed7a2097b4a77330ae",
+    "files": {
+      "favicon.svg": {
+        "content": "8eaedadd901d15170c0aa16fa2742f5e0f98fd8c978e6d8f1465297c531c3ad9",
+        "sha256": "f64b07ebad7103b09a21c9aed204d2ddb0a7e56380d34abad5bebc4521f4dc33"
+      },
+      "favicon.ico": {
+        "content": "dcb6355d14009ddf0029e2ce7ba4a9e96dd6317e9e3c3b9fbce2e240219759d4",
+        "sha256": "555731f2437e93905ef7332a8e13db99590b7fd7d8de99f0dcf0474c65aa478c"
+      },
+      "apple-touch-icon.png": {
+        "content": "88ff584a00b3a730afac41575a26ed8a5898478dd3b66c0f2dd97b057e3f845e",
+        "sha256": "0d39a902a101edd21dce33b45ab3fb37d9fb2784a3c13a265d6e4926ffb633f8"
+      },
+      "icon-192.png": {
+        "content": "deb82b3beb8290c2b2d184be76534510c8e2fd7fba99f612897266a99b017ce7",
+        "sha256": "3e3bb46920cf786ed98899fbdfd05c7f86685a19111cccc7b1c6d4278c39f1d3"
+      },
+      "icon-512.png": {
+        "content": "6fe83d6ccf2b3a169be2351d723d95c10ee7ee084a578ee7b9ae41cbd905927a",
+        "sha256": "19384a7f587c9ba7a16dcdcd4d96b203e56906175a3e903d653086bd02c2fb93"
+      },
+      "icon-512-maskable.png": {
+        "content": "ad9920ba7c3706ae542e2bbda3295bb3304ee4527e79b96a9e89482ae5fb471d",
+        "sha256": "f18c7b4d2ed5daba24bfa0317285d10f1c106325666c3ffee3aae446bf7c771e"
+      },
+      "site.webmanifest": {
+        "content": "257e75f84b5d22b57e4c1cd20f757eef08df731c7c5807e56f3d16adc1fa199b",
+        "sha256": "97d6348fedca8816d9f33c0080eeea9dddb3b12fd681b1a17bc0283d86be42ba"
+      },
+      "favicon-head.html": {
+        "content": "2d1addac6ae82757699d1731ac2d9570c4115c236b24d6785fd9bcb645ce7737",
+        "sha256": "8e4c04b11617255737fe17412733b3d4f293183556084be978d0be4280b6c3bf"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest visible cue is the brown far foreleg on charcoal at 16. The large green ball already decides the small read.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At native 16 the two upright ears, orange body and green ball read as a dog carrying a ball on both grounds.",
+    "distinctiveness": "The leaping body with an oversized ball in its jaws makes a specific fetch scene, and the squeezed happy eye is found second.",
+    "balance": "The diagonal leap fills the square evenly, and ears, ball and paws all stay inside the grey ring with no round crop clipping.",
+    "color": "Orange and green hold on white and charcoal, while the cream jaw softens on white and the brown legs dim on charcoal.",
+    "scalability": "Ears, ball, cream chest and stretched legs keep the same pose from the 16 rung to the 512 rung.",
+    "craft": "Ear, back and paw curves are smooth, with a clean overlap where the jaw wraps the ball."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2026-12-31T21:44:27+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "a0047ea02b9391a982ba5cb0b0b6196dc1f2e0d7c5e04e5e21198bfcad56cb75",
+    "ladder_sha256": "2da2304898830712e53634d73f7c71f88485334db30c46bb3ae9f8fb98d8c513",
+    "targets_sha256": "5f2f983ad25b30a484e2ff4fe538fbfde8c84d89099d0f67b80d82a5c6ed9433"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "c921e1587163869de9767f17dae3d355529733a7327b587a5eed8c98bb49da33",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

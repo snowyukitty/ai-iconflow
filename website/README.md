@@ -102,8 +102,8 @@ geo-targeted banner — so a shared URL always shows the same page.
 
 ## Retakes and badges
 
-The homepage shows the twelve gallery cases that were drawn twice, and icons at
-work on the author's own products. `scripts/build_home_cards.py` writes both
+The homepage pairs the twelve December drawings with their August originals,
+alongside icons at work on the author's own products. `scripts/build_home_cards.py` writes both
 from `gallery/retakes.json` and `website/assets/products/products.json`; run
 `build_gallery_page.py`, `build_i18n.py` and `build_site_fonts.py` after it.
 A product belongs on a badge only if anybody can open it without a password and
@@ -116,12 +116,24 @@ that IconFlow reviewed an icon unless its receipt exists.
 `scripts/build_gallery_page.py` renders it with the 100 admitted cases in
 `gallery/catalog.json`, including matching `ItemList` entries. Never hand-edit
 `website/gallery/index.html`. Run the page builder after changing the template
-or gallery catalog; `--verify-only` checks for drift without rendering icons.
+or gallery catalog. Use `--verify-only` to check for drift without rendering icons.
+The `OPENING` list in the page builder sets the first four rows on a wide
+display. The rest follow case number order. The Order menu can restore the
+entire numbered collection. Keep admission numbers stable across hangings.
 
 The initial HTML contains every case, its subject, signature, native proof,
 case-record link, and stable fragment permalink. JavaScript progressively adds
-search, world filters, proof dialogs, and color/silhouette/native-size views.
+search, subject and technique filters, proof dialogs and four views. Actual
+16px puts the same PNG against white and charcoal. Before & after pairs each
+redraw with the August source at equal size. The originals travel inside
+the HTML so one comparison never fans out into dozens of new requests.
 If scripts or the catalog request fail, all cases remain readable.
+
+The gallery hangs two pulls from the print roller on the wall. Its first
+impression and the new sunset are working links. The paper, registration
+mark and ink swatches belong to the page. The art on the print and the
+tiny proof under it come from the gallery files themselves. See
+[the gallery build notes](../docs/GALLERY.md) for the redraw workflow.
 
 ## Living archive
 
@@ -277,7 +289,12 @@ contract afterwards:
 pwsh scripts/deploy-site.ps1
 ```
 
-If you deploy by hand, the `--cwd website` is **not optional**:
+On a machine with several Wrangler profiles, set `CLOUDFLARE_ACCOUNT_ID`
+in the calling process and pass `-WranglerProfile` to the script. Both
+projects use the same account. The script stops on a conflicting token or
+a failed upload. Keep profile names and account IDs out of the repository.
+
+A manual deployment also needs `--cwd website`.
 
 ```powershell
 wrangler pages deploy . --cwd website --project-name iconflow --branch main

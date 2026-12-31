@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "6ab89a4c19b68296bb02f3890c5cb51d4fee4c48fa93b9e85b9689735e658852",
-  "contract_sha256": "bfc3beeb09dcd47c6ad1abe714b01e758eae499b153c290617d025be6b57d99e",
+  "source_sha256": "8291cb7922ab68e603732f40a3a43d7366d44bca3b2897ddc42360038167bba6",
+  "contract_sha256": "22a468cb9a33a77f0020334b540cf577ff179f0572a2c66aa3e8cf5c8827004d",
   "project": "Top-view beetle",
   "user_job": "inspect",
   "essence": "armor",
-  "personality": "specific, clear, crafted",
-  "signature_device": "split elytra seam",
+  "personality": "regal, iridescent, precise",
+  "signature_device": "A stag beetle carries the sun between its jaws",
   "cliches": [
     "generic bug icon"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#354B42",
-    "background_color": "#D76B49",
+    "theme_color": "#04C79D",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "b93e794cd9fc9eaf0d1cb49b19011849f62015c363ec0f479e6b4bae4338aaee",
+    "artifact_digest": "0a6953e3f5b185f4b79c9e300f6f9a3b8d2a971210c7829ceb91e9f3d67b548c",
+    "provenance_digest": "f26a8685a38cacc46dd4172cb94de1bac506a1960004616083ad9aed681cfef3",
+    "files": {
+      "favicon.svg": {
+        "content": "8291cb7922ab68e603732f40a3a43d7366d44bca3b2897ddc42360038167bba6",
+        "sha256": "66250bcb0a4954ad2bbdad9f894d4b205568cf3ac46c1bee0e564b514be36bde"
+      },
+      "favicon.ico": {
+        "content": "fe122bdcfd9fd8ba998b8b9fafad43a8eceda4e6330e5b2f6d38ec1fb78935bd",
+        "sha256": "7ba26ea97c97ed91b7dc4bbe8bff219df12e9faafb12c2da1dcec18d36cce25b"
+      },
+      "apple-touch-icon.png": {
+        "content": "ae241bcc0e6afdf70fc7f8182115567d9ce596f22c8b72e552f204ece0be2c6b",
+        "sha256": "4cab6fa7cc28a5aa0d385a89f655ac473994baaffb98ff50ffabb981edb136ae"
+      },
+      "icon-192.png": {
+        "content": "048b508b32f5f314aa1dd7ae0abe85dfeb8488c47ea8196480d02f2b27d2b545",
+        "sha256": "c90c0a7c20c324a68e901715fae11e39be4d77ea9a13bcd137328468d1c23540"
+      },
+      "icon-512.png": {
+        "content": "3646ab23055249e877bdf8d08ea0f61ca1973840fb09b7aa1b105ee128404a59",
+        "sha256": "754354bfa22728b592d4ee764644747335ad95fe952274fa1d5027c2e599b612"
+      },
+      "icon-512-maskable.png": {
+        "content": "32aedfc41cd68c4779c99bac8895d35df2ea02ba2fe226a1d1062528b072d403",
+        "sha256": "dc08479b0f6544535cca284711523582d4e0bb12929a958e5148f2123b9f39b3"
+      },
+      "site.webmanifest": {
+        "content": "5a7c9356549f03e2c06e35ef1df10596601834aef997166b2e530e6595664be9",
+        "sha256": "4f0019a098850ed89d7f6a546fad6ed013767a72795fe535412b9ae0f29045a9"
+      },
+      "favicon-head.html": {
+        "content": "1625b57ef5c0c3914a25bb504f89de680cf49d766fd2ab0ae2c04958f99ec226",
+        "sha256": "dc283cc305a61fe516e1c9ef17f2bab54b8e74250efa34283048247fcc0f60a2"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
-    "balance": 4,
+    "balance": 5,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest area is the dark head on charcoal. A lighter blue on the horns and a wider gap around the ball would strengthen the cradle at small sizes.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Six legs, a split green shell and a gold ball say beetle immediately at native 16 on both grounds.",
+    "distinctiveness": "Curved horns cradling a gold ball lift it above a stock bug, and the ball then reads as a sun.",
+    "balance": "Strict symmetry and evenly spread legs sit centrally in the circle, squircle and rounded crops.",
+    "color": "The green shell and gold ball glow on both grounds, while the navy head recedes on near-black.",
+    "scalability": "The horned head, ball, seam and six legs remain the same on every rung.",
+    "craft": "Legs taper cleanly and the shell seam is crisp, though the sliver between ball and horns closes at 32."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2026-12-31T20:29:58+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "3ab75a42f263c9593893be4733474970cd8ccc7b0f93393aaa2f5add377a1bb7",
+    "ladder_sha256": "d2652e46583a05e2c01ce277f5e0239cee96847fa7f7f8f360c72ebdf5ec683a",
+    "targets_sha256": "ff686fdfe90978ba5a7b74c4c664393a7efe805d27e356cb1d3309e3ca53bcad"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "3ef57c6ec015f1d64751a3d58d1580ad97c4539037d84783afe3e80f3a427962",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,4 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Candle snuffer</title><desc>A long angled snuffer with an oversized pivot collar.</desc>
-  <g transform="rotate(-36 512 512)"><path d="M454 116h116v518h-116zM330 602h364l-72 278H402Z" fill="#25243A"/><path d="M398 542h228v172H398Z" fill="#F05D52"/><path d="M454 580h116v96H454Z" fill="#25243A"/></g>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Last light, twice</title>
+  <desc>The last flame of the evening and its reflection hang just a breath apart as the copper snuffer comes down.</desc>
+  <defs>
+    <path id="flame" d="M-22 -226C1 -172 -102 -152 -99 -81C-94 22 89 20 94 -68C101 -167 12 -175 -22 -226Z"/>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <path d="M180 169L621 57L652 135L194 274Z" fill="#b65023"/>
+    <path d="M180 169L621 57L636 96L192 221Z" fill="#ffb736"/>
+    <path d="M80 173L278 143L306 235L121 327C30 372 -19 190 80 173Z" fill="#892749"/>
+    <path d="M80 173L278 143L290 183L29 265Q20 186 80 173Z" fill="#ca4f36"/>
+    <path d="M229 127L301 109L347 246L265 275Z" fill="#e67719"/>
+    <circle cx="624" cy="105" r="94" fill="#c5561a"/>
+    <circle cx="624" cy="91" r="51" fill="#ffc047"/>
+    <path d="M320 376C413 331 385 119 626 119C855 119 837 322 917 376Z" fill="#df5510"/>
+    <path d="M359 365Q443 306 446 222Q481 165 601 124Q517 184 573 373Z" fill="#ffb41d"/>
+    <path d="M630 126C834 157 753 262 872 371H597Q565 167 630 126Z" fill="#9e2b39"/>
+    <rect x="290" y="307" width="648" height="75" rx="40" fill="#ff980d"/>
+    <rect x="443" y="704" width="362" height="276" rx="38" fill="#087b85"/>
+    <path d="M443 704H805V775Q749 798 752 902C758 978 635 968 636 901Q638 794 556 828Q523 850 443 830Z" fill="#44d8bd"/>
+    <path d="M593 596H652V736H593Z" fill="#581c31"/>
+    <g transform="translate(625 652) scale(1.14 .84)">
+      <use href="#flame" fill="#ff5322"/>
+      <use href="#flame" transform="scale(.55 .6)" fill="#ffc727"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <path d="M232 138L305 121L319 162L244 186Z" fill="#ffdc5e"/>
+    <path fill="#fff28e" d="M412 313Q454 241 499 196Q472 238 474 313ZM328 336Q329 309 374 307H568L540 336Z"/>
+    <ellipse cx="614" cy="382" rx="303" ry="34" fill="#7c1937"/>
+    <path d="M444 382Q587 338 802 370Q623 362 515 387Z" fill="#ec601c"/>
+    <g transform="translate(698 291) scale(-.55 .62)">
+      <use href="#flame" fill="#ff9c1c"/>
+      <use href="#flame" transform="scale(.55 .6)" fill="#ffef9d"/>
+    </g>
+    <ellipse cx="624" cy="704" rx="181" ry="40" fill="#a1f3d2"/>
+    <ellipse cx="624" cy="704" rx="105" ry="23" fill="#4db6a7"/>
+    <path d="M626 701Q632 644 613 615" stroke="#641f36" stroke-width="29" stroke-linecap="round" fill="none"/>
+    <use href="#flame" transform="translate(631 650) scale(.34 .36)" fill="#fffcd5"/>
+    <path fill="#c9ffcb" d="M470 765Q505 788 570 768Q510 822 470 791ZM664 859Q666 910 712 918Q656 930 664 859Z"/>
+  </g>
 </svg>

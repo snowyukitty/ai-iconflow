@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Breaching humpback whale</title><path fill="#315B78" d="M177 617c138-6 246-80 306-205 38-79 91-132 164-154l-32 116 167 34-153 60c-3 112 70 193 188 263l-188-32-111 119-47-132-170 47 36-111-165 50 125-93Zm484-251 74-107 50 30-52 119-72-42Z"/><circle cx="739" cy="286" r="54" fill="#E3A646"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Low five</title>
+  <desc>A breaching humpback rolls clear of the sea, its long flipper just brushing the crest.</desc>
+  <path d="M45 245C67 85 333 74 467 180C591 278 559 562 712 603C759 434 592 459 629 220Q769 219 803 375Q818 204 982 162C1040 364 892 408 906 529C918 643 879 696 827 741C715 844 405 845 195 637Q32 467 38 333Q39 274 45 245Z" fill="#3778eb"/>
+  <path d="M45 245C67 85 333 74 467 180C528 228 552 330 575 421Q449 175 45 245Z" fill="#41c0e7"/>
+  <path d="M38 333C66 453 147 471 318 452C486 434 510 834 827 741C715 844 405 845 195 637Q32 467 38 333Z" fill="#afefe6"/>
+  <g data-lod="mark plate" fill="#3695c3">
+    <path d="M74 459Q139 539 366 480L368 513Q155 566 74 459ZM123 549Q218 591 336 537L345 567Q215 620 123 549ZM188 605Q271 615 329 590L336 620Q260 651 188 605Z"/>
+    <path fill="#f5ffef" d="M130 187Q206 95 354 158Q216 157 130 187Z"/>
+  </g>
+  <circle cx="224" cy="353" r="66" data-lod="glyph" fill="#fffdea"/>
+  <circle cx="239" cy="354" r="36" data-lod="mark plate" fill="#fffdea"/>
+  <path fill="#275bbc" d="M347 428C565 427 552 751 187 821C138 831 143 808 166 774Q263 615 279 522Q291 449 347 428Z"/>
+  <path fill="#15c3cd" d="M46 861C127 852 117 699 256 717Q230 785 342 762Q298 831 236 817Q280 893 466 837Q331 963 170 932Q87 916 46 861Z"/>
+  <path fill="#c3f6e1" d="M46 861C127 852 117 699 256 717Q230 785 342 762Q298 831 236 817Q192 812 187 773Q119 895 46 861Z"/>
+  <path data-lod="mark plate" fill="#f0fffb" d="M313 599Q302 485 368 466Q331 498 313 599Z"/>
+</svg>

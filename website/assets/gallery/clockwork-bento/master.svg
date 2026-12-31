@@ -1,12 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="mascot">
-  <title>Clockwork Bento Box</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M194 254h620v548H194q-70 0-70-70V324q0-70 70-70Z"/>
-    <path fill="#F2B84B" d="M224 326h516v404H224Z"/>
-    <path fill="#191A20" d="M448 326h72v404h-72Zm-224 176h516v72H224Z"/>
-    <path fill="#FFF4E8" d="M286 366h100v96H286Zm294 40h100v56H580Zm-294 230h100v54H286Z"/>
-    <path fill="#FF5A4F" d="M740 184h164v176H740l-78-88Z"/>
-    <path fill="#191A20" d="M740 226h92v92h-92Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Lunch springs out</title>
+  <desc>At noon a brass key releases the rice ball. The peas stay put.</desc>
+  <g data-lod="glyph mark plate">
+    <rect x="46" y="339" width="932" height="637" rx="132" fill="#a21d3a"/>
+    <rect x="46" y="309" width="932" height="593" rx="132" fill="#fc5030"/>
+    <rect x="110" y="371" width="804" height="461" rx="71" fill="#622039"/>
+    <path fill="#ffb21b" d="M685 344V251C470 326 457 34 604 32Q691 30 747 113Q805 30 891 32C1037 34 1024 326 809 251V344Z"/>
+    <path data-lod="mark plate" fill="#622039" d="M655 340v-42q0-20 20-20h144q20 0 20 20v42z"/>
+    <path data-lod="mark plate" fill="#ffb21b" d="M685 307v-74h124v74Z"/>
+    <g fill="#973121">
+      <circle cx="618" cy="145" r="52"/>
+      <circle cx="876" cy="145" r="52"/>
+    </g>
+    <path d="M207 797L430 722Q469 706 433 689L257 640Q208 626 244 605L399 533" fill="none" stroke="#cb7420" stroke-width="56" stroke-linecap="round"/>
+    <path d="M445 697 211 760M403 559 230 611" fill="none" stroke="#ffc43a" stroke-width="62" stroke-linecap="round"/>
+    <path data-lod="mark plate" d="M433 697 226 756M399 561 240 605" fill="none" stroke="#fff9af" stroke-width="20" stroke-linecap="round"/>
+    <rect x="535" y="365" width="60" height="478" fill="#fc5030"/>
+    <g fill="#97d82a">
+      <circle cx="694" cy="487" r="68"/>
+      <circle cx="804" cy="487" r="68"/>
+    </g>
+    <rect x="645" y="590" width="217" height="190" rx="55" fill="#ffbd23"/>
+    <path data-lod="mark plate" d="M698 724Q665 628 753 630Q832 631 809 698Q796 726 758 704" fill="none" stroke="#de7223" stroke-width="32" stroke-linecap="round"/>
+    <g transform="rotate(-12 285 282)">
+      <path d="M197 114Q300-38 403 114L548 361Q633 526 470 526H130Q-33 526 52 361Z" fill="#fff9dd" stroke="#592031" stroke-linejoin="round" stroke-width="49"/>
+      <rect x="202" y="373" width="196" height="180" rx="19" fill="#193943"/>
+      <g data-lod="mark plate">
+        <circle cx="300" cy="224" r="60" fill="#e8383f"/>
+        <path d="M280 208q11-16 26-13" stroke="#ff9972" stroke-width="26" stroke-linecap="round" fill="none"/>
+      </g>
+    </g>
   </g>
 </svg>

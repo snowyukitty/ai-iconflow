@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "printmaking-brayer",
+      "date": "2027-01-01",
+      "original_sha256": "377b851483ce4db41655bff44f2a2816414026eb3ac9822ff09cb3d1efec92f1",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "risograph",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "bold",
+        "graphic",
+        "brisk"
+      ],
+      "palette": [
+        "#F74547",
+        "#133570",
+        "#FFCF36"
+      ],
+      "iterations": 5,
+      "face": "none",
+      "signature": "The roller prints a sunset and keeps the reflection on its rubber",
+      "cue": "The open yoke holds both ends of a blue cylinder under the red sky",
+      "revision": "The first straight-on print looked like a small monitor. Turning the frame to show a round end and leaving clear air above the handle gave the brayer its weight back.",
+      "concepts": [
+        "Two inks merge on the cylinder",
+        "The drum rolls over a cut without touching it",
+        "Sticky ink stretches as the tool lifts",
+        "The roller becomes the horizon it prints"
+      ],
+      "reviewed_16_rgba_sha256": "84c7efd120e455b0e224acf2c74da7bc41e7cd09308fc2dde289ca31de96c341"
+    },
+    {
+      "id": "festival-lantern",
+      "date": "2027-01-01",
+      "original_sha256": "2c51dd3d28684ae1944d622f672cca4474a00df5fcb789a2839a652d9a8c0121",
+      "author": "Claude Code (Opus)",
+      "judge": "Codex (Astra)",
+      "technique": "gradient-glow",
+      "device": "dual-reading",
+      "lens": "encounter",
+      "personality": [
+        "festive",
+        "warm",
+        "intimate"
+      ],
+      "palette": [
+        "#EE452B",
+        "#FFCB45",
+        "#1F7F86"
+      ],
+      "iterations": 18,
+      "face": "none",
+      "signature": "Two people sail across the folds of a paper lantern with the same lantern on the bow",
+      "cue": "A bamboo grip, a ribbed red globe and a tassel frame a round moon",
+      "revision": "A moth on a round lamp looked like a leaf on a fruit. One lantern was so wide that its boat disappeared. A taller drum brought the boat back, but its passengers looked as if they were on fire. A full moon lights them now. The boat carries its own lantern, a tiny copy of the first.",
+      "concepts": [
+        "A firework leaps off the paper",
+        "The lantern lights the rain over umbrellas",
+        "A moth supplies the missing petal",
+        "A boat sails on the pleats"
+      ],
+      "reviewed_16_rgba_sha256": "8fe818efbe7878ebb61ccabce8606b39b211c20783c52217a020ee790a2e34cd"
+    },
+    {
+      "id": "whale-breach",
+      "date": "2027-01-01",
+      "original_sha256": "bb0612cec2b6d9b0f98813ccf78273021b9a68048faa1e158f89500eedc8d818",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "cut-paper",
+      "device": "path-relationship",
+      "lens": "gesture",
+      "personality": [
+        "weightless",
+        "sweeping",
+        "cool"
+      ],
+      "palette": [
+        "#3875EB",
+        "#B6EFE5",
+        "#0BB6BE"
+      ],
+      "iterations": 5,
+      "face": "natural",
+      "signature": "The sea just manages to high-five a breaching whale",
+      "cue": "One long flipper reaches the wave and a wedge of air separates water from flukes",
+      "revision": "Scattered splashes became extra fins. The first tail read as a fish, so the flukes lift into a wider fork. A single crest touches the tip of the flipper. The broad brow and the split tail stay clear on a dark tab.",
+      "concepts": [
+        "Lift scattered drops",
+        "Eclipse the sun",
+        "Jump over a calf",
+        "Catch a breaking wave on one flipper"
+      ],
+      "reviewed_16_rgba_sha256": "a79fb261f843e96aaa8fa29c903263edb1bd49cd04e66a320d1aeb14ffed1790"
+    },
+    {
+      "id": "wooden-clothespin",
+      "date": "2027-01-01",
+      "original_sha256": "2ee4a44a11b3ca710ec87753fc6814ca923de152955a54c5209aa04c8bccf784",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "breezy",
+        "bright",
+        "tactile"
+      ],
+      "palette": [
+        "#FFBF37",
+        "#11B4A3",
+        "#362856"
+      ],
+      "iterations": 6,
+      "face": "none",
+      "signature": "The peg holds the last corner of a towel against a gust of wind",
+      "cue": "The two arms meet at a black coil and a single cream stripe bends with the cloth",
+      "revision": "A sock beside the handles made a hand giving a V sign. Closing the jaws over a sagging line and replacing the toe with one curling fold gave the peg a job.",
+      "concepts": [
+        "A dolly peg straddles a swallowtail",
+        "The spring unwinds into the line",
+        "The sock kicks up its toe",
+        "A towel pulls at the jaws"
+      ],
+      "reviewed_16_rgba_sha256": "5e1d1eb0c1b12237aedcfa2e5832d39b96f2d62e2cd6e7e191fdcc51b089ec93"
+    },
+    {
+      "id": "clockwork-bento",
+      "date": "2027-01-01",
+      "original_sha256": "63d4a11f190ae6aaed98c1364b3c97dacd306872e180da778a1c93fadf6a96df",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "part-substitution",
+      "lens": "mechanism",
+      "personality": [
+        "sprightly",
+        "warm",
+        "precise"
+      ],
+      "palette": [
+        "#FC5030",
+        "#FFB21B",
+        "#622039"
+      ],
+      "iterations": 5,
+      "face": "none",
+      "signature": "The key winds up lunch and the rice ball springs out first",
+      "cue": "A rice triangle breaks out of the divided red tray beside the brass key",
+      "revision": "Chopsticks over a round bed of rice looked like clock hands and little else. Moving the winding key outside the rim made space for the seaweed band, the peas and a rolled omelette.",
+      "concepts": [
+        "Chopsticks tell time on rice",
+        "A key doubles as a wrapping knot",
+        "An egg gear props the lid open",
+        "A spring lifts the first bite"
+      ],
+      "reviewed_16_rgba_sha256": "f1284db090e0765b2441f391d75456231370d2fb83a2ea6c8a6075f9eb1a961f"
+    },
+    {
+      "id": "tea-whisk",
+      "date": "2027-01-01",
+      "original_sha256": "b6b0968bd24fbda61c96c9aee35008521057267de4eb757577389eb6481d4f89",
+      "author": "Codex",
+      "judge": "Antigravity (Neon)",
+      "technique": "ink-brush",
+      "device": "path-relationship",
+      "lens": "gesture",
+      "personality": [
+        "calm",
+        "fluid",
+        "deliberate"
+      ],
+      "palette": [
+        "#89C529",
+        "#E87711",
+        "#2C71D5"
+      ],
+      "iterations": 24,
+      "face": "none",
+      "signature": "A painted hare on the bowl races the wave from a bamboo whisk",
+      "cue": "Three curved tines fan from a bound handle into a shallow blue bowl",
+      "revision": "A whisk over a green curl looked like a bee on a leaf. Spreading the tines left two open windows. The binding moved up so all three tines have room to meet the foam. The blue foot stands out on a dark tab. A rabbit in the glaze follows the foam when there is room for a second reading.",
+      "concepts": [
+        "One bubble holds a tine",
+        "A ribbon wraps the bamboo",
+        "The foam becomes a hillside",
+        "The glaze races the whisk"
+      ],
+      "drawing_contributor": "Claude Code (Opus)",
+      "reviewed_16_rgba_sha256": "b17d54f10d72243e6c69e3d466271108bafa0de9526fdf70966b51ea40eb7aa5"
+    },
+    {
+      "id": "corgi-bound",
+      "date": "2027-01-01",
+      "original_sha256": "3a4ff213689726dfee096fd5846b1d723749c670415488d83d636e86e90acde6",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "mascot",
+      "device": "character-silhouette",
+      "lens": "viewpoint",
+      "personality": [
+        "exuberant",
+        "warm",
+        "direct"
+      ],
+      "palette": [
+        "#EF8A16",
+        "#FFF0CD",
+        "#BC551C"
+      ],
+      "iterations": 10,
+      "face": "expressive",
+      "signature": "A corgi catches a tennis ball and the rest of the dog has yet to catch up",
+      "cue": "Four short paws point in opposite directions under a long airborne belly",
+      "revision": "A giant paw in front of the nose read as a wave. Turning the leap sideways gave the legs somewhere to go. The first ball barely touched the dog. The lower jaw now scoops it up, tipping the nose back and squeezing the eye shut. The seam appears above 48 pixels.",
+      "concepts": [
+        "The dog steals a sock",
+        "Its lead tangles",
+        "A paw hits the lens",
+        "The ball comes to a stop before the dog"
+      ],
+      "maskable_scale": 0.7,
+      "reviewed_16_rgba_sha256": "00c9cb300967864ae50f96d7f5f2211474044b10324fada2c95461b404ba492a"
+    },
+    {
+      "id": "beetle-elytra",
+      "date": "2027-01-01",
+      "original_sha256": "6ab89a4c19b68296bb02f3890c5cb51d4fee4c48fa93b9e85b9689735e658852",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "negative-space-cut",
+      "lens": "physical-contrast",
+      "personality": [
+        "regal",
+        "iridescent",
+        "precise"
+      ],
+      "palette": [
+        "#04C79D",
+        "#445ACC",
+        "#FFA917"
+      ],
+      "iterations": 5,
+      "face": "none",
+      "signature": "A stag beetle carries the sun between its jaws",
+      "cue": "Six bent legs flank a jewel shell split by one midnight seam",
+      "revision": "Lifting both wing cases made a butterfly. The second idea puts the movement in the jaws. The smaller disc sits between the hooked jaws and the leg joints stay clear of the shell.",
+      "concepts": [
+        "Reveal a folded fan under each wing",
+        "Open a single inspection hatch",
+        "Draw all six legs under the shell",
+        "Walk away with the sun"
+      ],
+      "reviewed_16_rgba_sha256": "9d6420328a189f542d2abe745355ebc05742e25126b12f9b08c7a03ea74ada3e"
+    },
+    {
+      "id": "dragonfly-side",
+      "date": "2027-01-01",
+      "original_sha256": "01ee0f59485cd485274afe000e9da816dc00a12dfabe0b7c486fa25151088629",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "stained-glass",
+      "device": "part-substitution",
+      "lens": "viewpoint",
+      "personality": [
+        "quick",
+        "luminous",
+        "precise"
+      ],
+      "palette": [
+        "#2763B6",
+        "#FF4930",
+        "#FFCE34"
+      ],
+      "iterations": 7,
+      "face": "natural",
+      "signature": "Two wings flash as the dragonfly banks over a water lily",
+      "cue": "Two pairs of wings lift above a long red abdomen and a single round eye",
+      "revision": "Amber on every wing merged into a single fan. Blue far wings and a deep notch leave two distinct beats. A sunset in the eye repeated the print roller, so a tilted lily took its place.",
+      "concepts": [
+        "Perch on a reed",
+        "Catch the sun in an eye",
+        "Chase a reflection on the water",
+        "Turn the near wings into stained glass"
+      ],
+      "reviewed_16_rgba_sha256": "46fa0fa53e251eb91f897bf0d559934299651a23ccea5b2e2d20d3ea1aee67c3"
+    },
+    {
+      "id": "candle-snuffer",
+      "date": "2027-01-01",
+      "original_sha256": "85de46c3dac22f86a91a602910cb36ef9c6108b21134df48edd0d637320c6a9f",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "dual-reading",
+      "lens": "reflection",
+      "personality": [
+        "quiet",
+        "polished",
+        "suspended"
+      ],
+      "palette": [
+        "#E46B22",
+        "#077D85",
+        "#FFDA57"
+      ],
+      "iterations": 6,
+      "face": "none",
+      "signature": "A candle goes out twice, once at the wick and once in the copper",
+      "cue": "A long handle suspends the bell above a bright teardrop and a short pillar of wax",
+      "revision": "The candle and snuffer in a night window became a lit doorway at 16 pixels. A strip of air separates the copper rim from the flame. Turquoise wax leaves all the warmth to the fire and its reflection.",
+      "concepts": [
+        "Hide the flame under pierced metal",
+        "A last bead of wax catches the glow",
+        "The cup folds like a petal",
+        "The flame looks back from the snuffer"
+      ],
+      "reviewed_16_rgba_sha256": "6a80d36524c38b0bd8e1e24f82f75c9bd46af20722338b1cec2f778b3de28ec1"
+    }
+  ]
+}

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "63d4a11f190ae6aaed98c1364b3c97dacd306872e180da778a1c93fadf6a96df",
-  "contract_sha256": "9e9ea5f4be0ba42b203e096e9e1c2c5aafb66d446313666859b2699564f2de51",
+  "source_sha256": "8abb325cebca066b1788d4b3c81dae66f44d04afd3fdf166b78adecdf650caad",
+  "contract_sha256": "ff587f16dc77ca3b212e86d15925293cc83f6d692aa448f9d80e999657519666",
   "project": "Clockwork Bento Box",
   "user_job": "remember which small promise powers an original companion character",
   "essence": "care",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one oversized winding tab drives a four-compartment lunch-box structure",
+  "personality": "sprightly, warm, precise",
+  "signature_device": "The key winds up lunch and the rice ball springs out first",
   "cliches": [
     "generic chibi face",
     "animal ears",
@@ -18,22 +18,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#F2B84B",
+    "theme_color": "#FC5030",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "823012ba323bb6ef4ee9e19ef362763414b44a781107f3bbe8b4ea96befdeabc",
+    "artifact_digest": "186510a0f469bcee8c942196537885f6a2a51347a2cf71f0f03be3aca53642d5",
+    "provenance_digest": "4258544ae8a2eb1c2b904383031511a22697e5ffbad668a133d39c70cd4ad41f",
+    "files": {
+      "favicon.svg": {
+        "content": "8abb325cebca066b1788d4b3c81dae66f44d04afd3fdf166b78adecdf650caad",
+        "sha256": "29c828246892791712cd83efb6b6518a9f7c80cc117e91d17628c3b3568a38c7"
+      },
+      "favicon.ico": {
+        "content": "ab9bc7600761cec50f030032526a0a302401668f1742cf302496b85ff6b5519e",
+        "sha256": "13e56581f10424859f373108e108a64bd09bceb1c0d19dfd42db37ec95fe68a9"
+      },
+      "apple-touch-icon.png": {
+        "content": "7ed136e2f33aae9d0a1cc074fd50f36ab15d4fca64722bbb3ed04d9f7d988964",
+        "sha256": "954e048405953c68ef6693b8ee815d3894a6e3f65895f45c883ca73dc16b52de"
+      },
+      "icon-192.png": {
+        "content": "b2b2826ea6f40366514946ca32d8c4a0af33368086dd4a3ef6641100b35cdb37",
+        "sha256": "05ce4af8543ffe48ab0ca6911ecf37c3f0cfd18f4d588a937900b1a16cc40777"
+      },
+      "icon-512.png": {
+        "content": "8579e303fa567057bf5816a0ae444c1bba1583ed54e2a1f693b18bec23660f51",
+        "sha256": "b9d321af53e8b87b3700a98f4d6b704503c4c2998b8e5aba6eb30972c9680cc2"
+      },
+      "icon-512-maskable.png": {
+        "content": "69a4701705259501cd793f8a1231625af6cbaeb84a3b37956a74a234204ff8e9",
+        "sha256": "728b6ae2448835301e55c8280b969ce72e745ef29b788dbe9af64aa4b2eb079c"
+      },
+      "site.webmanifest": {
+        "content": "d7a0c67c37fd59e252879abd52e35c2f122fd42e5c39c5387e7a01af39466b7e",
+        "sha256": "c8657d35abb859c4599f01747554efa06393b1b6ebb320cf3820b04fcbd33f4b"
+      },
+      "favicon-head.html": {
+        "content": "e1a91eb72bd8bdb334173a9ca48dd5b0c18af8dff57645f214426a6866be59df",
+        "sha256": "8b0375f148a3ada5018a7dec422bfbc2c25025ed32a6e8183d6363f62f7857da"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is weakest because the tray contents crowd into small specks at 16 pixels. The oversized rice ball already anchors the subject, and fewer small food pieces would calm the glyph.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The cream rice ball with its dark seaweed patch and the red tray read as boxed food on both grounds.",
+    "distinctiveness": "A golden winding key rises from the lunch box and the zigzag noodle then reads as a coiled spring.",
+    "balance": "The rice peak and key balance across a broad base, with the key close to the circular crop.",
+    "color": "Cream, red and gold carry both grounds, while the maroon outline melts into charcoal.",
+    "scalability": "Rice ball, key and tray hold throughout, while the omelette swirl becomes a plain yellow square on the small rung.",
+    "craft": "Rounded tray corners, even dividers and clean key holes stay controlled under magnification."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2026-12-31T20:29:52+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "1e280071185c26f615b51e2cea5ab40ed973e85f0542005c7d6c526a2c6a5fa3",
+    "ladder_sha256": "d6b2ab31cab2b3ac46d32b4a11f2f7af626dcb6910ca78e023dfa794f0c40504",
+    "targets_sha256": "bc094973905d3604adaadb89e5850afe24ae22e91b9f3290ae6b00e4e0460f6f"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "4d04cc8ad75891a08fad08e8acb5d7de620d5b6059989dceb1bc7a300ae1c3f7",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,36 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for original anime/story"
 user_job = "remember which small promise powers an original companion character"
 essence = "care"
-personality = ["specific", "clear", "crafted"]
+personality = ["sprightly", "warm", "precise"]
 
 [design]
-palette = ["#191A20", "#F2B84B"]
+palette = ["#FC5030", "#FFB21B", "#622039"]
 cliches = ["generic chibi face", "animal ears", "robot head", "franchise food mascot"]
-signature_device = "one oversized winding tab drives a four-compartment lunch-box structure"
-device_family = "object-silhouette"
-device_detail = "one oversized winding tab drives a four-compartment lunch-box structure"
-concept_lens = "specific-object"
+signature_device = "The key winds up lunch and the rice ball springs out first"
+device_family = "part-substitution"
+device_detail = "A rice triangle breaks out of the divided red tray beside the brass key"
+concept_lens = "mechanism"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#F2B84B"
+theme_color = "#FC5030"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+# maskable_scale = 0.8   # artwork share of the maskable/adaptive canvas
+# maskable_svg = ""     # a linked source drawn for the adaptive crop
+# monochrome_svg = ""   # mark-only source for Android's themed icon
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

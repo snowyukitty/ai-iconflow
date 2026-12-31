@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for animals"
 user_job = "play"
 essence = "leap"
-personality = ["specific", "clear", "crafted"]
+personality = ["exuberant", "warm", "direct"]
 
 [design]
-palette = ["#A8432C", "#F4C15D"]
+palette = ["#EF8A16", "#FFF0CD", "#BC551C"]
 cliches = ["generic puppy face"]
-signature_device = "zigzag running legs"
+signature_device = "A corgi catches a tennis ball and the rest of the dog has yet to catch up"
 device_family = "character-silhouette"
-device_detail = "zigzag running legs"
-concept_lens = "specific-object"
+device_detail = "Four short paws point in opposite directions under a long airborne belly"
+concept_lens = "viewpoint"
 
 [build]
 targets = ["web"]
-theme_color = "#A8432C"
-background_color = "#F4C15D"
+theme_color = "#EF8A16"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.7
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

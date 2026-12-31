@@ -1,1 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Dragonfly in profile</title><path fill="#24535C" d="M199 493h242l-86-160 47-28 113 185 113-185 47 28-86 160h236v72H589l86 160-47 28-113-185-113 185-47-28 86-160H199v-72Z"/><path fill="#E6B64B" d="M418 478h188v102H418l-35-51 35-51Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>The sun in its wings</title>
+  <desc>A red dragonfly changes course. Sunlight flashes through the near wings, and a water lily is reflected in the eye.</desc>
+  <defs>
+    <path id="dragonfly-wing" d="M0 0C154 -53 330 -95 492 -72C667 -49 672 79 503 100C274 130 39 87 0 0Z"/>
+    <clipPath id="dragonfly-glass"><use href="#dragonfly-wing"/></clipPath>
+  </defs>
+  <use href="#dragonfly-wing" fill="#2763b6" transform="translate(673 562) rotate(-99) scale(.856 .85)"/>
+  <use href="#dragonfly-wing" fill="#2763b6" transform="translate(667 562) rotate(-155) scale(1.03 .8)"/>
+  <g transform="translate(655 559) rotate(-118) scale(.91 1)">
+    <use href="#dragonfly-wing" fill="#13babe"/>
+    <g clip-path="url(#dragonfly-glass)" data-lod="glyph">
+      <circle fill="#ffb61b" cx="482" cy="77" r="108"/>
+    </g>
+    <g clip-path="url(#dragonfly-glass)" data-lod="mark plate">
+      <path fill="#a2f1dc" d="M34 9Q400 -20 657 84L338 93Z"/>
+      <circle fill="#ffc735" cx="482" cy="88" r="131"/>
+      <path fill="#154779" d="M83 3Q325 -41 602 52Q296 -7 83 3ZM275 -87L323 -17L309 2L235 -85ZM401 7L467 133H432L374 0ZM466 17L533 -103H561L487 26Z"/>
+    </g>
+  </g>
+  <g transform="translate(644 556) rotate(-175) scale(.99 .91)">
+    <use href="#dragonfly-wing" fill="#16c7c1"/>
+    <g clip-path="url(#dragonfly-glass)" data-lod="glyph">
+      <circle fill="#ffb61b" cx="482" cy="77" r="108"/>
+    </g>
+    <g clip-path="url(#dragonfly-glass)" data-lod="mark plate">
+      <path fill="#a2f1dc" d="M34 9Q400 -20 657 84L338 93Z"/>
+      <circle fill="#ffc735" cx="482" cy="88" r="131"/>
+      <path fill="#154779" d="M83 3Q325 -41 602 52Q296 -7 83 3ZM275 -87L323 -17L309 2L235 -85ZM401 7L467 133H432L374 0ZM466 17L533 -103H561L487 26Z"/>
+    </g>
+  </g>
+  <g transform="translate(635 597) rotate(-25)">
+    <path d="M-650 6Q-646 -52 -586 -51L0 -57V60L-589 52Q-655 52 -650 6Z" fill="#b51b4e"/>
+    <path d="M-650 6Q-646 -52 -586 -51L0 -57V0L-650 6Z" fill="#ff4928"/>
+    <path data-lod="mark plate" d="M-551 -51H-519V53H-551ZM-456 -52H-424V54H-456ZM-353 -53H-321V55H-353ZM-242 -54H-210V57H-242Z" fill="#781941"/>
+    <path d="M-70 49L-129 131Q-139 146 -114 155L-62 185L24 176L-59 158L-90 134L-24 91L-3 159Q0 170 16 173L105 174L157 148L99 150L29 138L24 84L79 128L174 125L118 100L74 61Z" fill="#842449"/>
+    <ellipse cx="22" cy="-8" rx="172" ry="107" fill="#8b2146"/>
+    <path d="M-147 -14Q-104 -141 128 -77Q39 35 -147 -14Z" fill="#ff4e2b"/>
+    <circle cx="251" cy="-3" r="142" fill="#661838"/>
+    <circle cx="262" cy="-21" r="112" fill="#fa4424"/>
+    <g data-lod="mark plate" transform="translate(253 -42) rotate(1) scale(.88)">
+      <path fill="#ffd352" d="M0 32Q-43 23 -81 -43Q-24 -36 0 32ZM0 32Q41 18 82 -42Q26 -35 0 32Z"/>
+      <path fill="#fff9d7" d="M-5 34Q-37 -32 11 -81Q47 -20 -5 34Z"/>
+      <path fill="#fff9d7" d="M-4 36Q-56 44 -89 2Q-35 -8 -4 36ZM-2 36Q54 42 91 -1Q35 -8 -2 36Z"/>
+    </g>
+  </g>
+</svg>

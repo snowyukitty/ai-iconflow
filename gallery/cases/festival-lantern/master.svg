@@ -1,6 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Festival lantern</title><desc>A ribbed gathering lantern with one wide open light gate.</desc>
-  <defs><linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#51416D"/><stop offset="1" stop-color="#25243A"/></linearGradient></defs>
-  <path fill="url(#l)" fill-rule="evenodd" d="M358 84h308v96c120 68 188 200 188 346s-68 278-188 346v68H358v-68c-120-68-188-200-188-346s68-278 188-346V84Zm80 166c-80 61-126 161-126 276s46 215 126 276V250Zm148 0v552c80-61 126-161 126-276s-46-215-126-276Z"/>
-  <path d="M360 448h304v184H360Z" fill="#F05D52"/><path d="M426 496h172v88H426Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+<title>Festival lantern with an evening tide</title>
+<desc>A glowing paper chochin whose pleats become a sea. Two people cross it arm in arm before a round lantern moon, and from the prow of their boat hangs a tiny copy of this same lantern.</desc>
+<defs><radialGradient id="g" fx=".55" fy=".38"><stop stop-color="#FF7A2E"/>
+<stop offset=".6" stop-color="#EE452B"/>
+<stop offset="1" stop-color="#C3243A"/>
+</radialGradient></defs>
+<path fill="none" stroke="#1F7F86" stroke-width="48" d="M356 288L432 88M592 88L668 288"/>
+<rect x="320" y="36" width="384" height="84" rx="42" fill="#E07F24"/>
+<path fill="#E07F24" d="M470 880H554L584 962Q588 984 564 984H460Q436 984 440 962Z"/>
+<path fill="url(#g)" d="M350 316H674C742 316 800 372 770 418C820 432 838 500 800 526C846 548 846 618 800 640C838 666 820 734 770 748C800 794 742 850 674 850H350C282 850 224 794 254 748C204 734 186 666 224 640C178 618 178 548 224 526C186 500 204 432 254 418C224 372 282 316 350 316Z"/>
+<path fill="#C42440" d="M224 640Q512 668 800 640C838 666 820 734 770 748C800 794 742 850 674 850H350C282 850 224 794 254 748C204 734 186 666 224 640Z"/>
+<path fill="none" stroke="#9C1B30" stroke-width="40" d="M258 417Q512 372 766 417M228 526Q512 500 796 526M228 640Q512 668 796 640M258 749Q512 806 766 749"/>
+<path fill="#1F7F86" d="M346 268H678Q704 268 704 294V346Q512 316 320 346V294Q320 268 346 268ZM352 824Q512 862 672 824V864Q672 890 646 890H378Q352 890 352 864Z"/>
+<g data-lod="glyph mark plate">
+<circle cx="548" cy="494" r="140" fill="#FFCB45"/>
+<circle cx="548" cy="494" r="120" fill="#FFF3BD"/>
+</g>
+<g data-lod="mark plate">
+<path fill="#3D1438" d="M408 620C408 556 432 514 466 514C504 514 522 556 524 620Z"/>
+<circle cx="466" cy="490" r="32" fill="#3D1438"/>
+<path fill="#C42440" d="M500 620C500 566 512 528 534 528C566 528 586 566 590 620Z"/>
+<circle cx="526" cy="504" r="30" fill="#C42440"/>
+<circle cx="554" cy="484" r="13" fill="#C42440"/>
+</g>
+<g data-lod="glyph mark plate">
+<path fill="#3D1438" d="M292 556Q318 604 364 604H612C662 604 682 566 686 484Q704 468 722 484C726 590 712 656 668 694Q642 716 616 694T564 694T512 694T460 694T408 694T356 694Q306 650 292 556Z"/>
+</g>
+<g data-lod="mark plate" fill="none" stroke-linecap="round">
+<path stroke="#3D1438" stroke-width="12" d="M704 484Q702 436 664 436Q632 436 632 466"/>
+<path stroke="#3D1438" stroke-width="16" d="M504 562Q548 548 574 580"/>
+<rect x="606" y="474" width="52" height="60" rx="22" fill="#EE452B"/>
+<path stroke="#9C1B30" stroke-width="7" d="M611 504Q632 510 653 504"/>
+<path fill="#1F7F86" d="M614 464H650V478H614ZM616 530H648V542H616Z"/>
+<path stroke="#E07F24" stroke-width="9" d="M632 547V558"/>
+<path stroke="#FF8A5A" stroke-width="13" d="M364 634H604Q660 632 690 588M232 694q27 -22 54 0t54 0M684 694q27 -22 54 0t54 0M262 378Q284 352 336 350M217 490Q228 462 256 455"/>
+<path stroke="#FFCB45" stroke-width="14" d="M466 734Q548 748 630 732M424 78H600"/>
+<path stroke="#7CC9C4" stroke-width="14" d="M350 296H452"/>
+</g>
 </svg>

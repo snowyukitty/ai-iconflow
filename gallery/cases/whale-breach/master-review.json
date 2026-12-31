@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "bb0612cec2b6d9b0f98813ccf78273021b9a68048faa1e158f89500eedc8d818",
-  "contract_sha256": "5071c9eb55e8647111088c39dc259973fdb1ad6b7a2a02317b7d46ace74abb89",
+  "source_sha256": "d83d185db9d25ea5793fc408168e7c6f6115cc4bc63d568559f01db2a2f6a0e9",
+  "contract_sha256": "2be83ae42c12be49db5963df2b86f2ff966a5c46320b2df3eb0eb961d439a776",
   "project": "Breaching humpback whale",
   "user_job": "surface",
   "essence": "breach",
-  "personality": "specific, clear, crafted",
-  "signature_device": "asymmetric breach fin",
+  "personality": "weightless, sweeping, cool",
+  "signature_device": "The sea just manages to high-five a breaching whale",
   "cliches": [
     "generic whale tail"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#315B78",
-    "background_color": "#E3A646",
+    "theme_color": "#3875EB",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "fb149100c89d17eabe08c6f12f73b5972ac9c1c5cf8ff2ef0b88e266246c9656",
+    "artifact_digest": "192355eacb68a55809f4d84d4ef59fc04e2dc80f7f223b9204124a896342a33a",
+    "provenance_digest": "088f77d5bf0c94b48e57fb77a1a04d904e7d79a7106f770d3b0a16d7c74a5092",
+    "files": {
+      "favicon.svg": {
+        "content": "d83d185db9d25ea5793fc408168e7c6f6115cc4bc63d568559f01db2a2f6a0e9",
+        "sha256": "c7c11ea7154872393cc2bdfc9a0c57b060bf4ad0339c4f62a1b4be786f0d0065"
+      },
+      "favicon.ico": {
+        "content": "a671cbfa8e5adcc83a3a47eac1752e943c0977a1486e177634fcec44ecd1acf8",
+        "sha256": "d4081c9c16615e73287518a3ae498d172346c70d879ab9ba23ac72a6b7506835"
+      },
+      "apple-touch-icon.png": {
+        "content": "cfa89877273afc079f5c5b95ec37b868a5dc36edf3d69c5675f7ac082dc8aef0",
+        "sha256": "8ce6fbea403ff3758a03fc31cc22ea560a670f17f8e3fd3ad578bb6648bdff9a"
+      },
+      "icon-192.png": {
+        "content": "641c2fec43b63e9206dd3bfd6a619e8599f58c4a5f7cd5fcb2680e95a11a6907",
+        "sha256": "6c729c41563bcc52821980e5783fabff30b411dbd7f99cb1129f88f65ae5d4a5"
+      },
+      "icon-512.png": {
+        "content": "83aa472a5247c84e534a6fe74bf6047e841674d4ddcc3c9ea7b21323ff4aaf78",
+        "sha256": "b906940795ea125f5108116ef6a5de806ecfeff45c71a2c859528d34e080dd40"
+      },
+      "icon-512-maskable.png": {
+        "content": "ae8937aa228ff83be1c5ab97b2ac6ddab87f35b2217c4d4c317786187738f643",
+        "sha256": "d436ad48acb0e212fd826681abfd0ae3804e20c20901165d25598851a8926278"
+      },
+      "site.webmanifest": {
+        "content": "1c261a211079d4a48dd901df66fa247394fd40af3b1f3e3eb78afa7bceab97ef",
+        "sha256": "34cb2810eae1e04a52ab9d46a2da0708946711a3be872ba16be17a08cf8714e1"
+      },
+      "favicon-head.html": {
+        "content": "4966cc2b616922572ae4c2311ddcae10c07d5319b9572d1c704af94c5fd30138",
+        "sha256": "4f870052076692eb28c8ad1397ed68434f0acb5138ef78efe83247481f1d64a1"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Distinctiveness is weakest because a friendly blue whale is a familiar subject. The wave crest under the flipper is the decisive visible change that adds the breach.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The big domed head, pale eye and raised forked tail say whale on both grounds.",
+    "distinctiveness": "The deep back curve gives a memorable outline and the flipper then leads into a turquoise wave crest.",
+    "balance": "The heavy head at left is answered by the lifted flukes at right within all crops.",
+    "color": "Saturated blue holds on white and charcoal, while the mint belly thins against white.",
+    "scalability": "Head, eye, flipper, tail and wave remain the same on every rung, with a larger eye on the small one.",
+    "craft": "Back and flukes run in smooth continuous curves and the throat grooves taper neatly."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2026-12-31T20:29:50+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "1fc8e27a3cf7d6ee95dd1aab7ae685a50abce65d72c7e461588094c3c197f715",
+    "ladder_sha256": "c02d46463e3a70c8afd59c389a36dcdf5c86723b6a6297be929597fca348ee14",
+    "targets_sha256": "d0fed8896d1390ec39cd59cbe69dead45205d0fe105a54edb71d87b5abf9cf84"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "6eb77d4025d4a1be4d2cdad4481e77255871831709b143326b10762f8e4def42",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

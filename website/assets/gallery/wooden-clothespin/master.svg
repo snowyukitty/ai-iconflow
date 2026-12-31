@@ -1,4 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Wooden clothespin</title><desc>A side-view peg with a large exposed spring chamber.</desc>
-  <g transform="rotate(-25 512 512)"><path fill="#25243A" fill-rule="evenodd" d="M318 110h388v804H566l-54-252-54 252H318l92-402-92-402Zm112 116 82 184 82-184H430Z"/><path d="M392 398h240v228H392Z" fill="#F05D52"/><path d="M452 448h120v128H452Z" fill="#25243A"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>One corner left</title>
+  <desc>The line sags where the peg is biting. The wind has already lifted the other end of the towel.</desc>
+  <g data-lod="glyph mark plate">
+    <path d="M53 642Q410 782 975 606" fill="none" stroke="#275d97" stroke-linecap="round" stroke-width="65"/>
+    <path fill="#16628d" d="M192 712C476 716 578 704 806 623L873 755Q588 766 470 963L252 918Z"/>
+    <path fill="#11b4a3" d="M192 685C572 750 638 352 967 464Q845 612 971 751C677 631 605 1096 259 951Z"/>
+    <path fill="#fffae0" d="M648 551Q710 499 768 480C732 613 760 708 788 748L703 804Q601 711 648 551Z"/>
+    <path data-lod="mark plate" fill="#43dfbb" d="M201 694C450 736 520 620 659 549C506 793 357 785 242 756Z"/>
+    <g transform="rotate(9 307 690)">
+      <path fill="#ad5228" d="M372 34H555L478 432L464 877L309 888V743Q390 687 309 637L305 412Z"/>
+      <path fill="#fa9326" d="M372 34H486L416 438L406 884L307 888V743Q395 687 309 637L305 412Z"/>
+      <path fill="#ffbf37" d="M249 34H77L150 435L162 888H310V743Q226 687 310 637V412Z"/>
+      <path stroke="#a64b27" stroke-width="28" fill="none" d="M310 473V638M310 740V888"/>
+      <circle cx="310" cy="452" r="126" fill="#362856"/>
+      <circle cx="310" cy="452" r="64" fill="#fff3c2"/>
+      <path data-lod="mark plate" stroke="#362856" stroke-width="42" stroke-linejoin="round" fill="none" d="M217 439Q266 536 153 551L113 556M401 435Q347 342 450 331L524 324"/>
+      <path data-lod="mark plate" fill="#fff585" d="M112 63h63L203 343Z"/>
+    </g>
+  </g>
 </svg>

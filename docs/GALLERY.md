@@ -51,6 +51,41 @@ the command without a mode to rebuild admitted sources and public assets; add
 deploy-ready output remains under `website/`; source cases and receipts remain
 under `gallery/`.
 
+## Another sitting
+
+Keep the slug, job and August drawing. Copy that SVG to
+`gallery/first-sitting/<slug>.svg` before replacing the master. The original
+hash in `gallery/third-sitting.json` guards the copy. The twelve December
+drawings still belong to `gallery/retakes.json`. The historical batch
+importer verifies and carries forward both groups.
+
+1. Record the alternatives, chosen action, small cue and the first failed
+   reading in `gallery/third-sitting.json`. Name the artist and an independent
+   judge. Run `python scripts/build_retakes.py --prepare` to emit the brief and
+   the responsive SVG rules. Keep the edited paths in the source.
+2. Run the full check and review on the prepared files. Show the judge
+   shuffled native pairs before the large drawings and the names. Inspect the
+   complete evidence. Record the six visual judgments with `iconflow score`,
+   then run `iconflow ship` on the reviewed plan in a scratch directory.
+   Bind `reviewed_16_rgba_sha256` to the decoded 16px ICO frame. Hash its
+   1,024 RGBA bytes in row-major order. The encoder may change independently.
+3. Run the commands below. The builder checks the approved frame and writes
+   each size from its own rung. It updates the existing case, with one line
+   crediting the drawing and its visual review. Each case keeps one place in
+   the collection.
+
+```sh
+python scripts/build_retakes.py
+python scripts/build_gallery_page.py
+python scripts/build_collision_index.py
+python scripts/build_retakes.py --verify-only
+python scripts/build_gallery.py --verify-only
+```
+
+On the same renderer, add `--pixels` to the retake check to compare all
+four PNG files byte for byte. A new concept or geometry change requires
+another review before rebuilding.
+
 ## Image presentation
 
 Large gallery specimens always use the editable SVG source, so they remain

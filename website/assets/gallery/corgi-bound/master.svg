@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Bounding corgi</title><path fill="#A8432C" d="m152 614 114-84 72-161 111 22 84-116 113 71 130-16 91 109-83 56-61 153 79 88-41 65-126-79-132 26-160 96-52-66 105-89-67-96-98 78-63-57 44-72Zm283-105 99 24 48-86-102-47-63 109 18 0Z"/><path fill="#F4C15D" d="m640 378 54 3 28 48-84 43-44-42 46-52Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Mine!</title>
+  <desc>A tennis ball wedges the corgi's jaws so far apart that its nose points up and its feet keep going.</desc>
+  <path fill="#bc551c" d="M209 663Q225 795 134 846C83 893 123 951 176 936C215 967 260 930 281 891L350 761ZM554 591Q730 577 863 616C924 579 990 617 970 674C984 715 934 741 881 718Q733 662 609 701Z"/>
+  <path data-lod="glyph mark plate" fill="#ef8a16" d="M156 492C45 468 93 329 162 392L204 442C267 410 354 421 400 359C303 286 278 74 351 83Q425 97 533 196L594 189C607 78 657 15 701 57C744 99 743 182 744 238L837 318L787 484L699 539Q679 631 662 672L759 719C836 698 886 769 850 813Q833 869 751 854L579 769Q415 854 302 808L157 802C90 846 20 806 35 762C8 704 80 663 127 686Q97 553 156 492Z"/>
+  <path fill="#aa401c" d="M364 154Q370 237 419 277Q438 243 472 225ZM676 112Q632 143 643 197L694 198Z"/>
+  <path fill="#fff0cd" d="M441 458C534 396 623 489 673 230Q724 231 807 278L792 520L699 539Q679 631 662 672Q610 761 470 779Q388 798 304 789Q487 716 441 458Z"/>
+  <path fill="#411e30" d="M541 421Q637 426 724 286L834 494Q654 642 541 421Z"/>
+  <circle data-lod="glyph mark plate" cx="833" cy="380" r="166" fill="#74bc27"/>
+  <path data-lod="mark plate" fill="#efff8c" d="M669 406C714 266 883 404 918 238Q935 247 952 265C908 451 727 315 682 448Z"/>
+  <path fill="#fff0cd" d="M541 421Q625 551 798 473C888 433 945 465 907 501Q843 589 692 559L545 536Z"/>
+  <path fill="#fff0cd" d="M621 378L673 230Q708 174 798 210Q852 227 833 272Q816 305 740 298Q692 300 621 378Z"/>
+  <path fill="#32172c" d="M719 245C687 196 779 135 855 152Q921 172 826 244Q766 289 719 245Z"/>
+  <path data-lod="mark plate" fill="#36152b" d="M513 335L483 313C453 287 480 249 517 274L582 319Q620 357 575 372L484 385C448 388 438 344 479 340Z"/>
+  <path data-lod="glyph" fill="#36152b" d="M516 315L477 294C444 273 463 226 500 247L585 297Q632 338 577 368L475 380C433 383 426 332 469 325Z"/>
+  <g data-lod="mark plate">
+    <path fill="#ffc450" d="M172 586Q217 466 342 479Q224 507 172 586Z"/>
+    <path fill="#bc551c" d="M850 813Q847 778 803 781Q842 761 858 787ZM35 762Q50 714 99 737Q63 732 35 762Z"/>
+    <path fill="#863e1c" d="M176 936Q153 900 199 878Q166 906 184 939ZM970 674Q953 652 916 666Q948 640 974 664Z"/>
+  </g>
+</svg>

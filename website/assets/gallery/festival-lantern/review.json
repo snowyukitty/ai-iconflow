@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "2c51dd3d28684ae1944d622f672cca4474a00df5fcb789a2839a652d9a8c0121",
-  "contract_sha256": "abe753db562b31a192ed060d0762e72e84f75dd60b752faeac8f44d6c5240bd3",
+  "source_sha256": "85792df444f1f9e3126969e02e46518fdf3f8ff6c17a2b40d282a020eaf10510",
+  "contract_sha256": "387c0a16ae36b2fbb0694a0645e27c72096e3153b80da31ddd79d6236bffd478",
   "project": "Festival Lantern",
   "user_job": "mark a gathering place after dusk",
   "essence": "beacon",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 184-unit coral light gate opens across the central ribs.",
+  "personality": "festive, warm, intimate",
+  "signature_device": "Two people sail across the folds of a paper lantern with the same lantern on the bow",
   "cliches": [
     "a generic map pin or starburst"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#51416D",
-    "background_color": "#25243A",
+    "theme_color": "#EE452B",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "c081017c36b2e724ec7e63f952a91bb739bcc50e779a6872fd83f7e5b2f082a5",
+    "artifact_digest": "56ae779d7c4a902c3b94d9a50e86e176d712cb6a33be6d377bd81e6999b00f24",
+    "provenance_digest": "2b49759e5519c23e3d6f370a51bc862d69366effd9434623a4b5b1b9fb5e41be",
+    "files": {
+      "favicon.svg": {
+        "content": "85792df444f1f9e3126969e02e46518fdf3f8ff6c17a2b40d282a020eaf10510",
+        "sha256": "755e629d15b26d9a9464bdb4df95524dae8a0698cb6ce6dac59aa8f8844aa6a0"
+      },
+      "favicon.ico": {
+        "content": "72d8a4d74637c8e6d1a32f4c7c56bca2f578b239f665bff9c674b4f2b435dd04",
+        "sha256": "fea9d65788f60c69a286d12bb5ee076fcab3ba9d9670803cfce9731d56977838"
+      },
+      "apple-touch-icon.png": {
+        "content": "3bb929bc894adb1b8a291e5cf649aef5d362f08d0890b489999918459589fb9f",
+        "sha256": "36dd20afb3779113614ec7f6ece708744566e444072075a66b335486ee229489"
+      },
+      "icon-192.png": {
+        "content": "a42216817158e69920cbb6bc06eb76449db7272eadb9b2e4645a3b6cf8245fe5",
+        "sha256": "4b1f412a11628e7a953077708c42cb9258fe0b58ae207df06bcb609caf6cab95"
+      },
+      "icon-512.png": {
+        "content": "c2689335d1095a004394caec181e652289bea9758ebff24d07418d34e9d959e6",
+        "sha256": "33b33add112d095d2704ad542b16c2e2c9ede09b6d312fc7c3d4820a3b214214"
+      },
+      "icon-512-maskable.png": {
+        "content": "3843290dc5a3958bbe79f47c319bc97a0c83a8617aeaecea76f01da3d6cacfba",
+        "sha256": "954279afe11fdbb8ab9eeba318ca0ae40783c762af0f70d17b4def3b64c3b66b"
+      },
+      "site.webmanifest": {
+        "content": "3dee4c62a23e043752de4c836be8ff73642f546b0fe3fa63f3179f5c0d494eb6",
+        "sha256": "bac9e4cc798cd15b16ee4767704d2393bf3bda772b2f6e5be1b97a66a9af1c95"
+      },
+      "favicon-head.html": {
+        "content": "91b793ff7308a3f619362454903617efa85869f1427119b51ca8a92811602186",
+        "sha256": "4a240b3117bb92f7cb29f8826df85fbcf732432c8f612d8c9e40770edf6aa8ee"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
-    "craft": 4
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "The weakest cue is the boat at small sizes where its curved rim resembles a smile. The raised prow helps distinguish it",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The open handle, red globe and pendant read as a hanging lantern on both grounds at 16px",
+    "distinctiveness": "A couple sharing a moonlit boat with its own miniature lantern makes the familiar silhouette memorable",
+    "balance": "The centered body fits every crop, though the handle approaches the safe circle",
+    "color": "The cream moon shines through crimson pleats while the teal cords soften on navy",
+    "scalability": "The moon and dark hull persist at favicon sizes and the passengers emerge clearly at larger sizes",
+    "craft": "Smooth pleats, clean handle joins and the curved lantern hook reward close inspection"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Codex (Astra)",
+    "declared_at": "2026-12-31T21:54:05+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "0293427cec8db1c3bee0af522927ef81f04bb40b5712025aad530b34b4885230",
+    "ladder_sha256": "63756cb2c88de05dba45f5afd2c3234d8bd0db6e5b4fc8190fb76aef2d02e890",
+    "targets_sha256": "32e91e2b8f268f4b4a580dc85a7d89bc8d015ce4b86d262496e208e6953b2a92"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "3d1a9e3c8561b2a13dc9501694b2556d41bae607de8ff25739ae1ed54f473c15",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

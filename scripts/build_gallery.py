@@ -363,6 +363,20 @@ def _make_review_montages(catalog: list[dict[str, object]]) -> None:
         sheet.save(REVIEW_MONTAGE_ROOT / f"reviews-{number}.png", optimize=True)
 
 
+def _later_sittings() -> dict[str, dict]:
+    """Keep reviewed replacements out of the historical batch importer."""
+    slugs = {
+        entry["id"]
+        for name in ("retakes.json", "third-sitting.json")
+        for entry in json.loads((ROOT / "gallery" / name).read_text(encoding="utf-8"))["cases"]
+    }
+    current = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))["cases"]
+    later = {case["id"]: case for case in current if case["id"] in slugs}
+    if later.keys() != slugs:
+        raise ValueError("Missing reviewed replacement in the public catalog")
+    return later
+
+
 def build(*, with_reviews: bool) -> None:
     batch_items, batch_sources = _load_batches()
     existing, existing_sources = _existing_items()
@@ -396,6 +410,7 @@ def build(*, with_reviews: bool) -> None:
     if len(all_items) != 100:
         raise ValueError("public gallery must contain exactly 100 cases")
 
+    later = _later_sittings()
     all_sources = {**existing_sources, **batch_sources}
     SOURCE_ROOT.mkdir(parents=True, exist_ok=True)
     DEPLOY_ROOT.mkdir(parents=True, exist_ok=True)
@@ -403,14 +418,20 @@ def build(*, with_reviews: bool) -> None:
     catalog: list[dict[str, object]] = []
 
     with Rasterizer() as rasterizer:
-        for item in all_items:
+        for number, item in enumerate(all_items, start=1):
             slug = str(item["id"])
+            if slug in later:
+                _verify_tracked_case(number, later[slug], rasterizer)
+                continue
             warnings = check(all_sources[slug], rasterizer=rasterizer)
             if warnings:
                 raise ValueError(f"{slug}: IconFlow check warnings: {warnings}")
 
         for number, item in enumerate(all_items, start=1):
             slug = str(item["id"])
+            if slug in later:
+                catalog.append(later[slug])
+                continue
             source = all_sources[slug]
             case_dir = SOURCE_ROOT / slug
             render_dir = case_dir / "renders"

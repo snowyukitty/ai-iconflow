@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "85de46c3dac22f86a91a602910cb36ef9c6108b21134df48edd0d637320c6a9f",
-  "contract_sha256": "bc60e8cf8a2a832b079469b569b0c0ac68489a4cb4b77a6a08696588e3ab25bc",
+  "source_sha256": "01969e87d7b1e8f49369aaf6e458dee27c9f0b2f23754681c177f6e4093c535d",
+  "contract_sha256": "149e42b4913c33b8c6e03fac8c601b644d3c333a5da0cb28f770afa307ed01e4",
   "project": "Candle Snuffer",
   "user_job": "close the evening safely without blowing wax",
   "essence": "closure",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 228-unit coral pivot collar joins the long handle to the bell.",
+  "personality": "quiet, polished, suspended",
+  "signature_device": "A candle goes out twice, once at the wick and once in the copper",
   "cliches": [
     "a flame or crescent moon"
   ],
@@ -15,14 +15,60 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#E46B22",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "f0ba5a2791da0bf861fbc7b2f8e0ee68367059b296af6e3bbeaa663a487c8263",
+    "artifact_digest": "5413dfb2b95e00c53a1d2b8dceff19bfc6b6ab87591cdaaa4c43a2c059424283",
+    "provenance_digest": "16ce6cf302e48dbdebb2db56f12ffd5c221aebf6d3bc976f860627b5b6e0e64d",
+    "files": {
+      "favicon.svg": {
+        "content": "01969e87d7b1e8f49369aaf6e458dee27c9f0b2f23754681c177f6e4093c535d",
+        "sha256": "78b3445bd998fd8546a126c02f2f975726ad56428acc84f306e7ea96355044ef"
+      },
+      "favicon.ico": {
+        "content": "bce2aceb7eea944a16e97fb78ec163c866362b663fc2b4b331318280f3ad4e7a",
+        "sha256": "ef025989a4d9cd1731ba091184c12f1e8af78c02c1a02d6a6dfedd5d784e26f9"
+      },
+      "apple-touch-icon.png": {
+        "content": "c2c061afdb4dfe8b7dbc1b82faac19f630755d7c17b9e9ade05a2c9e4e154196",
+        "sha256": "dc68a9ed3df855a99c0bd2f45fe9fcbfe7b1dc57ea9728aa979cc429e09858df"
+      },
+      "icon-192.png": {
+        "content": "6440e8715e76457efc64d87c92753eba65f5bc8267bd2e18b5d6f0586d678cb0",
+        "sha256": "2a573a05113230df86b59628ac6b09c2be2ff55402a5a97cf964f84fe585e501"
+      },
+      "icon-512.png": {
+        "content": "f13de61f855b2b9de0c8edb1325dfa5081454783f6c27e79f180267bbe82bc37",
+        "sha256": "378af22749cb9c380d3cb5f67d00a42d39b0dd28171b8511a8e723b3084cecd3"
+      },
+      "icon-512-maskable.png": {
+        "content": "f0955f63bb0823665455acbeb8397fe2948028699799acc3e0d0b6dde7c987ca",
+        "sha256": "a3e82358cb5e0f886ed6394eddd6616faefcc9a72fcd5ff2e349bef9af17ab7a"
+      },
+      "site.webmanifest": {
+        "content": "5189becb3baf9d977d0455c25406ad9eebc0bcc26ef1f9548aeb1df1bcff0f48",
+        "sha256": "a7a412537b154fb29bda825ed4f3f5490a0d278cacaf9dea51a160f2911afa19"
+      },
+      "favicon-head.html": {
+        "content": "f030c5802cf46d62d278a933533ae5de3070cb0c36096053ffc256a68488f456",
+        "sha256": "cd7c29afe186fcb549cc2c397047ce8e212107ed3b3eb87373a2a73a5d10f34d"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +77,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is legibility because the snuffer depends on the candle for its meaning. A taller bell and a slimmer handle on the 16 rung would reduce the hat reading.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "A teal block with an orange flame reads as a candle at native 16, while the cover above resembles a hat.",
+    "distinctiveness": "The handled dome hovering over a live flame tells a specific story, and a flame window in the dome appears second.",
+    "balance": "The left handle counters the right-set candle, though the lower left stays empty and the handle end leaves the safe circle.",
+    "color": "Teal separates strongly from orange on both grounds, while the maroon handle tip dims on charcoal.",
+    "scalability": "Dome, handle, flame and candle persist throughout, with the dome window dropped on the smallest rung.",
+    "craft": "The brim, hinge ring and wax drip are smooth and clearly joined at 256."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2026-12-31T20:30:01+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "0aba6c38820f9b14d33670849eccff3cc75dfbe33bc7d2938d1fb5186e188185",
+    "ladder_sha256": "5882f0836e1b1421ae65c5cb4f86e3ee20e41a6585a6f60fc19776cb24b0a6fd",
+    "targets_sha256": "a536e0d43976aca93bd9c505f030af4c058c1de3d24711ab710fa5c3d149b1ab"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "70b83a4a84d56be3e9bfd66f034634e02c6b271a6bc5e63c3700d9906c994c8f",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

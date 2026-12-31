@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,36 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for household laundry"
 user_job = "secure family laundry on a line in changing weather"
 essence = "hold"
-personality = ["specific", "clear", "crafted"]
+personality = ["breezy", "bright", "tactile"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#FFBF37", "#11B4A3", "#362856"]
 cliches = ["a washing machine drum"]
-signature_device = "A 228-unit coral spring chamber separates the two wooden jaws."
-device_family = "object-silhouette"
-device_detail = "A 228-unit coral spring chamber separates the two wooden jaws."
-concept_lens = "specific-object"
+signature_device = "The peg holds the last corner of a towel against a gust of wind"
+device_family = "physical-contrast"
+device_detail = "The two arms meet at a black coil and a single cream stripe bends with the cloth"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#FFBF37"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+# maskable_scale = 0.8   # artwork share of the maskable/adaptive canvas
+# maskable_svg = ""     # a linked source drawn for the adaptive crop
+# monochrome_svg = ""   # mark-only source for Android's themed icon
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

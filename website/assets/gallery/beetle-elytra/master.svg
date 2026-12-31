@@ -1,1 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Top-view beetle</title><path fill="#354B42" d="M512 155c117 0 210 105 210 277 0 207-86 349-210 349S302 639 302 432c0-172 93-277 210-277Zm-37 0h74v626h-74V155Z"/><path fill="#D76B49" d="M410 276h204l31 170-32 171H411l-32-171 31-170Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Keeper of the sun</title>
+  <desc>Six feet carry a polished shell. The two curved jaws have the heavier job.</desc>
+  <defs>
+    <linearGradient id="shell" x1=".1" y1="0" x2=".85" y2=".85">
+      <stop stop-color="#acf54e"/><stop offset=".48" stop-color="#04c79d"/><stop offset="1" stop-color="#0862bf"/>
+    </linearGradient>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <path fill="#445acc" d="M365 449L198 349L157 155Q90 229 136 390L329 554ZM659 449L826 349L867 155Q934 229 888 390L695 554ZM309 529L112 558Q37 599 22 724L149 635L315 619ZM715 529L912 558Q987 599 1002 724L875 635L709 619ZM308 702L148 819Q150 928 233 966L221 850L374 790ZM716 702L876 819Q874 928 791 966L803 850L650 790Z"/>
+    <circle fill="#ffa917" cx="512" cy="145" r="125"/>
+    <path data-lod="mark plate" fill="#ffdb42" d="M548 25A125 125 0 0 0 436 244Q368 127 548 25Z"/>
+    <path fill="#293590" d="M389 397Q168 236 393 46L364 177 408 187 380 231Q407 285 512 313Q617 285 644 231L616 187 660 177 631 46Q856 236 635 397Z"/>
+    <path fill="#182665" d="M302 554C310 214 714 214 722 554L610 946Q512 1008 414 946Z"/>
+    <path fill="#435aca" d="M332 406Q512 477 692 406L721 505Q512 454 303 505Z"/>
+    <path fill="url(#shell)" d="M474 521V976C270 939 194 711 283 558Q360 528 474 521ZM550 521V976C754 939 830 711 741 558Q664 528 550 521Z"/>
+    <g data-lod="mark plate">
+      <path fill="#abf8b4" d="M425 562Q293 633 378 868Q245 741 323 593Z"/>
+      <path fill="#048aa7" d="M599 562Q731 633 646 868Q779 741 701 593Z"/>
+    </g>
+  </g>
+</svg>

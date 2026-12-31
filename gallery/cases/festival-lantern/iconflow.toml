@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,36 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for neighborhood festival"
 user_job = "mark a gathering place after dusk"
 essence = "beacon"
-personality = ["specific", "clear", "crafted"]
+personality = ["festive", "warm", "intimate"]
 
 [design]
-palette = ["#51416D", "#25243A"]
+palette = ["#EE452B", "#FFCB45", "#1F7F86"]
 cliches = ["a generic map pin or starburst"]
-signature_device = "A 184-unit coral light gate opens across the central ribs."
-device_family = "object-silhouette"
-device_detail = "A 184-unit coral light gate opens across the central ribs."
-concept_lens = "specific-object"
+signature_device = "Two people sail across the folds of a paper lantern with the same lantern on the bow"
+device_family = "dual-reading"
+device_detail = "A bamboo grip, a ribbed red globe and a tassel frame a round moon"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#51416D"
-background_color = "#25243A"
+theme_color = "#EE452B"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+# maskable_scale = 0.8   # artwork share of the maskable/adaptive canvas
+# maskable_svg = ""     # a linked source drawn for the adaptive crop
+# monochrome_svg = ""   # mark-only source for Android's themed icon
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

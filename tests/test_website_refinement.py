@@ -103,6 +103,54 @@ class WebsiteRefinementTests(unittest.TestCase):
             page.locator("[data-xray-results]").wait_for(state="visible")
             self.assertTrue(page.locator("[data-xray-tab]").is_visible())
 
+    def test_switch_to_native_keeps_the_first_visible_drawing(self):
+        with self.browser.new_page(viewport={"width": 1280, "height": 800}) as page:
+            page.goto(self.base + "/gallery/")
+            controls = page.locator("[data-gallery-views]")
+            controls.wait_for(state="visible")
+            target = page.locator(".gallery-card").nth(36)
+            target.evaluate("(el) => el.scrollIntoView({block:'start', behavior:'instant'})")
+            button = controls.locator('[data-view="native"]')
+            self.assertTrue(button.bounding_box()["y"] > 80)
+            button.click()
+            toolbar = controls.bounding_box()
+            self.assertGreaterEqual(target.bounding_box()["y"], toolbar["y"] + toolbar["height"])
+            self.assertLess(target.bounding_box()["y"], 400)
+            self.assertEqual(target.locator("[data-color]").bounding_box()["width"], 16)
+
+    def test_gallery_can_compare_redraws_and_return_to_stable_case_numbers(self):
+        with self.browser.new_page(viewport={"width": 390, "height": 844}) as page:
+            page.goto(self.base + "/gallery/")
+            page.locator("[data-compare]").click()
+            cards = page.locator(".gallery-card")
+            visible = page.locator(".gallery-card:visible")
+            self.assertEqual(visible.count(), page.locator("[data-original]").count())
+            self.assertGreater(visible.count(), 0)
+            pair = visible.first.locator(".gallery-art img")
+            self.assertEqual(pair.count(), 2)
+            pair.first.scroll_into_view_if_needed()
+            page.wait_for_function("""() => [...document.querySelectorAll(
+                '.gallery-card:not([hidden]) .gallery-art img'
+            )].slice(0, 2).every(img => img.complete && img.naturalWidth > 0)""")
+            self.assertEqual(pair.first.bounding_box()["width"], pair.last.bounding_box()["width"])
+            page.locator("[data-gallery-search]").fill("brayer")
+            self.assertEqual(visible.count(), 1)
+            page.locator('[data-view="native"]').click()
+            self.assertTrue(visible.locator(".gallery-original").is_hidden())
+            native = visible.locator("[data-color]")
+            page.wait_for_function("""() => {
+                const img = document.querySelector('.gallery-card:not([hidden]) [data-color]');
+                return img.complete && img.naturalWidth === 16 && img.naturalHeight === 16;
+            }""")
+            self.assertEqual(native.bounding_box()["width"], 16)
+            page.locator("[data-browse]").click()
+            self.assertEqual(visible.count(), 100)
+            opening = cards.evaluate_all("(nodes) => nodes.map(n => n.id)")
+            page.locator("[data-order]").select_option("number")
+            self.assertEqual(page.locator(".gallery-number").all_text_contents(), [f"{n:03d}" for n in range(1, 101)])
+            page.locator("[data-order]").select_option("curated")
+            self.assertEqual(opening, cards.evaluate_all("(nodes) => nodes.map(n => n.id)"))
+
     def test_gallery_proof_and_permalink_stay_inside_every_card(self):
         with self.browser.new_page() as page:
             page.goto(self.base + "/gallery/")

@@ -16,6 +16,8 @@ error, which silently restores content on iconflow.pages.dev.
 [CmdletBinding()]
 param(
     [switch]$SkipVerify,
+    # Optional per-invocation auth profile. Keep names and account IDs out of source control.
+    [string]$WranglerProfile,
     # Deploy the content to a preview branch alias (https://preview.iconflow.pages.dev)
     # instead of production, skip the redirect shell, and verify only the film media.
     [switch]$Preview
@@ -39,10 +41,18 @@ if (-not (Test-Path $python)) { $python = 'python' }
 & $python (Join-Path $repoRoot 'scripts/film_publish.py') verify
 if ($LASTEXITCODE -ne 0) { throw 'Film media is missing or does not match docs/promo/film-manifest.json.' }
 
+$profileArgs = @()
+if ($WranglerProfile) {
+    if ($env:CLOUDFLARE_API_TOKEN) { throw 'A token overrides Wrangler profiles. Check the calling environment.' }
+    if (-not $env:CLOUDFLARE_ACCOUNT_ID) { throw 'Pin CLOUDFLARE_ACCOUNT_ID when deploying with a profile.' }
+    $profileArgs = @('--profile', $WranglerProfile)
+}
+
 $branch = if ($Preview) { 'preview' } else { 'main' }
 Write-Host "==> Deploying site content to project ""iconflow"" (branch $branch)" -ForegroundColor Cyan
-$contentLog = npx wrangler pages deploy . --cwd $contentDir --project-name iconflow --branch $branch --commit-dirty=true 2>&1
+$contentLog = npx wrangler pages deploy . --cwd $contentDir --project-name iconflow --branch $branch --commit-dirty=true @profileArgs 2>&1
 $contentLog | Write-Host
+if ($LASTEXITCODE -ne 0) { throw "Content deployment failed with exit code $LASTEXITCODE." }
 # Collapse to one string first: -notmatch against an array returns the
 # non-matching elements, not a boolean, so the guard would always fire.
 if (($contentLog | Out-String) -notmatch 'Uploading Functions bundle') {
@@ -51,7 +61,8 @@ if (($contentLog | Out-String) -notmatch 'Uploading Functions bundle') {
 
 if (-not $Preview) {
     Write-Host '==> Deploying redirect shell to project "ai-iconflow"' -ForegroundColor Cyan
-    npx wrangler pages deploy $redirectDir --project-name ai-iconflow --branch main --commit-dirty=true 2>&1 | Write-Host
+    npx wrangler pages deploy $redirectDir --project-name ai-iconflow --branch main --commit-dirty=true @profileArgs 2>&1 | Write-Host
+    if ($LASTEXITCODE -ne 0) { throw "Redirect deployment failed with exit code $LASTEXITCODE." }
 }
 
 if ($SkipVerify) { return }

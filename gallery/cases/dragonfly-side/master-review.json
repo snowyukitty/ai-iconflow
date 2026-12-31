@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "01ee0f59485cd485274afe000e9da816dc00a12dfabe0b7c486fa25151088629",
-  "contract_sha256": "faee4de9409b456cac053319bd29225f1b4f683fc73a5b6ba442689f9fe4b5f5",
+  "source_sha256": "ba779df11deff507c7de882b5a9996840f28dff3186856b6b9be336217a29c3b",
+  "contract_sha256": "eab90046f66b8156c433b3b530c9a8c6bc93d02b31fb31539bb0b57fed67c0be",
   "project": "Dragonfly in profile",
   "user_job": "track",
   "essence": "precision",
-  "personality": "specific, clear, crafted",
-  "signature_device": "four-wing cross axis",
+  "personality": "quick, luminous, precise",
+  "signature_device": "Two wings flash as the dragonfly banks over a water lily",
   "cliches": [
     "generic butterfly"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#24535C",
-    "background_color": "#E6B64B",
+    "theme_color": "#2763B6",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "8af5a0a88f4cc1dff9de6a4d9a6113409e952412639a4ea1dcf4a08e4f888108",
+    "artifact_digest": "e2dfbbd812c7b3565e19ed0b3fca7e5327536188651f5dfc8ea63783d59aae51",
+    "provenance_digest": "9b07cc2cb603edbf4f8f4a3790333a5127bf1348d2a9f1e8041149219dbca4d8",
+    "files": {
+      "favicon.svg": {
+        "content": "ba779df11deff507c7de882b5a9996840f28dff3186856b6b9be336217a29c3b",
+        "sha256": "673f228c9d4b8c22690d09d17330ee96d3e58ae68431d850e5bb53d6d58ca1fb"
+      },
+      "favicon.ico": {
+        "content": "f48bbdde92f1e5f100d97f28a2ca532459e5345315602c1c37f8bbb0f819abe2",
+        "sha256": "637c4d451e30147b505e8d3d74bbf76d6f81b5ee2484ced122b3e32ba1a652b8"
+      },
+      "apple-touch-icon.png": {
+        "content": "1fe5d3e59ddc431407c08466ace3b1686f4e8de79826e8ebd0140f065ae6ac16",
+        "sha256": "b49d776563afefddac104964c723958c5706519c1cc6c28ca1311076a50c9eeb"
+      },
+      "icon-192.png": {
+        "content": "d0994742ad310c5462fe97f7c9e5d526b61be729f5c28c952609769663c37e52",
+        "sha256": "3b1e512ff392e07444ddec924ad7b376904e0bc4cfa244929b782d106fdfdde8"
+      },
+      "icon-512.png": {
+        "content": "9ac374c2e6b6fb87fea5e7b185785ac5cf3b2241a3f93ad9766cc72a0f030780",
+        "sha256": "a36f89abff30aab9e24209fc8ac8e458d68fd3769ab5d075bb88b7feb8040350"
+      },
+      "icon-512-maskable.png": {
+        "content": "913963b11445fd39ab31e77a092ba30e0d6de961cfc00aa4bf841357b18ad667",
+        "sha256": "d62043d2aa1b1f4d308a1505e925bc84502911ac8ee7b4faf96ca3c4117a026d"
+      },
+      "site.webmanifest": {
+        "content": "11174eb439e6d43047f4e023d435071cc26b945290b9e141dc7a280774e83e99",
+        "sha256": "4cbf34d83a732ea6ee8921efad0b6409d27cc8aab341f2865fc54a54f8b880be"
+      },
+      "favicon-head.html": {
+        "content": "640f90e0a628f17e48c14450f5ec36ebad30062c65109626e2cd760d4e91a4b4",
+        "sha256": "a969204332416e92102f4299c64a6b47666a99148e8bd572c3249d8a54eaf390"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest detail is the leg cluster under the thorax. Merging it into one or two thicker legs on the small rung would clean the lower edge.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "A long red body, round head and fan of blue wings read as a dragonfly at native 16 on both grounds.",
+    "distinctiveness": "The side pose with raised wings avoids the usual top view, and leaf veins and a bloom in the eye appear second.",
+    "balance": "The rising diagonal is lively and survives every crop, though the large head weights the right side.",
+    "color": "Red against teal stays vivid on both grounds, while the royal blue wings and maroon legs darken on charcoal.",
+    "scalability": "The wing fan, head and tail hold on every rung, while veins, tail bands and the eye bloom wait for larger sizes.",
+    "craft": "Wing petals and tail bands are crisp at 256, while the thin legs break into specks at 32."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2026-12-31T20:30:03+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "94b927c883d88ae066875255630ed338693c1738badbf2a24f16675dbe25fd1e",
+    "ladder_sha256": "3fc320a15262dfa3b9f97fc115dde64c40a0bc4a4879d5395b1489968b26f971",
+    "targets_sha256": "e609554180fb60f315d53d8f8baa4dd703e5fa4cf1b980bcf91242c38fc7d403"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "942f93b4d77a39a2671a2e42832c35dae009d73215f4962e77eeaca0af5b3ad4",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

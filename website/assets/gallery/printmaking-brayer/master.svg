@@ -1,5 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Printmaking brayer</title><desc>A hand brayer with one visibly offset ink edge.</desc>
-  <path d="M138 154h748v280H138V154Zm304 242h140v150h160v118H582v230H442V546H282V428h160v-32Z" fill="#25243A"/>
-  <path d="M138 154h212v280H138Z" fill="#F05D52"/><path d="M198 214h92v160h-92Z" fill="#25243A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Roll out the sun</title>
+  <desc>The roller is the horizon. The last of the sunset is still on the rubber.</desc>
+  <g transform="rotate(-12 512 510)" data-lod="glyph mark plate">
+    <path fill="#f74547" d="M180 394V87H823V394Z"/>
+    <path data-lod="mark plate" fill="#ffcf36" d="M186 87h40l-6 55-9-28-5 53-8-61z"/>
+    <circle cx="509" cy="280" r="159" fill="#ffcf36"/>
+    <path stroke="#2970ad" stroke-linejoin="round" stroke-width="78" d="M235 367H98v271h825V367H803" fill="none"/>
+    <path fill="#1b467b" d="M463 657h98v134h-98z"/>
+    <path fill="#fa6023" d="M403 710c0-47 218-47 218 0l-19 205c-6 93-174 93-180 0z"/>
+    <path fill="#133570" d="M204 250h598a68 117 0 0 1 0 234H204a68 117 0 0 1 0-234"/>
+    <ellipse cx="802" cy="367" rx="65" ry="117" fill="#0b97af"/>
+    <path d="M916 367H807" stroke="#2970ad" stroke-width="78"/>
+    <path fill="#fa4d3e" d="M303 250h402l-59 47H375Z"/>
+    <path fill="#ffd33c" d="M354 245h311l-32 30H377z"/>
+    <path fill="#fa4d3e" d="M370 325h245l-35 31H399z"/>
+    <g data-lod="mark plate">
+      <path d="M98 366H164M921 367H807" stroke="#56c4d3" stroke-width="52"/>
+      <path d="M98 384V630H930" fill="none" stroke="#164080" stroke-width="23" stroke-linejoin="round"/>
+      <ellipse cx="803" cy="367" rx="35" ry="72" fill="#143766"/>
+      <path d="M916 367H807" stroke="#56c4d3" stroke-width="52" stroke-linecap="round"/>
+      <path fill="#13c1bf" d="M189 304h172l-12 27H170zm408 67h118l3 28H567zM166 410h260l-38 19H173z"/>
+      <path fill="#fa4d3e" d="M422 393h134l-24 24h-79z"/>
+      <path fill="#ffd33c" d="M437 325h146l-24 16H453z"/>
+      <path fill="#ff962f" d="M451 723q32-9 59 0v211q-29-4-40-42Z"/>
+      <circle cx="512" cy="888" r="32" fill="#a9311b"/>
+    </g>
+  </g>
 </svg>
