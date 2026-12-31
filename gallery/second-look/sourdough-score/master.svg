@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Cat loaf</title><desc>A loaf proving on the board. The scores are stripes, and it is not going to move.</desc>
+<path d="M60 820H964Q964 920 880 920H144Q60 920 60 820Z" fill="#2E6BE6" data-lod="glyph mark plate" />
+<path d="M130 300L170 168Q184 132 216 158L330 262C390 240 440 236 500 240C780 250 940 420 940 650C940 780 880 846 760 846H230C120 846 70 760 80 620C84 480 96 390 130 300Z" fill="#E28A34" data-lod="glyph mark plate" />
+<path d="M420 262L516 150Q548 124 560 164L584 330Z" fill="#E28A34" data-lod="glyph mark plate" />
+<g stroke="#FFE3AE" stroke-width="66" stroke-linecap="round" data-lod="glyph mark plate"><path d="M640 330L590 460M762 390L700 540M864 500L800 640" /></g>
+<path d="M90 640C120 540 260 500 350 510C460 520 540 590 540 690C540 800 450 846 340 846H230C130 846 74 760 90 640Z" fill="#FFE9C4" data-lod="glyph mark plate" />
+<path d="M940 660C950 840 760 880 620 846C560 830 560 744 630 744C720 744 800 760 830 700Z" fill="#B95F1E" data-lod="glyph mark plate" />
+<g fill="none" stroke="#4B2430" stroke-width="40" stroke-linecap="round" data-lod="glyph mark plate"><path d="M168 470Q212 520 262 480" /><path d="M400 480Q446 524 494 476" /></g>
+<path d="M290 560H366L328 602Z" fill="#D9485B" data-lod="glyph mark plate" /><path data-lod="mark plate" d="M328 602V640M328 640Q290 676 256 650M328 640Q366 676 400 650" fill="none" stroke="#4B2430" stroke-width="24" stroke-linecap="round" />
+</svg>

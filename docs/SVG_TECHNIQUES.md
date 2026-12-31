@@ -27,7 +27,10 @@ For a truer squircle, use a path (flatter sides, rounder corners):
 
 ---
 
-## 2. Brand gradient (2-stop diagonal — the workhorse)
+## 2. Brand gradient (rarely the answer)
+
+Reach for one flat darker plane first (§13). A diagonal gradient on a rounded
+square, with a sheen on top, is the look every generated icon has.
 
 ```svg
 <defs>
@@ -52,7 +55,8 @@ Radial highlight (fake top-light, very subtle — keep opacity low):
 
 ## 3. Masked inner glow
 
-The premium look = a crisp masked shape with **blurred light/dark ellipses
+An effect for products that are about light, not a finish for everything. It is
+a crisp masked shape with **blurred light/dark ellipses
 behind it** for an inner glow, instead of flat fills. Pattern:
 
 ```svg
@@ -337,6 +341,38 @@ instrument where a plain ring is generic; add exactly one accent blip:
 <circle cx="512" cy="512" r="48" fill="#c7f2e8"/>
 <circle cx="716" cy="286" r="78" fill="url(#blip)"/>
 ```
+
+## 13. Building a story mark
+
+The construction behind [`STORY_MARKS.md`](STORY_MARKS.md). Sources to open:
+`gallery/second-look/*/master.svg`.
+
+**One shading plane.** Repeat the right-hand edge of the outline and close it
+through the body. It gives volume without a gradient and survives at 16px:
+
+```svg
+<path d="M168 150H856V770H168Z" fill="#5468FF"/>
+<path d="M700 150H856V770H700Z" fill="#3646CC"/>
+```
+
+**Eyes that look at something.** Move both pupils toward the event, by the same
+amount. A highlight belongs to the larger rungs only:
+
+```svg
+<g data-lod="mark plate">
+  <circle cx="360" cy="604" r="72" fill="#fff"/><circle cx="378" cy="580" r="40" fill="#1F1240"/>
+</g>
+<g data-lod="glyph">  <!-- the 16px eye: bigger, blockier, no highlight -->
+  <circle cx="352" cy="600" r="104" fill="#fff"/><circle cx="372" cy="572" r="62" fill="#1F1240"/>
+</g>
+```
+
+**A shared part.** Draw the second creature as one path that runs under the
+first object and comes out the other side, then put the object on top. The
+overlap makes the joint; no line has to meet another exactly.
+
+**A tilt.** Wrap the finished object in `rotate(12 512 512)` and leave the
+motion marks outside the group, upright.
 
 ## Rendering note
 Every snippet is rendered by a network-isolated headless Chromium session,

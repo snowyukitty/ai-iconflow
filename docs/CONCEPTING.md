@@ -35,6 +35,12 @@ below — it is the vocabulary of moves that actually shipped well here.
 
 ---
 
+## Step 0 — Write the sentence
+
+Read [`STORY_MARKS.md`](STORY_MARKS.md), then write one sentence with a verb:
+what is happening in the picture. The lenses below find objects. The sentence
+gives the object something to do. Two concepts with the same verb count as one.
+
 ## Step 1 — Diverge: generate 4+ concepts through different lenses
 
 For the same brief, sketch (in words, then SVG thumbnails) at least four ideas
@@ -221,7 +227,12 @@ Lessons to reuse:
 
 ## What good looks like — the exemplar gallery
 
-These shipped marks are the house standard for distinctiveness. Every one BE a
+Start with the twelve redraws in [`STORY_MARKS.md`](STORY_MARKS.md); they are the
+current bar. The marks below are the first generation (June to August 2026).
+They are still good lessons in naming an object by its silhouette, and most of
+them stop there.
+
+These shipped marks set the standard for a specific silhouette. Every one BE a
 specific object; none is a bare letter on a tile. Steal the *move*, not the
 subject. Read the linked case for the full reasoning.
 

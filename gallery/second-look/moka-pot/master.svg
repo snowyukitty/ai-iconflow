@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Moka pot, any second now</title><desc>A moka pot holding the coffee in for as long as it can.</desc>
+<g data-lod="glyph mark plate" transform="translate(40 66) scale(.94)">
+<path d="M690 344H840Q920 344 920 424V560Q920 640 850 640" fill="none" stroke="#FF5A3C" stroke-width="96" stroke-linecap="round" stroke-linejoin="round" data-lod="glyph mark plate" />
+<path d="M330 292C330 200 390 190 420 230C450 150 560 160 570 240C620 200 690 230 670 292Z" fill="#7A3F22" data-lod="glyph mark plate" />
+<g transform="rotate(-14 250 230)" data-lod="glyph mark plate"><path d="M210 236Q230 130 460 116Q690 130 716 236Q716 262 690 262H236Q210 262 210 236Z" fill="#1D2B53" /><circle cx="462" cy="92" r="62" fill="#FF5A3C" /></g>
+<circle cx="800" cy="196" r="42" fill="#7A3F22" data-lod="glyph mark plate" /><circle cx="880" cy="104" r="28" fill="#7A3F22" data-lod="glyph mark plate" />
+<path d="M256 280H716L664 590H308L276 480L96 330Z" fill="#7FE0D2" data-lod="glyph mark plate" /><path d="M580 280H716L664 590H560Z" fill="#46BDB2" data-lod="glyph mark plate" />
+<path d="M290 580H682L752 940Q752 960 730 960H242Q220 960 220 940Z" fill="#7FE0D2" data-lod="glyph mark plate" /><path d="M480 580H682L752 940Q752 960 730 960H480Z" fill="#46BDB2" data-lod="glyph mark plate" /><path d="M604 580H682L752 940Q752 960 730 960H630Z" fill="#259A96" data-lod="glyph mark plate" />
+<rect x="246" y="556" width="480" height="92" rx="46" fill="#1D2B53" data-lod="glyph mark plate" />
+<g fill="none" stroke="#1D2B53" stroke-width="44" stroke-linecap="round" stroke-linejoin="round" data-lod="mark plate"><path d="M340 346L422 394L340 442" /><path d="M622 346L540 394L622 442" /><path data-lod="mark plate" d="M438 506Q460 478 482 506T526 506" stroke-width="30" /></g>
+<g data-lod="mark plate" fill="#FF7E6B"><ellipse cx="352" cy="502" rx="42" ry="27" /><ellipse cx="610" cy="502" rx="42" ry="27" /></g>
+<g data-lod="glyph" fill="#1D2B53"><rect x="330" y="350" width="104" height="136" /><rect x="528" y="350" width="104" height="136" /></g></g>
+</svg>

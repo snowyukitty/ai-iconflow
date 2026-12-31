@@ -66,7 +66,8 @@ the project you are working on.
    Apply that guidance and avoid any house-cliché device it warns about. A stats
    signal is diagnostic; it does not by itself authorize editing the toolkit.
 
-2. **Write the brief.** Read `iconflow docs DESIGN_PLAYBOOK`, then
+2. **Write the brief.** Read `iconflow docs STORY_MARKS` first (what is
+   happening in the picture?), then `iconflow docs DESIGN_PLAYBOOK`, then
    `iconflow init --out iconflow.toml` in the project (it detects the targets
    from the project files and says why; check them). Record: app intent, user
    job, one-word essence, brand color (pull it from the project's existing CSS,

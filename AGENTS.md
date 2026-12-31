@@ -28,7 +28,8 @@ toolkit docs and `work/<slug>/` drafts. See *Environment* for both modes.
    `python -m iconflow case stats` to see the current weakest axis and any
    house-cliché warning before you start. Treat that signal as diagnostic; it
    does not itself authorize editing this shared toolkit.
-1. **Read** `docs/DESIGN_PLAYBOOK.md`. From the consuming project, create its
+1. **Read** `docs/STORY_MARKS.md` (what is happening in the picture?), then
+   `docs/DESIGN_PLAYBOOK.md`. From the consuming project, create its
    `iconflow.toml` with `python -m iconflow init --out iconflow.toml` (it
    detects the targets from the project — Tauri, Electron, Android, PWA, web
    — says why, and asks when interactive; check them), then

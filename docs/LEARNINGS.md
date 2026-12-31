@@ -1063,3 +1063,19 @@ family's weakest pair is a property of the whole set, not of the newest member.
 eyes, thumbs up) and the probe chose the card over a round sticker head; the
 nearest pair then fell from 0.50 at 24 members to 0.39 at 55.
 Folded into `FAMILY.md`.
+
+## L67 — A mark that only survives is not finished
+Give the object something to do, and make the second idea out of a part the
+object already has. Do this before any pixel budget.
+*Why:* every gate in the toolkit asks whether a mark survives, so the easiest
+way through them is a tidy dark object with one accent. A hundred cases took it.
+*Evidence:* twelve gallery subjects from August 2026 redrawn with the same nouns
+([before and after](STORY_MARKS.md)). The owner had called the originals dated;
+both generations pass the automated check. The redraws are not yet owner-approved.
+Folded into `STORY_MARKS.md`, `CONCEPTING.md` and `REVIEW_CHECKLIST.md`.
+
+## L68 — Near-black is not a safe body colour
+Do not build a transparent mark from ink with a small accent. On a dark tab the
+body goes and the accent is left floating. Give the largest mass a mid-tone.
+*Evidence:* the same twelve pairs at 16px on white and `#202124`: the ink-bodied
+originals (moka pot, umbrella, watering can, scissors) keep only their coral part.

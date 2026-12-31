@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Cassette, tangled</title><desc>A cassette watching its own tape slip out like a tongue.</desc>
+<path data-lod="glyph mark plate" d="M168 150H856Q952 150 952 246V674Q952 770 856 770H168Q72 770 72 674V246Q72 150 168 150Z" fill="#FF7A1A" />
+<path data-lod="glyph mark plate" d="M150 236H874V560Q874 600 834 600H190Q150 600 150 560Z" fill="#17899A" />
+<g data-lod="glyph mark plate" fill="#fff"><circle cx="326" cy="440" r="136" /><circle cx="698" cy="440" r="136" /></g>
+<g data-lod="mark plate" fill="#2A1840"><circle cx="352" cy="486" r="68" /><circle cx="672" cy="486" r="68" /></g>
+<g data-lod="mark plate" fill="#fff"><circle cx="374" cy="462" r="20" /><circle cx="694" cy="462" r="20" /></g>
+<g data-lod="glyph" fill="#2A1840"><path d="M320 384H448V544H320ZM576 384H704V544H576Z" /></g>
+<path data-lod="glyph mark plate" d="M310 770L352 654H672L714 770Z" fill="#B63A12" />
+<path data-lod="glyph mark plate" d="M424 690H600V800C600 850 660 860 700 836C770 790 860 830 860 900C860 980 760 1000 680 966C560 990 424 960 424 830Z" fill="#7A3FE0" />
+<path data-lod="mark plate" d="M512 700V820C516 890 600 920 690 890C740 870 780 880 790 900" fill="none" stroke="#B48BFF" stroke-width="26" stroke-linecap="round" />
+</svg>

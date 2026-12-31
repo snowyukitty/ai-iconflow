@@ -35,6 +35,14 @@ ship below 4 here even if every other axis is 5. The mechanical `check` now emit
 an advisory *generic-silhouette / monogram* warning to flag the most common
 offenders, but it is a hint, not the judge — you still score the axis by eye.
 
+## Before the six axes: the second look
+
+The axes measure whether a mark survives. First answer, in one line each: what
+is happening in it, and what does somebody notice the second time? If there is
+no answer, distinctiveness is at most 3, however clean the silhouette is
+([`STORY_MARKS.md`](STORY_MARKS.md)). A quiet utility glyph may answer "nothing,
+on purpose"; write that down.
+
 ## How to read the contact sheet
 
 - **Rows** = white / dark / mid-gray backgrounds. The mark must work on all three.

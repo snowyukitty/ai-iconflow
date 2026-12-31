@@ -13,6 +13,7 @@ NAME` prints one, so an agent without a checkout reads exactly this.
 
 | document | answers |
 |---|---|
+| [`STORY_MARKS.md`](STORY_MARKS.md) | what makes somebody look twice: a verb, one shared part, a second look |
 | [`DESIGN_PLAYBOOK.md`](DESIGN_PLAYBOOK.md) | how to author a master: geometry, colour, 16px discipline, the critique loop |
 | [`CONCEPTING.md`](CONCEPTING.md) | how to make a mark distinctive: divergence, the cliché filter, signature devices, the bake-off |
 | [`LEARNINGS.md`](LEARNINGS.md) | the distilled rules earned from shipped cases — read before designing |

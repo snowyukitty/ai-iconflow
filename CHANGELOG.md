@@ -6,7 +6,13 @@ first published release remains under `Unreleased`.
 
 ## Unreleased
 
-Website only. The command line tool and the files it builds are unchanged.
+The command line tool and the files it builds are unchanged.
+
+- **Story marks.** `docs/STORY_MARKS.md` is the new first read for designing an
+  icon: write a sentence with a verb, build the second idea from a part the
+  object already has, and draw the 16px face separately. Twelve dated gallery
+  marks are redrawn as evidence in `gallery/second-look/`. The playbook no
+  longer offers gradients and glows as the default finish.
 
 - **Picture day.** The homepage is a class photo: 39 archive marks pose in front
   of a painted backdrop and the visitor takes the picture. The proof sheet that

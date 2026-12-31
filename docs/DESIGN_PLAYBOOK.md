@@ -56,7 +56,11 @@ master.svg (1024 grid)
 
 ---
 
-## 1. Brief: extract these five things first
+## 1. Brief: extract these six things first
+
+0. **What is happening?** One sentence with a verb
+   ([`STORY_MARKS.md`](STORY_MARKS.md)). The rest of this playbook makes a mark
+   survive. This line is why anybody would want it to.
 
 1. **What is it?** (app / website favicon / system-tray app) → drives the
    format set and whether the semantic master needs a mark-only target variant.
@@ -66,7 +70,8 @@ master.svg (1024 grid)
    will be muddled.
 3. **Brand color.** Pull from the existing UI if there is one (check the repo's
    CSS/theme). Otherwise pick one confident hue. Icons are not multi-color
-   illustrations — 1 dominant color + 1 accent is the ceiling for most.
+   illustrations, but ink plus one accent is a habit, not a rule: two or three
+   clean fields taken from the subject usually hold better on a dark tab.
 4. **Personality.** Pick a lane: *geometric/precise*, *soft/friendly*,
    *premium/glow*, *playful/mascot*. This selects a style family (§3).
 5. **Where it lives small.** Favicon → 16px tab. Tray → 16px on a busy taskbar,
@@ -154,7 +159,7 @@ proof. The full selection rules and clean-room research record live in
 
 | Family | Preset | Use when | Signature techniques |
 |---|---|---|---|
-| **Gradient-glow** | `gradient-glow` | premium apps and modern SaaS favicons | masked shape + blurred ellipses behind it for inner glow, 2-stop diagonal gradient, optional display-p3 |
+| **Gradient-glow** | `gradient-glow` | only when the product is about light; as a default it dates a mark to 2024 | masked shape + blurred ellipses behind it for inner glow, 2-stop diagonal gradient, optional display-p3 |
 | **Flat geometric** | `flat-geometric` | tools, dashboards, dev apps | solid fills, 1 accent, squircle bg, bold negative-space glyph |
 | **Line mark** | `line-mark` | minimal/editorial sites, icon SYSTEMS | uniform stroke, one counter-defined noun, and a single accent on transparent; gait or species must live in the contour |
 | **Mascot / character** | `mascot` | consumer brands with an identity-owned character | hand-built paths, warm palette, and a thick outline whose outer silhouette identifies the species or character before facial detail |
