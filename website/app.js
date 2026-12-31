@@ -30,92 +30,6 @@ document.addEventListener('click', (event) => {
 
 nav?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => { if (menuButton) setMenu(false); }));
 
-const revealItems = document.querySelectorAll('.reveal');
-if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.11 });
-  revealItems.forEach((item) => revealObserver.observe(item));
-} else {
-  revealItems.forEach((item) => item.classList.add('is-visible'));
-}
-
-const lab = document.querySelector('[data-proof-lab]');
-if (lab) {
-  const actual = lab.querySelector('[data-actual]');
-  const zoom = lab.querySelector('[data-zoom]');
-  const measure = lab.querySelector('[data-measure]');
-  const workbench = lab.querySelector('.proof-workbench');
-  const actualStage = lab.querySelector('.actual-stage');
-
-  lab.querySelectorAll('[data-size]').forEach((button) => {
-    button.addEventListener('click', () => {
-      const size = Number(button.dataset.size);
-      lab.querySelectorAll('[data-size]').forEach((item) => {
-        const selected = item === button;
-        item.classList.toggle('is-active', selected);
-        item.setAttribute('aria-pressed', String(selected));
-      });
-      const source = `/assets/proof/icon-${size}.png?v=petal`;
-      actual.src = source;
-      actual.width = size;
-      actual.height = size;
-      zoom.src = source;
-      measure.textContent = `${size} × ${size}`;
-    });
-  });
-
-  lab.querySelectorAll('[data-surface]').forEach((button) => {
-    if (button === workbench) return;
-    button.addEventListener('click', () => {
-      lab.querySelectorAll('[data-surface-controls] button').forEach((item) => {
-        const selected = item === button;
-        item.classList.toggle('is-active', selected);
-        item.setAttribute('aria-pressed', String(selected));
-      });
-      workbench.dataset.surface = button.dataset.surface;
-    });
-  });
-
-  lab.querySelectorAll('[data-crop]').forEach((button) => {
-    button.addEventListener('click', () => {
-      lab.querySelectorAll('[data-crop-controls] button').forEach((item) => {
-        const selected = item === button;
-        item.classList.toggle('is-active', selected);
-        item.setAttribute('aria-pressed', String(selected));
-      });
-      actualStage.dataset.crop = button.dataset.crop;
-    });
-  });
-
-  const sourceToggle = lab.querySelector('[data-source-toggle]');
-  const receipt = lab.querySelector('[data-receipt-status]');
-  const receiptTitle = lab.querySelector('[data-receipt-title]');
-  const receiptCopy = lab.querySelector('[data-receipt-copy]');
-  sourceToggle?.addEventListener('change', () => {
-    const stale = sourceToggle.checked;
-    receipt.classList.toggle('is-approved', !stale);
-    receipt.classList.toggle('is-stale', stale);
-    receiptTitle.textContent = stale
-      ? label(receipt, 'labelStaleTitle', 'Receipt rejected')
-      : label(receipt, 'labelApprovedTitle', 'Source-bound approval');
-    receiptCopy.textContent = stale
-      ? label(receipt, 'labelStaleCopy', 'The SVG changed after review. Ship is blocked.')
-      : label(receipt, 'labelApprovedCopy', 'Current SVG matches the reviewed hash.');
-  });
-}
-
-const galleryDialog = document.querySelector('[data-gallery-dialog]');
-document.querySelector('[data-open-gallery]')?.addEventListener('click', () => galleryDialog?.showModal());
-galleryDialog?.addEventListener('click', (event) => {
-  if (event.target === galleryDialog) galleryDialog.close();
-});
-
 document.querySelectorAll('[data-copy-command]').forEach((copyButton) => {
   copyButton.addEventListener('click', async () => {
     const selector = copyButton.dataset.copyTarget;
@@ -137,4 +51,13 @@ document.querySelectorAll('[data-copy-command]').forEach((copyButton) => {
     }
     window.setTimeout(() => { copyButton.textContent = label(copyButton, 'labelCopy', 'Copy'); }, 1600);
   });
+});
+
+// A language somebody picked beats the one guessed from their country.
+document.querySelectorAll('.lang-menu a').forEach((link) => link.addEventListener('click', () => {
+  const root = /^\/(?:es|ja|zh-hant|zh-hans)\//.exec(link.pathname)?.[0] || '/';
+  try { localStorage.setItem('iconflow-lang', root); } catch { /* private window: the guess stands */ }
+}));
+document.addEventListener('click', (event) => {
+  document.querySelectorAll('.lang-menu[open]').forEach((menu) => { if (!menu.contains(event.target)) menu.open = false; });
 });

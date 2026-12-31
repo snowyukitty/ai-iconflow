@@ -207,9 +207,9 @@ def render_page(published: dict) -> str:
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css?v=20261101a">
-  <link rel="stylesheet" href="/emotes/emotes.css?v=20261101a">
-  <script src="/app.js?v=20261001a" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=20261231a">
+  <link rel="stylesheet" href="/emotes/emotes.css?v=20261231a">
+  <script src="/app.js?v=20261231a" defer></script>
   <script type="application/ld+json">{jsonld}</script>
 </head>
 <body class="emo-body">
@@ -274,7 +274,7 @@ iconflow family "emotes/*.svg" --sheet family.png</code></pre>
   </main>
 
   <footer class="site-footer section-shell">
-    <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>One master. Every surface.</span></div></div>
+    <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>Still itself at 16 pixels.</span></div></div>
     <p>The IconFlow emotes are public domain (CC0 1.0). The IconFlow name and mark are not.</p>
     <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/forge/">Icon Forge</a><a href="/xray/">16px X-ray</a><a href="/reference/icon-sizes/#emote">Emote sizes</a><a href="https://github.com/snowyukitty/ai-iconflow/tree/main/emotes">Source</a></nav>
   </footer>

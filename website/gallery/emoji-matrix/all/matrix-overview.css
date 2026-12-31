@@ -1,14 +1,14 @@
-.overview-body { --matrix-label: .8125rem; --matrix-axis-label: .8125rem; overflow-x: hidden; background: #111216; }
+.overview-body { --matrix-label: .8125rem; --matrix-axis-label: .8125rem; overflow-x: hidden; background: var(--ground); }
 .overview-hero { display: grid; min-height: 780px; grid-template-columns: minmax(0,1fr) 330px; align-content: center; gap: 45px 80px; padding-top: 150px; padding-bottom: 90px; }
 .overview-hero-copy h1 { margin: 18px 0 30px; font-size: clamp(4.4rem,8.6vw,9.2rem); line-height: 1.02; letter-spacing: var(--track-display); }
-.overview-hero-copy h1 em { color: var(--coral); font-style: normal; }
+.overview-hero-copy h1 em { color: var(--signal-text); font-style: normal; }
 .overview-hero-copy > p:not(.section-kicker) { max-width: 760px; color: var(--text-tertiary); font-size: clamp(1rem,1.35vw,1.2rem); }
 .overview-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
-.overview-actions a { padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius-md); font-family: var(--mono); font-size: var(--matrix-label); text-decoration: none; text-transform: uppercase; }
+.overview-actions a { padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius-md); font-family: var(--mono); font-size: var(--matrix-label); text-decoration: none; }
 .overview-actions .overview-primary { border-color: var(--coral); color: var(--ink); background: var(--coral); }
-.overview-count { display: grid; place-items: center; align-self: center; aspect-ratio: 1; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--ink-2); }
+.overview-count { display: grid; place-items: center; align-self: center; aspect-ratio: 1; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--surface); }
 .overview-count strong { font-size: clamp(5.5rem,9vw,8.5rem); line-height: .75; letter-spacing: var(--track-display); }
-.overview-count span { color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); text-transform: uppercase; }
+.overview-count span { color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); }
 .overview-disclaimer { grid-column: 1 / -1; max-width: 930px; margin: 0; padding: 18px 0 0 20px; border-left: 2px solid var(--coral); color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); }
 
 .full-matrix { padding-block: 125px 140px; }
@@ -16,25 +16,25 @@
 .overview-section-head h2 { margin: 10px 0 0; font-size: clamp(3.6rem,6.4vw,6.8rem); line-height: 1.02; letter-spacing: var(--track-display); }
 .overview-section-head h2 span { color: var(--text-tertiary); }
 .overview-section-head > p { max-width: 500px; margin: 0; color: var(--text-tertiary); }
-#overview-status { font-family: var(--mono); font-size: var(--matrix-label); text-align: right; text-transform: uppercase; }
+#overview-status { font-family: var(--mono); font-size: var(--matrix-label); text-align: right; }
 
 .comparison-frame { display: grid; grid-template-columns: 216px minmax(0,1fr) 224px; grid-template-rows: 150px auto; gap: 0; width: 100%; }
-.axis-corner { display: grid; grid-area: 1 / 1; align-content: end; gap: 3px; padding: 14px 20px 18px 0; color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-axis-label); line-height: 1.3; text-transform: uppercase; }
+.axis-corner { display: grid; grid-area: 1 / 1; align-content: end; gap: 3px; padding: 14px 20px 18px 0; color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-axis-label); line-height: 1.3; }
 .axis-corner strong { color: var(--text-primary); font-size: var(--matrix-label); }
 .column-axis { display: grid; grid-area: 1 / 2; grid-template-columns: repeat(20,minmax(0,1fr)); min-width: 0; border-bottom: 1px solid var(--line); }
 .column-axis span { display: flex; min-width: 0; align-items: center; gap: 4px; padding: 5px 0; overflow: hidden; color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-axis-label); line-height: 1; writing-mode: vertical-rl; transform: rotate(180deg); transition: color .18s ease,background .18s ease; }
-.column-axis span b { color: var(--coral); font-size: var(--matrix-axis-label); font-weight: var(--weight-ui); }
+.column-axis span b { color: var(--signal-text); font-size: var(--matrix-axis-label); font-weight: var(--weight-ui); }
 .column-axis span.is-active,.row-axis span.is-active { color: var(--text-primary); background: rgba(255,118,109,.12); }
 .row-axis { display: grid; grid-area: 2 / 1; grid-template-rows: repeat(20,minmax(0,1fr)); min-height: 0; border-right: 1px solid var(--line); }
 .row-axis span { display: flex; min-height: 0; align-items: center; gap: 8px; padding-right: 14px; overflow: hidden; color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-axis-label); line-height: 1.1; transition: color .18s ease,background .18s ease; }
-.row-axis span b { flex: 0 0 auto; color: var(--coral); font-size: var(--matrix-axis-label); font-weight: var(--weight-ui); }
-.matrix-board { position: relative; grid-area: 2 / 2; min-width: 0; overflow: hidden; aspect-ratio: 1; border: 1px solid rgba(255,244,232,.18); background: #f8ede1; }
+.row-axis span b { flex: 0 0 auto; color: var(--signal-text); font-size: var(--matrix-axis-label); font-weight: var(--weight-ui); }
+.matrix-board { position: relative; grid-area: 2 / 2; min-width: 0; overflow: hidden; aspect-ratio: 1; border: 1px solid rgb(25 26 32 / .18); background: #f8ede1; }
 .matrix-board > img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .matrix-hotspots { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(20,minmax(0,1fr)); grid-template-rows: repeat(20,minmax(0,1fr)); }
-.matrix-hotspots a { min-width: 0; min-height: 0; border-right: 1px solid rgba(17,18,22,.08); border-bottom: 1px solid rgba(17,18,22,.08); outline: 0; }
+.matrix-hotspots a { min-width: 0; min-height: 0; border-right: 1px solid var(--ground); border-bottom: 1px solid var(--ground); outline: 0; }
 .matrix-hotspots a:hover,.matrix-hotspots a:focus-visible,.matrix-hotspots a.is-active { z-index: 2; border: 2px solid #111216; background: rgba(255,118,109,.14); }
-.cell-inspector { position: sticky; top: 100px; display: grid; grid-area: 1 / 3 / span 2; align-content: start; min-width: 0; margin: 0 0 0 14px; padding: 18px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-lg); background: #191a20; }
-.inspector-coordinate { color: var(--coral); font-family: var(--mono); font-size: var(--matrix-label); text-transform: uppercase; }
+.cell-inspector { position: sticky; top: 100px; display: grid; grid-area: 1 / 3 / span 2; align-content: start; min-width: 0; margin: 0 0 0 14px; padding: 18px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); }
+.inspector-coordinate { color: var(--signal-text); font-family: var(--mono); font-size: var(--matrix-label); }
 .inspector-art { display: grid; place-items: center; margin: 15px 0 18px; aspect-ratio: 1; border-radius: var(--radius-md); background: #f8ede1; }
 .inspector-art img { width: 82%; height: 82%; object-fit: contain; }
 .cell-inspector h3 { margin: 0; font-size: clamp(1.75rem,2.3vw,2.5rem); line-height: .92; letter-spacing: var(--track-display); }
@@ -42,7 +42,7 @@
 .inspector-native { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius-md); color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); }
 .inspector-native img,.focus-proof img { width: 16px; height: 16px; max-width: none; object-fit: none; }
 .cell-inspector > a { margin-top: 14px; color: var(--text-primary); font-family: var(--mono); font-size: var(--matrix-label); text-decoration: none; }
-.cell-inspector > a:hover,.cell-inspector > a:focus-visible { color: var(--coral); }
+.cell-inspector > a:hover,.cell-inspector > a:focus-visible { color: var(--signal-text); }
 .matrix-mobile-note { display: none; color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); }
 .overview-error { padding: 20px; border: 1px solid var(--line); color: var(--text-tertiary); }
 .overview-body .site-footer { font-size: var(--matrix-label); }
@@ -53,13 +53,13 @@
 .focus-view .overview-section-head > p { color: var(--text-tertiary); }
 .focus-controls { position: sticky; z-index: 15; top: 92px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 28px; padding: 13px; border: 1px solid rgba(25,26,32,.15); border-radius: var(--radius-md); background: rgba(248,237,225,.94); }
 .focus-controls label { display: grid; gap: 5px; min-width: 0; }
-.focus-controls label span { color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); text-transform: uppercase; }
+.focus-controls label span { color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); }
 .focus-controls select { min-width: 0; min-height: 46px; padding: 0 12px; border: 1px solid rgba(25,26,32,.2); border-radius: var(--radius-md); color: var(--ink); background: #fff8ef; }
 .focus-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 10px; }
 .focus-grid:empty::before { grid-column: 1 / -1; padding: 45px; border: 1px solid rgba(25,26,32,.13); border-radius: var(--radius-md); color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); text-align: center; content: "Large comparisons load as this section approaches."; }
 .focus-card { display: grid; min-width: 0; grid-template-rows: auto 1fr auto auto; gap: 9px; padding: 12px; border: 1px solid rgba(25,26,32,.13); border-radius: var(--radius-md); color: var(--ink); background: #fff8ef; text-decoration: none; transition: transform .18s ease,border-color .18s ease,box-shadow .18s ease; }
 .focus-card:hover,.focus-card:focus-visible { border-color: var(--coral); transform: translateY(-3px); }
-.focus-coordinate { color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); text-transform: uppercase; }
+.focus-coordinate { color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); }
 .focus-art { display: grid; place-items: center; aspect-ratio: 1; }
 .focus-art img { width: 82%; height: 82%; object-fit: contain; }
 .focus-card strong { overflow: hidden; font-size: .82rem; line-height: 1.05; text-overflow: ellipsis; white-space: nowrap; }

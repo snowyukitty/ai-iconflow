@@ -2,58 +2,58 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 738,
+  "count": 654,
   "strings": {
-    "iconflow-local-icon-toolkit-one-svg-to-favic.19b4724d": {
-      "text": "IconFlow — Local icon toolkit: one SVG to favicon, app, and tray assets, proven at 16px",
+    "iconflow-free-app-icon-and-favicon-toolkit-o.2f4787a6": {
+      "text": "IconFlow: free app icon and favicon toolkit, one SVG to every size",
       "kind": "text",
       "where": "html head",
       "pages": [
         "index.html"
       ]
     },
-    "a-proof-driven-agent-native-icon-production.fa9e55c9": {
-      "text": "A proof-driven, agent-native icon production system. Turn one semantic SVG into reviewed favicon, PWA, desktop, and tray assets—proven at 16px.",
+    "open-source-icon-toolkit-for-you-and-your-co.db7577e5": {
+      "text": "Open-source icon toolkit for you and your coding agent. Turn one SVG into favicon, PWA, Tauri, Electron, Android, iOS and tray icons, checked at 16 pixels.",
       "kind": "meta:description",
       "where": "html head",
       "pages": [
         "index.html"
       ]
     },
-    "iconflow-one-master-every-surface-proven-at.3b317f65": {
-      "text": "IconFlow — One master. Every surface. Proven at 16px.",
+    "iconflow-still-itself-at-16-pixels.530fc098": {
+      "text": "IconFlow. Still itself at 16 pixels.",
       "kind": "meta:og:title",
       "where": "html head",
       "pages": [
         "index.html"
       ]
     },
-    "design-inspect-and-ship-a-platform-ready-ico.14c3ea57": {
-      "text": "Design, inspect, and ship a platform-ready icon family from one semantic SVG.",
+    "a-free-open-source-toolkit-for-app-icons-and.72373113": {
+      "text": "A free, open-source toolkit for app icons and favicons. One SVG in, every file your app needs out, checked at 16 pixels.",
       "kind": "meta:og:description",
       "where": "html head",
       "pages": [
         "index.html"
       ]
     },
-    "iconflow-design-review-ship-one-semantic-svg.6b9de513": {
-      "text": "IconFlow: Design. Review. Ship. One semantic SVG becomes a proven icon family; the Petal Haypile mark beside a review-gate-passed badge.",
+    "a-class-photo-of-small-colourful-iconflow-ma.01e5c5b1": {
+      "text": "A class photo of small, colourful IconFlow marks in front of a painted blue backdrop, with the words Still itself at 16 pixels.",
       "kind": "meta:og:image:alt",
       "where": "html head",
       "pages": [
         "index.html"
       ]
     },
-    "a-proof-driven-agent-native-icon-production.dac5e623": {
-      "text": "A proof-driven, agent-native icon production system.",
+    "a-free-open-source-toolkit-for-app-icons-and.1f4630ad": {
+      "text": "A free, open-source toolkit for app icons and favicons, checked at 16 pixels.",
       "kind": "ld:description",
       "where": "html head script",
       "pages": [
         "index.html"
       ]
     },
-    "design-review-and-ship-platform-ready-icon-f.5a81ff3a": {
-      "text": "Design, review, and ship platform-ready icon families from one semantic SVG.",
+    "turns-one-svg-into-reviewed-favicon-pwa-taur.ef01c5df": {
+      "text": "Turns one SVG into reviewed favicon, PWA, Tauri, Electron, Android, iOS and tray icons.",
       "kind": "ld:description",
       "where": "html head script",
       "pages": [
@@ -239,258 +239,694 @@
         "404.html"
       ]
     },
-    "open-source-runs-on-your-machine-built-for-a.d0905f27": {
-      "text": "Open source · runs on your machine · built for AI agents",
-      "kind": "text",
-      "where": "main#main section#top div.hero-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "one-master-0-every-surface-1-2-proven-at-16p.6f3fa305": {
-      "text": "One master.<0/>Every surface.<1/><2>Proven at 16px.</2>",
-      "kind": "text",
-      "where": "main#main section#top div.hero-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "iconflow-is-a-local-cli-and-agent-workflow-t.a50c0da4": {
-      "text": "IconFlow is a local CLI and agent workflow that turns one editable SVG into the web, PWA, desktop, and tray assets you select. Automated checks catch mechanical risks; shipping stays blocked until a current six-axis review is recorded against the exact source.",
-      "kind": "text",
-      "where": "main#main section#top div.hero-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "start-with-iconflow-0-0.1486f805": {
-      "text": "Start with IconFlow <0>→</0>",
-      "kind": "text",
-      "where": "section#top div.hero-copy div.hero-actions",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "x-ray-your-icon-at-16px.29d4544a": {
-      "text": "X-ray your icon at 16px",
-      "kind": "text",
-      "where": "section#top div.hero-copy div.hero-actions",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "sketch-one-in-3d.2ddc4997": {
-      "text": "Sketch one in 3D",
-      "kind": "text",
-      "where": "section#top div.hero-copy div.hero-actions",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "watch-the-45-second-film.67051b01": {
-      "text": "Watch the 45-second film",
-      "kind": "text",
-      "where": "main#main section#top div.hero-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "iconflow-facts.a278575f": {
-      "text": "IconFlow facts",
+    "en-english-language.2ac9f15b": {
+      "text": "en English, Language",
       "kind": "attr:aria-label",
-      "where": "main#main section#top div.hero-copy",
+      "where": "header.site-header nav.lang-switch details.lang-menu",
       "pages": [
-        "index.html"
+        "index.html",
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
+        "archive/index.html",
+        "404.html"
       ]
     },
-    "techniques.d0975e67": {
-      "text": "techniques",
+    "en.094b0fe0": {
+      "text": "en",
       "kind": "text",
-      "where": "div.hero-copy dl.hero-stats div",
+      "where": "header.site-header nav.lang-switch details.lang-menu",
       "pages": [
-        "index.html"
+        "index.html",
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
+        "archive/index.html",
+        "404.html"
       ]
     },
-    "review-axes.c5804ac4": {
-      "text": "review axes",
+    "still-itself-at-16-pixels.da2125b8": {
+      "text": "Still itself at 16 pixels.",
       "kind": "text",
-      "where": "div.hero-copy dl.hero-stats div",
+      "where": "main#main section#top div.opening-copy",
       "pages": [
         "index.html"
       ]
     },
-    "gallery-cases.c476f7b7": {
-      "text": "gallery cases",
+    "iconflow-is-a-free-open-source-toolkit-for-a.86213588": {
+      "text": "IconFlow is a free, open-source toolkit for app icons and favicons. You or your coding agent draw one SVG. IconFlow looks at it small, says what breaks, and builds every file your app needs.",
       "kind": "text",
-      "where": "div.hero-copy dl.hero-stats div",
+      "where": "section#top div.opening-copy div.opening-side",
       "pages": [
         "index.html"
       ]
     },
-    "archive-marks.0bbc1053": {
-      "text": "archive marks",
+    "x-ray-your-icon.b54d47e2": {
+      "text": "X-ray your icon",
       "kind": "text",
-      "where": "div.hero-copy dl.hero-stats div",
+      "where": "div.opening-copy div.opening-side div.opening-actions",
       "pages": [
         "index.html"
       ]
     },
-    "iconflow-mark-moving-from-source-to-proof.07e2ab79": {
-      "text": "IconFlow mark moving from source to proof",
+    "class-photo-iconflow-marks-lined-up-in-front.d93e0cf6": {
+      "text": "Class photo: IconFlow marks lined up in front of a painted blue backdrop",
       "kind": "attr:aria-label",
-      "where": "body main#main section#top",
+      "where": "main#main section#top div.studio",
       "pages": [
         "index.html"
       ]
     },
-    "semantic-svg-temporary-mark.fb9d5b6a": {
-      "text": "semantic SVG · temporary mark",
+    "one-more.8c87ebbd": {
+      "text": "One more",
+      "kind": "attr:data-label-again",
+      "where": "section#top div.studio div.camera",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "take-the-photo.da748b10": {
+      "text": "Take the photo",
       "kind": "text",
-      "where": "main#main section#top div.hero-stage",
+      "where": "section#top div.studio div.camera",
       "pages": [
         "index.html"
       ]
     },
-    "iconflow-petal-haypile-mark.727e0305": {
-      "text": "IconFlow Petal Haypile mark",
+    "proof-sheet-0-16-px-actual-size-0.c6ec6b74": {
+      "text": "Proof sheet <0>16 px, actual size</0>",
+      "kind": "text",
+      "where": "section#top div.studio div.sheet",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "heart-sprout.3cc23d09": {
+      "text": "Heart Sprout",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "mangosteen-keeper.b4cb912d": {
+      "text": "Mangosteen Keeper",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "sand-bloom.7089152c": {
+      "text": "Sand Bloom",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "shoebill-proof.68247578": {
+      "text": "Shoebill Proof",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "artichoke-nest.5440bcf3": {
+      "text": "Artichoke Nest",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "leaf-ferry.431c81a3": {
+      "text": "Leaf Ferry",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "lantern-tail.41f58e20": {
+      "text": "Lantern Tail",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "pineapple-proof.84e71e3e": {
+      "text": "Pineapple Proof",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "beak-ledger.24774f0f": {
+      "text": "Beak Ledger",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "dragon-crown.fb28d187": {
+      "text": "Dragon Crown",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "deep-canopy.9d0b434d": {
+      "text": "Deep Canopy",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "radish-route.232d8d61": {
+      "text": "Radish Route",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "oven-keep.430c20d4": {
+      "text": "Oven Keep",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "chomp-orbit.2892c731": {
+      "text": "Chomp Orbit",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "curator-crab.17a68a30": {
+      "text": "Curator Crab",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "otter-embrace.52695920": {
+      "text": "Otter Embrace",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "strawberry-stitch.329e6da0": {
+      "text": "Strawberry Stitch",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "grass-globe.6681b616": {
+      "text": "Grass Globe",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "lop-heart.94ab4ba8": {
+      "text": "Lop Heart",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "beet-thread.72bf8731": {
+      "text": "Beet Thread",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "acorn-mouse.6b680427": {
+      "text": "Acorn Mouse",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "glass-pulse.4730a08e": {
+      "text": "Glass Pulse",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "mender-cat.d0c8c686": {
+      "text": "Mender Cat",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "scale-unfurl.c4e871e9": {
+      "text": "Scale Unfurl",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "frill-friend.55a2f126": {
+      "text": "Frill Friend",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "pumpkin-clasp.6c4fed9e": {
+      "text": "Pumpkin Clasp",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "coral-beak.483bf9bf": {
+      "text": "Coral Beak",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "velvet-hammock.cc3ef186": {
+      "text": "Velvet Hammock",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "neko-in-the-fruit.fe59ebc7": {
+      "text": "Neko In The Fruit",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "hoopoe-gift.519dfe60": {
+      "text": "Hoopoe Gift",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "capybara-ferry.dbddc4e4": {
+      "text": "Capybara Ferry",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "otter-proof.7b563bdb": {
+      "text": "Otter Proof",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "tailwind-chomp.a6674af4": {
+      "text": "Tailwind Chomp",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "petal-haypile.fd718e1d": {
+      "text": "Petal Haypile",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "wombat-home.3c714247": {
+      "text": "Wombat Home",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "pea-pod-parade.b2f37891": {
+      "text": "Pea Pod Parade",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "gharial-clasp.736334a6": {
+      "text": "Gharial Clasp",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "tapir-ford.36a1f69a": {
+      "text": "Tapir Ford",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "strawberry-descent.9c205525": {
+      "text": "Strawberry Descent",
+      "kind": "attr:aria-label",
+      "where": "div.studio div.sheet div.sheet-faces",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "name-heard-you.bce0a7ed": {
+      "text": "{name} heard you.",
+      "kind": "attr:data-label-heard",
+      "where": "section#top div.studio div.sheet",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "name-heard-you-look-up-your-tab-is-wearing-t.e0ecfdd9": {
+      "text": "{name} heard you. Look up: your tab is wearing the icon.",
+      "kind": "attr:data-label-tab",
+      "where": "section#top div.studio div.sheet",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "press-a-face-somebody-will-answer.a23fbf71": {
+      "text": "Press a face. Somebody will answer.",
+      "kind": "text",
+      "where": "section#top div.studio div.sheet",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "the-photo-is-taken-a-proof-sheet-with-every.cf128ca7": {
+      "text": "The photo is taken. A proof sheet with every mark at 16 pixels is on the page.",
+      "kind": "attr:data-label-done",
+      "where": "main#main section#top div.studio",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "one-drawing-every-place-it-has-to-live.70077d8d": {
+      "text": "One drawing. Every place it has to live.",
+      "kind": "text",
+      "where": "section#places div.section-shell div.places-copy",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "a-tab-a-taskbar-a-dock-a-phone-a-menu-bar-th.f0d7a114": {
+      "text": "A tab, a taskbar, a dock, a phone, a menu bar that throws the colour away. Each wants its own size, shape and file. IconFlow makes them all from the same SVG, so there is only one drawing to change.",
+      "kind": "text",
+      "where": "section#places div.section-shell div.places-copy",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "0-web-and-pwa-0-1-2-3.322cf7a8": {
+      "text": "<0>Web and PWA</0> <1/> <2/> <3/>",
+      "kind": "text",
+      "where": "div.section-shell div.places-copy ul.places-files",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "0-tauri-and-electron-0-1-2.3e50cb09": {
+      "text": "<0>Tauri and Electron</0> <1/> <2/>",
+      "kind": "text",
+      "where": "div.section-shell div.places-copy ul.places-files",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "0-android-and-ios-0-1-2.4ca2c113": {
+      "text": "<0>Android and iOS</0> <1/> <2/>",
+      "kind": "text",
+      "where": "div.section-shell div.places-copy ul.places-files",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "0-menu-bar-and-tray-0-1.6906b72f": {
+      "text": "<0>Menu bar and tray</0> <1/>",
+      "kind": "text",
+      "where": "div.section-shell div.places-copy ul.places-files",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "0-every-size-by-platform-0-1-why-tray-icons.0309ccf8": {
+      "text": "<0>Every size, by platform</0><1>Why tray icons turn into black squares</1>",
+      "kind": "text",
+      "where": "section#places div.section-shell div.places-copy",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "the-same-mark-in-a-browser-tab-on-a-phone-ho.92f3ef2f": {
+      "text": "The same mark in a browser tab, on a phone home screen, in a round Android launcher and in a desktop dock",
+      "kind": "attr:aria-label",
+      "where": "main#main section#places div.section-shell",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "not-a-letter-on-a-square.3edfa5bf": {
+      "text": "Not a letter on a square.",
+      "kind": "text",
+      "where": "section#works div.section-shell div.works-head",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "every-icon-starts-from-what-somebody-does-wi.973201ef": {
+      "text": "Every icon starts from what somebody does with the app, then looks for a shape nobody else has. Nine of the hundred finished cases, each with its source and its review.",
+      "kind": "text",
+      "where": "section#works div.section-shell div.works-head",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "keepsake-knot-icon-with-teal-and-coral-bands.68afbc84": {
+      "text": "Keepsake Knot icon with teal and coral bands woven around an offset opening",
       "kind": "attr:alt",
-      "where": "section#top div.hero-stage div.hero-icon-wrap",
+      "where": "div.works-grid article.work span.specimen-tile",
       "pages": [
         "index.html"
       ]
     },
-    "magnified-native-pixels-of-the-iconflow-mark.8b0e143c": {
-      "text": "Magnified native pixels of the IconFlow mark",
+    "two-people-keep-one-ritual-no-heart-no-chat.4779c890": {
+      "text": "Two people keep one ritual. No heart, no chat bubble.",
+      "kind": "text",
+      "where": "div.section-shell div.works-grid article.work",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "at-16-px.6252c5a9": {
+      "text": "at 16 px",
+      "kind": "text",
+      "where": "div.works-grid article.work footer",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "source.6da13add": {
+      "text": "Source",
+      "kind": "text",
+      "where": "div.works-grid article.work footer",
+      "pages": [
+        "index.html",
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
+        "archive/index.html"
+      ]
+    },
+    "review.e29a79fe": {
+      "text": "Review",
+      "kind": "text",
+      "where": "div.works-grid article.work footer",
+      "pages": [
+        "index.html",
+        "how-icons-are-made/index.html"
+      ]
+    },
+    "catnap-focus-icon-showing-a-clay-like-curled.f317ea4a": {
+      "text": "Catnap Focus icon showing a clay-like curled sleeping cat",
       "kind": "attr:alt",
-      "where": "div.hero-stage div.hero-icon-wrap div.hero-loupe",
+      "where": "div.works-grid article.work span.specimen-tile",
       "pages": [
         "index.html"
       ]
     },
-    "0-1-actual-size-1.ca3a77a5": {
-      "text": "<0/><1>actual size</1>",
+    "a-focus-timer-that-would-rather-you-settled.a2f3ce89": {
+      "text": "A focus timer that would rather you settled down.",
       "kind": "text",
-      "where": "section#top div.hero-stage div.hero-icon-wrap",
+      "where": "div.section-shell div.works-grid article.work",
       "pages": [
         "index.html"
       ]
     },
-    "drag-16px-source.c38c1a44": {
-      "text": "drag · 16px → source",
-      "kind": "attr:data-label-rail",
-      "where": "main#main section#top div.hero-stage",
+    "trail-tail-icon-drawn-as-one-continuous-side.d903dd5a": {
+      "text": "Trail Tail icon drawn as one continuous side-view dog contour",
+      "kind": "attr:alt",
+      "where": "div.works-grid article.work span.specimen-tile",
       "pages": [
         "index.html"
       ]
     },
-    "preview-the-mark-at-a-native-size-from-16-pi.0a75e6a8": {
-      "text": "Preview the mark at a native size, from 16 pixels to the vector source",
+    "the-walk-is-the-dog-in-one-unbroken-line.78b57a0a": {
+      "text": "The walk is the dog, in one unbroken line.",
       "kind": "text",
-      "where": "section#top div.hero-stage label.hero-rail",
+      "where": "div.section-shell div.works-grid article.work",
       "pages": [
         "index.html"
       ]
     },
-    "vector-source.61c3512f": {
-      "text": "vector source",
-      "kind": "attr:aria-valuetext",
-      "where": "section#top div.hero-stage label.hero-rail",
+    "koi-return-icon-with-a-stained-glass-side-vi.f16cc220": {
+      "text": "Koi Return icon with a stained-glass side-view koi swimming upstream",
+      "kind": "attr:alt",
+      "where": "div.works-grid article.work span.specimen-tile",
       "pages": [
         "index.html"
       ]
     },
-    "size-pixels.d5719cbd": {
-      "text": "{size} pixels",
-      "kind": "attr:data-label-pixels",
-      "where": "section#top div.hero-stage label.hero-rail",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "review-gate-passed-6-6.82f3f8a7": {
-      "text": "review gate passed · 6/6",
-      "kind": "attr:data-label-gate",
-      "where": "main#main section#top div.hero-stage",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "native-size-size-px-exact-pixels.38fc8a2a": {
-      "text": "native {size} × {size} px · exact pixels",
-      "kind": "attr:data-label-native",
-      "where": "main#main section#top div.hero-stage",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "the-living-archive.7145a9ae": {
-      "text": "The living archive",
+    "daily-practice-swimming-upstream.1687bd22": {
+      "text": "Daily practice, swimming upstream.",
       "kind": "text",
-      "where": "main#main section#archive-wall div.section-shell",
+      "where": "div.section-shell div.works-grid article.work",
       "pages": [
         "index.html"
       ]
     },
-    "0-137-original-marks-0-drawn-with-this-metho.f70fd169": {
-      "text": "<0>137 original marks</0>, drawn with this method while IconFlow searched for its own logo. Every one opens in the archive with its exact 16px proof.",
+    "quiet-hero-icon-showing-an-original-cel-shad.741351a9": {
+      "text": "Quiet Hero icon showing an original cel-shaded character in asymmetric profile",
+      "kind": "attr:alt",
+      "where": "div.works-grid article.work span.specimen-tile",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "you-know-the-collar-before-you-see-the-face.56b1cb49": {
+      "text": "You know the collar before you see the face.",
       "kind": "text",
-      "where": "main#main section#archive-wall div.section-shell",
+      "where": "div.section-shell div.works-grid article.work",
       "pages": [
         "index.html"
       ]
     },
-    "pause.781961bc": {
-      "text": "Pause",
-      "kind": "attr:data-label-pause",
-      "where": "section#archive-wall div.section-shell div.archive-wall-actions",
+    "sky-courier-icon-showing-an-ink-brush-messen.9ceb3fbc": {
+      "text": "Sky Courier icon showing an ink-brush messenger satchel whose flap becomes a wing",
+      "kind": "attr:alt",
+      "where": "div.works-grid article.work span.specimen-tile",
       "pages": [
         "index.html"
       ]
     },
-    "resume.b3bd0b5a": {
-      "text": "Resume",
-      "kind": "attr:data-label-resume",
-      "where": "section#archive-wall div.section-shell div.archive-wall-actions",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "open-the-archive-0-0.d463753d": {
-      "text": "Open the archive <0>→</0>",
+    "a-new-chapter-carried-by-hand.84f25739": {
+      "text": "A new chapter, carried by hand.",
       "kind": "text",
-      "where": "section#archive-wall div.section-shell div.archive-wall-actions",
+      "where": "div.section-shell div.works-grid article.work",
       "pages": [
         "index.html"
       ]
     },
-    "scrolling-wall-of-archive-marks-pause-it-wit.9e6f4cb9": {
-      "text": "Scrolling wall of archive marks; pause it with the button, hover, or keyboard focus",
-      "kind": "attr:aria-label",
-      "where": "body main#main section#archive-wall",
+    "co-op-lock-icon-with-two-unequal-glass-keyca.0df38a64": {
+      "text": "Co-op Lock icon with two unequal glass keycaps sharing one opaque square counter",
+      "kind": "attr:alt",
+      "where": "div.works-grid article.work span.specimen-tile",
       "pages": [
         "index.html"
       ]
     },
-    "the-45-second-film.ccb31b8f": {
-      "text": "The 45-second film",
+    "two-players-ready-at-different-times.1848fe1d": {
+      "text": "Two players, ready at different times.",
       "kind": "text",
-      "where": "main#main section#film div.section-heading",
+      "where": "div.section-shell div.works-grid article.work",
       "pages": [
         "index.html"
       ]
     },
-    "sixteen-icons-0-1-every-pixel-is-real-output.b3675048": {
-      "text": "Sixteen icons.<0/><1>Every pixel is real output.</1>",
-      "kind": "text",
-      "where": "main#main section#film div.section-heading",
+    "forest-familiar-icon-showing-a-horned-owl-ca.cf5a834e": {
+      "text": "Forest Familiar icon showing a horned owl carved as a woodcut relief field",
+      "kind": "attr:alt",
+      "where": "div.works-grid article.work span.specimen-tile",
       "pages": [
         "index.html"
       ]
     },
-    "rendered-from-the-real-gallery-masters-the-r.759ac74c": {
-      "text": "Rendered from the real gallery masters, the real <0/> output and their exact 16px rasters. No generated pixels stand in for product output.",
+    "an-owl-who-walks-you-home.748d40ea": {
+      "text": "An owl who walks you home.",
       "kind": "text",
-      "where": "main#main section#film div.section-heading",
+      "where": "div.section-shell div.works-grid article.work",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "boss-helm-icon-with-hard-chrome-bands-ember.3fed3529": {
+      "text": "Boss Helm icon with hard chrome bands, ember visor, and one broken horn",
+      "kind": "attr:alt",
+      "where": "div.works-grid article.work span.specimen-tile",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "the-raid-was-won-the-horn-was-not-saved.f7486c33": {
+      "text": "The raid was won. The horn was not saved.",
+      "kind": "text",
+      "where": "div.section-shell div.works-grid article.work",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "0-see-all-100-cases-0-1-see-all-137-marks-1.b5fa541b": {
+      "text": "<0>See all 100 cases</0><1>See all 137 marks</1>",
+      "kind": "text",
+      "where": "main#main section#works div.section-shell",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "sixteen-icons-forty-five-seconds.327594ae": {
+      "text": "Sixteen icons, forty-five seconds.",
+      "kind": "text",
+      "where": "main#main section#film div.section-shell",
       "pages": [
         "index.html"
       ]
@@ -498,7 +934,7 @@
     "your-browser-cannot-play-this-video.e9530a84": {
       "text": "Your browser cannot play this video.",
       "kind": "text",
-      "where": "main#main section#film figure.film-frame",
+      "where": "section#film div.section-shell figure.film-frame",
       "pages": [
         "index.html"
       ]
@@ -506,7 +942,7 @@
     "play-the-45-second-iconflow-film.4e95b143": {
       "text": "Play the 45-second IconFlow film",
       "kind": "attr:aria-label",
-      "where": "main#main section#film figure.film-frame",
+      "where": "section#film div.section-shell figure.film-frame",
       "pages": [
         "index.html"
       ]
@@ -514,7 +950,7 @@
     "play-0-45.9228a64a": {
       "text": "Play · 0:45",
       "kind": "text",
-      "where": "main#main section#film figure.film-frame",
+      "where": "section#film div.section-shell figure.film-frame",
       "pages": [
         "index.html"
       ]
@@ -522,7 +958,15 @@
     "watch-again.0587c136": {
       "text": "Watch again",
       "kind": "text",
-      "where": "section#film figure.film-frame div.film-end",
+      "where": "div.section-shell figure.film-frame div.film-end",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "start-with-iconflow-0-0.1486f805": {
+      "text": "Start with IconFlow <0>→</0>",
+      "kind": "text",
+      "where": "div.section-shell figure.film-frame div.film-end",
       "pages": [
         "index.html"
       ]
@@ -530,7 +974,7 @@
     "captions-in-five-languages-narration-in-engl.90660cfe": {
       "text": "Captions in five languages · narration in English",
       "kind": "text",
-      "where": "section#film figure.film-frame figcaption.film-meta",
+      "where": "div.section-shell figure.film-frame figcaption.film-meta",
       "pages": [
         "index.html"
       ]
@@ -538,7 +982,7 @@
     "download-the-4k-master.630a635d": {
       "text": "Download the 4K master",
       "kind": "text",
-      "where": "section#film figure.film-frame figcaption.film-meta",
+      "where": "div.section-shell figure.film-frame figcaption.film-meta",
       "pages": [
         "index.html"
       ]
@@ -546,7 +990,7 @@
     "transcript.5bcd6022": {
       "text": "Transcript",
       "kind": "text",
-      "where": "main#main section#film details.film-transcript",
+      "where": "section#film div.section-shell details.film-transcript",
       "pages": [
         "index.html"
       ]
@@ -554,367 +998,23 @@
     "most-app-icons-are-a-letter-on-a-square-a-sl.048dba5f": {
       "text": "Most app icons are a letter on a square. A sleeping cat for a focus timer. A hooded hero for a story game. You draw the SVG, or your coding agent does, with IconFlow's playbook. Compare finalists side by side, at real size. Pass review, and one SVG ships as favicon, app icon, desktop and menu bar. Free, open source, on your machine. And the icon is yours. IconFlow. Still itself at sixteen pixels.",
       "kind": "text",
-      "where": "main#main section#film details.film-transcript",
+      "where": "section#film div.section-shell details.film-transcript",
       "pages": [
         "index.html"
       ]
     },
-    "the-expensive-mistake.ef7a5862": {
-      "text": "The expensive mistake",
+    "the-darkroom.c5388af7": {
+      "text": "The darkroom",
       "kind": "text",
-      "where": "main#main section.problem-band div.section-shell",
+      "where": "section#remix div.section-shell div.darkroom-head",
       "pages": [
         "index.html"
       ]
     },
-    "an-icon-is-not-finished-at-1024px.8ef6adc6": {
-      "text": "An icon is not finished at 1024px.",
+    "recolour-the-photographer-swap-what-it-carri.7dfe95aa": {
+      "text": "Recolour the photographer, swap what it carries, and watch what 16 pixels does to your choice. Your browser does all of it. Nothing is uploaded.",
       "kind": "text",
-      "where": "main#main section.problem-band div.section-shell",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "details-close-counters-vanish-tray-silhouett.9c682a0b": {
-      "text": "Details close. Counters vanish. Tray silhouettes become black squares. IconFlow makes the smallest output the first-class design surface—not the final surprise.",
-      "kind": "text",
-      "where": "main#main section.problem-band div.section-shell",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "the-same-approved-icon-at-multiple-native-si.19b5e841": {
-      "text": "The same approved icon at multiple native sizes",
-      "kind": "attr:aria-label",
-      "where": "main#main section.problem-band div.section-shell",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "iconflow-icon-at-128-pixels.38b97b43": {
-      "text": "IconFlow icon at 128 pixels",
-      "kind": "attr:alt",
-      "where": "div.section-shell div.problem-sizes figure",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "iconflow-icon-at-64-pixels.d506d9d1": {
-      "text": "IconFlow icon at 64 pixels",
-      "kind": "attr:alt",
-      "where": "div.section-shell div.problem-sizes figure",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "iconflow-icon-at-32-pixels.ecf5c003": {
-      "text": "IconFlow icon at 32 pixels",
-      "kind": "attr:alt",
-      "where": "div.section-shell div.problem-sizes figure",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "iconflow-icon-at-16-pixels.b6847e5e": {
-      "text": "IconFlow icon at 16 pixels",
-      "kind": "attr:alt",
-      "where": "div.section-shell div.problem-sizes figure.problem-small",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "16px.4678bd4d": {
-      "text": "16px",
-      "kind": "text",
-      "where": "div.section-shell div.problem-sizes figure.problem-small",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "interactive-proof-lab-a-demo-of-the-review-s.068a8f01": {
-      "text": "Interactive Proof Lab · a demo of the review surface",
-      "kind": "text",
-      "where": "main#main section#proof div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "do-not-trust-the-mockup-0-1-inspect-the-pixe.cf25c2a1": {
-      "text": "Do not trust the mockup.<0/><1>Inspect the pixels.</1>",
-      "kind": "text",
-      "where": "main#main section#proof div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "these-are-exact-chromium-rendered-pngs-from.af954e8a": {
-      "text": "These are exact Chromium-rendered PNGs from the approved semantic source. Change the size, surface, crop, or source state.",
-      "kind": "text",
-      "where": "main#main section#proof div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "native-size.1ca77382": {
-      "text": "Native size",
-      "kind": "text",
-      "where": "div.proof-lab div.proof-toolbar fieldset",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "surface.cda05ca6": {
-      "text": "Surface",
-      "kind": "text",
-      "where": "div.proof-lab div.proof-toolbar fieldset",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "dark-surface.05061cdd": {
-      "text": "Dark surface",
-      "kind": "attr:aria-label",
-      "where": "div.proof-toolbar fieldset div.surface-buttons",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "light-surface.e1d923cf": {
-      "text": "Light surface",
-      "kind": "attr:aria-label",
-      "where": "div.proof-toolbar fieldset div.surface-buttons",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "gray-surface.05ac644a": {
-      "text": "Gray surface",
-      "kind": "attr:aria-label",
-      "where": "div.proof-toolbar fieldset div.surface-buttons",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "coral-surface.f42a713d": {
-      "text": "Coral surface",
-      "kind": "attr:aria-label",
-      "where": "div.proof-toolbar fieldset div.surface-buttons",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "target-crop.a3d13107": {
-      "text": "Target crop",
-      "kind": "text",
-      "where": "div.proof-lab div.proof-toolbar fieldset",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "native.4fc6e7f7": {
-      "text": "Native",
-      "kind": "text",
-      "where": "div.proof-toolbar fieldset div.segmented",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "circle.1cc7820a": {
-      "text": "Circle",
-      "kind": "text",
-      "where": "div.proof-toolbar fieldset div.segmented",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "rounded.c5aa340f": {
-      "text": "Rounded",
-      "kind": "text",
-      "where": "div.proof-toolbar fieldset div.segmented",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "actual-size.e18d1468": {
-      "text": "Actual size",
-      "kind": "text",
-      "where": "div.proof-workbench div.proof-canvas div.actual-panel",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "iconflow-icon-actual-size-proof.86d4bce0": {
-      "text": "IconFlow icon actual-size proof",
-      "kind": "attr:alt",
-      "where": "div.proof-canvas div.actual-panel div.actual-stage",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "0-16-16-0-px.7855c550": {
-      "text": "<0>16 × 16</0> px",
-      "kind": "text",
-      "where": "div.proof-workbench div.proof-canvas div.actual-panel",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "16-pixel-zoom.f215887b": {
-      "text": "16× pixel zoom",
-      "kind": "text",
-      "where": "div.proof-workbench div.proof-canvas div.zoom-panel",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "magnified-native-pixels.902dd948": {
-      "text": "Magnified native pixels",
-      "kind": "attr:alt",
-      "where": "div.proof-canvas div.zoom-panel div.zoom-grid",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "ears-paired-petals-detached-silhouette-stabl.dffe64d0": {
-      "text": "ears paired · petals detached · silhouette stable",
-      "kind": "text",
-      "where": "div.proof-workbench div.proof-canvas div.zoom-panel",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "review-receipt.c65cbb7e": {
-      "text": "Review receipt",
-      "kind": "text",
-      "where": "div.proof-workbench aside.receipt-panel div.receipt-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "simulate-source-edit.94773929": {
-      "text": "Simulate source edit",
-      "kind": "text",
-      "where": "div.proof-workbench aside.receipt-panel div.receipt-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "source-bound-approval.5f631a5e": {
-      "text": "Source-bound approval",
-      "kind": "attr:data-label-approved-title",
-      "where": "div.proof-lab div.proof-workbench aside.receipt-panel",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "receipt-rejected.e4c916e7": {
-      "text": "Receipt rejected",
-      "kind": "attr:data-label-stale-title",
-      "where": "div.proof-lab div.proof-workbench aside.receipt-panel",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "current-svg-matches-the-reviewed-hash.55470d4a": {
-      "text": "Current SVG matches the reviewed hash.",
-      "kind": "attr:data-label-approved-copy",
-      "where": "div.proof-lab div.proof-workbench aside.receipt-panel",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "the-svg-changed-after-review-ship-is-blocked.649b058e": {
-      "text": "The SVG changed after review. Ship is blocked.",
-      "kind": "attr:data-label-stale-copy",
-      "where": "div.proof-lab div.proof-workbench aside.receipt-panel",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "0-source-bound-approval-0-1-the-receipt-is-j.e0754975": {
-      "text": "<0>Source-bound approval</0><1>The receipt is JSON bound to the SVG hash; ship refuses a mismatch.</1>",
-      "kind": "text",
-      "where": "div.proof-workbench aside.receipt-panel div.receipt-status",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "legibility.0523f151": {
-      "text": "Legibility",
-      "kind": "text",
-      "where": "aside.receipt-panel dl.receipt-scores div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "distinctiveness.face5687": {
-      "text": "Distinctiveness",
-      "kind": "text",
-      "where": "aside.receipt-panel dl.receipt-scores div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "balance.90eef613": {
-      "text": "Balance",
-      "kind": "text",
-      "where": "aside.receipt-panel dl.receipt-scores div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "color.1d0c8304": {
-      "text": "Color",
-      "kind": "text",
-      "where": "aside.receipt-panel dl.receipt-scores div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "scalability.94b03c70": {
-      "text": "Scalability",
-      "kind": "text",
-      "where": "aside.receipt-panel dl.receipt-scores div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "craft.99adcab2": {
-      "text": "Craft",
-      "kind": "text",
-      "where": "aside.receipt-panel dl.receipt-scores div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "0-sha-256-0-789d-82d6.2a7ddaca": {
-      "text": "<0>SHA-256</0> 789d…82d6",
-      "kind": "text",
-      "where": "div.proof-lab div.proof-workbench aside.receipt-panel",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "remix-lab-runs-entirely-in-your-browser.b44531a5": {
-      "text": "Remix Lab · runs entirely in your browser",
-      "kind": "text",
-      "where": "main#main section#remix div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "change-the-design-0-1-watch-the-pixels-answe.16d5d57a": {
-      "text": "Change the design.<0/><1>Watch the pixels answer.</1>",
-      "kind": "text",
-      "where": "main#main section#remix div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "one-semantic-source-three-carried-objects-fr.a3782352": {
-      "text": "One semantic source, three carried objects from one brief, and your own palette. Every thumbnail is rasterized by your browser at its native size—no upload, no image API, no account.",
-      "kind": "text",
-      "where": "main#main section#remix div.section-heading",
+      "where": "section#remix div.section-shell div.darkroom-head",
       "pages": [
         "index.html"
       ]
@@ -1079,6 +1179,38 @@
         "index.html"
       ]
     },
+    "surface.cda05ca6": {
+      "text": "Surface",
+      "kind": "text",
+      "where": "div.remix-lab div.remix-controls fieldset",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "dark-surface.05061cdd": {
+      "text": "Dark surface",
+      "kind": "attr:aria-label",
+      "where": "div.remix-controls fieldset div.surface-buttons",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "light-surface.e1d923cf": {
+      "text": "Light surface",
+      "kind": "attr:aria-label",
+      "where": "div.remix-controls fieldset div.surface-buttons",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "gray-surface.05ac644a": {
+      "text": "Gray surface",
+      "kind": "attr:aria-label",
+      "where": "div.remix-controls fieldset div.surface-buttons",
+      "pages": [
+        "index.html"
+      ]
+    },
     "live-preview-of-the-remixed-iconflow-mark.be345502": {
       "text": "Live preview of the remixed IconFlow mark",
       "kind": "attr:alt",
@@ -1090,7 +1222,7 @@
     "native-sizes-rendered-by-your-browser.6d758165": {
       "text": "Native sizes rendered by your browser",
       "kind": "attr:aria-label",
-      "where": "section#remix div.remix-lab div.remix-stage",
+      "where": "div.section-shell div.remix-lab div.remix-stage",
       "pages": [
         "index.html"
       ]
@@ -1194,7 +1326,7 @@
     "alpha-template-a-featureless-rounded-square.f9a0a6fd": {
       "text": "Alpha template = a featureless rounded square. This is why the brand ships a linked mark-only tray source.",
       "kind": "attr:data-label-card-on",
-      "where": "section#remix div.remix-lab div.remix-stage",
+      "where": "div.section-shell div.remix-lab div.remix-stage",
       "pages": [
         "index.html"
       ]
@@ -1202,7 +1334,7 @@
     "alpha-template-keeps-the-whole-silhouette-bu.59d41f3f": {
       "text": "Alpha template keeps the whole silhouette but no interior feature. For a menu bar, cut one identifying feature clean through as a transparent hole (docs/LEARNINGS.md L42).",
       "kind": "attr:data-label-card-off",
-      "where": "section#remix div.remix-lab div.remix-stage",
+      "where": "div.section-shell div.remix-lab div.remix-stage",
       "pages": [
         "index.html"
       ]
@@ -1210,7 +1342,7 @@
     "0-unreviewed-remix-0-this-lab-shows-conseque.abdd10c6": {
       "text": "<0>Unreviewed remix.</0> This lab shows consequences; IconFlow's gate decides what ships. Take it home and run it through check, review, and ship.",
       "kind": "text",
-      "where": "section#remix div.remix-lab div.remix-actions",
+      "where": "div.section-shell div.remix-lab div.remix-actions",
       "pages": [
         "index.html"
       ]
@@ -1250,7 +1382,7 @@
     "this-bends-iconflow-s-own-mark-so-your-remix.9618649e": {
       "text": "This bends IconFlow's own mark, so your remix carries its licence: CC BY 4.0 — change it, use it commercially, credit IconFlow. For a mark with no conditions at all, start from a public-domain scaffold with <0/>.",
       "kind": "text",
-      "where": "section#remix div.remix-lab div.remix-actions",
+      "where": "div.section-shell div.remix-lab div.remix-actions",
       "pages": [
         "index.html"
       ]
@@ -1258,7 +1390,7 @@
     "this-remix-could-not-be-rendered-reset-and-t.a964bc03": {
       "text": "This remix could not be rendered. Reset and try again.",
       "kind": "attr:data-label-render-failed",
-      "where": "section#remix div.remix-lab div.remix-actions",
+      "where": "div.section-shell div.remix-lab div.remix-actions",
       "pages": [
         "index.html"
       ]
@@ -1266,7 +1398,7 @@
     "clipboard-blocked-the-text-is-shown-below-se.44dcbe9b": {
       "text": "Clipboard blocked — the text is shown below; select and copy it.",
       "kind": "attr:data-label-clipboard-blocked",
-      "where": "section#remix div.remix-lab div.remix-actions",
+      "where": "div.section-shell div.remix-lab div.remix-actions",
       "pages": [
         "index.html"
       ]
@@ -1274,7 +1406,7 @@
     "svg-copied-save-it-as-master-svg.f7860fa4": {
       "text": "SVG copied. Save it as master.svg.",
       "kind": "attr:data-label-svg-copied",
-      "where": "section#remix div.remix-lab div.remix-actions",
+      "where": "div.section-shell div.remix-lab div.remix-actions",
       "pages": [
         "index.html"
       ]
@@ -1282,7 +1414,7 @@
     "agent-brief-copied-paste-it-next-to-your-mas.df7f1bcc": {
       "text": "Agent brief copied. Paste it next to your master.svg.",
       "kind": "attr:data-label-brief-copied",
-      "where": "section#remix div.remix-lab div.remix-actions",
+      "where": "div.section-shell div.remix-lab div.remix-actions",
       "pages": [
         "index.html"
       ]
@@ -1290,887 +1422,47 @@
     "downloaded-master-svg-now-run-iconflow-check.c5f797a4": {
       "text": "Downloaded master.svg — now run iconflow check / review / ship.",
       "kind": "attr:data-label-downloaded",
-      "where": "section#remix div.remix-lab div.remix-actions",
+      "where": "div.section-shell div.remix-lab div.remix-actions",
       "pages": [
         "index.html"
       ]
     },
-    "a-decision-workflow-not-a-converter.2745f93e": {
-      "text": "A decision workflow, not a converter",
+    "0-16px-x-ray-0-1-drop-in-your-own-icon-and-s.f35dbed5": {
+      "text": "<0>16px X-ray</0><1>Drop in your own icon and see where it breaks.</1>",
       "kind": "text",
-      "where": "section#flow div.section-shell div.section-heading",
+      "where": "section#remix div.section-shell div.darkroom-doors",
       "pages": [
         "index.html"
       ]
     },
-    "design-review-ship-0-1-then-learn-1.d41a39da": {
-      "text": "Design. Review. Ship.<0/><1>Then learn.</1>",
+    "0-icon-forge-0-1-stack-a-few-3d-blocks-and-t.f99f1bfb": {
+      "text": "<0>Icon Forge</0><1>Stack a few 3D blocks and take the SVG home.</1>",
       "kind": "text",
-      "where": "section#flow div.section-shell div.section-heading",
+      "where": "section#remix div.section-shell div.darkroom-doors",
       "pages": [
         "index.html"
       ]
     },
-    "generators-make-options-converters-make-file.2d745c11": {
-      "text": "Generators make options. Converters make files. IconFlow makes the design decision visible, repeatable, and auditable.",
+    "0-emotes-0-1-faces-for-chat-drawn-to-be-read.739134ac": {
+      "text": "<0>Emotes</0><1>Faces for chat, drawn to be read at 22 pixels.</1>",
       "kind": "text",
-      "where": "section#flow div.section-shell div.section-heading",
+      "where": "section#remix div.section-shell div.darkroom-doors",
       "pages": [
         "index.html"
       ]
     },
-    "brief.230e0f8d": {
-      "text": "Brief",
+    "nothing-ships-until-somebody-has-looked.c393e0cd": {
+      "text": "Nothing ships until somebody has looked.",
       "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
+      "where": "section#evidence div.section-shell div.works-head",
       "pages": [
-        "index.html",
-        "getting-started/index.html",
-        "how-icons-are-made/index.html"
-      ]
-    },
-    "record-the-user-job-essence-palette-clich-s.3e1da3bc": {
-      "text": "Record the user job, essence, palette, clichés, and exact targets.",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "explore.b965ae66": {
-      "text": "Explore",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html",
-        "getting-started/index.html"
-      ]
-    },
-    "force-four-different-concepts-and-give-the-s.02bc893a": {
-      "text": "Force four different concepts and give the strongest one an ownable device.",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "compare.8d105cf4": {
-      "text": "Compare",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html",
-        "getting-started/index.html"
-      ]
-    },
-    "bake-finalists-into-one-silhouette-first-she.0127ddc0": {
-      "text": "Bake finalists into one silhouette-first sheet. Choose shape before polish.",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "inspect.18ca87af": {
-      "text": "Inspect",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html",
-        "getting-started/index.html"
-      ]
-    },
-    "review-native-pixels-alpha-crops-light-dark.7b08b621": {
-      "text": "Review native pixels, alpha, crops, light/dark surfaces, and real targets.",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "ship.323d4fc7": {
-      "text": "Ship",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html",
-        "getting-started/index.html"
-      ]
-    },
-    "build-only-when-automated-qa-is-clean-and-ev.d09b0a3d": {
-      "text": "Build only when automated QA is clean and every human score is at least 4/5.",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "learn.b048378e": {
-      "text": "Learn",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html",
-        "getting-started/index.html"
-      ]
-    },
-    "turn-every-failed-pass-into-a-reusable-caseb.75502eb7": {
-      "text": "Turn every failed pass into a reusable casebook rule for the next icon.",
-      "kind": "text",
-      "where": "ol.flow-steps li.reveal div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "one-pipeline-many-worlds.ec378aba": {
-      "text": "One pipeline · many worlds",
-      "kind": "text",
-      "where": "section#worlds div.section-shell div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "not-another-grid-0-1-of-the-same-subject-1.4190dc2c": {
-      "text": "Not another grid<0/><1>of the same subject.</1>",
-      "kind": "text",
-      "where": "section#worlds div.section-shell div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "relationships-companions-habits-original-cha.63088b71": {
-      "text": "Relationships, companions, habits, original characters, games, collaboration, and folklore each begin with a different user job—then earn a silhouette that still reads at 16px.",
-      "kind": "text",
-      "where": "section#worlds div.section-shell div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "how-iconflow-separates-themes-from-technique.e71ebdd3": {
-      "text": "How IconFlow separates themes from techniques",
-      "kind": "attr:aria-label",
-      "where": "main#main section#worlds div.section-shell",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "0-technique-proof-0-1-same-object-1.1891355b": {
-      "text": "<0>Technique proof</0><1>Same object</1>",
-      "kind": "text",
-      "where": "div.section-shell div.axis-note div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "the-flow-gate-stays-fixed-so-construction-no.e5ba6fe5": {
-      "text": "The Flow Gate stays fixed so construction—not subject matter—is the only variable.",
-      "kind": "text",
-      "where": "div.section-shell div.axis-note div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "0-theme-worlds-0-1-different-objects-1.53d9571b": {
-      "text": "<0>Theme worlds</0><1>Different objects</1>",
-      "kind": "text",
-      "where": "div.section-shell div.axis-note div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "every-case-below-changes-the-job-noun-signat.f367d4a4": {
-      "text": "Every case below changes the job, noun, signature device, palette, and technique.",
-      "kind": "text",
-      "where": "div.section-shell div.axis-note div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "01-relationship-woven.ca318ef8": {
-      "text": "01 · Relationship / woven",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "keepsake-knot.02932fd1": {
-      "text": "Keepsake Knot",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "two-people-keep-one-ritual-tangible-no-heart.737b0c78": {
-      "text": "Two people keep one ritual tangible. No heart, chat bubble, or linked-circle shorthand—just two unequal bands sharing one offset opening.",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "signature-shared-asymmetric-crossing.015c6e95": {
-      "text": "Signature · shared asymmetric crossing",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "keepsake-knot-icon-with-teal-and-coral-bands.68afbc84": {
-      "text": "Keepsake Knot icon with teal and coral bands woven around an offset opening",
-      "kind": "attr:alt",
-      "where": "article.world-card div.world-visual span.specimen-tile",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "0-1-native-16px-0-2-3-source-3-4-review-json.b296b22a": {
-      "text": "<0><1/>native 16px</0><2><3>Source</3><4>Review JSON</4></2>",
-      "kind": "text",
-      "where": "div.section-shell div.world-grid article.world-card",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "02-cat-clay.3b3cfd2e": {
-      "text": "02 · Cat / clay",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "catnap-focus.78313483": {
-      "text": "Catnap Focus",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "a-curled-companion-turns-settling-down-into.bcdb8d61": {
-      "text": "A curled companion turns settling down into one warm gesture. Its tail leaves a broad time wedge beside the sleeping face.",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "signature-tail-to-cheek-wedge.579613dd": {
-      "text": "Signature · tail-to-cheek wedge",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "catnap-focus-icon-showing-a-clay-like-curled.f317ea4a": {
-      "text": "Catnap Focus icon showing a clay-like curled sleeping cat",
-      "kind": "attr:alt",
-      "where": "article.world-card div.world-visual span.specimen-tile",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "03-dog-line-mark.4e5fcbfb": {
-      "text": "03 · Dog / line mark",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "trail-tail.34cb32a3": {
-      "text": "Trail Tail",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "the-dog-is-the-route-one-continuous-walking.234a8a7d": {
-      "text": "The dog is the route: one continuous walking contour, one open belly counter, one off-axis coral clasp. No paw or map pin.",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "signature-route-becomes-companion.808063f0": {
-      "text": "Signature · route becomes companion",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "trail-tail-icon-drawn-as-one-continuous-side.d903dd5a": {
-      "text": "Trail Tail icon drawn as one continuous side-view dog contour",
-      "kind": "attr:alt",
-      "where": "article.world-card div.world-visual span.specimen-tile",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "04-fish-stained-glass.015febd8": {
-      "text": "04 · Fish / stained glass",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "koi-return.b74e2eb8": {
-      "text": "Koi Return",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "a-single-side-view-koi-makes-daily-practice.57f2fba8": {
-      "text": "A single side-view koi makes daily practice feel like swimming upstream. Three bright panes meet one edge-open current cut.",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "signature-upstream-wake-gate.00318c7f": {
-      "text": "Signature · upstream wake gate",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "koi-return-icon-with-a-stained-glass-side-vi.f16cc220": {
-      "text": "Koi Return icon with a stained-glass side-view koi swimming upstream",
-      "kind": "attr:alt",
-      "where": "article.world-card div.world-visual span.specimen-tile",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "05-original-story-cel-shaded.6fdeb3f9": {
-      "text": "05 · Original story / cel shaded",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "quiet-hero.7c9e3dcd": {
-      "text": "Quiet Hero",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "an-original-persona-with-no-franchise-imitat.1023a7b5": {
-      "text": "An original persona with no franchise imitation. The asymmetric profile crest and high collar identify the character before the face does.",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "signature-crest-meets-collar-notch.f744cf96": {
-      "text": "Signature · crest meets collar notch",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "quiet-hero-icon-showing-an-original-cel-shad.741351a9": {
-      "text": "Quiet Hero icon showing an original cel-shaded character in asymmetric profile",
-      "kind": "attr:alt",
-      "where": "article.world-card div.world-visual span.specimen-tile",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "06-original-story-ink-brush.f35eeb6f": {
-      "text": "06 · Original story / ink brush",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "sky-courier.36fb3f59": {
-      "text": "Sky Courier",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "a-spoiler-free-chapter-alert-becomes-a-hand.1f37d0aa": {
-      "text": "A spoiler-free chapter alert becomes a hand-carried dispatch. The satchel flap rises into one swept wing; the broad dry cut stays open at 16px.",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "signature-the-prop-carries-the-motion.de4630f8": {
-      "text": "Signature · the prop carries the motion",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "sky-courier-icon-showing-an-ink-brush-messen.9ceb3fbc": {
-      "text": "Sky Courier icon showing an ink-brush messenger satchel whose flap becomes a wing",
-      "kind": "attr:alt",
-      "where": "article.world-card div.world-visual span.specimen-tile",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "07-collaboration-glass-stack.976ffc4b": {
-      "text": "07 · Collaboration / glass stack",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "co-op-lock.e30371f0": {
-      "text": "Co-op Lock",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "two-uneven-teammates-become-ready-together-t.4333132d": {
-      "text": "Two uneven teammates become ready together. Their translucent keycaps share one opaque square counter—no controller, check, or avatar pair.",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "signature-one-counter-two-arrivals.6646ac5a": {
-      "text": "Signature · one counter, two arrivals",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "co-op-lock-icon-with-two-unequal-glass-keyca.0df38a64": {
-      "text": "Co-op Lock icon with two unequal glass keycaps sharing one opaque square counter",
-      "kind": "attr:alt",
-      "where": "article.world-card div.world-visual span.specimen-tile",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "08-animal-folklore-woodcut.950f8a0b": {
-      "text": "08 · Animal folklore / woodcut",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "forest-familiar.794b89b3": {
-      "text": "Forest Familiar",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "a-carved-horned-owl-guides-a-small-companion.e44188a6": {
-      "text": "A carved horned owl guides a small companion home. Unequal ear tufts and a split tail name the bird; two edge-open gouges only describe the print.",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "signature-species-before-texture.659097a3": {
-      "text": "Signature · species before texture",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "forest-familiar-icon-showing-a-horned-owl-ca.cf5a834e": {
-      "text": "Forest Familiar icon showing a horned owl carved as a woodcut relief field",
-      "kind": "attr:alt",
-      "where": "article.world-card div.world-visual span.specimen-tile",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "09-game-chrome.d353b5b9": {
-      "text": "09 · Game / chrome",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "boss-helm.7b70d308": {
-      "text": "Boss Helm",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "a-hard-won-raid-memory-without-a-trophy-crow.05e10246": {
-      "text": "A hard-won raid memory without a trophy, crown, sword, or gamepad. One horn is structurally missing; the ember fracture explains the scar.",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "signature-damage-changes-silhouette.e91a876a": {
-      "text": "Signature · damage changes silhouette",
-      "kind": "text",
-      "where": "div.world-grid article.world-card div.world-copy",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "boss-helm-icon-with-hard-chrome-bands-ember.3fed3529": {
-      "text": "Boss Helm icon with hard chrome bands, ember visor, and one broken horn",
-      "kind": "attr:alt",
-      "where": "article.world-card div.world-visual span.specimen-tile",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "one-hundred-admitted-cases-turn-the-method-i.5a940fcc": {
-      "text": "One hundred admitted cases turn the method into practical reference: different user jobs, subjects, themes, techniques, and structural signatures.",
-      "kind": "text",
-      "where": "section#worlds div.section-shell div.styles-footer",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "explore-all-100-cases-0-0.80d711e6": {
-      "text": "Explore all 100 cases <0>→</0>",
-      "kind": "text",
-      "where": "section#worlds div.section-shell div.styles-footer",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "twenty-visual-languages-one-fixed-test-objec.dbcc872e": {
-      "text": "Twenty visual languages · one fixed test object",
-      "kind": "text",
-      "where": "main#main section#styles div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "same-subject-on-purpose-0-1-different-constr.0fd099e1": {
-      "text": "Same subject on purpose.<0/><1>Different construction.</1>",
-      "kind": "text",
-      "where": "main#main section#styles div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "the-flow-gate-repeats-here-as-a-controlled-s.ce99bbb2": {
-      "text": "The Flow Gate repeats here as a controlled specimen: holding the noun constant exposes each technique's topology, 16px contract, and monochrome strategy. The Theme Worlds above prove the system is not limited to that subject.",
-      "kind": "text",
-      "where": "main#main section#styles div.section-heading",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "woven-technique-scaffold.af1aa27a": {
-      "text": "Woven technique scaffold",
-      "kind": "attr:alt",
-      "where": "section#styles div.style-grid article.style-card",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "relationships.229981dd": {
-      "text": "Relationships",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "woven.0b3ae2c0": {
-      "text": "Woven",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "interlaced-bands-with-explicit-knockout-gaps.de2a345b": {
-      "text": "Interlaced bands with explicit knockout gaps.",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "glass-stack-technique-scaffold.bd5433fa": {
-      "text": "Glass stack technique scaffold",
-      "kind": "attr:alt",
-      "where": "section#styles div.style-grid article.style-card",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "collaboration.0a4d7a1a": {
-      "text": "Collaboration",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "glass-stack.8ceca500": {
-      "text": "Glass stack",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "translucent-planes-around-an-opaque-skeleton.cb875f56": {
-      "text": "Translucent planes around an opaque skeleton.",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "cel-shaded-technique-scaffold.6abf7396": {
-      "text": "Cel shaded technique scaffold",
-      "kind": "attr:alt",
-      "where": "section#styles div.style-grid article.style-card",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "original-stories.eecdef36": {
-      "text": "Original stories",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "cel-shaded.ad83a13e": {
-      "text": "Cel shaded",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "one-ink-contour-and-one-decisive-shadow-plan.7a772623": {
-      "text": "One ink contour and one decisive shadow plane.",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "ink-brush-technique-scaffold.e26ccb7a": {
-      "text": "Ink brush technique scaffold",
-      "kind": "attr:alt",
-      "where": "section#styles div.style-grid article.style-card",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "craft-culture.ca2f97f9": {
-      "text": "Craft & culture",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "ink-brush.f261204e": {
-      "text": "Ink brush",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "a-tapered-gesture-with-one-broad-dry-cut.97d66f79": {
-      "text": "A tapered gesture with one broad dry cut.",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "chrome-technique-scaffold.46f2db2e": {
-      "text": "Chrome technique scaffold",
-      "kind": "attr:alt",
-      "where": "section#styles div.style-grid article.style-card",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "games-music.c1ea43be": {
-      "text": "Games & music",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "chrome.218e75c7": {
-      "text": "Chrome",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "six-hard-value-bands-inside-one-solid-contou.f3a9e48c": {
-      "text": "Six hard value bands inside one solid contour.",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "woodcut-technique-scaffold.50ab2eec": {
-      "text": "Woodcut technique scaffold",
-      "kind": "attr:alt",
-      "where": "section#styles div.style-grid article.style-card",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "animals-folklore.afcee947": {
-      "text": "Animals & folklore",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "woodcut.9db1ebea": {
-      "text": "Woodcut",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "a-closed-relief-mass-with-edge-open-gouges.f88f2a26": {
-      "text": "A closed relief mass with edge-open gouges.",
-      "kind": "text",
-      "where": "div.style-grid article.style-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "plus-flat-geometry-glow-line-mascot-duotone.1caf8ee5": {
-      "text": "Plus flat geometry, glow, line, mascot, duotone, stencil, pixel, isometric, cut paper, enamel, blueprint, stained glass, risograph, and clay.",
-      "kind": "text",
-      "where": "main#main section#styles div.styles-footer",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "open-the-20-technique-sheet.07f0f400": {
-      "text": "Open the 20-technique sheet",
-      "kind": "text",
-      "where": "main#main section#styles div.styles-footer",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "the-living-archive-every-mark-iconflow-drew.15b73700": {
-      "text": "The living archive · every mark IconFlow drew while searching for its own",
-      "kind": "text",
-      "where": "main#main section#archive div.section-shell",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "not-one-logo-0-1-a-whole-living-archive-1.b21bc6de": {
-      "text": "Not one logo.<0/><1>A whole living archive.</1>",
-      "kind": "text",
-      "where": "main#main section#archive div.section-shell",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "machines-companions-hidden-brand-anatomy-an.e8808d20": {
-      "text": "Machines, companions, hidden-brand anatomy, an orchard, a canopy, a cat. Every direction is an original SVG drawn with the method, rendered by the same engine, and compared at native size — and every one is one click from its exact 16px proof.",
-      "kind": "text",
-      "where": "main#main section#archive div.section-shell",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "the-ones-that-passed-review.c9933658": {
-      "text": "The ones that passed review.",
-      "kind": "text",
-      "where": "div.section-shell div.archive-home-head div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "each-of-these-passed-review-clean-0-static-r.61453671": {
-      "text": "Each of these passed review: clean <0/>, static review, exact color tray and alpha template, a receipt bound to the SVG hash, and <1/> with every axis at 4/5 or better (legibility / distinctiveness / balance / color / scalability / craft). The rest stayed honest studies — and they are in the archive too.",
-      "kind": "text",
-      "where": "div.section-shell div.archive-home-head div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "open-the-whole-archive-0-0.7b417823": {
-      "text": "Open the whole archive <0>→</0>",
-      "kind": "text",
-      "where": "section#archive div.section-shell div.archive-home-head",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "137-directions-7-rounds-19-passed-review-or.b7ac5830": {
-      "text": "137 directions · 7 rounds · 19 passed review or were promoted, including the current temporary mark",
-      "kind": "text",
-      "where": "main#main section#archive div.section-shell",
-      "pages": [
-        "index.html",
-        "archive/index.html"
-      ]
-    },
-    "the-proof-is-visible.a147af5f": {
-      "text": "The proof is visible",
-      "kind": "text",
-      "where": "section#evidence div.section-shell div.section-heading",
-      "pages": [
         "index.html"
       ]
     },
-    "every-claim-has-0-1-an-artifact-behind-it-1.9006a0cb": {
-      "text": "Every claim has<0/><1>an artifact behind it.</1>",
+    "checks-catch-what-a-machine-can-catch-then-s.5cb1c9d6": {
+      "text": "Checks catch what a machine can catch. Then somebody has to look and give six scores. If one is under 4 out of 5, or the drawing changed after the review, nothing is built.",
       "kind": "text",
-      "where": "section#evidence div.section-shell div.section-heading",
+      "where": "section#evidence div.section-shell div.works-head",
       "pages": [
         "index.html"
       ]
@@ -2178,31 +1470,24 @@
     "iconflow-bake-off-sheet-comparing-petal-hayp.24661969": {
       "text": "IconFlow bake-off sheet comparing Petal Haypile with four gated Round 3 finalists across native sizes, silhouettes, and a dark surface",
       "kind": "attr:alt",
-      "where": "div.evidence-grid figure.evidence-card div.evidence-image",
+      "where": "div.section-shell div.review-grid figure.review-compare",
       "pages": [
         "index.html"
       ]
     },
-    "01-compare.65d727ec": {
-      "text": "01 · Compare",
+    "compare.8d105cf4": {
+      "text": "Compare",
       "kind": "text",
-      "where": "div.evidence-grid figure.evidence-card figcaption",
+      "where": "div.review-grid figure.review-compare figcaption",
       "pages": [
-        "index.html"
+        "index.html",
+        "getting-started/index.html"
       ]
     },
-    "concept-bake-off.52de308c": {
-      "text": "Concept bake-off",
+    "several-different-ideas-side-by-side-small-b.491b878b": {
+      "text": "Several different ideas side by side, small, before anybody falls in love with one.",
       "kind": "text",
-      "where": "div.evidence-grid figure.evidence-card figcaption",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "petal-haypile-was-chosen-from-a-28-direction.6f559202": {
-      "text": "Petal Haypile was chosen from a 28-direction living exploration; here it sits beside four gated finalists at native sizes.",
-      "kind": "text",
-      "where": "div.evidence-grid figure.evidence-card figcaption",
+      "where": "div.review-grid figure.review-compare figcaption",
       "pages": [
         "index.html"
       ]
@@ -2210,95 +1495,73 @@
     "iconflow-review-sheet-for-petal-haypile-show.6f85dcf6": {
       "text": "IconFlow review sheet for Petal Haypile showing native sizes on three surfaces, pixel zoom, alpha footprint, silhouettes, and adaptive crops",
       "kind": "attr:alt",
-      "where": "div.evidence-grid figure.evidence-card div.evidence-image",
+      "where": "div.review-grid figure.review-inspect div",
       "pages": [
         "index.html"
       ]
     },
-    "02-inspect.955dc0a0": {
-      "text": "02 · Inspect",
+    "inspect.18ca87af": {
+      "text": "Inspect",
       "kind": "text",
-      "where": "div.evidence-grid figure.evidence-card figcaption",
+      "where": "div.review-grid figure.review-inspect figcaption",
+      "pages": [
+        "index.html",
+        "getting-started/index.html"
+      ]
+    },
+    "real-pixels-in-grey-in-silhouette-and-cut-th.c724fcc5": {
+      "text": "Real pixels, in grey, in silhouette, and cut the way each platform cuts.",
+      "kind": "text",
+      "where": "div.review-grid figure.review-inspect figcaption",
       "pages": [
         "index.html"
       ]
     },
-    "target-aware-review.693542d2": {
-      "text": "Target-aware review",
+    "ship.323d4fc7": {
+      "text": "Ship",
       "kind": "text",
-      "where": "div.evidence-grid figure.evidence-card figcaption",
+      "where": "div.review-grid figure.review-ship figcaption",
+      "pages": [
+        "index.html",
+        "getting-started/index.html"
+      ]
+    },
+    "the-approval-belongs-to-one-exact-drawing-mo.67d0d46f": {
+      "text": "The approval belongs to one exact drawing. Move a point and it no longer counts.",
+      "kind": "text",
+      "where": "div.review-grid figure.review-ship figcaption",
       "pages": [
         "index.html"
       ]
     },
-    "actual-pixels-not-a-decorative-device-mockup.2b183c6e": {
-      "text": "Actual pixels, not a decorative device mockup.",
+    "try-it-in-five-minutes.926fa19b": {
+      "text": "Try it in five minutes.",
       "kind": "text",
-      "where": "div.evidence-grid figure.evidence-card figcaption",
+      "where": "section#start div.section-shell div",
       "pages": [
         "index.html"
       ]
     },
-    "03-ship.3058e817": {
-      "text": "03 · Ship",
+    "this-builds-the-photographer-s-own-icon-fami.a7a80e08": {
+      "text": "This builds the photographer's own icon family on your machine, so you can see the whole output before you draw anything. <0/> downloads Chromium once. After that it works offline, with no account and no API key.",
       "kind": "text",
-      "where": "div.evidence-grid article.evidence-card div",
+      "where": "section#start div.section-shell div",
       "pages": [
         "index.html"
       ]
     },
-    "fail-closed-release.152c2f2e": {
-      "text": "Fail-closed release",
+    "working-with-claude-code-codex-or-copilot-in.da754d41": {
+      "text": "Working with Claude Code, Codex or Copilot? Install the skill and ask for an icon in your own words.",
       "kind": "text",
-      "where": "div.evidence-grid article.evidence-card div",
+      "where": "section#start div.section-shell div",
       "pages": [
         "index.html"
       ]
     },
-    "a-stale-receipt-or-weak-score-stops-the-buil.50b3fd7a": {
-      "text": "A stale receipt or weak score stops the build.",
+    "read-the-guide.b0fb2e27": {
+      "text": "Read the guide",
       "kind": "text",
-      "where": "div.evidence-grid article.evidence-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "run-the-five-minute-proof.2d6f30a1": {
-      "text": "Run the five-minute proof",
-      "kind": "text",
-      "where": "section#start div.start-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "your-icon-deserves-0-an-honest-final-mile.557d4573": {
-      "text": "Your icon deserves<0/>an honest final mile.",
-      "kind": "text",
-      "where": "section#start div.start-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "choose-the-agent-assisted-path-or-drive-the.d3e988d5": {
-      "text": "Choose the agent-assisted path or drive the CLI directly, then build the packaged IconFlow brand family. Five minutes proves the engine, not a new identity; <0/> downloads Chromium once, and nothing else leaves your machine.",
-      "kind": "text",
-      "where": "section#start div.start-card div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "open-getting-started-0-0.7a87096a": {
-      "text": "Open Getting Started <0>→</0>",
-      "kind": "text",
-      "where": "div.start-card div div.start-actions",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "icon-size-reference.10be38d5": {
-      "text": "Icon size reference",
-      "kind": "text",
-      "where": "div.start-card div div.start-actions",
+      "where": "div.section-shell div div.opening-actions",
       "pages": [
         "index.html"
       ]
@@ -2306,7 +1569,7 @@
     "view-on-github-0-0.134bd20c": {
       "text": "View on GitHub <0>↗</0>",
       "kind": "text",
-      "where": "div.start-card div div.start-actions",
+      "where": "div.section-shell div div.opening-actions",
       "pages": [
         "index.html"
       ]
@@ -2314,7 +1577,7 @@
     "powershell.5c34f117": {
       "text": "PowerShell",
       "kind": "text",
-      "where": "div.start-card div.install-terminal div.terminal-bar",
+      "where": "div.section-shell div.install-terminal div.terminal-bar",
       "pages": [
         "index.html"
       ]
@@ -2322,7 +1585,7 @@
     "copy.af74f7c5": {
       "text": "Copy",
       "kind": "attr:data-label-copy",
-      "where": "section#start div.start-card div.install-terminal",
+      "where": "section#start div.section-shell div.install-terminal",
       "pages": [
         "index.html",
         "getting-started/index.html"
@@ -2331,7 +1594,7 @@
     "copied.8e3df45a": {
       "text": "Copied",
       "kind": "attr:data-label-copied",
-      "where": "section#start div.start-card div.install-terminal",
+      "where": "section#start div.section-shell div.install-terminal",
       "pages": [
         "index.html",
         "getting-started/index.html"
@@ -2340,14 +1603,102 @@
     "selected.9a976fc2": {
       "text": "Selected",
       "kind": "attr:data-label-selected",
-      "where": "section#start div.start-card div.install-terminal",
+      "where": "section#start div.section-shell div.install-terminal",
       "pages": [
         "index.html",
         "getting-started/index.html"
       ]
     },
-    "0-iconflow-0-1-one-master-every-surface-1.8dbdd89e": {
-      "text": "<0>IconFlow</0><1>One master. Every surface.</1>",
+    "before-you-ask.f0b40e9c": {
+      "text": "Before you ask",
+      "kind": "text",
+      "where": "main#main section#start div.section-shell",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "does-iconflow-draw-the-icon-for-me.b7181122": {
+      "text": "Does IconFlow draw the icon for me?",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "not-by-itself-you-draw-the-svg-or-your-codin.1206e993": {
+      "text": "Not by itself. You draw the SVG, or your coding agent does. IconFlow brings the playbook, the small-size checks, the review and the build. It calls no image generator.",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "what-does-it-cost.ed90bcad": {
+      "text": "What does it cost?",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "nothing-the-code-is-open-source-under-apache.f0f899eb": {
+      "text": "Nothing. The code is open source under Apache-2.0, and it runs on your own machine.",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "who-owns-an-icon-i-make-with-it.32c21e8b": {
+      "text": "Who owns an icon I make with it?",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "you-do-iconflow-claims-nothing-on-the-icons.408362ba": {
+      "text": "You do. IconFlow claims nothing on the icons you design.",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "which-files-do-i-get.1e34bc67": {
+      "text": "Which files do I get?",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "only-the-targets-you-choose-favicons-and-web.c2d31caf": {
+      "text": "Only the targets you choose: favicons and web app icons, Tauri and Electron icons, Android and iOS sets, and tray icons. The <0>icon size reference</0> lists each file.",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "why-16-pixels.0b47cc40": {
+      "text": "Why 16 pixels?",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "it-is-the-size-of-a-browser-tab-where-people.61832c65": {
+      "text": "It is the size of a browser tab, where people look for your app all day. If a shape survives there, the larger sizes are easy.",
+      "kind": "text",
+      "where": "section#start div.section-shell details",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "0-iconflow-0-1-still-itself-at-16-pixels-1.697a0a16": {
+      "text": "<0>IconFlow</0><1>Still itself at 16 pixels.</1>",
       "kind": "text",
       "where": "body footer.site-footer div.footer-brand",
       "pages": [
@@ -2408,17 +1759,6 @@
         "archive/index.html"
       ]
     },
-    "source.6da13add": {
-      "text": "Source",
-      "kind": "text",
-      "where": "body footer.site-footer nav",
-      "pages": [
-        "index.html",
-        "getting-started/index.html",
-        "how-icons-are-made/index.html",
-        "archive/index.html"
-      ]
-    },
     "docs.68a41942": {
       "text": "Docs",
       "kind": "text",
@@ -2436,47 +1776,6 @@
       "pages": [
         "index.html",
         "archive/index.html"
-      ]
-    },
-    "close-gallery.3da2078b": {
-      "text": "Close gallery",
-      "kind": "attr:aria-label",
-      "where": "body dialog.gallery-dialog form",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "close-0-0.466063a3": {
-      "text": "Close <0>×</0>",
-      "kind": "text",
-      "where": "body dialog.gallery-dialog form",
-      "pages": [
-        "index.html",
-        "archive/index.html"
-      ]
-    },
-    "the-complete-catalog.c48b4f67": {
-      "text": "The complete catalog",
-      "kind": "text",
-      "where": "body dialog.gallery-dialog div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "20-structural-techniques.e18e4bd6": {
-      "text": "20 structural techniques",
-      "kind": "text",
-      "where": "body dialog.gallery-dialog div",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "all-twenty-iconflow-technique-scaffolds-with.d12f5a3d": {
-      "text": "All twenty IconFlow technique scaffolds with native 16 pixel proofs",
-      "kind": "attr:alt",
-      "where": "body dialog.gallery-dialog div",
-      "pages": [
-        "index.html"
       ]
     },
     "getting-started-design-and-ship-an-icon-with.514e4ffa": {
@@ -3221,6 +2520,15 @@
         "getting-started/index.html"
       ]
     },
+    "brief.230e0f8d": {
+      "text": "Brief",
+      "kind": "text",
+      "where": "ol.workflow-list li.reveal div.workflow-copy",
+      "pages": [
+        "getting-started/index.html",
+        "how-icons-are-made/index.html"
+      ]
+    },
     "write-the-product-contract.100f9f5e": {
       "text": "Write the product contract.",
       "kind": "text",
@@ -3231,6 +2539,14 @@
     },
     "record-intent-before-drawing-0-detects-the-t.d5983ef4": {
       "text": "Record intent before drawing. <0/> detects the targets from your project and says why; the config also fixes colors, paths, and tray behavior.",
+      "kind": "text",
+      "where": "ol.workflow-list li.reveal div.workflow-copy",
+      "pages": [
+        "getting-started/index.html"
+      ]
+    },
+    "explore.b965ae66": {
+      "text": "Explore",
       "kind": "text",
       "where": "ol.workflow-list li.reveal div.workflow-copy",
       "pages": [
@@ -3319,6 +2635,14 @@
     },
     "for-a-product-mark-the-brand-kit-writes-lock.b22c7f5f": {
       "text": "For a product mark, the brand kit writes lockups, app tiles, and social cards from the approved mark, records every file in one manifest, and finds what a site still carries of the old mark.",
+      "kind": "text",
+      "where": "ol.workflow-list li.reveal div.workflow-copy",
+      "pages": [
+        "getting-started/index.html"
+      ]
+    },
+    "learn.b048378e": {
+      "text": "Learn",
       "kind": "text",
       "where": "ol.workflow-list li.reveal div.workflow-copy",
       "pages": [
@@ -3753,14 +3077,6 @@
     },
     "checks.5098dd19": {
       "text": "Checks",
-      "kind": "text",
-      "where": "html body.method-body nav.page-nav",
-      "pages": [
-        "how-icons-are-made/index.html"
-      ]
-    },
-    "review.e29a79fe": {
-      "text": "Review",
       "kind": "text",
       "where": "html body.method-body nav.page-nav",
       "pages": [
@@ -5840,6 +5156,14 @@
         "archive/index.html"
       ]
     },
+    "137-directions-7-rounds-19-passed-review-or.b7ac5830": {
+      "text": "137 directions · 7 rounds · 19 passed review or were promoted, including the current temporary mark",
+      "kind": "text",
+      "where": "body.archive-body main#main section#finalists",
+      "pages": [
+        "archive/index.html"
+      ]
+    },
     "ten-measurement-press-and-proofing-objects-t.bacccae2": {
       "text": "Ten measurement, press, and proofing objects: the first attempt to draw proof at the last sixteen pixels.",
       "kind": "text",
@@ -5939,6 +5263,14 @@
     "close.bbfa773e": {
       "text": "Close",
       "kind": "attr:aria-label",
+      "where": "body.archive-body dialog.archive-dialog form",
+      "pages": [
+        "archive/index.html"
+      ]
+    },
+    "close-0-0.466063a3": {
+      "text": "Close <0>×</0>",
+      "kind": "text",
       "where": "body.archive-body dialog.archive-dialog form",
       "pages": [
         "archive/index.html"

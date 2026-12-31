@@ -54,7 +54,7 @@
 /* ---------- panel ---------- */
 .forge-panel { display: grid; gap: 12px; }
 .forge-card { padding: 16px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--ink-2); }
-.forge-card h2 { margin: 0 0 10px; color: var(--text-tertiary); font-family: var(--mono); font-size: .7rem; font-weight: var(--weight-ui); letter-spacing: .1em; text-transform: uppercase; }
+.forge-card h2 { margin: 0 0 10px; color: var(--text-tertiary); font-family: var(--mono); font-size: .7rem; font-weight: var(--weight-ui); }
 .forge-card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .forge-card-head h2 { margin: 0; }
 .forge-select select { min-height: 36px; padding: 0 10px; border: 1px solid var(--line); border-radius: var(--radius-md); color: var(--text-primary); background: var(--ink-3); font: inherit; font-size: .85rem; font-weight: var(--weight-ui); }

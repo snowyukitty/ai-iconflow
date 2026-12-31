@@ -43,7 +43,7 @@
 .xray-frame-checker { background-color: #2b2d36; background-image: linear-gradient(45deg, #23242c 25%, transparent 25%, transparent 75%, #23242c 75%), linear-gradient(45deg, #23242c 25%, transparent 25%, transparent 75%, #23242c 75%); background-size: 20px 20px; background-position: 0 0, 10px 10px; }
 .xray-frame img, .xray-frame canvas { width: 100%; height: 100%; object-fit: contain; }
 .xray-frame canvas, .xray-big canvas, .xray-tab canvas, .xray-menubar canvas { image-rendering: pixelated; }
-.xray-panel figcaption, .xray-context-label { margin: 10px 0 0; color: var(--text-tertiary); font-family: var(--mono); font-size: .74rem; letter-spacing: .04em; }
+.xray-panel figcaption, .xray-context-label { margin: 10px 0 0; color: var(--text-tertiary); font-family: var(--mono); font-size: .74rem; }
 
 .xray-contexts { display: grid; gap: 18px; margin-top: 28px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .xray-context { display: grid; gap: 8px; align-content: start; padding: 18px; border: 1px solid var(--line); border-radius: var(--radius-md); background: rgba(255,244,232,.03); }
@@ -102,6 +102,6 @@
 .xray-wear img { flex: none; width: 16px; height: 16px; }
 .xray-wear img[hidden] { display: none; }
 .xray-wear[aria-pressed="true"] { border-color: var(--coral); }
-.xray-wear-note { display: block; margin-top: 8px; color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; letter-spacing: .04em; }
+.xray-wear-note { display: block; margin-top: 8px; color: var(--text-tertiary); font-family: var(--mono); font-size: .6875rem; }
 .xray-wear-note[hidden] { display: none; }
 @media (pointer: coarse) and (max-width: 767px) { .xray-wear { display: none; } }

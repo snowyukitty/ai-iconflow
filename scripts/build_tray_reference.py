@@ -48,7 +48,7 @@ PAGE = SITE / "reference" / "tray-icons" / "index.html"
 ASSET_DIR = SITE / "assets" / "reference" / "tray-icons"
 ORIGIN = "https://ai-iconflow.com"
 ROUTE = "/reference/tray-icons/"
-ASSET_VERSION = "20261101a"
+ASSET_VERSION = "20261231a"
 
 APP_SOURCE = ROOT / "brand" / "build" / "icons" / "32x32.png"
 TRAY_SOURCE = ROOT / "brand" / "build" / "tray" / "tray.png"
@@ -387,7 +387,7 @@ def render(files: dict[str, bytes] | None = None) -> str:
   </main>
 
   <footer class="site-footer section-shell">
-    <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>One master. Every surface.</span></div></div>
+    <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>Still itself at 16 pixels.</span></div></div>
     <p>Generated from <code>iconflow.assemble.to_template</code>. If the conversion changes, this page or CI changes with it.</p>
     <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/getting-started/">Guide</a><a href="/reference/icon-sizes/">Icon sizes</a><a href="/gallery/">Gallery</a><a href="/archive/">Archive</a><a href="https://github.com/snowyukitty/ai-iconflow">Source</a></nav>
   </footer>

@@ -5,8 +5,8 @@
 The exploration itself lives in the gitignored ``work/iconflow-logo-refresh``
 tree. This script promotes the authored SVG directions into tracked website
 assets (``website/assets/archive``), renders an exact 16px proof for each one,
-writes ``catalog.json``, regenerates ``website/archive/index.html`` and the
-marquee/finalist blocks on the homepage between marker comments.
+writes ``catalog.json`` and regenerates ``website/archive/index.html``. The class
+photo on the homepage draws on the same catalog through ``build_picture_day.py``.
 
 Run it from the repository root::
 
@@ -35,7 +35,6 @@ WORK = ROOT / "work" / "iconflow-logo-refresh"
 ASSETS = ROOT / "website" / "assets" / "archive"
 CATALOG = ASSETS / "catalog.json"
 ARCHIVE_PAGE = ROOT / "website" / "archive" / "index.html"
-HOME_PAGE = ROOT / "website" / "index.html"
 SELECTION = WORK / "selection-catalog.json"
 
 # Public round order. ``dir`` is relative to WORK; ``extra`` adds second-pass
@@ -86,10 +85,6 @@ STORIES = {
 SELECTION_ROUND = {2: "living-care", 3: "expanded-living", 4: "hidden-brand", 5: "orchard-garden", 6: "canopy-cargo"}
 SELECTION_SOURCE_OVERRIDES = {"round-6-canopy-cargo/master.svg": "canopy-cargo/tomato-proof-chute-finalist"}
 
-MARQUEE_START = "<!-- archive-marquee:start -->"
-MARQUEE_END = "<!-- archive-marquee:end -->"
-FINALISTS_START = "<!-- archive-finalists:start -->"
-FINALISTS_END = "<!-- archive-finalists:end -->"
 
 
 def letters(text: str) -> str:
@@ -334,31 +329,6 @@ def esc(text: str) -> str:
     return html.escape(text, quote=True)
 
 
-def marquee_html(catalog: dict) -> str:
-    import random
-
-    # Deterministic shuffle so every row mixes rounds and the first visible
-    # tiles are not the monochrome machines; the seed keeps rebuilds stable.
-    entries = list(catalog["entries"])
-    random.Random(20260821).shuffle(entries)
-    rows: list[list[dict]] = [[], [], []]
-    for index, entry in enumerate(entries):
-        rows[index % 3].append(entry)
-    out = [MARQUEE_START]
-    for row_index, row in enumerate(rows, start=1):
-        loading = "eager" if row_index == 1 else "lazy"
-        tiles = "".join(
-            f'<a class="archive-tile" href="/archive/#{esc(e["id"])}" aria-label="{esc(e["name"])} — open in the archive with its exact 16px proof">'
-            f'<img src="{esc(e["svg"])}" width="84" height="84" alt="" loading="{loading}" decoding="async"></a>'
-            for e in row
-        )
-        # One track per row; archive.js clones it for the seamless loop, and the
-        # animation only runs under html.js, so the static page stays honest.
-        out.append(f'<div class="archive-row archive-row-{row_index}"><div class="archive-track">{tiles}</div></div>')
-    out.append(MARQUEE_END)
-    return "\n".join(out)
-
-
 def finalists_html(catalog: dict) -> str:
     picks = [e for e in catalog["entries"] if e["status"] in ("production", "gated", "promoted")]
     order = {"production": 0, "gated": 1, "promoted": 1}
@@ -376,13 +346,7 @@ def finalists_html(catalog: dict) -> str:
     counts = catalog["counts"]
     tally = (f'<p class="archive-tally">{counts["directions"]} directions · {counts["rounds"]} rounds · '
              f'{counts["gated"]} passed review or were promoted, including the current temporary mark</p>')
-    return "\n".join([FINALISTS_START, tally, '<div class="finalist-strip">', *cards, "</div>", FINALISTS_END])
-
-
-def splice(document: str, start: str, end: str, block: str) -> str:
-    head, rest = document.split(start, 1)
-    _, tail = rest.split(end, 1)
-    return head + block + tail
+    return "\n".join([tally, '<div class="finalist-strip">', *cards, "</div>"])
 
 
 HERO_PICKS = [
@@ -460,8 +424,8 @@ def archive_page(catalog: dict) -> str:
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css?v=20261101a">
-  <link rel="stylesheet" href="/archive.css?v=20261101a">
+  <link rel="stylesheet" href="/styles.css?v=20261231a">
+  <link rel="stylesheet" href="/archive.css?v=20261231a">
   <script type="application/ld+json">
   {{
    "@context": "https://schema.org",
@@ -472,8 +436,8 @@ def archive_page(catalog: dict) -> str:
    "isPartOf": {{ "@id": "https://ai-iconflow.com/#website" }}
   }}
   </script>
-  <script src="/app.js?v=20260821c" defer></script>
-  <script src="/archive.js?v=20260821c" defer></script>
+  <script src="/app.js?v=20261231a" defer></script>
+  <script src="/archive.js?v=20261231a" defer></script>
 </head>
 <body class="archive-body">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -514,7 +478,7 @@ def archive_page(catalog: dict) -> str:
 
     <section id="finalists" class="section-shell archive-finalists reveal">
       <div class="round-head"><h2>The ones that passed review, and the current mark</h2><p>Each of these passed the complete draft-local target gate: clean <code>check</code>, static review, exact color tray and alpha template, a receipt bound to the SVG hash, and <code>ship</code> with every rubric axis at 4/5 or better (legibility / distinctiveness / balance / color / scalability / craft).</p></div>
-{finalists_html(catalog).replace(FINALISTS_START, "").replace(FINALISTS_END, "")}
+{finalists_html(catalog)}
     </section>
 
     <div id="rounds" class="section-shell archive-rounds">
@@ -541,7 +505,7 @@ def archive_page(catalog: dict) -> str:
   </dialog>
 
   <footer class="site-footer section-shell">
-    <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>One master. Every surface.</span></div></div>
+    <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>Still itself at 16 pixels.</span></div></div>
     <p>Apache-2.0 code · archive artwork is IconFlow identity material, subject to the trademark policy.</p>
     <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/gallery/">Gallery</a><a href="/how-icons-are-made/">How it's made</a><a href="/reference/icon-sizes/">Icon sizes</a><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/TRADEMARKS.md">Trademark</a><a href="https://github.com/snowyukitty/ai-iconflow">Source</a></nav>
     <!-- i18n:switch --><!-- /i18n:switch -->
@@ -554,10 +518,6 @@ def archive_page(catalog: dict) -> str:
 def write_html(catalog: dict) -> None:
     ARCHIVE_PAGE.parent.mkdir(parents=True, exist_ok=True)
     write_text(ARCHIVE_PAGE, archive_page(catalog))
-    home = HOME_PAGE.read_text(encoding="utf-8")
-    home = splice(home, MARQUEE_START, MARQUEE_END, marquee_html(catalog))
-    home = splice(home, FINALISTS_START, FINALISTS_END, finalists_html(catalog))
-    write_text(HOME_PAGE, home)
 
 
 # ------------------------------------------------------------------- verify
@@ -589,14 +549,6 @@ def verify() -> int:
         problems.append("counts.directions disagrees with entries")
     if sum(1 for e in entries if e["status"] == "production") != 1:
         problems.append("exactly one production entry expected")
-    home = HOME_PAGE.read_text(encoding="utf-8")
-    if MARQUEE_START not in home or FINALISTS_START not in home:
-        problems.append("homepage markers missing")
-    else:
-        marquee = home.split(MARQUEE_START, 1)[1].split(MARQUEE_END, 1)[0]
-        for e in entries:
-            if marquee.count(f'href="/archive/#{e["id"]}"') != 1:
-                problems.append(f"{e['id']} not in homepage marquee exactly once")
     page = ARCHIVE_PAGE.read_text(encoding="utf-8") if ARCHIVE_PAGE.is_file() else ""
     for e in entries:
         if f'id="{e["id"]}"' not in page:

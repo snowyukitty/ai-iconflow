@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><title>Painted studio backdrop (source for scripts/build_picture_day.py)</title>
+<!-- The mottled canvas every school photographer owns: three blues scumbled over each other, a brighter pool of light, a sweep onto the floor. -->
+<style>*{margin:0}body{width:1280px;height:760px;background:transparent}svg{display:block}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760">
+  <defs>
+    <filter id="scumble" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".0052 .0078" numOctaves="4" seed="16"/>
+      <feColorMatrix values="0 0 0 0 .60  0 0 0 0 .84  0 0 0 0 .98  2.6 1.4 0 0 -1.72"/>
+    </filter>
+    <filter id="deep" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".0062 .0044" numOctaves="4" seed="64"/>
+      <feColorMatrix values="0 0 0 0 .11  0 0 0 0 .37  0 0 0 0 .80  2.4 1.8 0 0 -1.95"/>
+    </filter>
+    <filter id="bristle" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".012 .19" numOctaves="3" seed="7"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 1.5 0 0 -.62"/>
+    </filter>
+    <filter id="weave" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="3"/>
+      <feColorMatrix values="0 0 0 0 .04  0 0 0 0 .14  0 0 0 0 .38  0 0 1.2 0 -.42"/>
+    </filter>
+    <filter id="edge" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter>
+    <radialGradient id="pool" cx=".5" cy=".42" r=".62"><stop offset="0" stop-color="#bfeaff" stop-opacity=".85"/><stop offset=".55" stop-color="#8fd3ff" stop-opacity=".28"/><stop offset="1" stop-color="#8fd3ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sweep" x2="0" y2="1"><stop offset="0" stop-color="#0d3d8f" stop-opacity="0"/><stop offset=".55" stop-color="#0d3d8f" stop-opacity=".30"/><stop offset="1" stop-color="#0d3d8f" stop-opacity=".02"/></linearGradient>
+    <clipPath id="cloth"><path d="M22 14H1258L1262 560C1264 640 1270 700 1278 752H2C10 700 16 640 18 560Z"/></clipPath>
+  </defs>
+  <g filter="url(#edge)"><g clip-path="url(#cloth)">
+    <rect width="1280" height="760" fill="#3f93e8"/>
+    <rect width="1280" height="760" filter="url(#deep)" opacity=".62"/>
+    <rect width="1280" height="760" filter="url(#scumble)" opacity=".8"/>
+    <rect width="1280" height="760" fill="url(#pool)"/>
+    <rect width="1280" height="760" filter="url(#bristle)" opacity=".34"/>
+    <rect y="520" width="1280" height="150" fill="url(#sweep)"/>
+    <rect width="1280" height="760" filter="url(#weave)" opacity=".20"/>
+  </g></g>
+</svg>

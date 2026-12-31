@@ -1,34 +1,5 @@
-// Living archive: pause the homepage marquee when it is off screen, and drive
-// the filters, deep links, and detail dialog on /archive/.
+// Living archive: the filters, deep links, and detail dialog on /archive/.
 (() => {
-  const marquee = document.querySelector('[data-archive-marquee]');
-  if (marquee) {
-    // Clone each track once so the CSS translateX(-100%) loop is seamless.
-    marquee.querySelectorAll('.archive-track').forEach((track) => {
-      const copy = track.cloneNode(true);
-      copy.setAttribute('aria-hidden', 'true');
-      copy.querySelectorAll('a').forEach((link) => { link.tabIndex = -1; });
-      track.after(copy);
-    });
-  }
-  const toggle = document.querySelector('[data-marquee-toggle]');
-  if (marquee && toggle) {
-    toggle.addEventListener('click', () => {
-      const paused = !marquee.classList.contains('is-paused');
-      marquee.classList.toggle('is-paused', paused);
-      toggle.setAttribute('aria-pressed', String(paused));
-      toggle.textContent = paused
-        ? (toggle.dataset.labelResume || 'Resume')
-        : (toggle.dataset.labelPause || 'Pause');
-    });
-  }
-  if (marquee && 'IntersectionObserver' in window) {
-    const watch = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => marquee.classList.toggle('is-offscreen', !entry.isIntersecting));
-    }, { threshold: 0.05 });
-    watch.observe(marquee);
-  }
-
   const body = document.querySelector('.archive-body');
   if (!body) return;
 

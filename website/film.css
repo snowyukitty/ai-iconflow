@@ -1,9 +1,6 @@
 /* Homepage-only: the #film band, kept out of styles.css so other pages do not pay for it.
    A dark matte around a warm frame. The cover is the poster and the play
    affordance in one button; native controls take over once it plays. */
-.hero-film-link { display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; color: var(--text-secondary); font-size: .88rem; font-weight: var(--weight-ui); text-decoration: none; }
-.hero-film-link:hover { color: var(--text-primary); }
-.hero-film-dot { width: 0; height: 0; border-block: 5px solid transparent; border-inline-start: 8px solid var(--coral); }
 .film-section { padding: 130px 0 40px; }
 .film-heading { margin-bottom: 44px; }
 .film-heading code, .film-meta code { font-size: max(.6875rem, .92em); }
@@ -16,7 +13,7 @@ html:not(.js) .film-cover { display: none; }
 .film-cover img { transition: transform 1.2s cubic-bezier(.2,.7,.2,1), filter .6s; }
 .film-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(25,26,32,0) 55%, rgba(25,26,32,.55)); pointer-events: none; }
 
-.film-play { position: absolute; z-index: 1; left: 28px; bottom: 26px; display: inline-flex; align-items: center; gap: 14px; padding: 9px 20px 9px 9px; border: 1px solid rgba(255,244,232,.24); border-radius: var(--radius-pill); color: var(--text-primary); background: rgba(25,26,32,.62); font-family: var(--mono); font-size: .8rem; font-weight: var(--weight-ui); letter-spacing: .06em; transition: background .3s, transform .3s; }
+.film-play { position: absolute; z-index: 1; left: 28px; bottom: 26px; display: inline-flex; align-items: center; gap: 14px; padding: 9px 20px 9px 9px; border: 1px solid rgba(255,244,232,.24); border-radius: var(--radius-pill); color: var(--text-primary); background: rgba(25,26,32,.62); font-family: var(--mono); font-size: .8rem; font-weight: var(--weight-ui); transition: background .3s, transform .3s; }
 .film-cover:hover .film-play, .film-cover:focus-visible .film-play { background: rgba(25,26,32,.8); transform: translateY(-2px); }
 .film-cover:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
 .film-play-icon { position: relative; width: 40px; height: 40px; border-radius: var(--radius-pill); background: var(--coral); }
@@ -24,12 +21,12 @@ html:not(.js) .film-cover { display: none; }
 .film-frame.is-playing .film-cover { opacity: 0; visibility: hidden; transition: opacity .5s, visibility 0s .5s; }
 .film-end { position: absolute; z-index: 2; top: 30px; right: 30px; display: flex; flex-wrap: wrap; gap: 12px; }
 .film-end[hidden] { display: none; }
-.film-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 0; padding: 16px 8px 4px; color: var(--text-tertiary); font-family: var(--mono); font-size: .74rem; letter-spacing: .03em; }
+.film-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 0; padding: 16px 8px 4px; color: var(--text-secondary); font-size: .95rem; letter-spacing: .03em; }
 .film-download { color: var(--text-secondary); text-decoration-color: rgba(255,244,232,.3); text-underline-offset: 3px; }
 .film-download:hover { color: var(--text-primary); }
 .film-size { margin-left: .6em; color: var(--text-tertiary); }
 .film-transcript { max-width: 760px; margin: 22px 8px 0; color: var(--text-tertiary); font-size: .92rem; }
-.film-transcript summary { width: fit-content; cursor: pointer; color: var(--text-tertiary); font-family: var(--mono); font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; }
+.film-transcript summary { width: fit-content; cursor: pointer; color: var(--text-secondary); font-size: .95rem; }
 .film-transcript p { margin: 12px 0 0; }
 .film-video::cue { font-family: var(--sans); font-size: max(.6875rem, 1.05em); line-height: 1.35; color: #fff4e8; background: rgba(25,26,32,.72); }
 @media (max-width: 760px) {

@@ -59,11 +59,12 @@ class Language:
 
 
 LANGUAGES = (
-    Language("en", "", "English", "EN"),
-    Language("es", "/es", "Español", "ES"),
-    Language("ja", "/ja", "日本語", "日本語"),
-    Language("zh-Hant", "/zh-hant", "繁體中文", "繁體"),
-    Language("zh-Hans", "/zh-hans", "简体中文", "简体"),
+    Language("en", "", "English", "en"),
+    Language("es", "/es", "Español", "es"),
+    Language("ja", "/ja", "日本語", "ja"),
+    # Two scripts are offered, so both are named; plain "zh" is Traditional.
+    Language("zh-Hant", "/zh-hant", "繁體中文", "zh"),
+    Language("zh-Hans", "/zh-hans", "简体中文", "zh-Hans"),
 )
 SOURCE_LANGUAGE = LANGUAGES[0]
 TARGETS = LANGUAGES[1:]
@@ -732,15 +733,28 @@ def alternates_block(route: str, indent: str = "  ") -> str:
     return "\n".join(lines)
 
 
-def switch_block(route: str, current: Language = SOURCE_LANGUAGE) -> str:
+def switch_block(route: str, current: Language = SOURCE_LANGUAGE, label: str = "Language") -> str:
     links = []
     for language in LANGUAGES:
         current_mark = ' aria-current="true"' if language.code == current.code else ""
         links.append(
             f'<a lang="{language.code}" hreflang="{language.code}" translate="no" '
-            f'href="{language_path(language, route)}"{current_mark}>{language.short}</a>'
+            f'href="{language_path(language, route)}"{current_mark}><b>{language.short}</b> {language.endonym}</a>'
         )
-    return '<nav class="lang-switch" data-lang-switch aria-label="Language">' + "".join(links) + "</nav>"
+    return (f'<nav class="lang-switch" data-lang-switch aria-label="{label}">'
+            f'<details class="lang-menu"><summary aria-label="{current.short} {current.endonym}, {label}">'
+            f'{current.short}</summary><div class="lang-list">' + "".join(links) + "</div></details></nav>")
+
+
+SWITCH = re.compile(r'<nav class="lang-switch" data-lang-switch aria-label="([^"]*)">.*?</nav>', re.S)
+
+
+def localise_switches(document: str, route: str, language: Language) -> str:
+    """The trigger names the current language; Chinese pages preload their own display face."""
+    if language.code.startswith("zh"):
+        document = document.replace('rel="preload" href="/assets/fonts/display-latin-ja.woff2"',
+                                    'rel="preload" href="/assets/fonts/display-zh.woff2"')
+    return SWITCH.sub(lambda match: switch_block(route, language, match[1]), document)
 
 
 def replace_between(text: str, markers: tuple[str, str], body: str) -> str:
@@ -940,7 +954,7 @@ def render(language: Language, strings: dict[str, str]) -> tuple[dict[str, str],
         parser = Rewriter(page, language, strings)
         parser.feed((SITE / page.source).read_text(encoding="utf-8"))
         parser.close()
-        outputs[f"{language.directory}/{page.source}"] = parser.result()
+        outputs[f"{language.directory}/{page.source}"] = localise_switches(parser.result(), page.route, language)
         missing.extend(parser.missing)
         problems.extend(parser.problems)
     return outputs, missing, problems

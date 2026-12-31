@@ -154,6 +154,32 @@ class WebsiteContractTests(unittest.TestCase):
         parser.feed((SITE / name).read_text(encoding="utf-8"))
         return parser
 
+    def test_picture_day_matches_its_sources_and_answers_the_visitor(self) -> None:
+        from scripts import build_picture_day
+        self.assertEqual([], build_picture_day.verify())
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        sitters = re.findall(r'data-sitter="([^"]+)"', home)
+        faces = re.findall(r'data-face="([^"]+)"', home)
+        self.assertEqual(sorted(sitters), sorted(faces))       # everybody in the photo is on the proof sheet
+        self.assertEqual(len(sitters), len(set(sitters)))
+        script = (SITE / "picture-day.js").read_text(encoding="utf-8")
+        self.assertIn("prefers-reduced-motion", script)
+        self.assertNotRegex(script, r"fetch\(|sendBeacon|localStorage")
+        self.assertEqual((1200, 630), png_size(SITE / "assets" / "marketing" / "picture-day-1200x630.png"))
+
+    def test_first_visit_language_runs_on_the_english_root_only(self) -> None:
+        script = (SITE / "first-visit.js").read_text(encoding="utf-8")
+        self.assertIn("if (location.pathname !== '/') return;", script)
+        self.assertIn("JP: '/ja/', TW: '/zh-hant/'", script)
+        self.assertEqual(["/cdn-cgi/trace"], re.findall(r"fetch\('([^']+)'", script))
+        pages = [page for page in SITE.rglob("*.html") if "first-visit.js" in page.read_text(encoding="utf-8")]
+        self.assertIn(SITE / "index.html", pages)
+
+    def test_no_page_hides_its_content_until_scroll(self) -> None:
+        for sheet in SITE.rglob("*.css"):
+            with self.subTest(sheet=sheet.name):
+                self.assertNotRegex(sheet.read_text(encoding="utf-8"), r"\.reveal[^{]*\{[^}]*opacity: 0")
+
     def test_required_deploy_files_exist(self) -> None:
         for name in (
             "index.html",
@@ -161,7 +187,14 @@ class WebsiteContractTests(unittest.TestCase):
             "styles.css",
             "home.css",
             "app.js",
-            "hero.js",
+            "picture-day.js",
+            "picture-day-cast.css",
+            "first-visit.js",
+            "assets/fonts/display-latin-ja.woff2",
+            "assets/fonts/display-zh.woff2",
+            "assets/fonts/OFL-DelaGothicOne.txt",
+            "assets/fonts/OFL-ChironGoRoundTC.txt",
+            "assets/marketing/picture-day-1200x630.png",
             "site.webmanifest",
             "robots.txt",
             "llms.txt",
@@ -479,7 +512,7 @@ class WebsiteContractTests(unittest.TestCase):
         guide = guide_path.read_text(encoding="utf-8")
         parser = self.parse("getting-started/index.html")
 
-        self.assertLess(guide_path.stat().st_size, 25_000)
+        self.assertLess(guide_path.stat().st_size, 26_000)   # includes two language menus
         self.assertLess(guide_css.stat().st_size + shared_css.stat().st_size, 60_000)
         self.assertLess(shared_script.stat().st_size, 8_000)
         self.assertEqual([], parser.images_without_dimensions)
@@ -962,7 +995,7 @@ class WebsiteContractTests(unittest.TestCase):
         self.assertIn(f"{CANONICAL_ORIGIN}/forge/", (SITE / "sitemap.xml").read_text(encoding="utf-8"))
         home = (SITE / "index.html").read_text(encoding="utf-8")
         self.assertIn('<a href="/forge/">Icon Forge</a>', home)                  # nav
-        self.assertIn('href="/forge/"><span class="button-cube"', home)          # hero
+        self.assertIn('class="tool-forge" href="/forge/"', home)              # darkroom
         self.assertIn('href="/forge/"', (SITE / "xray" / "index.html").read_text(encoding="utf-8"))
         self.assertIn("/forge/", (SITE / "llms.txt").read_text(encoding="utf-8"))
         self.assertEqual((1200, 630), png_size(SITE / "assets" / "marketing" / "forge-1200x630.png"))
@@ -1048,7 +1081,7 @@ class WebsiteContractTests(unittest.TestCase):
         for page in ("index.html", "es/index.html", "ja/index.html", "zh-hant/index.html", "zh-hans/index.html"):
             with self.subTest(page=page):
                 html = (SITE / page).read_text(encoding="utf-8")
-                film = html[html.index('id="film"'):html.index('class="problem-band"')]
+                film = html[html.index('id="film"'):html.index('id="remix"')]
                 sources = re.findall(r'<source src="/media/film/([^"]+)" type=', film)
                 self.assertEqual(sources, [manifest["files"]["webm"], manifest["files"]["mp4"]])   # AV1 first, H.264 always
                 self.assertIn('preload="none"', film)
@@ -1296,8 +1329,8 @@ class InternationalisationContractTests(unittest.TestCase):
                 self.assertIn("iconflow demo --setup", guide)
                 self.assertIn("--out iconflow-demo", guide)
                 self.assertIn("iconflow review", guide)
-                self.assertIn("master.svg", home)
-                self.assertIn("/assets/proof/icon-16.png", home)
+                self.assertIn("favicon.ico", home)
+                self.assertIn("/assets/archive/expanded-living/petal-haypile-16.png", home)
                 # The 137 archive readings stay English until a later phase.
                 self.assertIn('id="expanded-living-petal-haypile"', archive)
                 # The hedge itself is translated; what must survive verbatim is
@@ -1375,7 +1408,7 @@ class InternationalisationContractTests(unittest.TestCase):
                                   "  Cache-Control: public, max-age=0, must-revalidate", headers)
         self.assertNotIn("'unsafe-inline'", headers)
 
-    def test_cjk_typography_is_system_only_and_untracked(self) -> None:
+    def test_cjk_reading_text_is_system_only_and_headings_are_self_hosted(self) -> None:
         css = (SITE / "styles.css").read_text(encoding="utf-8")
         for selector, face in ((":lang(ja)", "Hiragino Sans"),
                                (":lang(zh-Hant)", "PingFang TC"),
@@ -1383,8 +1416,13 @@ class InternationalisationContractTests(unittest.TestCase):
             with self.subTest(selector=selector):
                 self.assertIn(f"{selector} {{ --sans:", css)
                 self.assertIn(face, css)
-        # No webfont may be fetched: the CSP allows font-src 'self' only.
-        self.assertNotIn("@font-face", css)
+        # Only the two display faces are served, and only from this origin.
+        faces = re.findall(r'@font-face \{[^}]*src: url\("([^"]+)"\)', css)
+        self.assertEqual(["/assets/fonts/display-latin-ja.woff2", "/assets/fonts/display-zh.woff2"], faces)
+        for face in faces:
+            self.assertLess((SITE / face.lstrip("/")).stat().st_size, 130_000)
+        from scripts import build_site_fonts
+        self.assertEqual([], build_site_fonts.check())   # every heading character is in its subset
         self.assertNotIn("fonts.googleapis.com", css)
         self.assertNotIn("fonts.gstatic.com", css)
         # The display type is tracked tight for Latin; CJK must reset it.
@@ -1394,10 +1432,8 @@ class InternationalisationContractTests(unittest.TestCase):
     def test_page_copy_lives_in_the_markup_not_in_the_scripts(self) -> None:
         """Every visitor-facing script string reads a data-label with a fallback."""
         for name, labels in (
-            ("app.js", ("labelClose", "labelOpen", "labelStaleTitle", "labelApprovedCopy",
-                        "labelCopied", "labelSelected", "labelCopy")),
-            ("hero.js", ("labelNative", "labelGate", "labelPixels", "labelVector")),
-            ("archive.js", ("labelResume", "labelPause", "labelShown", "labelAxes")),
+            ("app.js", ("labelClose", "labelOpen", "labelCopied", "labelSelected", "labelCopy")),
+            ("archive.js", ("labelShown", "labelAxes")),
             ("playground.js", ("labelCardOn", "labelCardOff")),
         ):
             script = (SITE / name).read_text(encoding="utf-8")
@@ -1406,8 +1442,6 @@ class InternationalisationContractTests(unittest.TestCase):
                     self.assertIn(label, script)
         home = (SITE / "index.html").read_text(encoding="utf-8")
         self.assertIn('data-label-open="Open navigation"', home)
-        self.assertIn('data-label-rail="drag · 16px → source"', home)
-        self.assertIn("content: attr(data-label-rail)", (SITE / "home.css").read_text(encoding="utf-8"))
 
     def test_catalogs_are_complete_reviewed_and_free_of_english_leftovers(self) -> None:
         source = json.loads((SITE / "i18n" / "en.json").read_text(encoding="utf-8"))["strings"]

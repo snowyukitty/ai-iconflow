@@ -46,7 +46,7 @@ SITE = ROOT / "website"
 PAGE = SITE / "reference" / "icon-sizes" / "index.html"
 ORIGIN = "https://ai-iconflow.com"
 ROUTE = "/reference/icon-sizes/"
-ASSET_VERSION = "20261101a"
+ASSET_VERSION = "20261231a"
 
 TITLE = "App icon and favicon sizes — every file each platform needs (2026)"
 DESCRIPTION = (
@@ -683,7 +683,7 @@ def render() -> str:
     </section>
 
     <section class="ref-cta section-shell">
-      <div><p class="section-kicker">One master. Every surface.</p><h2>Stop exporting.<br>Start proving.</h2></div>
+      <div><p class="section-kicker">Still itself at 16 pixels.</p><h2>Stop exporting.<br>Start proving.</h2></div>
       <div>
         <p>Everything on this page is one command away, and the first run is a genuine gated ship rather than a render.</p>
         {code_block(DEMO_COMMAND)}
@@ -693,7 +693,7 @@ def render() -> str:
   </main>
 
   <footer class="site-footer section-shell">
-    <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>One master. Every surface.</span></div></div>
+    <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>Still itself at 16 pixels.</span></div></div>
     <p>Generated from <code>iconflow/build.py</code>. If the tool changes, this page changes or CI fails.</p>
     <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/getting-started/">Guide</a><a href="/reference/tray-icons/">Tray icons</a><a href="/how-icons-are-made/">How it's made</a><a href="/gallery/">Gallery</a><a href="/archive/">Archive</a><a href="https://github.com/snowyukitty/ai-iconflow">Source</a></nav>
   </footer>
