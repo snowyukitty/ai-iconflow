@@ -268,7 +268,7 @@ def sheet_html(sizes) -> str:
     order = [who for _, _, row in ROWS for who, _ in row]
     order = [who or PHOTOGRAPHER for who in order] + [SHY, LATE]
     return "\n".join(
-        f'<button type="button" class="face" data-face="{who}" aria-label="{esc(known[who]["name"])}">'
+        f'<button type="button" class="face" data-face="{who}" aria-pressed="false" aria-label="{esc(known[who]["name"])}">'
         f'<img src="{known[who]["proof16"]}" width="16" height="16" alt=""></button>' for who in order)
 
 

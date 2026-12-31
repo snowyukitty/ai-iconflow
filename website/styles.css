@@ -365,3 +365,12 @@ html:lang(ja) :is(h1, h2) { word-break: auto-phrase; }
 .absent-seat img { position: absolute; right: 34px; bottom: 34px; width: 150px; height: auto; animation: peek 6s cubic-bezier(.3,1.5,.5,1) 1s 2 both; }
 @keyframes peek { 0%, 62%, 100% { transform: none; } 70%, 88% { transform: translateY(64%); } }
 .absent-body .hero-actions { justify-content: center; }
+
+/* A sideways phone is shorter than the menu. */
+@media (max-width: 1000px) { .site-nav { max-height: calc(100dvh - 96px); overflow-y: auto; } }
+/* Without script nothing can open the menu, so it is simply open. */
+@media (max-width: 1000px) and (scripting: none) {
+  .menu-button { display: none; }
+  .site-header { position: relative; top: auto; flex-wrap: wrap; height: auto; padding-block: 10px; }
+  .site-nav { position: static; display: flex; order: 9; flex: 1 0 100%; flex-flow: row wrap; width: 100%; max-height: none; border: 0; }
+}

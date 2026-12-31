@@ -62,6 +62,7 @@
     shutter.setAttribute('aria-disabled', 'true');   // not disabled: that would drop the keyboard's place
     const first = !stage.classList.contains('is-shot');
     sheet.classList.add('is-away');
+    sheet.inert = true;                     // gone means gone for the keyboard too
     if (!first) {
       // Nobody ever holds the same pose twice.
       sitters.forEach((sitter) => sitter.classList.toggle('is-turned', Math.random() < .28));
@@ -92,6 +93,7 @@
     sheet.hidden = false;
     void sheet.offsetWidth;                 // let the entrance start from the camera
     sheet.classList.remove('is-away');
+    sheet.inert = false;
     status.textContent = status.dataset.labelDone;
     shutter.textContent = shutter.dataset.labelAgain;
     shutter.removeAttribute('aria-disabled');
@@ -110,13 +112,20 @@
     });
   };
 
+  // Layout position, so a transform still running does not count.
+  const restingPlace = () => {
+    const parent = sheet.offsetParent.getBoundingClientRect();
+    const left = parent.left + sheet.offsetLeft;
+    const top = parent.top + sheet.offsetTop;
+    return { left, top, right: left + sheet.offsetWidth, bottom: top + sheet.offsetHeight };
+  };
+
   // The paper lies over some of the front rows and the camera over others.
   const isCovered = (sitter) => {
     const box = sitter.getBoundingClientRect();
     const middle = box.top + box.height * .4;
     if (!box.width || middle < 90 || middle > innerHeight) return true;
-    return [sheet, find('camera')].some((thing) => {
-      const over = thing.getBoundingClientRect();
+    return [restingPlace(), find('camera').getBoundingClientRect()].some((over) => {
       const across = Math.min(box.right, over.right) - Math.max(box.left, over.left);
       const down = Math.min(box.bottom, over.bottom) - Math.max(box.top, over.top);
       return across > 0 && down > 0 && across * down > box.width * box.height * .3;
@@ -139,6 +148,7 @@
     wear(pixels.replace('-16.png', '.svg'), pixels);
     const tab = window.matchMedia('(hover: hover) and (min-width: 761px)').matches;
     note.textContent = (tab ? note.dataset.labelTab : note.dataset.labelHeard).replace('{name}', face.getAttribute('aria-label'));
+    status.textContent = note.textContent;
   };
 
   shutter.addEventListener('click', takePhoto);

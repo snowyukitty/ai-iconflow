@@ -184,9 +184,9 @@ html:lang(ja) .opening h1, html:lang(zh-Hant) .opening h1, html:lang(zh-Hans) .o
 }
 .no-script { max-width: 40em; margin: 0 0 28px; padding: 16px 20px; border: 2px solid var(--sun); border-radius: 12px; }
 /* Without script the camera is a prop. */
-html:not(.js) .shutter { display: none; }
+@media (scripting: none) { .shutter { display: none; } }
 @media (min-width: 561px) and (max-width: 900px) {
-  .stage { width: 620px; margin-inline: auto; }
-  .studio::before { height: auto; top: 520px; }
-  .camera { margin-top: -178px; }
+  .stage { width: min(620px, 100%); margin-inline: auto; }
+  .studio::before { height: auto; top: min(520px, 84vw); }
+  .camera { margin-top: max(-212px, -34vw); }
 }
