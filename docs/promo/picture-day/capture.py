@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 # SPDX-FileCopyrightText: 2026 snowyukitty · https://ai-iconflow.com
-"""Film the homepage's photo being taken, for a social post.
+"""Capture picture day from the working homepage for local review.
 
 Everything on screen is the real page. The pointer is drawn in, because a
 headless browser has none. Needs ffmpeg. Output goes to the ignored work/:
@@ -19,7 +19,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[3]
-OUT = ROOT / "work" / "picture-day-film"
+OUT = ROOT / "work" / "picture-day-breach"
 POINTER = """() => {
   const NS = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(NS, 'svg'); const path = document.createElementNS(NS, 'path');
@@ -66,14 +66,19 @@ def main() -> None:
             page.mouse.down()
             page.mouse.up()
 
-        page.mouse.move(760, 420)
+        page.mouse.move(1390, 830)
         session.send("Page.startScreencast", {"format": "jpeg", "quality": 92, "everyNthFrame": 1})
         page.wait_for_timeout(900)
         press("[data-shutter]")
-        page.wait_for_timeout(3900)
-        for who in ("living-care-frill-friend-refined", "hidden-brand-tapir-ford", "expanded-living-petal-haypile"):
+        page.mouse.move(1366, 800, steps=8)
+        page.locator(".studio.has-print .sheet:not([inert])").wait_for(state="visible")
+        page.wait_for_timeout(1150)
+        for who in ("whale-breach", "shared-umbrella", "expanded-living-petal-haypile"):
             press(f'[data-face="{who}"]', 14)
-            page.wait_for_timeout(1250)
+            page.mouse.move(356, 824, steps=14)
+            page.wait_for_timeout(1100)
+            if not page.locator(f'[data-sitter="{who}"].is-called').count():
+                raise RuntimeError(f"{who} did not answer")
         session.send("Page.stopScreencast")
         browser.close()
     server.shutdown()
@@ -82,6 +87,8 @@ def main() -> None:
         (OUT / f"f{n:04}.jpg").write_bytes(data)
         length = (frames[n + 1][0] if n + 1 < len(frames) else stamp + .8) - stamp
         lines += [f"file 'f{n:04}.jpg'", f"duration {max(length, .001):.4f}"]
+    # The concat demuxer needs a following frame to honour the last duration.
+    lines.append(f"file 'f{len(frames) - 1:04}.jpg'")
     (OUT / "frames.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-i", str(OUT / "frames.txt"),
                     "-vf", "fps=30,format=yuv420p", "-c:v", "libx264", "-crf", "18", "-movflags", "+faststart",

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="146" viewBox="0 0 170 146">
+  <title>The first splash</title>
+  <g fill="#a5f6e9">
+    <path d="M163 130Q139 82 90 50Q33 8 15 38C8 49 20 68 50 68Q109 71 163 130Z"/>
+    <path d="M87 96Q43 75 34 97Q26 129 87 96Z"/>
+    <path d="M137 63Q142 16 125 12C105 8 106 39 137 63Z"/>
+  </g>
+  <path d="M24 45Q28 31 53 43" fill="none" stroke="#fffdf3" stroke-width="7" stroke-linecap="round"/>
+</svg>

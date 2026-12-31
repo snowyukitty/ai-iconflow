@@ -3,18 +3,24 @@
      Reusing this prose requires attribution and the same license.
      Applying the methods it describes requires nothing: icons you design
      with IconFlow are entirely yours. See LICENSES.md section 1. -->
-# Picture day: launch kit
+# Picture day
 
-Drafts. Nothing here has been posted. The owner decides what goes out, where
-and when.
+The current photo catches a whale breaking into the shot. The five frames
+are four gallery marks and Petal Haypile. Run `capture.py` to record the
+shutter and the working proof sheet locally. This writes a separate movie and
+leaves the December recording alone.
 
 | File | Use |
 |---|---|
 | `docs/assets/marketing/picture-day-1200x630.png` | link preview, README, wide posts |
 | `docs/assets/marketing/picture-day-1080x1080.png` | square posts |
-| `work/picture-day-film/picture-day-1440x900.mp4` | eleven silent seconds of the real page; make it with `capture.py` |
+| `work/picture-day-breach/picture-day-1440x900.mp4` | silent local recording of the current page |
 
-Lead with the film. The photo being taken says it faster than a sentence does.
+## December drafts, archived
+
+The drafts below describe the previous class photo and its recording in
+`work/picture-day-film/`. The count and directions no longer apply to the
+current page. Nothing here has been posted. The owner decides what goes out.
 
 ## Short post
 

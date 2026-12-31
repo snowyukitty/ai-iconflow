@@ -76,8 +76,10 @@ def main(argv: list[str]) -> int:
         expect(download.value.suggested_filename == "my-icon.zip", "project kit downloads", download.value.suggested_filename)
 
         home = browser.new_page()
-        home.goto(f"{base}/", wait_until="load")
-        expect(home.locator('a[href="/forge/"] .button-cube').count() == 1, "homepage hero links the Forge")
+        home.goto(f"{base}/?lang=chosen", wait_until="load")
+        for landmark in ("nav", "main"):
+            link = home.locator(f'{landmark} a[href="/forge/"]')
+            expect(link.count() == 1 and link.is_visible(), f"homepage {landmark} links the Forge")
         browser.close()
 
     own = [p for p in problems if not any(b in p for b in BEACON)]

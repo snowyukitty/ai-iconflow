@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="110" viewBox="-43 -56 86 110">
+  <title>A clip for the backdrop</title>
+  <g transform="translate(0 0) rotate(0)" stroke="#202235" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-21 11L-14-34Q-8-48 2-47Q20-47 21-32L18 12" fill="none" stroke-width="7"/>
+    <path d="M-37 10Q-37 2-27 2H28Q37 2 37 10L31 46H-31Z" fill="#36334c" stroke-width="6"/>
+    <path d="M-29 16H29M-29 40H29" stroke-width="7"/>
+    <path d="M-24 28H6" stroke="#797f9e" stroke-width="6"/>
+  </g>
+</svg>

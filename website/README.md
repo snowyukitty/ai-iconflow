@@ -31,16 +31,30 @@ commands they qualify.
 
 ## Picture day
 
-The homepage's class photo is generated. `scripts/build_picture_day.py` cuts the
-stickers from the archive's SVG sources, seats them, and writes the sprites,
-`picture-day-cast.css` and two marked blocks in `index.html`. Do not edit those.
+The camera catches a whale breaking into a class photo. Four gallery SVGs play
+themselves. Petal Haypile, the photographer, runs in from the camera. Its cut-out
+and the absent tapir on the 404 still come from the archive. Both the wide and
+the phone shot keep the whole cast.
+
+Edit `SCENE` and `SEAT` in `scripts/build_picture_day.py` to move the cast.
+The props in `assets/picture-day/` are hand-drawn SVGs. The torn paper is two
+layers so the whale can come through it. Keep the fold in front of the tail
+and the near flipper clear. The generator writes the WebPs, `cast.json`,
+`picture-day-cast.css` and the two marked blocks in `index.html`. The manifest
+binds each vector and its native 16px PNG to the files on the site.
 
 ```powershell
-.venv\Scripts\python.exe scripts/build_picture_day.py                 # everything (minutes)
-.venv\Scripts\python.exe scripts/build_picture_day.py --layout-only   # move people about
-.venv\Scripts\python.exe scripts/build_picture_day.py --cards         # share images
+.venv\Scripts\python.exe scripts/build_picture_day.py                 # sprites, layout and manifest
+.venv\Scripts\python.exe scripts/build_picture_day.py --layout-only   # keep the existing WebPs
+.venv\Scripts\python.exe scripts/build_picture_day.py --cards         # photograph both share images
 .venv\Scripts\python.exe scripts/build_picture_day.py --verify-only
 ```
+
+Regenerate the language pages after making changes. Check both share images
+whenever the opening changes. The square card has its own camera position.
+Press the shutter at desktop and phone widths, select every frame, and check
+that each download is identical to its registered PNG. The photographer must
+make the empty seat with reduced motion as well as with the timer.
 
 `home.css` and `picture-day.js` hold the studio and its behaviour. After any
 heading changes in any language, run `scripts/build_site_fonts.py`: the display

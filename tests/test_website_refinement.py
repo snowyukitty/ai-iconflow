@@ -87,10 +87,14 @@ class WebsiteRefinementTests(unittest.TestCase):
             for prefix in ("", "/es", "/ja", "/zh-hant", "/zh-hans"):
                 with self.subTest(language=prefix or "en"):
                     page.goto(self.base + prefix + "/")
-                    rects = page.locator(".hero h1").evaluate("""el => {
+                    page.evaluate("() => document.fonts.ready")
+                    title = page.get_by_role("heading", level=1)
+                    self.assertEqual(1, title.count())
+                    rects = title.evaluate("""el => {
                         const range = document.createRange(); range.selectNodeContents(el);
                         return [...range.getClientRects()].map(r => [r.left, r.right]);
                     }""")
+                    self.assertTrue(rects)
                     self.assertTrue(all(left >= 15 and right <= 375 for left, right in rects), rects)
             page.goto(self.base + "/xray/")
             page.locator("[data-xray-sample]").first.click()
@@ -102,6 +106,49 @@ class WebsiteRefinementTests(unittest.TestCase):
             page.locator("[data-xray-sample]").first.click()
             page.locator("[data-xray-results]").wait_for(state="visible")
             self.assertTrue(page.locator("[data-xray-tab]").is_visible())
+
+    def test_shutter_prints_and_saves_the_actual_five_files(self):
+        from urllib.parse import urlparse
+
+        for width, height, motion in ((390, 844, "no-preference"), (1280, 720, "reduce")):
+            with self.subTest(width=width), self.browser.new_page(
+                viewport={"width": width, "height": height}, reduced_motion=motion,
+            ) as page:
+                errors = []
+                page.on("pageerror", lambda error: errors.append(str(error)))
+                page.goto(self.base + "/")
+                shutter = page.locator("[data-shutter]")
+                shutter.focus()
+                page.keyboard.press("Enter")
+                if motion == "no-preference":
+                    self.assertTrue(page.locator("[data-countdown]").is_visible())
+                    page.keyboard.press("Enter")
+                    self.assertEqual("true", shutter.get_attribute("aria-disabled"))
+                page.locator(".has-print .sheet:not([inert])").wait_for(state="visible")
+                page.wait_for_function("""() => {
+                    const rect = document.querySelector('.sheet').getBoundingClientRect();
+                    return rect.bottom <= innerHeight && rect.top > 76 && !document.querySelector('.sheet').getAnimations().length;
+                }""")
+                faces = page.locator("[data-face]")
+                self.assertEqual(5, faces.count())
+                for face in faces.all():
+                    who = face.get_attribute("data-face")
+                    image = face.locator("img")
+                    self.assertEqual([16] * 4, image.evaluate(
+                        "(img) => [img.width, img.height, img.naturalWidth, img.naturalHeight]"))
+                    self.assertEqual(16, image.bounding_box()["width"])
+                    face.click()
+                    self.assertTrue(page.locator(f'[data-sitter="{who}"].is-called').count())
+                    vector = face.get_attribute("data-vector")
+                    pixels = image.get_attribute("src")
+                    self.assertEqual(vector, page.locator('link[rel="icon"]').get_attribute("href"))
+                    self.assertEqual(vector, page.locator("[data-open-art]").get_attribute("href"))
+                    self.assertEqual(pixels, page.locator('[data-wears="16"]').get_attribute("src"))
+                    with page.expect_download() as download:
+                        page.locator("[data-save-proof]").click()
+                    original = ROOT / "website" / urlparse(pixels).path.lstrip("/")
+                    self.assertEqual(original.read_bytes(), download.value.path().read_bytes())
+                self.assertFalse(errors)
 
     def test_switch_to_native_keeps_the_first_visible_drawing(self):
         with self.browser.new_page(viewport={"width": 1280, "height": 800}) as page:

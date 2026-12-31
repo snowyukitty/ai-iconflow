@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="126" viewBox="-30 -42 1090 126">
+  <title>Room for one more</title>
+  <g transform="translate(0 0)">
+    <path d="M0 64H991l68 16H-9Z" fill="#b8424f" opacity=".4"/>
+    <path d="M0 0H991V64H0Z" fill="#7764c7" stroke="#191a20" stroke-width="7"/>
+    <path d="M0 0L27 -32H964L991 0V9H0Z" fill="#fff9e5" stroke="#191a20" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M4 13H987V27H4Z" fill="#423167" opacity=".55"/>
+    <g fill="#291750" opacity=".45">
+      <ellipse cx="167" cy="-10" rx="111" ry="7"/>
+      <ellipse cx="514" cy="-10" rx="67" ry="8"/>
+      <ellipse cx="867" cy="-11" rx="94" ry="7"/>
+    </g>
+    <g stroke="#b19aef" stroke-linecap="round" stroke-width="7" fill="none">
+      <path d="M18 45H138.74M834 45H936"/>
+    </g>
+  </g>
+</svg>

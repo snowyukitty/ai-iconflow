@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="195 -8 1000 500">
+  <title>A dark opening in the painted paper</title>
+  <defs>
+    <linearGradient id="fold" x1="0" y1=".05" x2=".8" y2=".75">
+      <stop stop-color="#9fbad0"/>
+      <stop offset=".45" stop-color="#fffef1"/>
+      <stop offset="1" stop-color="#ffe3ad"/>
+    </linearGradient>
+    <linearGradient id="hole" x1=".2" y1="0" x2=".4" y2=".99">
+      <stop stop-color="#211c48"/>
+      <stop offset=".72" stop-color="#243e63"/>
+      <stop offset="1" stop-color="#138a9b"/>
+    </linearGradient>
+  </defs>
+  <path d="M446 146L478 128L502 99L547 100L550 74L574 81L616 46L623 51L667 50L692 35L703 39L742 26L764 39L800 37L811 51L861 57L885 70L924 67L954 105L948 127L963 172L982 208L975 229L1002 253L986 300L932 367L896 408L819 427L763 428L728 448L681 413L649 424L626 402L554 414L528 391L516 363L442 353L411 302L424 276L396 244Z" fill="url(#hole)" stroke="#fff8df" stroke-width="12" stroke-linejoin="bevel"/>
+  <path fill="#203c63" opacity=".39" d="M622 51L650 26L672 30L700 14L723 31L696 47ZM806 44L867 24L859 12L899 39L939 16L969 58L913 70Z M413 254L372 234L337 181L363 165L373 121L454 161L432 257Z M976 206Q958 139 916 80L994 96L1034 140L1073 133L1063 201Z"/>
+  <path fill="url(#fold)" d="M613 51L633 15L664 20L682 6L719 24L672 50Z M798 40L842 15L873 26L921 0L947 42L906 72Q870 48 798 40ZM424 255Q389 216 358 227L326 172L348 151L362 115L440 140L456 210Z M972 208Q968 130 899 77L988 72L1018 117L1055 119L1042 197Q1021 174 972 208Z"/>
+  <path fill="#fffdf1" d="M961 148L917 80L988 72ZM895 64L921 0L947 42Z M358 227L326 172L348 151L385 209Z"/>
+  <path fill="#b1e6fc" d="M709 10L790 17L758 22L740 11Z"/>
+  <g fill="#fffae8">
+    <path d="M287 166l-40-9 12-49 48 10Z M370 70l32-52 36 14-3 11Z M1097 65l22-29 19 49Z M1070 201l51-45 59 31-13 26Z"/>
+  </g>
+</svg>

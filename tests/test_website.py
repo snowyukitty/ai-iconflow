@@ -169,6 +169,42 @@ class WebsiteContractTests(unittest.TestCase):
         self.assertNotRegex(script, r"fetch\(|sendBeacon|localStorage")
         self.assertEqual((1200, 630), png_size(SITE / "assets" / "marketing" / "picture-day-1200x630.png"))
 
+    def test_paper_tear_is_scenery_and_every_sitter_keeps_its_own_pixels(self) -> None:
+        photo = SITE / "assets/picture-day"
+        data = json.loads((photo / "cast.json").read_text(encoding="utf-8"))
+        photographer = "expanded-living-petal-haypile"
+        actors = ("whale-breach", "shared-umbrella", "sourdough-score", "corgi-bound", photographer)
+        self.assertEqual(actors, tuple(data["sitters"]))
+        for who, sitter in data["sitters"].items():
+            if who == photographer:
+                prefix = "/assets/archive/expanded-living/petal-haypile"
+                self.assertEqual(prefix + "-16.png", sitter["proof16"])
+                self.assertEqual(prefix + ".svg", sitter["source"])
+            else:
+                directory = "/assets/gallery/" + who
+                self.assertEqual(directory + "/16.png", sitter["proof16"])
+                self.assertEqual(directory + "/master.svg", sitter["source"])
+                self.assertEqual(sitter["source"], sitter["sprite"])
+            proof = SITE / sitter["proof16"].lstrip("/")
+            self.assertEqual((16, 16), png_size(proof))
+            self.assertEqual(sitter["proof16_sha256"], hashlib.sha256(proof.read_bytes()).hexdigest())
+        for folder in ("", *LANGUAGE_PREFIXES):
+            home = (SITE / folder / "index.html").read_text(encoding="utf-8")
+            self.assertLess(home.index('id="s-tear"'), home.index('data-sitter="whale-breach"'))
+            self.assertLess(home.index('data-sitter="whale-breach"'), home.index('id="s-fold"'))
+            self.assertEqual(list(actors), re.findall(r'data-face="([^"]+)"', home))
+            for who, row in data["sitters"].items():
+                button = home.split(f'data-face="{who}"', 1)[1].split("</button>", 1)[0]
+                self.assertIn(f'data-vector="{row["source"]}?v={row["source_sha256"][:12]}"', button)
+                self.assertIn(f'src="{row["proof16"]}?v={row["proof16_sha256"][:12]}"', button)
+            missing = (SITE / folder / "404.html").read_text(encoding="utf-8")
+            self.assertIn("hidden-brand-tapir-ford.webp", missing)
+        for size in ("1200x630", "1080x1080"):
+            name = f"picture-day-{size}.png"
+            card = SITE / "assets/marketing" / name
+            self.assertEqual(tuple(map(int, size.split("x"))), png_size(card))
+            self.assertEqual((ROOT / "docs/assets/marketing" / name).read_bytes(), card.read_bytes())
+
     def test_first_visit_language_runs_on_the_english_root_only(self) -> None:
         script = (SITE / "first-visit.js").read_text(encoding="utf-8")
         self.assertIn("if (location.pathname !== '/') return;", script)

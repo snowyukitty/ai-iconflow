@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 685,
+  "count": 653,
   "strings": {
     "iconflow-free-app-icon-and-favicon-toolkit-o.2f4787a6": {
       "text": "IconFlow: free app icon and favicon toolkit, one SVG to every size",
@@ -36,8 +36,8 @@
         "index.html"
       ]
     },
-    "a-class-photo-of-small-colourful-iconflow-ma.01e5c5b1": {
-      "text": "A class photo of small, colourful IconFlow marks in front of a painted blue backdrop, with the words Still itself at 16 pixels.",
+    "a-whale-bursts-through-the-backdrop-of-a-cla.e4a0d51c": {
+      "text": "A whale bursts through the backdrop of a class photo. The headline reads Still itself at 16 pixels.",
       "kind": "meta:og:image:alt",
       "where": "html head",
       "pages": [
@@ -271,8 +271,8 @@
         "index.html"
       ]
     },
-    "iconflow-is-a-free-open-source-toolkit-for-a.86213588": {
-      "text": "IconFlow is a free, open-source toolkit for app icons and favicons. You or your coding agent draw one SVG. IconFlow looks at it small, says what breaks, and builds every file your app needs.",
+    "iconflow-checks-one-svg-at-the-size-of-a-bro.d898e40c": {
+      "text": "IconFlow checks one SVG at the size of a browser tab, then builds your app icons and favicons. Free and open source for you and your coding agent.",
       "kind": "text",
       "where": "section#top div.opening-copy div.opening-side",
       "pages": [
@@ -287,8 +287,8 @@
         "index.html"
       ]
     },
-    "class-photo-iconflow-marks-lined-up-in-front.d93e0cf6": {
-      "text": "Class photo: IconFlow marks lined up in front of a painted blue backdrop",
+    "a-whale-bursts-through-the-paper-during-a-cl.50bc04d1": {
+      "text": "A whale bursts through the paper during a class photo. The penguins raise an umbrella, the corgi bolts and the cat sleeps on.",
       "kind": "attr:aria-label",
       "where": "main#main section#top div.studio",
       "pages": [
@@ -319,264 +319,32 @@
         "index.html"
       ]
     },
-    "heart-sprout.3cc23d09": {
-      "text": "Heart Sprout",
+    "breaching-whale.dc59eb8a": {
+      "text": "Breaching whale",
       "kind": "attr:aria-label",
       "where": "div.studio div.sheet div.sheet-faces",
       "pages": [
         "index.html"
       ]
     },
-    "mangosteen-keeper.b4cb912d": {
-      "text": "Mangosteen Keeper",
+    "penguins-under-an-umbrella.8ab2480e": {
+      "text": "Penguins under an umbrella",
       "kind": "attr:aria-label",
       "where": "div.studio div.sheet div.sheet-faces",
       "pages": [
         "index.html"
       ]
     },
-    "sand-bloom.7089152c": {
-      "text": "Sand Bloom",
+    "sourdough-cat.fd9ed588": {
+      "text": "Sourdough cat",
       "kind": "attr:aria-label",
       "where": "div.studio div.sheet div.sheet-faces",
       "pages": [
         "index.html"
       ]
     },
-    "shoebill-proof.68247578": {
-      "text": "Shoebill Proof",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "artichoke-nest.5440bcf3": {
-      "text": "Artichoke Nest",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "leaf-ferry.431c81a3": {
-      "text": "Leaf Ferry",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "lantern-tail.41f58e20": {
-      "text": "Lantern Tail",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "pineapple-proof.84e71e3e": {
-      "text": "Pineapple Proof",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "beak-ledger.24774f0f": {
-      "text": "Beak Ledger",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "dragon-crown.fb28d187": {
-      "text": "Dragon Crown",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "deep-canopy.9d0b434d": {
-      "text": "Deep Canopy",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "radish-route.232d8d61": {
-      "text": "Radish Route",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "oven-keep.430c20d4": {
-      "text": "Oven Keep",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "chomp-orbit.2892c731": {
-      "text": "Chomp Orbit",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "curator-crab.17a68a30": {
-      "text": "Curator Crab",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "otter-embrace.52695920": {
-      "text": "Otter Embrace",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "strawberry-stitch.329e6da0": {
-      "text": "Strawberry Stitch",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "grass-globe.6681b616": {
-      "text": "Grass Globe",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "lop-heart.94ab4ba8": {
-      "text": "Lop Heart",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "beet-thread.72bf8731": {
-      "text": "Beet Thread",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "acorn-mouse.6b680427": {
-      "text": "Acorn Mouse",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "glass-pulse.4730a08e": {
-      "text": "Glass Pulse",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "mender-cat.d0c8c686": {
-      "text": "Mender Cat",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "scale-unfurl.c4e871e9": {
-      "text": "Scale Unfurl",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "frill-friend.55a2f126": {
-      "text": "Frill Friend",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "pumpkin-clasp.6c4fed9e": {
-      "text": "Pumpkin Clasp",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "coral-beak.483bf9bf": {
-      "text": "Coral Beak",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "velvet-hammock.cc3ef186": {
-      "text": "Velvet Hammock",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "neko-in-the-fruit.fe59ebc7": {
-      "text": "Neko In The Fruit",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "hoopoe-gift.519dfe60": {
-      "text": "Hoopoe Gift",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "capybara-ferry.dbddc4e4": {
-      "text": "Capybara Ferry",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "otter-proof.7b563bdb": {
-      "text": "Otter Proof",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "tailwind-chomp.a6674af4": {
-      "text": "Tailwind Chomp",
+    "leaping-corgi.552dce18": {
+      "text": "Leaping corgi",
       "kind": "attr:aria-label",
       "where": "div.studio div.sheet div.sheet-faces",
       "pages": [
@@ -591,66 +359,42 @@
         "index.html"
       ]
     },
-    "wombat-home.3c714247": {
-      "text": "Wombat Home",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "pea-pod-parade.b2f37891": {
-      "text": "Pea Pod Parade",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "gharial-clasp.736334a6": {
-      "text": "Gharial Clasp",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "tapir-ford.36a1f69a": {
-      "text": "Tapir Ford",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "strawberry-descent.9c205525": {
-      "text": "Strawberry Descent",
-      "kind": "attr:aria-label",
-      "where": "div.studio div.sheet div.sheet-faces",
-      "pages": [
-        "index.html"
-      ]
-    },
-    "name-heard-you.bce0a7ed": {
-      "text": "{name} heard you.",
+    "you-picked-name.af379642": {
+      "text": "You picked {name}.",
       "kind": "attr:data-label-heard",
       "where": "section#top div.studio div.sheet",
       "pages": [
         "index.html"
       ]
     },
-    "name-heard-you-look-up-your-tab-is-wearing-t.e0ecfdd9": {
-      "text": "{name} heard you. Look up: your tab is wearing the icon.",
+    "your-tab-now-shows-name.00ba8270": {
+      "text": "Your tab now shows “{name}”.",
       "kind": "attr:data-label-tab",
       "where": "section#top div.studio div.sheet",
       "pages": [
         "index.html"
       ]
     },
-    "press-a-face-somebody-will-answer.a23fbf71": {
-      "text": "Press a face. Somebody will answer.",
+    "pick-an-icon-to-try-it-on-this-page.7a873826": {
+      "text": "Pick an icon to try it on this page.",
       "kind": "text",
       "where": "section#top div.studio div.sheet",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "save-16px-png.4542ca48": {
+      "text": "Save 16px PNG",
+      "kind": "text",
+      "where": "div.studio div.sheet div.sheet-actions",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "open-svg.16bb7784": {
+      "text": "Open SVG ↗",
+      "kind": "text",
+      "where": "div.studio div.sheet div.sheet-actions",
       "pages": [
         "index.html"
       ]

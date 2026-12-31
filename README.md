@@ -8,10 +8,10 @@ You, or your coding agent, draw one SVG. IconFlow looks at it small, says what b
 and builds the favicon, PWA, Tauri, Electron, Android, iOS and tray files after a review passes.
 
 <a href="https://ai-iconflow.com/">
-  <img src="docs/assets/marketing/picture-day-1200x630.png" width="1200" alt="IconFlow, still itself at 16 pixels: 39 of the project's own marks posing for a class photo in front of a painted blue backdrop">
+  <img src="docs/assets/marketing/picture-day-1200x630.png" width="1200" alt="A whale bursts through the paper during IconFlow's class photo. Still itself at 16 pixels.">
 </a>
 
-[Go and take the photo](https://ai-iconflow.com/). Everybody in it has a real 16px file.
+[Take the photo](https://ai-iconflow.com/). Pick a frame to try the icon in your tab or save its 16px PNG.
 
 [![PyPI](https://img.shields.io/pypi/v/iconflow?logo=pypi&logoColor=white&label=PyPI)](https://pypi.org/project/iconflow/)
 [![Python](https://img.shields.io/pypi/pyversions/iconflow?logo=python&logoColor=white)](https://pypi.org/project/iconflow/)

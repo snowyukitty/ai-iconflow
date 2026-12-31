@@ -1,7 +1,5 @@
-// Picture day. The visitor presses the shutter; the countdown runs in icon sizes;
-// the photographer has to run to get into its own photo; and the proof sheet
-// shows every mark as its real 16px file. A face pressed on the sheet is
-// answered by the big one, which then lives in this page's tab until reload.
+// The visitor presses the shutter. The photographer has until the count of 16
+// to make it into the picture. Every frame on the print is a real native file.
 (() => {
   const studio = document.querySelector('[data-studio]');
   if (!studio) return;
@@ -15,90 +13,112 @@
   const caller = find('sheet-caller');
   const status = find('studio-status');
   const sitters = [...studio.querySelectorAll('[data-sitter]')];
-  const latecomers = ['photographer', 'shy', 'late'].map(find);
+  const photographer = find('photographer');
+  const whale = studio.querySelector('#s-whale-breach');
+  const dog = studio.querySelector('#s-corgi-bound');
+  const splash = studio.querySelector('#s-splash');
+  const drop = studio.querySelector('#s-drop');
+  const actions = find('sheet-actions');
+  const save = find('save-proof');
+  const source = find('open-art');
   const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
   const wait = (ms) => new Promise((resolve) => { setTimeout(resolve, ms); });
   const spring = 'cubic-bezier(.3,1.5,.5,1)';
+  const prompt = note.textContent;
   let busy = false;
 
   const hop = (sitter, height = 16, options = {}) => {
-    if (calm.matches) return null;
-    return sitter.firstElementChild.animate([
+    if (calm.matches) return;
+    sitter.firstElementChild.animate([
       { transform: 'none' },
-      { transform: 'scale(1.07,.9)', offset: .18 },
-      { transform: `translateY(${-height}%) scale(.96,1.05)`, offset: .52 },
-      { transform: 'scale(1.06,.93)', offset: .82 },
+      { transform: 'translateY(-' + height + '%) rotate(-3deg)', offset: .44 },
       { transform: 'none' },
-    ], { duration: 460, easing: 'ease-out', ...options });
+    ], { duration: 420, easing: 'ease-in-out', ...options });
   };
 
-  // Move somebody from where they are to where .is-shot puts them.
-  const travel = (sitter, before, { hops, duration, delay = 0 }) => {
-    const now = sitter.getBoundingClientRect();
-    if (calm.matches || !now.width) return;
-    const dx = before.left - now.left;
-    const dy = before.top - now.top;
+  // The camera and the empty seat are on different planes. Find both in this
+  // viewport and plot the photographer's jumps along the line between them.
+  const joinClass = () => {
+    const start = photographer.getBoundingClientRect();
+    stage.classList.add('is-shot');
+    if (calm.matches) return;
+    const end = photographer.getBoundingClientRect();
+    const dx = start.x - end.x + (start.width - end.width) / 2;
+    const dy = start.y - end.y + (start.height - end.height) / 2;
+    const fromFloor = start.y > end.y;
     const frames = [];
-    for (let i = 0; i <= hops * 2; i += 1) {
-      const t = i / (hops * 2);
-      const lift = i % 2 ? now.height * .3 : 0;
-      const lean = hops > 1 && i % 2 ? -7 : 0;
-      frames.push({ transform: `translate(${dx * (1 - t)}px, ${dy * (1 - t) - lift}px) rotate(${lean}deg)` });
+    // Cross above the dog on the way down from the camera. On the phone
+    // the camera is below the cast, so a single shorter jump reaches the seat.
+    for (let step = 0; step <= 32; step += 1) {
+      const t = Math.min(1, step / 24);
+      const u = step <= 24 ? t : (step - 24) / 8;
+      const reach = step > 24 ? .17 : fromFloor ? .63 : 2.17;
+      const lift = end.height * reach * 4 * u * (1 - u);
+      const ratio = 1 + (start.width / end.width - 1) * (1 - t);
+      frames.push({
+        translate: `${dx * (1 - t) ** 1.35}px ${dy * (1 - t) - lift}px`,
+        transform: `scale(${ratio})`,
+      });
     }
-    sitter.animate(frames, { duration, delay, fill: 'backwards', easing: 'linear' });
-  };
-
-  // They were told to stand still. A few of them manage it.
-  const fidget = async () => {
-    for (let i = 0; i < 6 && !busy && !calm.matches; i += 1) {
-      hop(sitters[Math.floor(Math.random() * sitters.length)], 7);
-      await wait(640);
-    }
+    photographer.animate(frames, { duration: 1500, easing: 'linear' });
   };
 
   const takePhoto = async () => {
     if (busy) return;
     busy = true;
-    shutter.setAttribute('aria-disabled', 'true');   // not disabled: that would drop the keyboard's place
-    const first = !stage.classList.contains('is-shot');
+    shutter.setAttribute('aria-disabled', 'true');
     sheet.classList.add('is-away');
-    sheet.inert = true;                     // gone means gone for the keyboard too
-    sheet.hidden = false;                   // take the room now, not while somebody reads what is below
-    if (!first) {
-      // Nobody ever holds the same pose twice.
-      sitters.forEach((sitter) => sitter.classList.toggle('is-turned', Math.random() < .28));
-    }
+    sheet.inert = true;
+    sheet.hidden = false;
+    // Every exposure starts fresh. Keep the tab that the visitor chose.
+    sheet.querySelectorAll('.face').forEach((item) => item.setAttribute('aria-pressed', 'false'));
+    sitters.forEach((item) => item.classList.remove('is-called'));
+    actions.hidden = caller.hidden = true;
+    note.textContent = prompt;
+    status.textContent = '';
+    if (stage.classList.contains('is-shot')) hop(photographer, 32);
+    else joinClass();
     if (!calm.matches) {
-      if (first) {
-        const from = latecomers.map((sitter) => sitter.getBoundingClientRect());
-        stage.classList.add('is-shot');
-        const [photographer, shy, late] = latecomers;
-        travel(photographer, from[0], { hops: 6, duration: 1750, delay: 120 });
-        travel(shy, from[1], { hops: 3, duration: 1200, delay: 620 });
-        travel(late, from[2], { hops: .5, duration: 1900 });
-      }
       countdown.hidden = false;
       shutter.classList.add('is-counting');
       for (const size of [64, 32, 16]) {
         countdown.textContent = size;
-        countdown.animate([{ transform: 'scale(1.35)' }, { transform: 'none' }], { duration: 260, easing: spring });
-        await wait(size === 16 ? 480 : 700);
+        countdown.animate([{ transform: 'scale(1.22)' }, { transform: 'none' }], { duration: 230, easing: spring });
+        if (size === 32) {
+          whale.firstElementChild.animate([
+            { transform: 'none' },
+            { transform: 'translate(5%, 4%) scale(.91)' },
+            { transform: 'translate(-3%, -1%) rotate(-3deg) scale(1.02)' },
+            { transform: 'none' },
+          ], { duration: 830, easing: 'ease-in-out' });
+        }
+        if (size === 16) {
+          splash.animate([{ transform: 'translate(45%, 20%) scale(.2)' }, { transform: 'none' }], { duration: 400, easing: spring });
+          drop.animate([{ translate: '0 -80%' }, { translate: '0 0' }], { duration: 390, easing: 'ease-in' });
+          hop(dog, 19, { duration: 600 });
+        }
+        await wait(size === 16 ? 412 : 590);
       }
-      flash.animate([{ opacity: .94 }, { opacity: 0 }], { duration: 620, easing: 'ease-out' });
-      sitters.forEach((sitter) => hop(sitter, 12 + Math.random() * 22, { delay: Math.random() * 90 }));
-      await wait(560);
+      flash.animate([{ opacity: .78 }, { opacity: 0 }], { duration: 370, easing: 'ease-out' });
+      await wait(345);
       countdown.hidden = true;
       shutter.classList.remove('is-counting');
     }
-    stage.classList.add('is-shot');
-    void sheet.offsetWidth;                 // let the entrance start from the camera
+    studio.classList.add('has-print');
+    void sheet.offsetWidth;
     sheet.classList.remove('is-away');
     sheet.inert = false;
     status.textContent = status.dataset.labelDone;
     shutter.textContent = shutter.dataset.labelAgain;
     shutter.removeAttribute('aria-disabled');
     busy = false;
+    // Below the camera on small screens, the print needs a little more room.
+    const room = restingPlace().bottom - innerHeight + 16;
+    if (room > 0 && shutter.getBoundingClientRect().bottom > 0) {
+      window.scrollBy({ top: room, behavior: calm.matches ? 'instant' : 'smooth' });
+    }
   };
+
 
   const wear = (vector, pixels) => {
     document.querySelectorAll('link[rel="icon"]').forEach((link) => link.remove());
@@ -120,7 +140,7 @@
     return { left, top, right: left + sheet.offsetWidth, bottom: top + sheet.offsetHeight };
   };
 
-  // The paper lies over some of the front rows and the camera over others.
+  // The paper or the camera may cover the chosen mark.
   const isCovered = (sitter) => {
     const box = sitter.getBoundingClientRect();
     const middle = box.top + box.height * .4;
@@ -149,18 +169,25 @@
     if (!face || !sitter) return;
     sheet.querySelectorAll('.face').forEach((item) => item.setAttribute('aria-pressed', String(item === face)));
     sitters.forEach((item) => item.classList.toggle('is-called', item === sitter));
-    hop(sitter, 34, { iterations: 2, duration: 520 });
+    hop(sitter, sitter === whale ? 4 : 23, { duration: 480 });
     caller.src = sitter.firstElementChild.getAttribute('src');
+    actions.hidden = false;
     caller.hidden = !isCovered(sitter);
     caller.dataset.side = roomiestSide();
     if (!caller.hidden && !calm.matches) {
       caller.animate([{ transform: { above: 'translateY(70%)', below: 'translateY(-70%)', beside: 'translateX(-70%)' }[caller.dataset.side] }, { transform: 'none' }], { duration: 420, easing: spring });
     }
     const pixels = face.firstElementChild.getAttribute('src');
-    wear(pixels.replace('-16.png', '.svg'), pixels);
+    wear(face.dataset.vector, pixels);
+    source.href = face.dataset.vector;
+    save.href = pixels;
+    save.download = id + '-16.png';
     const tab = window.matchMedia('(hover: hover) and (min-width: 761px)').matches;
     note.textContent = (tab ? note.dataset.labelTab : note.dataset.labelHeard).replace('{name}', face.getAttribute('aria-label'));
     status.textContent = note.textContent;
+    if (restingPlace().bottom > innerHeight && sheet.contains(document.activeElement)) {
+      sheet.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+    }
   };
 
   shutter.addEventListener('click', takePhoto);
@@ -173,9 +200,8 @@
     const sitter = event.target.closest('[data-sitter]');
     if (!sitter || busy) return;
     if (stage.classList.contains('is-shot')) answer(sitter.dataset.sitter);
-    else hop(sitter, 24);
+    else hop(sitter, sitter === whale ? 5 : 22);
   });
-  setTimeout(fidget, 900);
 })();
 
 // Retakes: a press swaps the December drawing with the first sitting.

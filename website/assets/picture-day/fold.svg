@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="195 -8 1000 500">
+  <title>The near edge curls over the tail</title>
+  <defs>
+    <linearGradient id="front" gradientUnits="userSpaceOnUse" x1="978" y1="368" x2="890" y2="290">
+      <stop stop-color="#aed5e1"/>
+      <stop offset=".28" stop-color="#f6fcf2"/>
+      <stop offset=".72" stop-color="#fff9e8"/>
+      <stop offset="1" stop-color="#dbc5ae"/>
+    </linearGradient>
+  </defs>
+  <path d="M934 200Q918 236 870 275L846 318Q797 370 754 436L874 366L945 312L996 218Z" fill="#1c2447" opacity=".27"/>
+  <path d="M975 179L942 210L904 262L887 270L879 292L850 307L844 326L826 339Q790 412 734 442L792 485L834 475L843 493L907 470L938 477L967 406L983 402L996 360L1044 336L1086 288L1062 233L1039 246Z" fill="#2d5386" opacity=".55"/>
+  <path d="M995 170L958 202L917 246L904 250L892 272L861 296L854 321L831 328Q793 404 733 435L780 449L812 446L843 471L899 442L929 451L941 397L969 386L987 345L1023 321L1072 266L1040 215L1021 228Z" fill="url(#front)"/>
+  <path d="M733 413Q793 404 831 328L854 321L861 296L892 272L904 250L917 246L958 202L993 174L950 232L916 266L887 300L869 346L841 350Q817 392 733 435Z" fill="#fffefa"/>
+  <path d="M881 449L919 387L956 353L941 397L929 451Z" fill="#97bed4"/>
+  <path d="M1011 222L974 281L981 332L1035 258L1040 215Z" fill="#fff9e3"/>
+  <path d="M855 309Q849 393 808 456L782 448L738 413Q799 414 832 331Z" fill="#fffae7"/>
+</svg>

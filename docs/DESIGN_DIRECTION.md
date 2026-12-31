@@ -12,20 +12,39 @@ proof sheets. The toolkit's rules for *icons* stay in
 
 ## The idea
 
-**It is picture day, and everybody came.** IconFlow drew 137 marks while
-looking for its own. They are the best thing the project has, and the old site
-showed them as rows of dark tiles. Now 39 of them stand on benches in front of
-a painted backdrop, and the visitor takes the photo.
+**It's picture day. The whale wasn't on the list.** It breaks through the
+backdrop just as the shutter fires. The penguins have an umbrella, the corgi
+bolts and a drop of water hangs over the only one who has held still. The cat
+has slept through the whole thing.
 
-Shrinking a face until only its shape is left is what the product does, so the
-photo explains it without a diagram:
+## Choosing the photograph
 
-1. The visitor presses the camera's screen. It counts down 64, 32, 16.
-2. Three are late: the photographer (the brand mark) runs round to get into its
-   own photo, one arrives by parachute, and the shy one hides on the lamp.
-3. The proof sheet that comes out holds everybody's **real 16px PNG**.
-4. Press a face and the big one answers. The visitor's own browser tab, and the
-   phone, dock and launcher further down, wear that mark until reload.
+The first class photo put 39 archive marks on risers. A visitor could spend a
+long time exploring them. In a thumbnail no one picture stood out. We tried
+two different events on the real page at 1440px and 390px.
+
+- **Photo finish.** A snail in a sneaker beats a corgi to the finish line.
+  The startled dog got the first look. The camera hid the broken ribbon that
+  would have told you who won.
+- **The breach.** The whale appeared at once on a phone. In the first frame
+  it sat on a yellow starburst. Darkening the hole, curling the near edge
+  over the tail and casting the head's shadow on the paper gave the animal
+  somewhere to come from. The sleeper gives the picture its scale.
+
+Keep the whole cast on the phone. Give the dog a direction, the dripping water
+a destination and the photographer an empty seat. If a visitor misses the
+joke, the big whale and its tiny proof should still explain the tool.
+
+1. The camera's screen counts down in icon sizes, 64, 32, 16.
+2. Petal Haypile jumps over the dog and into the picture. On a phone the
+   photographer jumps up from the floor. Reduced motion goes straight to the
+   finished shot.
+3. The print sits beside the stage on a laptop and below the camera on a
+   phone. It holds five actual 16px PNGs. Rotate the paper alone so the
+   native images stay square.
+4. Choosing a frame calls the big drawing and puts the same icon in the
+   browser tab, phone, dock and launcher. The visitor can save the exact
+   PNG or open the published SVG.
 
 Three tests decide any change:
 
@@ -40,11 +59,11 @@ Three tests decide any change:
 |---|---|
 | Ground | Daylight. Each page opens on its own painted wall, edge to edge: sun yellow for home and emotes, sea green for the guide, violet for the method, sky for the archive, coral for the gallery, pale blue for the references. |
 | Darkroom | X-ray, Forge and the remix lab keep a dark ground, because they are tools for looking at colour. Code is dark everywhere. |
-| Line | Ink outlines, 3 to 6px, on things that belong to the studio. The marks keep their own artwork; the die-cut rim is added outside it. |
+| Line | Ink outlines, 3 to 6px, on things that belong to the studio. The marks keep their own edges. A cast shadow on a prop puts a sitter in the room. |
 | Type | Dela Gothic One for headings in English, Spanish and Japanese; Chiron GoRound TC Black for Chinese. Both are self-hosted subsets under the SIL OFL. Reading text uses system faces. |
 | Text colour | Three tokens: primary, secondary, tertiary. All meet 4.5:1 on their ground. A dark panel restores its own three. |
 | Colour | Yellow, coral, blue, sea green and violet come from the marks. Red text means a signal and green text means passed. |
-| Motion | Hops and runs, on short springs, only after somebody acts, plus a few seconds of fidgeting at the start. Reduced motion gets the finished photo at once. |
+| Motion | One leap starts when somebody presses the shutter. A selected mark answers. Reduced motion gets the finished photo at once. |
 | Copy | Say what happens in plain words. No small label above every heading. |
 
 ## Refusals
@@ -62,11 +81,12 @@ opens the product. They are not customers and the copy must not suggest it.
 
 ## Where it comes from
 
-- **The one bold decision:** the archive poses for a class photo and the
-  visitor is the one who takes it.
-- **Learned from:** the crowded, waiting character scenes the owner likes, where
-  somebody small answers when touched, rather than from other developer tools.
-- **Material:** `scripts/build_picture_day.py` cuts the stickers from the
-  archive's SVG sources and checks their hashes. The backdrop is painted by
-  `docs/promo/picture-day/backdrop.html`; the camera and lamp are drawn by hand
-  in SVG.
+The photographer is one of the 137 marks drawn in the search for IconFlow's
+own identity. Its archive cut-out and the four gallery vectors appear at very
+different sizes, then meet on one strip of film. The proof files come from
+the same two collections. `scripts/build_picture_day.py` records their
+hashes. `docs/promo/picture-day/backdrop.html` paints the paper. The tear,
+fold, stage, clips, camera and light are original SVG props.
+
+The owner's favourite crowded character scenes reward the second look. Here
+that reward is the tiny gap between a drop of water and a cat's head.

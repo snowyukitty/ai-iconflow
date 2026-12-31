@@ -19,11 +19,13 @@ The agent plugin moves to 0.10.3 so installed copies pick up the new design guid
 - **Retakes and badges.** The homepage shows those twelve beside their first
   sitting, and 24 icons at work on real products by the same author, each linked.
   `build_gallery.py --verify-only` now respects a case's own `maskable_scale`.
-- **Picture day.** The homepage is a class photo: 39 archive marks pose in front
-  of a painted backdrop and the visitor takes the picture. The proof sheet that
-  comes out holds every mark's real 16px file, and pressing a face puts that
-  mark on the visitor's own browser tab. `docs/DESIGN_DIRECTION.md` has the new
-  design bar.
+- **Gallery.** Compare the August drawing and the current mark side by side,
+  see native 16px files on white and charcoal, or switch to silhouettes without
+  losing your place. Later sittings keep the subject, case number and original.
+- **Picture day.** A whale tears through the paper during a class photo. Press
+  the shutter to print all five icons at their actual size. Each frame can
+  change your tab icon or give you the original 16px PNG. See
+  `docs/DESIGN_DIRECTION.md` for both compositions.
 - Every page moved from the dark theme to daylight, each with its own colour.
   The X-ray, the Forge and the remix lab stay dark. Nothing waits for a scroll
   to appear.
