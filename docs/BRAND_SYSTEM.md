@@ -23,7 +23,7 @@ not from generic AI imagery.
 **Package name:** `iconflow`  
 **Essence:** proof  
 **Personality:** precise, opinionated, calm  
-**Primary line:** **One master. Every surface. Proven at 16px.**
+**Primary line:** **Still itself at 16 pixels.**
 
 Use `AI-authored` or `agent-native` as a descriptor when useful. Do not put
 `AI` into the mark or represent it with brains, robots, sparkles, magic wands,

@@ -2,7 +2,7 @@
 
 > A local design-and-release workflow that turns an app brief and one editable
 > SVG master into a reviewed, platform-ready icon family — favicon, PWA, Tauri,
-> Electron, and tray — and refuses to ship anything that has not been proven at
+> Electron, Android, iOS, and tray — and refuses to ship anything that has not been proven at
 > 16px. No image model, no API key, no upload: an agent or designer authors the
 > SVG, a pinned Chromium renders it exactly as a browser would, and a
 > fail-closed gate checks the result.
@@ -47,7 +47,7 @@ You are welcome here. This is what the tool is for.
   here for free emotes, or for the method: `iconflow build --targets emote`
   writes platform sizes within upload limits, and `iconflow family` checks
   that no two members of a set are the same mark at chat size.
-(https://ai-iconflow.com/#film): what IconFlow is for,
+- [A 45-second film](https://ai-iconflow.com/#film): what IconFlow is for,
   shown with real Gallery cases and the real files of one `iconflow build`.
   It has captions in five languages and a transcript on the page.
 - Install the open Agent Skill with `iconflow skill install`, or in Claude Code
