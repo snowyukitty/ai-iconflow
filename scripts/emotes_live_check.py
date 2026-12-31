@@ -92,8 +92,10 @@ def main(argv: list[str]) -> int:
         sheet = page.evaluate("() => document.querySelector('.emo-sheet img').naturalWidth")
         expect(sheet > 0, "family proof sheet loads")
         home = browser.new_page()
-        home.goto(f"{base}/", wait_until="load")
-        expect(home.locator('nav a[href="/emotes/"]').count() >= 1, "homepage nav links the emotes")
+        # The root may serve an intermediate language redirect before navigation.
+        home.goto(f"{base}/?lang=chosen", wait_until="load")
+        link = home.locator('nav a[href="/emotes/"]')
+        expect(link.count() == 1 and link.is_visible(), "homepage nav links the emotes")
         ref = browser.new_page()
         ref.goto(f"{base}/reference/icon-sizes/", wait_until="load")
         expect(ref.locator("#emote table").count() == 1, "reference page has the emote table")
