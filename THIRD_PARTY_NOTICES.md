@@ -28,6 +28,21 @@ the license text ships beside the code in that directory.
 
 It is not part of the Python package and is not installed by `pip`.
 
+## Vendored: display fonts (website only)
+
+Headings on the website use two fonts under the SIL Open Font License 1.1,
+subset to the characters the pages need by `scripts/build_site_fonts.py`:
+
+- `website/assets/fonts/display-latin-ja.woff2` from Dela Gothic One,
+  Copyright 2020 The Dela Gothic Project Authors
+  (<https://github.com/syakuzen/DelaGothic>).
+- `website/assets/fonts/display-zh.woff2` from Chiron GoRound TC, instanced at
+  its heaviest weight, Copyright 2025 The Chiron GoRound TC Project Authors
+  (<https://github.com/chiron-fonts/chiron-go-round-tc>).
+
+The licence texts ship beside the files. Neither font is part of the Python
+package.
+
 ## Installed dependencies
 
 Runtime dependencies are installed separately by `pip` and retain their own

@@ -119,6 +119,7 @@
     "most-app-icons-are-a-letter-on-a-square-a-sl.048dba5f": "アプリアイコンの多くは、四角に文字をひとつ置いただけ。集中タイマーには、眠る猫を。物語ゲームには、フードの主人公を。SVG を描くのはあなた。またはコーディングエージェントが、IconFlow のプレイブックに沿って。最終候補を並べて、実寸で比べる。レビューを通れば、ひとつの SVG が favicon、アプリアイコン、デスクトップ、メニューバーへ。無料、オープンソース、あなたのマシンで。そして、アイコンはあなたのもの。IconFlow。16 ピクセルでも、それはそれのまま。",
     "the-darkroom.c5388af7": "暗室",
     "recolour-the-photographer-swap-what-it-carri.7dfe95aa": "写真係の色や持ち物を変えて、16ピクセルでどうなるかを見てください。処理はすべてブラウザの中。何もアップロードしません。",
+    "the-camera-and-the-darkroom-need-javascript.f7e911b4": "カメラと暗室には JavaScript が必要ですが、ここではオフになっています。ギャラリーとガイドはそのまま使えます。",
     "carried-object.4e9339c5": "持ち物",
     "petals.f715c8d5": "花びら",
     "balloon.64f241f5": "風船",
@@ -651,9 +652,8 @@
     "exact-16px-0-download-the-svg-0.75c8292a": "正確な 16px · <0>SVG をダウンロード</0>",
     "apache-2-0-code-archive-artwork-is-iconflow.33beffb4": "Apache-2.0 コード · アーカイブのアートワークは IconFlow のアイデンティティ素材であり、商標ポリシーの対象です。",
     "not-found-iconflow.49ab9da0": "ページが見つかりません — IconFlow",
-    "404-the-route-missed-the-gate.f14f0a8a": "404 · ルートがゲートを外れました",
-    "nothing-shipped-here.6e6b6242": "ここには何もリリースされていません。",
-    "return-to-the-source-bound-path.fedf1e5c": "ソースに紐づいた経路へ戻ってください。",
+    "absent-on-picture-day.268a2f50": "写真の日に欠席。",
+    "404-this-page-is-not-in-the-photo-everybody.df692e93": "404。このページは写真に写っていません。ほかのみんなはホームにいます。",
     "back-to-iconflow.ea864577": "IconFlow に戻る →"
   }
 }

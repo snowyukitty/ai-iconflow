@@ -119,6 +119,7 @@
     "most-app-icons-are-a-letter-on-a-square-a-sl.048dba5f": "大多数 App 图标，只是方块上的一个字母。专注计时器，是一只睡着的猫。故事游戏，是一位戴兜帽的主角。SVG 由你来画，或交给你的 AI 智能体，按照 IconFlow 的方法。把入围作品并排，以实际尺寸比较。通过审查后，同一个 SVG 就交付为 favicon、App 图标、桌面与菜单栏。免费、开源，在你自己的电脑上运行。而且图标归你所有。IconFlow。缩到 16 像素，依然是它自己。",
     "the-darkroom.c5388af7": "暗房",
     "recolour-the-photographer-swap-what-it-carri.7dfe95aa": "给摄影师换颜色、换手上的东西，看看 16 像素会怎么对待你的选择。全部在你的浏览器里完成，不会上传任何东西。",
+    "the-camera-and-the-darkroom-need-javascript.f7e911b4": "相机和暗房需要 JavaScript，而这里把它关掉了。图库和指南不需要它也能看。",
     "carried-object.4e9339c5": "承载对象",
     "petals.f715c8d5": "花瓣",
     "balloon.64f241f5": "气球",
@@ -651,9 +652,8 @@
     "exact-16px-0-download-the-svg-0.75c8292a": "精确 16px · <0>下载 SVG</0>",
     "apache-2-0-code-archive-artwork-is-iconflow.33beffb4": "Apache-2.0 代码 · 档案艺术作品属于 IconFlow 标识材料，受商标政策约束。",
     "not-found-iconflow.49ab9da0": "未找到 — IconFlow",
-    "404-the-route-missed-the-gate.f14f0a8a": "404 · 路径未命中关卡",
-    "nothing-shipped-here.6e6b6242": "此处未交付任何内容。",
-    "return-to-the-source-bound-path.fedf1e5c": "返回绑定源文件的路径。",
+    "absent-on-picture-day.268a2f50": "拍照那天缺席。",
+    "404-this-page-is-not-in-the-photo-everybody.df692e93": "404。这一页不在照片里。其他人都在首页。",
     "back-to-iconflow.ea864577": "返回 IconFlow →"
   }
 }

@@ -5,8 +5,8 @@
 .matrix-copy > p:not(.section-kicker) { max-width: 730px; color: var(--text-tertiary); font-size: clamp(1rem,1.35vw,1.2rem); }
 .matrix-copy .matrix-note { margin-top: 25px; padding-left: 18px; border-left: 2px solid var(--coral); color: var(--text-tertiary); font-size: .8125rem; }
 .matrix-actions { margin-top: 28px; }
-.matrix-actions a { display: inline-block; padding: 11px 15px; border: 1px solid var(--coral); border-radius: var(--radius-md); color: var(--ink); background: var(--coral); font-family: var(--mono); font-size: var(--matrix-label); text-decoration: none; }
-.matrix-actions a:hover,.matrix-actions a:focus-visible { color: var(--ink); background: var(--paper); }
+.matrix-actions a { display: inline-block; padding: 11px 15px; border: 1px solid var(--ink); border-radius: var(--radius-md); color: var(--paper); background: var(--ink); font-family: var(--mono); font-size: var(--matrix-label); text-decoration: none; }
+.matrix-actions a:hover,.matrix-actions a:focus-visible { background: #34353f; }
 .matrix-equation { display: grid; grid-template-columns: 1fr auto; align-items: baseline; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); }
 .matrix-equation strong { padding: 24px 0 2px 30px; font-size: clamp(3.8rem,6vw,6.4rem); line-height: 1; letter-spacing: var(--track-display); }
 .matrix-equation span { padding-right: 30px; color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); text-align: right; }

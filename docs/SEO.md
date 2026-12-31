@@ -35,6 +35,10 @@ that answered them. A homepage that says *One master. Every surface.* is a
 brilliant thing to read and a hopeless thing to rank: it contains none of the
 words a person in trouble is typing.
 
+(Since 2026-12-31 the homepage's title, first sentence and page description say
+*free app icon and favicon toolkit* in plain words, in all five languages. The
+headline is still for people.)
+
 The second problem was structural. The homepage published `WebSite` and
 `SoftwareSourceCode` structured data and nothing else — no statement of what
 kind of application this is, which platforms it runs on, or that it is free.

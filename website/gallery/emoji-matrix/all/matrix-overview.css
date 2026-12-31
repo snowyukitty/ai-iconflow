@@ -5,7 +5,7 @@
 .overview-hero-copy > p:not(.section-kicker) { max-width: 760px; color: var(--text-tertiary); font-size: clamp(1rem,1.35vw,1.2rem); }
 .overview-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; }
 .overview-actions a { padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius-md); font-family: var(--mono); font-size: var(--matrix-label); text-decoration: none; }
-.overview-actions .overview-primary { border-color: var(--coral); color: var(--ink); background: var(--coral); }
+.overview-actions .overview-primary { border-color: var(--ink); color: var(--paper); background: var(--ink); }
 .overview-count { display: grid; place-items: center; align-self: center; aspect-ratio: 1; border: 1px solid var(--line); border-radius: var(--radius-pill); background: var(--surface); }
 .overview-count strong { font-size: clamp(5.5rem,9vw,8.5rem); line-height: .75; letter-spacing: var(--track-display); }
 .overview-count span { color: var(--text-tertiary); font-family: var(--mono); font-size: var(--matrix-label); }

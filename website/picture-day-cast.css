@@ -36,12 +36,12 @@
 #s-living-care-wombat-home{left:46.32%;top:74.62%;width:9.38%;height:18.33%}
 #s-orchard-garden-pea-pod-parade{left:52.51%;top:76.06%;width:10.40%;height:16.11%}
 #s-hidden-brand-gharial-clasp{left:59.73%;top:75.16%;width:10.89%;height:16.94%}
-#s-hidden-brand-tapir-ford{left:11.00%;top:71.11%;width:9.48%;height:17.78%}
+#s-hidden-brand-tapir-ford{left:2.12%;top:-3.33%;width:8.59%;height:16.11%}
 #s-canopy-cargo-strawberry-descent{left:71.88%;top:1.11%;width:10.13%;height:23.33%}
 .stage:not(.is-shot) #s-expanded-living-petal-haypile{left:81.00%;top:30.83%;width:11.13%;height:19.72%}
-.stage:not(.is-shot) #s-hidden-brand-tapir-ford{left:1.88%;top:60.56%;width:9.48%;height:17.78%}
+.stage:not(.is-shot) #s-hidden-brand-tapir-ford{left:1.88%;top:60.56%;width:8.59%;height:16.11%}
 .stage:not(.is-shot) #s-canopy-cargo-strawberry-descent{left:71.88%;top:-2.78%;width:10.13%;height:23.33%}
-@media (max-width:760px){
+@media (max-width:900px){
 #s-expanded-living-sand-bloom{left:12.31%;top:15.12%;width:13.38%;height:11.44%}
 #s-hidden-brand-shoebill-proof{left:27.26%;top:12.78%;width:15.43%;height:13.69%}
 #s-orchard-garden-artichoke-nest{left:44.25%;top:14.77%;width:13.30%;height:11.44%}

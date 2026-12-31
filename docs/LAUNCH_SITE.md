@@ -5,7 +5,8 @@
      with IconFlow are entirely yours. See LICENSES.md section 1. -->
 # Launch site brief
 
-Status: implemented in `website/`; the homepage, nine source-bound Theme Worlds,
+Status: implemented in `website/`; the homepage (redesigned on 2026-12-31, see
+[`DESIGN_DIRECTION.md`](DESIGN_DIRECTION.md)), nine source-bound case studies,
 proofed 100-case Gallery at `/gallery/`, and the agent-first onboarding guide at
 `/getting-started/` are deployed. The canonical host became
 [`ai-iconflow.com`](https://ai-iconflow.com/) on 2026-08-15, replacing
@@ -22,13 +23,13 @@ generator.
 
 Primary line:
 
-> **One master. Every surface. Proven at 16px.**
+> **Still itself at 16 pixels.**
 
 Hero support:
 
-> IconFlow guides agents and designers from competing concepts to an editable
-> semantic SVG, native-size proof, and platform-ready favicon, PWA, desktop, and
-> tray assets. Stale or sub-4/5 reviews cannot ship.
+> IconFlow is a free, open-source toolkit for app icons and favicons. You or your
+> coding agent draw one SVG. IconFlow looks at it small, says what breaks, and
+> builds every file your app needs.
 
 The defensible market position is the decision workflow between generation and
 conversion:
@@ -55,8 +56,8 @@ decision visible, repeatable, and auditable.
    - **Technique family** is how the icon is constructed.
    - **Product world + user job** is what the icon serves and why it exists.
 3. Never use an unreviewed preset scaffold as a finished identity example.
-4. Never claim all-platform or mobile coverage. Current language is favicon,
-   PWA, Tauri/Electron desktop, and tray/menu bar.
+4. Name the targets that exist and no others: favicon, PWA, Tauri and Electron
+   desktop, Android, iOS, and tray/menu bar.
 5. Show known limits beside strengths: Chromium is a one-time download; Tauri
    mobile sets and Apple Icon Composer files are not currently generated.
 
@@ -188,6 +189,8 @@ Ready now:
 - `docs/assets/marketing/`: three route-specific 1200×630 SEO cards plus
   approved 1080×1080 and 1080×1920 social crops, all rendered from exact
   project assets by `scripts/render_marketing_assets.py`;
+- `docs/promo/picture-day/`: share images, a film of the real page and draft
+  posts for the 2026-12-31 redesign;
 - approved brand master, tray source, receipt, and checked-in build;
 - casebook records and reproducible statistics.
 

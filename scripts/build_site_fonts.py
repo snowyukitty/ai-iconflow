@@ -15,7 +15,6 @@ committed subsets' character lists.
 from __future__ import annotations
 
 import json
-import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path

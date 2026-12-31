@@ -20,8 +20,9 @@
 .sitter img { display: block; width: 100%; height: 100%; transform-origin: 50% 100%; filter: drop-shadow(0 5px 0 rgb(25 26 32 / .2)); }
 .sitter.is-turned { transform: scaleX(-1); }
 .sitter.is-called { z-index: 5; }
+.stage.is-shot .sitter[data-shy].is-called img { scale: 1.1; }
 .sitter.is-called img { scale: 1.34; transition: scale .28s cubic-bezier(.3,1.5,.5,1); }
-.flash { position: absolute; z-index: 8; inset: -40% -20% 0; background: #fff; opacity: 0; pointer-events: none; }
+.flash { position: fixed; z-index: 8; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
 
 .camera { position: absolute; z-index: 6; right: 1.6%; bottom: -5%; width: clamp(300px, 25.5%, 420px); aspect-ratio: 400 / 430; }
 .camera > img { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -34,7 +35,9 @@
 .countdown { position: absolute; top: 26.6%; left: 15%; display: grid; width: 57%; height: 34%; place-items: center; color: var(--sun); font-family: var(--display); font-size: clamp(3rem, 5vw, 4.9rem); line-height: 1; pointer-events: none; }
 .countdown[hidden] { display: none; }
 
-.sheet { position: absolute; z-index: 7; bottom: 8.5%; left: 1.6%; width: 372px; padding: 16px 16px 14px; border: 4px solid var(--ink); border-radius: 6px; background: #fffdf8; box-shadow: 0 10px 0 rgb(25 26 32 / .18); transform: rotate(-3deg); transition: transform .62s cubic-bezier(.25,1.25,.45,1), opacity .12s; }
+.sheet { position: absolute; z-index: 7; bottom: 8.5%; left: 1.6%; width: 372px; padding: 22px 22px 18px; transition: transform .62s cubic-bezier(.25,1.25,.45,1), opacity .12s; }
+/* Only the paper is crooked. The 16px files on it sit square on the pixel grid. */
+.sheet::before { position: absolute; z-index: -1; inset: 4px; border: 4px solid var(--ink); border-radius: 6px; background: #fffdf8; box-shadow: 0 10px 0 rgb(25 26 32 / .18); transform: rotate(-2.4deg); content: ""; }
 .sheet[hidden] { display: none; }
 .sheet.is-away { opacity: 0; transform: translate(68vw, -40px) rotate(26deg) scale(.4); transition: none; }
 .sheet p { margin: 0; }
@@ -48,8 +51,9 @@
 .face[aria-pressed="true"] { background: var(--sun); box-shadow: inset 0 0 0 2px var(--ink); }
 .sheet-note { min-height: 3em; padding: 9px 5px 0; font-size: .92rem; line-height: 1.45; }
 
-/* On a phone the big one is off screen, so it leans over the sheet instead. */
-.sheet-caller { display: none; position: absolute; z-index: -1; right: 22px; bottom: calc(100% - 26px); width: 128px; height: auto; transform-origin: 50% 100%; }
+/* Somebody the paper or the camera covers, or who is off screen on a phone, leans over the sheet instead. */
+.sheet-caller[hidden] { display: none; }
+.sheet-caller { position: absolute; z-index: -2; right: 22px; bottom: calc(100% - 26px); width: 128px; height: auto; transform-origin: 50% 100%; }
 
 /* Section voices. Each room has one ground. */
 .places, .works, .film-section, .darkroom, .review, .begin { padding-block: clamp(84px, 9vw, 136px); }
@@ -156,7 +160,7 @@ html:lang(ja) .opening h1, html:lang(zh-Hant) .opening h1, html:lang(zh-Hans) .o
   .work, .work-knot, .work-cat { grid-column: span 6; }
   .work-helm { grid-column: span 12; }
 }
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .opening { padding-top: 100px; }
   .opening-copy, .works-head, .darkroom-head { grid-template-columns: 1fr; }
   .opening-actions .button { flex: 1 1 auto; }
@@ -170,11 +174,19 @@ html:lang(ja) .opening h1, html:lang(zh-Hant) .opening h1, html:lang(zh-Hans) .o
   .camera { position: relative; right: auto; bottom: auto; width: 244px; margin: calc(-100vw * .285) auto 0; }
   .shutter { font-size: 1.3rem; }
   .countdown { font-size: 3.6rem; }
-  .sheet { position: relative; bottom: auto; left: auto; width: min(372px, calc(100% - 24px)); margin: -34px auto 0; transform: rotate(-1.5deg); }
-  .sheet-caller:not([hidden]) { display: block; }
+  .sheet { position: relative; bottom: auto; left: auto; width: min(372px, calc(100% - 24px)); margin: -34px auto 0; }
+  .sheet::before { transform: rotate(-1.2deg); }
   .sheet.is-away { transform: translateY(-160px) scale(.4) rotate(12deg); }
   .work, .work-knot, .work-cat, .work-helm { grid-column: 1 / -1; }
   .work-helm { grid-template-columns: 1fr; grid-template-rows: auto; }.work-helm > :is(.specimen-tile, h3, p, footer) { grid-row: auto; grid-column: 1; }.work-helm .specimen-tile { margin-block: 6px 26px; }
   .desk { min-height: 440px; }.desk-phone { width: 184px; gap: 8px; padding: 34px 14px 20px; }.desk-round { width: 92px; height: 92px; }.desk-tab { width: 180px; }
   .darkroom-doors, .review-grid { grid-template-columns: 1fr; }
+}
+.no-script { max-width: 40em; margin: 0 0 28px; padding: 16px 20px; border: 2px solid var(--sun); border-radius: 12px; }
+/* Without script the camera is a prop. */
+html:not(.js) .shutter { display: none; }
+@media (min-width: 561px) and (max-width: 900px) {
+  .stage { width: 620px; margin-inline: auto; }
+  .studio::before { height: auto; top: 520px; }
+  .camera { margin-top: -178px; }
 }

@@ -119,6 +119,7 @@
     "most-app-icons-are-a-letter-on-a-square-a-sl.048dba5f": "Casi todos los iconos de apps son una letra en un cuadrado. Un gato dormido para un temporizador de concentración. Un héroe encapuchado para un juego narrativo. Tú dibujas el SVG, o lo hace tu agente de código, con el método de IconFlow. Compara los finalistas lado a lado, a tamaño real. Supera la revisión, y un solo SVG se publica como favicon, icono de app, escritorio y barra de menús. Gratis, de código abierto, en tu equipo. Y el icono es tuyo. IconFlow. Sigue siendo él mismo a 16 píxeles.",
     "the-darkroom.c5388af7": "El cuarto oscuro",
     "recolour-the-photographer-swap-what-it-carri.7dfe95aa": "Cambia los colores del fotógrafo y lo que lleva, y mira qué hacen 16 píxeles con tu elección. Todo ocurre en tu navegador. No se sube nada.",
+    "the-camera-and-the-darkroom-need-javascript.f7e911b4": "La cámara y el cuarto oscuro necesitan JavaScript, y aquí está desactivado. La galería y la guía funcionan sin él.",
     "carried-object.4e9339c5": "Objeto transportado",
     "petals.f715c8d5": "Pétalos",
     "balloon.64f241f5": "Globo",
@@ -651,9 +652,8 @@
     "exact-16px-0-download-the-svg-0.75c8292a": "16px exactos · <0>descargar el SVG</0>",
     "apache-2-0-code-archive-artwork-is-iconflow.33beffb4": "Código Apache-2.0 · las ilustraciones del archivo son material de identidad de IconFlow y están sujetas a la política de marcas.",
     "not-found-iconflow.49ab9da0": "No encontrado — IconFlow",
-    "404-the-route-missed-the-gate.f14f0a8a": "404 · la ruta no llegó al control",
-    "nothing-shipped-here.6e6b6242": "Aquí no se publicó nada.",
-    "return-to-the-source-bound-path.fedf1e5c": "Vuelve a la ruta ligada a la fuente.",
+    "absent-on-picture-day.268a2f50": "Faltó el día de la foto.",
+    "404-this-page-is-not-in-the-photo-everybody.df692e93": "404. Esta página no sale en la foto. Los demás están en la portada.",
     "back-to-iconflow.ea864577": "Vuelve a IconFlow →"
   }
 }

@@ -59,7 +59,7 @@
   const takePhoto = async () => {
     if (busy) return;
     busy = true;
-    shutter.disabled = true;
+    shutter.setAttribute('aria-disabled', 'true');   // not disabled: that would drop the keyboard's place
     const first = !stage.classList.contains('is-shot');
     sheet.classList.add('is-away');
     if (!first) {
@@ -94,8 +94,7 @@
     sheet.classList.remove('is-away');
     status.textContent = status.dataset.labelDone;
     shutter.textContent = shutter.dataset.labelAgain;
-    shutter.disabled = false;
-    shutter.focus({ preventScroll: true });
+    shutter.removeAttribute('aria-disabled');
     busy = false;
   };
 
@@ -111,6 +110,19 @@
     });
   };
 
+  // The paper lies over some of the front rows and the camera over others.
+  const isCovered = (sitter) => {
+    const box = sitter.getBoundingClientRect();
+    const middle = box.top + box.height * .4;
+    if (!box.width || middle < 90 || middle > innerHeight) return true;
+    return [sheet, find('camera')].some((thing) => {
+      const over = thing.getBoundingClientRect();
+      const across = Math.min(box.right, over.right) - Math.max(box.left, over.left);
+      const down = Math.min(box.bottom, over.bottom) - Math.max(box.top, over.top);
+      return across > 0 && down > 0 && across * down > box.width * box.height * .3;
+    });
+  };
+
   const answer = (id) => {
     const face = sheet.querySelector(`[data-face="${id}"]`);
     const sitter = sitters.find((item) => item.dataset.sitter === id);
@@ -119,8 +131,8 @@
     sitters.forEach((item) => item.classList.toggle('is-called', item === sitter));
     hop(sitter, 34, { iterations: 2, duration: 520 });
     caller.src = sitter.firstElementChild.getAttribute('src');
-    caller.hidden = false;
-    if (!calm.matches) {
+    caller.hidden = !isCovered(sitter);
+    if (!caller.hidden && !calm.matches) {
       caller.animate([{ transform: 'translateY(70%)' }, { transform: 'none' }], { duration: 420, easing: spring });
     }
     const pixels = face.firstElementChild.getAttribute('src');

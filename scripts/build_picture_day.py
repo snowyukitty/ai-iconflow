@@ -202,7 +202,7 @@ def layout(sizes):
     def fit(who, height, x, floor, depth):
         width = height * sizes[who][0] / sizes[who][1]
         return x, floor - height, width, height, depth
-    wide[SHY] = fit(SHY, 128, 176, 640, 3)
+    wide[SHY] = fit(SHY, 116, 34, 92, 0)      # still hiding, on top of the lamp
     tall[SHY] = fit(SHY, 112, 640, 690, 3)
     wide[LATE] = fit(LATE, 168, 1150, 176, 0)
     tall[LATE] = fit(LATE, 128, 318, 142, 0)
@@ -238,7 +238,7 @@ def css(sizes) -> str:
     away = ".stage:not(.is-shot) "
     lines += [rule(who, wide[who], WIDE) for who in wide]
     lines += [rule(who, box, WIDE, away) for who, box in before[0].items()]
-    lines.append("@media (max-width:760px){")
+    lines.append("@media (max-width:900px){")
     lines += [rule(who, tall[who], TALL) for who in tall]
     lines += [rule(who, box, TALL, away) for who, box in before[1].items()]
     lines += [f"#s-{who}{{display:none}}" for who in wide if who not in tall]

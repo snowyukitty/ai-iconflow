@@ -2,16 +2,16 @@
 
 # IconFlow
 
-**An icon that says what your app does — and is still itself at 16px.**<br>
-You, or your coding agent, draw one SVG with IconFlow's playbook.<br>
-IconFlow compares the finalists at real size, holds the release until a review passes,<br>
-then ships favicon, PWA, desktop, and tray files from that one master.
+**Still itself at 16 pixels.**<br>
+A free, open-source toolkit for app icons and favicons.<br>
+You, or your coding agent, draw one SVG. IconFlow looks at it small, says what breaks,<br>
+and builds the favicon, PWA, Tauri, Electron, Android, iOS and tray files after a review passes.
 
-<a href="https://ai-iconflow.com/#film">
-  <img src="docs/assets/marketing/film-poster-1280.jpg" width="1200" alt="Watch the 45-second IconFlow film: sixteen real gallery icons on a sunlit desk">
+<a href="https://ai-iconflow.com/">
+  <img src="docs/assets/marketing/picture-day-1200x630.png" width="1200" alt="IconFlow, still itself at 16 pixels: 39 of the project's own marks posing for a class photo in front of a painted blue backdrop">
 </a>
 
-**[▶ Watch the 45-second film](https://ai-iconflow.com/#film)** — every pixel in it is real IconFlow output.
+[Go and take the photo](https://ai-iconflow.com/). Everybody in it has a real 16px file.
 
 [![PyPI](https://img.shields.io/pypi/v/iconflow?logo=pypi&logoColor=white&label=PyPI)](https://pypi.org/project/iconflow/)
 [![Python](https://img.shields.io/pypi/pyversions/iconflow?logo=python&logoColor=white)](https://pypi.org/project/iconflow/)
@@ -38,8 +38,14 @@ then ships favicon, PWA, desktop, and tray files from that one master.
 | Mark vanishes on the dark home screen | iOS 18+ dark and tinted icons | Derives them from the master's declared layers and refuses a mark the dark screen would swallow (0.10+) |
 | An approval that outlived its icon | Every later build | `ship` refuses when the reviewed SVG has changed since the review |
 
-One editable SVG goes in; favicon, ICO, ICNS, PWA, Tauri, Electron, and tray files
-come out — only after the checks pass.
+One editable SVG goes in; favicon, ICO, ICNS, PWA, Tauri, Electron, Android, iOS and tray
+files come out, only after the checks pass.
+
+<a href="https://ai-iconflow.com/#film">
+  <img src="docs/assets/marketing/film-poster-1280.jpg" width="1200" alt="Watch the 45-second IconFlow film: sixteen real gallery icons on a sunlit desk">
+</a>
+
+**[▶ Watch the 45-second film](https://ai-iconflow.com/#film)** — every pixel in it is real IconFlow output.
 
 <a href="https://ai-iconflow.com/how-icons-are-made/">
   <img src="docs/assets/marketing/workflow-1200x630.png" width="1200" alt="IconFlow decision workflow: one semantic SVG is inspected at native 16px and shipped as exact favicon, PWA, desktop, and tray outputs">

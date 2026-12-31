@@ -6,7 +6,23 @@ first published release remains under `Unreleased`.
 
 ## Unreleased
 
-Nothing yet.
+Website only. The command line tool and the files it builds are unchanged.
+
+- **Picture day.** The homepage is a class photo: 39 archive marks pose in front
+  of a painted backdrop and the visitor takes the picture. The proof sheet that
+  comes out holds every mark's real 16px file, and pressing a face puts that
+  mark on the visitor's own browser tab. `docs/DESIGN_DIRECTION.md` has the new
+  design bar.
+- Every page moved from the dark theme to daylight, each with its own colour.
+  The X-ray, the Forge and the remix lab stay dark. Nothing waits for a scroll
+  to appear.
+- Plainer copy in all five languages, and a homepage title and description that
+  say what IconFlow is.
+- One language menu in place of a row of links. A first visit to the root opens
+  in Japanese from Japan and in Traditional Chinese from Taiwan; a language
+  picked from the menu wins.
+- Two self-hosted display fonts, subset to the headings (SIL OFL 1.1).
+- `docs/OUTPUT_TARGETS.md` no longer says iOS is not a target.
 
 ## 0.10.2 - 2026-12-31
 

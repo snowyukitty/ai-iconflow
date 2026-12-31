@@ -174,7 +174,8 @@ This target is deliberately scoped to the **desktop bundle**. For Tauri
 Android, add the `android` target below and copy `android/res/` into
 `src-tauri/gen/android/app/src/main/res/` — do not run `cargo tauri icon`
 over IconFlow's output directory, which would overwrite the desktop icons it
-just wrote. iOS is not a target yet (see *Not targets yet*).
+just wrote. For iOS, add the
+`ios` target and use its asset catalog in the generated Xcode project.
 
 ---
 

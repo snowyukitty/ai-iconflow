@@ -3,6 +3,7 @@
 // itself: no Function runs, and the address is neither stored nor sent anywhere.
 (() => {
   if (location.pathname !== '/') return;
+  if (new URLSearchParams(location.search).get('lang') === 'chosen') return;
   const saved = () => { try { return localStorage.getItem('iconflow-lang'); } catch { return null; } };
   const go = (path) => {
     if (['/es/', '/ja/', '/zh-hant/', '/zh-hans/'].includes(path)) location.replace(path + location.search + location.hash);

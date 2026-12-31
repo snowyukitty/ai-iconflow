@@ -12,7 +12,7 @@ permanent, path- and query-preserving redirect to the apex:
 | `ai-iconflow.com` | `iconflow` | serves the site |
 | `iconflow.pages.dev` | `iconflow` | 301 via `functions/_middleware.js` |
 | `www.ai-iconflow.com` | `iconflow` | 301 via `_redirects` |
-| `iconflow.pages.dev` | `iconflow` | 301 via `_redirects` |
+| `ai-iconflow.pages.dev` | `ai-iconflow` | 301 via `_redirects` |
 | `<hash>.iconflow.pages.dev` | `iconflow` | serves, so previews stay testable |
 
 `iconflow.pages.dev` cannot be redirected by `_redirects`: Cloudflare Pages does
@@ -29,7 +29,29 @@ surface. It separates agent-assisted and direct CLI use, provides copyable
 Windows and POSIX setup paths, and keeps current product limits beside the
 commands they qualify.
 
+## Picture day
+
+The homepage's class photo is generated. `scripts/build_picture_day.py` cuts the
+stickers from the archive's SVG sources, seats them, and writes the sprites,
+`picture-day-cast.css` and two marked blocks in `index.html`. Do not edit those.
+
+```powershell
+.venv\Scripts\python.exe scripts/build_picture_day.py                 # everything (minutes)
+.venv\Scripts\python.exe scripts/build_picture_day.py --layout-only   # move people about
+.venv\Scripts\python.exe scripts/build_picture_day.py --cards         # share images
+.venv\Scripts\python.exe scripts/build_picture_day.py --verify-only
+```
+
+`home.css` and `picture-day.js` hold the studio and its behaviour. After any
+heading changes in any language, run `scripts/build_site_fonts.py`: the display
+fonts hold only the characters in use, and a test fails when one is missing.
+
 ## Languages
+
+`first-visit.js` runs on the English root only. A language picked from the menu
+wins (`iconflow-lang` in local storage), then the country in Cloudflare's own
+`/cdn-cgi/trace` (Japan, Taiwan), then English. No Function runs and nothing is
+stored about the address.
 
 English is the source of truth and stays at the root. `scripts/build_i18n.py`
 renders the other four languages into prefixed copies:

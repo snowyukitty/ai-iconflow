@@ -56,7 +56,7 @@ document.querySelectorAll('[data-copy-command]').forEach((copyButton) => {
 // A language somebody picked beats the one guessed from their country.
 document.querySelectorAll('.lang-menu a').forEach((link) => link.addEventListener('click', () => {
   const root = /^\/(?:es|ja|zh-hant|zh-hans)\//.exec(link.pathname)?.[0] || '/';
-  try { localStorage.setItem('iconflow-lang', root); } catch { /* private window: the guess stands */ }
+  try { localStorage.setItem('iconflow-lang', root); } catch { link.search = '?lang=chosen'; }   // storage refused: say it in the address
 }));
 document.addEventListener('click', (event) => {
   document.querySelectorAll('.lang-menu[open]').forEach((menu) => { if (!menu.contains(event.target)) menu.open = false; });

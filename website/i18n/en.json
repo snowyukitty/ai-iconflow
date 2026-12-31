@@ -1019,6 +1019,14 @@
         "index.html"
       ]
     },
+    "the-camera-and-the-darkroom-need-javascript.f7e911b4": {
+      "text": "The camera and the darkroom need JavaScript, and it is off here. The gallery and the guide work without it.",
+      "kind": "text",
+      "where": "section#remix div.section-shell noscript",
+      "pages": [
+        "index.html"
+      ]
+    },
     "carried-object.4e9339c5": {
       "text": "Carried object",
       "kind": "text",
@@ -5308,26 +5316,18 @@
         "404.html"
       ]
     },
-    "404-the-route-missed-the-gate.f14f0a8a": {
-      "text": "404 · the route missed the gate",
+    "absent-on-picture-day.268a2f50": {
+      "text": "Absent on picture day.",
       "kind": "text",
-      "where": "body main.section-shell div",
+      "where": "body.absent-body main.section-shell div",
       "pages": [
         "404.html"
       ]
     },
-    "nothing-shipped-here.6e6b6242": {
-      "text": "Nothing shipped here.",
+    "404-this-page-is-not-in-the-photo-everybody.df692e93": {
+      "text": "404. This page is not in the photo. Everybody else is on the homepage.",
       "kind": "text",
-      "where": "body main.section-shell div",
-      "pages": [
-        "404.html"
-      ]
-    },
-    "return-to-the-source-bound-path.fedf1e5c": {
-      "text": "Return to the source-bound path.",
-      "kind": "text",
-      "where": "body main.section-shell div",
+      "where": "body.absent-body main.section-shell div",
       "pages": [
         "404.html"
       ]
