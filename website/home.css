@@ -54,6 +54,8 @@
 /* Somebody the paper or the camera covers, or who is off screen on a phone, leans over the sheet instead. */
 .sheet-caller[hidden] { display: none; }
 .sheet-caller { position: absolute; z-index: -2; right: 22px; bottom: calc(100% - 26px); width: 128px; height: auto; transform-origin: 50% 100%; }
+.sheet-caller[data-side="below"] { top: calc(100% - 26px); bottom: auto; }
+.sheet-caller[data-side="beside"] { top: calc(50% - 64px); right: auto; bottom: auto; left: calc(100% - 22px); }
 
 /* Section voices. Each room has one ground. */
 .places, .works, .film-section, .darkroom, .review, .begin { padding-block: clamp(84px, 9vw, 136px); }

@@ -28,6 +28,11 @@ document.addEventListener('click', (event) => {
   if (menuButton?.getAttribute('aria-expanded') === 'true' && !event.target.closest('.site-header')) setMenu(false);
 });
 
+// Tabbing past the menu closes it, or it would cover the thing now in focus.
+document.querySelector('.site-header')?.addEventListener('focusout', (event) => {
+  if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget) && menuButton) setMenu(false);
+});
+
 nav?.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => { if (menuButton) setMenu(false); }));
 
 document.querySelectorAll('[data-copy-command]').forEach((copyButton) => {

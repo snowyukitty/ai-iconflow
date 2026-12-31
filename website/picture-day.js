@@ -63,6 +63,7 @@
     const first = !stage.classList.contains('is-shot');
     sheet.classList.add('is-away');
     sheet.inert = true;                     // gone means gone for the keyboard too
+    sheet.hidden = false;                   // take the room now, not while somebody reads what is below
     if (!first) {
       // Nobody ever holds the same pose twice.
       sitters.forEach((sitter) => sitter.classList.toggle('is-turned', Math.random() < .28));
@@ -90,7 +91,6 @@
       shutter.classList.remove('is-counting');
     }
     stage.classList.add('is-shot');
-    sheet.hidden = false;
     void sheet.offsetWidth;                 // let the entrance start from the camera
     sheet.classList.remove('is-away');
     sheet.inert = false;
@@ -132,6 +132,17 @@
     });
   };
 
+  // Lean out where there is window to be seen in; the header takes the top 90px.
+  const roomiestSide = () => {
+    const paper = restingPlace();
+    const above = paper.top - 90;
+    const below = innerHeight - paper.bottom;
+    if (above >= 90) return 'above';
+    if (below >= 90) return 'below';
+    if (document.documentElement.clientWidth - paper.right >= 90) return 'beside';
+    return above > below ? 'above' : 'below';
+  };
+
   const answer = (id) => {
     const face = sheet.querySelector(`[data-face="${id}"]`);
     const sitter = sitters.find((item) => item.dataset.sitter === id);
@@ -141,8 +152,9 @@
     hop(sitter, 34, { iterations: 2, duration: 520 });
     caller.src = sitter.firstElementChild.getAttribute('src');
     caller.hidden = !isCovered(sitter);
+    caller.dataset.side = roomiestSide();
     if (!caller.hidden && !calm.matches) {
-      caller.animate([{ transform: 'translateY(70%)' }, { transform: 'none' }], { duration: 420, easing: spring });
+      caller.animate([{ transform: { above: 'translateY(70%)', below: 'translateY(-70%)', beside: 'translateX(-70%)' }[caller.dataset.side] }, { transform: 'none' }], { duration: 420, easing: spring });
     }
     const pixels = face.firstElementChild.getAttribute('src');
     wear(pixels.replace('-16.png', '.svg'), pixels);
