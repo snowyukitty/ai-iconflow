@@ -35,6 +35,12 @@ precision"): the product's real output is the decoration.
   their headers.
 - `case stats` prints the top eight of each list unless `--all` is given.
 
+### Fixed
+
+- On Python 3.10 and 3.11, an installed IconFlow could not read the nested
+  skill file `agents/openai.yaml`: `iconflow skill install` stopped with an
+  error and `iconflow doctor` reported an incomplete install.
+
 ## 0.10.1 - 2026-10-20
 
 A system-design review and polish (`docs/MILESTONE_v0.10.1.md`). Every built

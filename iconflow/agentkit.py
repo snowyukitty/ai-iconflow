@@ -138,7 +138,12 @@ def resource(package: str, name: str):
         source = checkout.joinpath(*subdir, *parts)
         if source.is_file():
             return source
-    return resource_root(package).joinpath(*parts)
+    # One part at a time: a resource set without an __init__ is a namespace
+    # package, and before Python 3.12 its Traversable cannot join a nested path.
+    found = resource_root(package)
+    for part in parts:
+        found = found.joinpath(part)
+    return found
 
 
 def _read(traversable) -> str:

@@ -17,6 +17,7 @@ import re
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from iconflow import __version__, agentkit
 from iconflow.cli import main
@@ -170,6 +171,29 @@ class ResourceResolutionTest(unittest.TestCase):
     def test_a_missing_resource_set_reports_the_install_not_a_traceback(self):
         with self.assertRaisesRegex(RuntimeError, "reinstall iconflow"):
             agentkit.resource_root("no-such-resource-set")
+
+
+class NestedResourceTest(unittest.TestCase):
+    """Python 3.10 and 3.11 namespace packages join one path part at a time."""
+
+    def test_a_nested_name_is_joined_one_part_at_a_time(self) -> None:
+        class OnePart:
+            def __init__(self, path: Path) -> None:
+                self.path = path
+
+            def joinpath(self, child: str) -> Path:
+                if "/" in child:
+                    raise AssertionError(f"nested join: {child}")
+                return self.path / child
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "agents").mkdir()
+            (root / "agents" / "openai.yaml").write_text("ok", encoding="utf-8")
+            with mock.patch.object(agentkit, "checkout_root", return_value=None), \
+                    mock.patch.object(agentkit, "resource_root", return_value=OnePart(root)):
+                found = agentkit.resource("skill", "agents/openai.yaml")
+                self.assertEqual(found.read_text(encoding="utf-8"), "ok")
 
 
 class PackagedSkillTest(unittest.TestCase):
