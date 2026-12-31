@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Volcanic ridge</title><path fill="#48556A" d="M151 797 322 452l103 111 98-261 110 186 100-123 140 432H151Zm390-95 63-91 58 91h-121Z"/><path fill="#D66B42" d="m511 302 40 70-30 49-42-57 32-62Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style><title>Volcano, trying not to</title><desc>A volcano holding its breath. One small puff got out.</desc>
+<circle cx="500" cy="120" r="84" fill="#A9B7E8" data-lod="glyph mark plate" /><circle cx="604" cy="96" r="62" fill="#C9D3F5" data-lod="glyph mark plate" /><circle cx="612" cy="170" r="48" fill="#A9B7E8" data-lod="glyph mark plate" />
+<path d="M356 270H668C700 430 770 500 880 580C990 670 1000 900 860 930H164C24 900 34 670 144 580C254 500 324 430 356 270Z" fill="#6A3FD1" data-lod="glyph mark plate" />
+<path d="M668 270C700 430 770 500 880 580C990 670 1000 900 860 930H640C800 760 640 480 600 270Z" fill="#4C27A6" data-lod="glyph mark plate" />
+<path d="M330 262Q330 222 370 222H654Q694 222 694 262C700 330 740 390 700 420C650 450 640 370 600 372C550 374 570 500 508 500C450 500 470 384 420 380C390 378 370 440 330 410C296 380 326 320 330 262Z" fill="#FF6A2B" data-lod="glyph mark plate" />
+<path data-lod="mark plate" d="M370 236H654Q640 290 512 290T370 236Z" fill="#FFD23E" />
+<circle cx="360" cy="604" r="72" fill="#fff" data-lod="mark plate" /><circle cx="664" cy="604" r="72" fill="#fff" data-lod="mark plate" /><circle cx="378" cy="580" r="40" fill="#1F1240" data-lod="mark plate" /><circle cx="646" cy="580" r="40" fill="#1F1240" data-lod="mark plate" />
+<circle cx="236" cy="766" r="100" fill="#FF6F91" data-lod="glyph mark plate" /><circle cx="788" cy="766" r="100" fill="#FF6F91" data-lod="glyph mark plate" />
+<path d="M470 770Q512 736 554 770" fill="none" stroke="#1F1240" stroke-width="44" stroke-linecap="round" data-lod="glyph mark plate" />
+<g data-lod="glyph"><circle cx="352" cy="600" r="104" fill="#fff" /><circle cx="372" cy="572" r="62" fill="#1F1240" /><circle cx="672" cy="600" r="104" fill="#fff" /><circle cx="652" cy="572" r="62" fill="#1F1240" /></g></svg>

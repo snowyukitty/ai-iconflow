@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Side-sitting cat with bell</title><path fill="#26354A" d="M228 774c-8-164 26-290 105-361l-28-190 126 89c39-18 90-25 141-15l118-106-2 183c71 65 106 164 92 288l-34 141H286c-32 0-56-12-58-29Zm176-323c-45 48-58 116-36 194h296c4-122-51-194-151-207-40-5-77 0-109 13Z"/><circle cx="566" cy="705" r="58" fill="#E9A83A"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style><title>The cat is the bell</title><desc>A cat bell with nobody to warn: the bell is the cat, and its tongue does the ringing.</desc>
+<g transform="rotate(12 512 500)" data-lod="glyph mark plate"><path d="M440 780H584V880A72 72 0 0 1 440 880Z" fill="#FF5E7A" /><path data-lod="mark plate" d="M512 790V880" stroke="#D83A5E" stroke-width="24" stroke-linecap="round" />
+<path d="M236 300L250 84Q256 44 288 70L420 176Q512 150 604 176L736 70Q768 44 774 84L788 300C800 520 830 600 930 680Q970 716 960 760Q952 800 900 800H124Q72 800 64 760Q54 716 94 680C194 600 224 520 236 300Z" fill="#FFBC0A" />
+<path d="M640 146L736 70Q768 44 774 84L788 300C800 520 830 600 930 680Q970 716 960 760Q952 800 900 800H690C760 620 720 360 640 146Z" fill="#F28C00" />
+<path d="M172 610C380 660 644 660 852 610" fill="none" stroke="#C9571A" stroke-width="36" stroke-linecap="round" />
+<circle cx="392" cy="376" r="62" fill="#3A1B3F" /><circle cx="632" cy="376" r="62" fill="#3A1B3F" /><g data-lod="mark plate" fill="#fff"><circle cx="412" cy="354" r="19" /><circle cx="652" cy="354" r="19" /></g>
+<path d="M468 456H556L512 506Z" fill="#3A1B3F" /></g>
+<g fill="none" stroke="#3C6CF0" stroke-width="48" stroke-linecap="round" data-lod="glyph mark plate"><path d="M96 330Q40 420 52 520" /><path d="M930 250Q990 330 986 430" /></g>
+</svg>

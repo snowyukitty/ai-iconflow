@@ -100,6 +100,16 @@ translated pages link to them at their English URL on purpose.
 Language selection is by link only — no `Accept-Language` redirect and no
 geo-targeted banner — so a shared URL always shows the same page.
 
+## Retakes and badges
+
+The homepage shows the twelve gallery cases that were drawn twice, and icons at
+work on the author's own products. `scripts/build_home_cards.py` writes both
+from `gallery/retakes.json` and `website/assets/products/products.json`; run
+`build_gallery_page.py`, `build_i18n.py` and `build_site_fonts.py` after it.
+A product belongs on a badge only if anybody can open it without a password and
+its page allows indexing. Check each address again before a deploy. Do not say
+that IconFlow reviewed an icon unless its receipt exists.
+
 ## Static gallery
 
 `scripts/templates/gallery.html` owns the gallery layout and copy.

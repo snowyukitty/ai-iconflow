@@ -14,17 +14,17 @@ essence = "readiness"
 personality = ["specific", "clear", "crafted"]
 
 [design]
-palette = ["#F05D52", "#25243A"]
+palette = ["#F0453F", "#3C7BFF", "#17B890"]
 cliches = ["crossed needle and thread"]
-signature_device = "A 256-unit dark calyx spreads across the coral cushion."
+signature_device = "The pins are a hedgehog's spines"
 device_family = "object-silhouette"
-device_detail = "A 256-unit dark calyx spreads across the coral cushion."
+device_detail = "The pins are a hedgehog's spines"
 concept_lens = "specific-object"
 
 [build]
 targets = ["web"]
-theme_color = "#F05D52"
-background_color = "#25243A"
+theme_color = "#F0453F"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""

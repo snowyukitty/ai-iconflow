@@ -14,17 +14,18 @@ essence = "stride"
 personality = ["specific", "clear", "crafted"]
 
 [design]
-palette = ["#3B5C86", "#E6B84D"]
+palette = ["#F23D5E", "#FFEBB0", "#FFC42E"]
 cliches = ["generic sneaker outline"]
-signature_device = "forward sole wedge"
+signature_device = "The snail's body is the sole of the shoe"
 device_family = "object-silhouette"
-device_detail = "forward sole wedge"
+device_detail = "The snail's body is the sole of the shoe"
 concept_lens = "specific-object"
 
 [build]
+maskable_scale = 0.68
 targets = ["web"]
-theme_color = "#3B5C86"
-background_color = "#E6B84D"
+theme_color = "#F23D5E"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""

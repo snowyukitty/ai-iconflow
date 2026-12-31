@@ -7,6 +7,8 @@ import json
 import random
 import tempfile
 import re
+import subprocess
+import sys
 import unittest
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
@@ -533,7 +535,6 @@ class WebsiteContractTests(unittest.TestCase):
             "forest-familiar",
             "boss-helm",
         )
-        html = (SITE / "index.html").read_text(encoding="utf-8")
         for slug in worlds:
             with self.subTest(slug=slug):
                 svg = SITE / "assets" / "worlds" / f"{slug}.svg"
@@ -542,13 +543,49 @@ class WebsiteContractTests(unittest.TestCase):
                 self.assertTrue(svg.is_file())
                 self.assertTrue(native.is_file())
                 self.assertTrue(receipt.is_file())
-                self.assertIn(f"/assets/worlds/{slug}.svg", html)
-                self.assertIn(f"/assets/worlds/{slug}-16.png", html)
                 review = json.loads(receipt.read_text(encoding="utf-8"))
                 self.assertEqual(review["source_sha256"], svg_sha256(svg))
                 self.assertEqual("ready", review["status"])
                 self.assertEqual([], review["warnings"])
                 self.assertTrue(all(score >= 4 for score in review["scores"].values()))
+
+    def test_retakes_show_both_sittings_and_their_receipts(self) -> None:
+        html = (SITE / "index.html").read_text(encoding="utf-8")
+        record = json.loads((ROOT / "gallery" / "retakes.json").read_text(encoding="utf-8"))
+        self.assertEqual(12, len(record["cases"]))
+        self.assertEqual(12, html.count("data-retake "))
+        for item in record["cases"]:
+            slug = item["id"]
+            with self.subTest(slug=slug):
+                out = SITE / "assets" / "gallery" / slug
+                for name in ("master.svg", "first-sitting.svg", "16.png"):
+                    self.assertIn(f"/assets/gallery/{slug}/{name}", html)
+                self.assertEqual((ROOT / "gallery" / "first-sitting" / f"{slug}.svg").read_bytes(),
+                                 (out / "first-sitting.svg").read_bytes())
+                self.assertNotEqual((out / "master.svg").read_bytes(), (out / "first-sitting.svg").read_bytes())
+                review = json.loads((out / "review.json").read_text(encoding="utf-8"))
+                self.assertEqual(item["scores"], review["scores"])
+                self.assertIn("## Second sitting", (out / "case.md").read_text(encoding="utf-8"))
+
+    def test_badges_link_to_public_products_with_safe_local_icons(self) -> None:
+        html = (SITE / "index.html").read_text(encoding="utf-8")
+        folder = SITE / "assets" / "products"
+        products = json.loads((folder / "products.json").read_text(encoding="utf-8"))["products"]
+        self.assertEqual(24, len(products))
+        subprocess.run([sys.executable, str(ROOT / "scripts" / "build_home_cards.py"), "--verify-only"],
+                       check=True, capture_output=True, timeout=60)
+        self.assertEqual(24, html.count('class="badge"'))
+        self.assertIn("All rights reserved", (folder / "LICENSE").read_text(encoding="utf-8"))
+        self.assertEqual({item["icon"] for item in products} | {"LICENSE", "products.json"},
+                         {path.name for path in folder.iterdir()})
+        for item in products:
+            with self.subTest(product=item["id"]):
+                self.assertRegex(item["url"], r"^https://[a-z0-9.-]+/$")
+                self.assertIn(f'href="{item["url"]}" target="_blank" rel="noopener"', html)
+                self.assertIn(f'/assets/products/{item["icon"]}', html)
+                if item["icon"].endswith(".svg"):
+                    svg = (folder / item["icon"]).read_text(encoding="utf-8")
+                    self.assertNotRegex(svg, r"(?i)<script|<foreignObject|\son\w+=|href=.https?:")
 
     def test_gallery_100_case_admission_contract(self) -> None:
         record = json.loads(

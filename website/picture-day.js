@@ -177,3 +177,8 @@
   });
   setTimeout(fidget, 900);
 })();
+
+// Retakes: a press swaps the December drawing with the first sitting.
+document.querySelectorAll('[data-retake]').forEach((button) => button.addEventListener('click', () => {
+  button.setAttribute('aria-pressed', String(button.getAttribute('aria-pressed') !== 'true'));
+}));

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Watchest chest buddy">
+  <!-- Small-size cut of ../master.svg on a 64-unit grid (1px at 16px): same character and inks, no grain, shadow or halftone. -->
+  <path fill="#1d8a99" d="M 384 128 H 704 Q 960 128 960 384 V 768 Q 960 896 832 928 V 1024 H 576 V 960 H 512 V 1024 H 256 V 928 Q 128 896 128 768 V 384 Q 128 128 384 128 Z"/>
+  <path fill="#2b2a5a" d="M 320 64 H 640 Q 896 64 896 320 V 704 Q 896 832 768 864 V 960 H 512 V 896 H 448 V 960 H 192 V 864 Q 64 832 64 704 V 320 Q 64 64 320 64 Z"/>
+  <path fill="#e8562a" d="M 256 832 H 384 V 896 H 256 Z M 576 832 H 704 V 896 H 576 Z"/>
+  <path fill="#ff6b35" d="M 128 448 H 832 V 704 Q 832 832 704 832 H 256 Q 128 832 128 704 Z"/>
+  <path fill="#ffd23f" d="M 320 128 H 640 Q 832 128 832 320 V 448 H 128 V 320 Q 128 128 320 128 Z"/>
+  <path fill="#ffe99a" d="M 320 128 H 640 Q 762 128 808 224 H 152 Q 198 128 320 128 Z"/>
+  <path fill="#fff1b8" d="M 384 320 H 576 V 512 H 384 Z"/>
+  <path fill="#1d8a99" d="M 448 384 H 512 V 448 H 448 Z"/>
+  <path fill="#ff5c8a" d="M 128 704 H 256 V 768 H 148 Q 128 740 128 704 Z M 704 704 H 832 Q 832 740 812 768 H 704 Z"/>
+  <path fill="#1c1a40" d="M 320 512 Q 384 512 384 560 V 656 Q 384 704 320 704 Q 256 704 256 656 V 560 Q 256 512 320 512 Z M 640 512 Q 704 512 704 560 V 656 Q 704 704 640 704 Q 576 704 576 656 V 560 Q 576 512 640 512 Z"/>
+  <path fill="#ffffff" d="M 304 536 A 24 24 0 1 0 304 584 A 24 24 0 1 0 304 536 Z M 624 536 A 24 24 0 1 0 624 584 A 24 24 0 1 0 624 536 Z"/>
+  <path fill="#1c1a40" d="M 408 704 H 552 Q 544 784 480 784 Q 416 784 408 704 Z"/>
+</svg>

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "e8dcd2be50dcaf2a4cdbeade185dae36ea580b7d8a13e9e8bc324fcfe47fe9c3",
-  "contract_sha256": "356eb910badcd6dc19fbc0be5831e5be33f289f29c76c859562f5561e9a49714",
+  "source_sha256": "98d7153106f5354fcf5e134fd3740ccbc286daa0ca1d58f356f1cd45cfd03df1",
+  "contract_sha256": "0e0c79011d90650cf6690b588d27e2ca8f9df27e179e78dc2dbf16f94863ee59",
   "project": "Data Cassette",
   "user_job": "archive a field capture as a physically accountable unit",
   "essence": "archive",
   "personality": "specific, clear, crafted",
-  "signature_device": "one 176-by-132-unit chamfered write tab opens through the cassette's lower edge",
+  "signature_device": "The two reels are eyes watching the tape slip out as a tongue",
   "cliches": [
     "cloud",
     "database cylinder",
@@ -19,22 +19,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#C8D0D8",
-    "background_color": "#191A20",
+    "theme_color": "#FF7A1A",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "dab1bd500bbec8803ffc60382b16de2905c3eb70493154db8dd2a898f93499a1",
+    "artifact_digest": "c44f717aac9015b081965be85a1dcbbf82e0a239b2c1e47770d9284ed58dc2c9",
+    "provenance_digest": "2ae6027eab94f4a023559b10446253131c77a6b2ffcd91657ce64027a1d59532",
+    "files": {
+      "favicon.svg": {
+        "content": "98d7153106f5354fcf5e134fd3740ccbc286daa0ca1d58f356f1cd45cfd03df1",
+        "sha256": "a84c40ad6ca7e035588b8776b6540dade1624881d0b51c398122fb399b85f985"
+      },
+      "favicon.ico": {
+        "content": "61e092275ac834255e0ea03a5b5c3c940a39541b3c068e69883fed957978ce3e",
+        "sha256": "a61c328e0ded097df02b245dea89bbe70b30a8cfd6757d08fe034f32d7c09cfa"
+      },
+      "apple-touch-icon.png": {
+        "content": "eeb043c61c1139adf37b89dd1927f6385eab7e8678868b282328cec92880c421",
+        "sha256": "d7d4e385dc151fbff325f14ee163347eb9209f3d128f813610115bfa21c2cbba"
+      },
+      "icon-192.png": {
+        "content": "eaaf93d2340f03ae339ba5791d7a6327722d4ad094e5cedac40517047a66a7e1",
+        "sha256": "cba0e3c86bd6e9eff5101bbcd4eb67e23c00332882cb36a9b321582dea2ec3c6"
+      },
+      "icon-512.png": {
+        "content": "a55e283ae0d16be7af4d9f8ffd79ee8ab7af29d010f879eaeb4a81999a8d1a1f",
+        "sha256": "a67e889f24d792c3e2ff1e86adf6eadd59fa07f9ff80eae048bbc9d9074dc605"
+      },
+      "icon-512-maskable.png": {
+        "content": "f51be16b2114d4f9c34a83fffa2b12baf12f49f020c4a07a827c6dacfbd1b705",
+        "sha256": "c2e536bd9aab91d9a6780cba200d970911c191f813120e1676c35b30ce2da7eb"
+      },
+      "site.webmanifest": {
+        "content": "802d593d8f73031b71cfc30285991dc804a32046d32a5849a52a7c99c8a8dbaa",
+        "sha256": "e98918ef404e8b703eff945b974205106198de49ea02fd4a92fa0e484a668f2d"
+      },
+      "favicon-head.html": {
+        "content": "f05cc21f0d051cae4d1c4185c266e258ff6888350ca657292d9fc1cbe3d6ac65",
+        "sha256": "6d114365e1872522099396ebb452269a9e82dba4b4b2fbc4ea8668e09aa5025a"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
-    "distinctiveness": 4,
+    "legibility": 5,
+    "distinctiveness": 5,
     "balance": 4,
-    "color": 4,
-    "scalability": 4,
+    "color": 5,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Two block eyes and a violet tongue are clear in the 16px zoom on both grounds",
+    "distinctiveness": "Reels as eyes and tape as tongue could only belong to a cassette",
+    "balance": "The tongue pulls right while the case stays square and centred",
+    "color": "Orange, teal and violet are three separate fields on any ground",
+    "scalability": "The 16px face is drawn separately and keeps the same stare",
+    "craft": "Edges sit on the grid and the tape is one closed path"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:44+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "aeccb3c2ec21967bc4f88c6ed269090280f6a463349499ebff055adab7cb502b",
+    "ladder_sha256": "f485081a773537969e0e072141e0324bb6a05c3d5a3eaae1ccf9f56cf2c16bdd",
+    "targets_sha256": "dd2b20a40dc265a0014ea50bec8f13f3939a19fdf540f91ad0107242b1292066"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "508bee78192343742ed5924bf1d7f0a787bb59e22dcee1cb587163a3fd1f704c",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

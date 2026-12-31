@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "1b7350b951c0c8b99f5155a60aaff3bffc09faba9cf56a479e4ce38f39f5a9c9",
-  "contract_sha256": "e7e70063cd8db7bf04e634e48fd4e033f2f211cc8c7cfbed563d5bab75209043",
+  "source_sha256": "6ff559e3eb3eb6fa80a26243e8f4a1db6f6415ad29ebc1237edd8f1b754b7f65",
+  "contract_sha256": "ae2796426f561a3b348fde649a96015397f64177db65852be1125304942beed6",
   "project": "Ramen bowl and chopsticks",
   "user_job": "nourish",
   "essence": "comfort",
   "personality": "specific, clear, crafted",
-  "signature_device": "crossed chopsticks as rim cue",
+  "signature_device": "Chopsticks comb the noodles like hair",
   "cliches": [
     "generic bowl icon"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#B84C43",
-    "background_color": "#EBC05B",
+    "theme_color": "#E93E3A",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "1f9c59e0a16ad0f8d435e0cfc056ea5eac4ce0cad3bd03fb115d845e49bf5aba",
+    "artifact_digest": "31c9c78037ba83efcbdd2c5c2c3679c168546fef5803a276e8e31c1ea8f17065",
+    "provenance_digest": "04a73845647f8108741bd4f3d9eb14ecf541e0e1d41021eea0c4d4218f791579",
+    "files": {
+      "favicon.svg": {
+        "content": "6ff559e3eb3eb6fa80a26243e8f4a1db6f6415ad29ebc1237edd8f1b754b7f65",
+        "sha256": "123196bb43228916ee56b95bcafd2c2313a8336a25f7d07c02987e46fb115a2c"
+      },
+      "favicon.ico": {
+        "content": "93188dde5f0cdca37b8b992e54e473ddb2826c1f72c25ef774091966bb921f89",
+        "sha256": "928321990290f5fafac2faca9b25da3b14456d8e8baa600ca8eb6da4d181fa1a"
+      },
+      "apple-touch-icon.png": {
+        "content": "0cc413e165f5ccf8044753e1ee7c2c82bbbfeb445138c05eb964e6e69d27bdbb",
+        "sha256": "b61851eb371f99e77d7cc65a0c1b10b664af33283f3784a135accced4b7d3de5"
+      },
+      "icon-192.png": {
+        "content": "26a20b06867948e1f53aa499efe93f1f5731cb35e870324f1155acaf44ca7dac",
+        "sha256": "fc6f1e9855d2a344b7a687d5444b07baba632647f6458c0098a0a8dc4126f4f0"
+      },
+      "icon-512.png": {
+        "content": "7819107f65ee696baf3dbf90e610c612c17a72cbe033aea0e607818c0cca6707",
+        "sha256": "9632f2ec53f3ac9a9b7ffb2538d5a0d7f732e88eaa94936a96703565d088073a"
+      },
+      "icon-512-maskable.png": {
+        "content": "02319b64042d2478d99c8644c6b84a7db760748bde5cfa102edeeb5b28303789",
+        "sha256": "5b5987a7113cb0fe4385596bfc50aebc4c4f546a5f7d216423410df4d4e6ce44"
+      },
+      "site.webmanifest": {
+        "content": "0862422daa2ff7e17f522bd420766e057b06aa32f308db61f3904571cea180c9",
+        "sha256": "28abb6a8e8fac4481407b0885e5f931c36b4f199512f81a9381d83cc6f71d364"
+      },
+      "favicon-head.html": {
+        "content": "50bb85842b2b618825b633bef46fb36206813a5e4dc0b6e8851e222475b3e1a8",
+        "sha256": "d9e70c50483c9e3b65f75c12ebdda19be2be8e0fef7a98bb307767eb20852c9d"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
-    "color": 4,
+    "color": 5,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Bowl, noodles and egg are three clear fields at 16px",
+    "distinctiveness": "Combing sets it apart from other bowls, but the outline alone is a bowl",
+    "balance": "The chopsticks leave to the right and the egg weighs the left",
+    "color": "Warm red and yellow hold on white and dark",
+    "scalability": "The closed eyes are redrawn for 16px and the comb idea needs about 48px",
+    "craft": "The rim covers the noodle edge with no gap"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:39:25+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "e1bbb57e200b2f9710bb060fa900488f390405002eca0da81e2c1a046b52e847",
+    "ladder_sha256": "b632a78318ac1954b2ae13cac3e4b121ff3198d9fd433810549da61742e7d74c",
+    "targets_sha256": "fa11d13628d47dc7fe5684378106fbce85175a02b315fd71c50c167d4013f630"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "2599f96e89967f5afbec45c0911abff2dcf3019a270e896f1313902e74e9a1b2",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

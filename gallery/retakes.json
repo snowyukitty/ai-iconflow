@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "retaken_on": "2026-12-31",
+  "cases": [
+    {
+      "id": "shared-umbrella",
+      "caption": "The big one is getting wet.",
+      "signature": "The umbrella leans, so the big one gets wet",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 5,
+        "balance": 4,
+        "color": 4,
+        "scalability": 4,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "The red canopy and two bodies stay apart at 16px; the rain is only texture there",
+        "distinctiveness": "Who stays dry is the idea, and no other umbrella mark tells it",
+        "balance": "The tall figure on the left is answered by the canopy on the right",
+        "color": "Red over blue holds on white and on dark after the body was lightened",
+        "scalability": "The lean and both figures read from 16px to 256px",
+        "craft": "The arm meets the handle cleanly and the canopy scallops are even"
+      }
+    },
+    {
+      "id": "data-cassette",
+      "caption": "Its own tape is slipping out.",
+      "signature": "The two reels are eyes watching the tape slip out as a tongue",
+      "scores": {
+        "legibility": 5,
+        "distinctiveness": 5,
+        "balance": 4,
+        "color": 5,
+        "scalability": 5,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Two block eyes and a violet tongue are clear in the 16px zoom on both grounds",
+        "distinctiveness": "Reels as eyes and tape as tongue could only belong to a cassette",
+        "balance": "The tongue pulls right while the case stays square and centred",
+        "color": "Orange, teal and violet are three separate fields on any ground",
+        "scalability": "The 16px face is drawn separately and keeps the same stare",
+        "craft": "Edges sit on the grid and the tape is one closed path"
+      }
+    },
+    {
+      "id": "moka-pot",
+      "caption": "It can’t hold it in much longer.",
+      "signature": "The spout, lid and steam act out a pot holding its breath",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 5,
+        "balance": 4,
+        "color": 4,
+        "scalability": 4,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Waist, spout and coral handle name the pot at 16px; the eyes become two blocks",
+        "distinctiveness": "A pot holding its breath is not a coffee cup or a bean",
+        "balance": "Lid and splash lean against the handle and the waist sits on centre",
+        "color": "Mint and coral hold on both grounds; only the navy lid softens on dark",
+        "scalability": "The squeeze shows from about 48px and the pot reads below that",
+        "craft": "Two flat planes shade the body without a gradient"
+      }
+    },
+    {
+      "id": "dungeon-portcullis",
+      "caption": "It is very pleased to see you.",
+      "signature": "The portcullis is a grin and the red carpet is a tongue",
+      "scores": {
+        "legibility": 5,
+        "distinctiveness": 4,
+        "balance": 4,
+        "color": 5,
+        "scalability": 5,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Eyes, teeth and tongue are all present at 16px",
+        "distinctiveness": "A gate that grins is specific, though a square monster is a near neighbour",
+        "balance": "Battlements and carpet share one centre line",
+        "color": "Yellow windows on blue are strong on every ground",
+        "scalability": "Six teeth become two at 16px and the grin is unchanged",
+        "craft": "Battlements are evenly spaced and the side plane is one path"
+      }
+    },
+    {
+      "id": "ramen-bowl",
+      "caption": "It is having its hair done.",
+      "signature": "Chopsticks comb the noodles like hair",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 4,
+        "balance": 4,
+        "color": 5,
+        "scalability": 4,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Bowl, noodles and egg are three clear fields at 16px",
+        "distinctiveness": "Combing sets it apart from other bowls, but the outline alone is a bowl",
+        "balance": "The chopsticks leave to the right and the egg weighs the left",
+        "color": "Warm red and yellow hold on white and dark",
+        "scalability": "The closed eyes are redrawn for 16px and the comb idea needs about 48px",
+        "craft": "The rim covers the noodle edge with no gap"
+      }
+    },
+    {
+      "id": "running-shoe",
+      "caption": "A snail, going for a personal best.",
+      "signature": "The snail's body is the sole of the shoe",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 5,
+        "balance": 4,
+        "color": 4,
+        "scalability": 4,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Shoe and eyestalks separate at 16px on both grounds",
+        "distinctiveness": "Sole and snail are one shape, which no shoe mark shares",
+        "balance": "The tall head balances the heel",
+        "color": "Pink on yellow is bright on both grounds and the white band divides them",
+        "scalability": "The laces fade below 48px and nothing depends on them",
+        "craft": "One path runs under the shoe and up into the head"
+      }
+    },
+    {
+      "id": "cat-bell",
+      "caption": "The clapper is the tongue.",
+      "signature": "The clapper is the cat's tongue",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 4,
+        "balance": 4,
+        "color": 5,
+        "scalability": 4,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Ears, flare and tongue are visible at 16px",
+        "distinctiveness": "Cat and bell share one outline; at a glance it can read as a cat first",
+        "balance": "The tilt is centred and the sound marks sit on both sides",
+        "color": "Solid yellow holds on white, grey and dark",
+        "scalability": "The same drawing works from 16px to 256px",
+        "craft": "The shaded side follows the outline exactly"
+      },
+      "title": "Cat Bell"
+    },
+    {
+      "id": "sourdough-score",
+      "caption": "Proving. Do not disturb.",
+      "signature": "The baker's scores are tabby stripes",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 4,
+        "balance": 4,
+        "color": 4,
+        "scalability": 5,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Ears, muzzle and stripes hold at 16px",
+        "distinctiveness": "The scored stripes make this loaf a cat, although a sleeping cat is a common subject",
+        "balance": "The head on the left is answered by the tail on the right",
+        "color": "Brown on blue is clear on both grounds",
+        "scalability": "One silhouette at every size, with no detail it depends on",
+        "craft": "The curves are smooth and the board line is straight"
+      }
+    },
+    {
+      "id": "stork-embroidery-scissors",
+      "caption": "It has been waiting to open this.",
+      "signature": "The stork's eye is the scissors' pivot",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 5,
+        "balance": 4,
+        "color": 4,
+        "scalability": 4,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Two rings, one eye and an open beak are visible at 16px",
+        "distinctiveness": "The pivot is the eye, so bird and tool cannot be separated",
+        "balance": "It is symmetrical across the blades with the ribbon as counterweight",
+        "color": "Coral, orange and blue hold on both grounds; the thin dark ring softens on dark",
+        "scalability": "The ribbon blurs at 16px and the bird does not",
+        "craft": "The arms end inside the rings and the blades meet at the pivot"
+      }
+    },
+    {
+      "id": "tomato-pincushion",
+      "caption": "Every pin was a present.",
+      "signature": "The pins are a hedgehog's spines",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 5,
+        "balance": 4,
+        "color": 4,
+        "scalability": 4,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Snout, red body and coloured pins separate at 16px",
+        "distinctiveness": "A pincushion worn as spines is a joke only this object can make",
+        "balance": "The snout points left and the pins fan to the right",
+        "color": "Red with four small colours stays ordered on both grounds",
+        "scalability": "The pin stems thin out at 16px while their heads stay",
+        "craft": "The leaf and segments follow the body"
+      }
+    },
+    {
+      "id": "volcanic-ridge",
+      "caption": "One small puff got out.",
+      "signature": "Puffed cheeks hold back an eruption",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 5,
+        "balance": 4,
+        "color": 5,
+        "scalability": 4,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Worried eyes, cheeks and the orange crater all show at 16px",
+        "distinctiveness": "A volcano trying not to erupt is a character no mountain mark has",
+        "balance": "It is symmetrical, with the puff just off centre",
+        "color": "Violet and orange are strong on every ground",
+        "scalability": "The eyes are redrawn for 16px and the mood survives",
+        "craft": "The lava edge and side plane are clean"
+      }
+    },
+    {
+      "id": "balcony-watering-can",
+      "caption": "On duty until the sprout says so.",
+      "signature": "The elephant's trunk is the spout",
+      "scores": {
+        "legibility": 4,
+        "distinctiveness": 4,
+        "balance": 4,
+        "color": 4,
+        "scalability": 4,
+        "craft": 4
+      },
+      "rationale": {
+        "legibility": "Can, spout and handle are clear at 16px",
+        "distinctiveness": "An elephant can is a known idea; the sprout and the look at it make it this one",
+        "balance": "The sprout weighs the left against the handle",
+        "color": "Blue with a yellow rose holds on both grounds",
+        "scalability": "The drops merge at 16px and the can does not need them",
+        "craft": "The trunk grows out of the body without a seam"
+      }
+    }
+  ]
+}

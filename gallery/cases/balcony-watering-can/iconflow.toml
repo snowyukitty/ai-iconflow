@@ -14,17 +14,17 @@ essence = "nurture"
 personality = ["specific", "clear", "crafted"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#35A7C9", "#35A7C9", "#1F6F8F"]
 cliches = ["a sprout in a circle"]
-signature_device = "A 214-unit coral rose caps the low left spout."
+signature_device = "The elephant's trunk is the spout"
 device_family = "negative-space-cut"
-device_detail = "A 214-unit coral rose caps the low left spout."
+device_detail = "The elephant's trunk is the spout"
 concept_lens = "specific-object"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#35A7C9"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""

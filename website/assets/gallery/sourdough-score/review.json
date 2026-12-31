@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "f7b220fef26173b134b98d859813e6dfbf57d0db63e18e047beb577db9178ddd",
-  "contract_sha256": "8680b3d4130fed586fc47306eb525cf4d754027e8242a4f5814fb340273dc379",
+  "source_sha256": "b2e041e909d100441614e67510aeca71f1a802948d60ef3656107c7c50488c92",
+  "contract_sha256": "ed6ff79ceffd5ae164dd84578997fc6e9ca9c56c71daaa404be5df2974c9c487",
   "project": "Scored sourdough loaf",
   "user_job": "bake",
   "essence": "rise",
   "personality": "specific, clear, crafted",
-  "signature_device": "large slash scoring",
+  "signature_device": "The baker's scores are tabby stripes",
   "cliches": [
     "generic bread slice"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#864C2D",
-    "background_color": "#E9B64B",
+    "theme_color": "#E28A34",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "fa20611b7117867d32ad8fad38421d4b02be010278ae8a2226eace6232340098",
+    "artifact_digest": "ac8e6f81f97926fa316fc91550a3c5348cc844f8d85b425cd92e78bacbbd5c2e",
+    "provenance_digest": "f45e15e04038fbaa672ac5830d4e955411e1f4dfa14789e9f7fd6960f4b7a9cc",
+    "files": {
+      "favicon.svg": {
+        "content": "b2e041e909d100441614e67510aeca71f1a802948d60ef3656107c7c50488c92",
+        "sha256": "2933fccc378da8d5d0b0acd5b164ca5544de9c4e587995f5de4851bd0aca501b"
+      },
+      "favicon.ico": {
+        "content": "43d29d2a905a33e04790ef5c20fb4117c6a1e29b0a2c556b8a4493865b020a1a",
+        "sha256": "e7ec488ed8924e805e026d830e9a030e8839660ef0f249966651b1bc987cf402"
+      },
+      "apple-touch-icon.png": {
+        "content": "a08d83076d07751ac8de937b0a628db3a38600b96b3632a1de90811c94e2e3e2",
+        "sha256": "3d73605c07b13d0ab250c020210184bb5861a89162ae578e3c63d4bbbfaf9b7d"
+      },
+      "icon-192.png": {
+        "content": "9da03a57764f5b1d0afffc95d5daf514b971d74fff8f320ce7b0a16f1a1a40fe",
+        "sha256": "ae1031e14547b5c6ff8cfb4749ceaeb8057002ae200cc3afec4080cbc6997451"
+      },
+      "icon-512.png": {
+        "content": "0eb6bace0114d983dcd1e9f061e4dbe0762e1b4e482e4d6eb1a65966d70b4f12",
+        "sha256": "ba839715971390c775b3d3131db06bc1cbfadd0171ecbd1fa4969be25be400f2"
+      },
+      "icon-512-maskable.png": {
+        "content": "3bca7b46c75b43b9e916584447d72bbf502e1e998f33a75c784e74f47c341f4f",
+        "sha256": "0d9de4dd8f56cef9dcbdfe28ac09b4a0bf10decfce2a61e62c6cedf5ca06efd8"
+      },
+      "site.webmanifest": {
+        "content": "b617e10e3a8811cce2702859f4b6158514d51a57eb46897d1c2e75ff2eb174cf",
+        "sha256": "fec595d34677246cdc69b35ebdef94a814ac5ea715d673d738b412c1d2b973fe"
+      },
+      "favicon-head.html": {
+        "content": "1299090acc61906d677cc519a52c339f380218337de61fabd0192b2dc208c5b5",
+        "sha256": "888e935acea3de6b53d54ddc54ed9d24c7eb46e966107aaa05ba938f0a618e99"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Ears, muzzle and stripes hold at 16px",
+    "distinctiveness": "The scored stripes make this loaf a cat, although a sleeping cat is a common subject",
+    "balance": "The head on the left is answered by the tail on the right",
+    "color": "Brown on blue is clear on both grounds",
+    "scalability": "One silhouette at every size, with no detail it depends on",
+    "craft": "The curves are smooth and the board line is straight"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:49+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "631854cd7bd42e9baa43dbc5136ade1c4ccd0304790fb1d957786618901c8ddd",
+    "ladder_sha256": "dc6f4bc65ab9b25dd6b25aeae65ae8ce939c5e4945e765278f6c6f16c9bf3eb2",
+    "targets_sha256": "1b929b0246eae0e6c5230604f479091bf488678b60107d9c6b3526b48354e701"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "2d359bf0d29b34f285110d1b607cb822a49e335d72b56b873eaf5d3cf4fdd1dc",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

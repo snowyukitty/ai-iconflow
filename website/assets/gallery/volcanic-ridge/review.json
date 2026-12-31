@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "678c770973b68ce76004f3d14f90c565f00c431f689a71d84ac5b31e02b43e1a",
-  "contract_sha256": "afda1a4953405157c87ccfa64867fe7b862ebdb8608a1362f7f09d11eacc9ea5",
+  "source_sha256": "79c6631ca67409686b867423d4b79d12b45a2f65da4a475f8f0e04faf73c24bf",
+  "contract_sha256": "018ea2241077d558fb5838b400ccdbedddbbab2ec54dcfdbcd23be55d583de88",
   "project": "Volcanic ridge",
   "user_job": "survey",
   "essence": "ridge",
   "personality": "specific, clear, crafted",
-  "signature_device": "lava notch in peak",
+  "signature_device": "Puffed cheeks hold back an eruption",
   "cliches": [
     "generic mountain badge"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#48556A",
-    "background_color": "#D66B42",
+    "theme_color": "#6A3FD1",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "c5a88ac5ca60e19edf4ba5527d5eab55a839b73ff7f773afd1f97f81414322bf",
+    "artifact_digest": "6ba2a783dfedd7d1d4868ef24d8625d2b5652471e1b163b3f7e8ab1337f8b1ed",
+    "provenance_digest": "ddcad3e42f0ad622d286978b2c39459d36c7d0dd5f844dc0e5d34e3bd40ab419",
+    "files": {
+      "favicon.svg": {
+        "content": "79c6631ca67409686b867423d4b79d12b45a2f65da4a475f8f0e04faf73c24bf",
+        "sha256": "e33467e6cb82be500f688779bf66265d66d41444af88e58574c4972e9a86327c"
+      },
+      "favicon.ico": {
+        "content": "0aa440683c7c9e740266768c2339438f0c5ea39708b02e5dad94aba67ca32237",
+        "sha256": "1e7a174fcf0aed22e7521dc690cdbcf9caf7e655d57b830b2b357c35ee8330aa"
+      },
+      "apple-touch-icon.png": {
+        "content": "24abe586434434998c22d9b45d46f13d190ba309fb51de24f34824a635a2faf8",
+        "sha256": "57b3faaf52338dcf9142977eef69abf5b1c277e35a8bf18dcabd967e75cbecf3"
+      },
+      "icon-192.png": {
+        "content": "0282b39a734d3aa1e49346636fec8768b811ef444f78f294e9bafe1fa6f03a63",
+        "sha256": "9a690883b9f3515fa0078e7d60dfe49bac5f5e022f92f93f0afb8693a454180d"
+      },
+      "icon-512.png": {
+        "content": "4fce56c0b60a444a21308b7b3c697c48859b5e831b8fc620e4ac4f1592e496b9",
+        "sha256": "3de293c203ffa08876b8b75d38724802529771bc4fcc0f365134a4e7a9334be8"
+      },
+      "icon-512-maskable.png": {
+        "content": "b3b17267411dda4986f65ee8e8486162af0ed7fc239d5a10a1cc58c47a657877",
+        "sha256": "72169360782cbae960ae179bc8cea81cb2ab977d29f6b7afe92f986e27fbfa21"
+      },
+      "site.webmanifest": {
+        "content": "9ecdd9d4d12ea216e9dd0d56be18f7c693922b4ef5d96705839b8f5bac51468b",
+        "sha256": "da255c49498375ffd12820f83038c27a596674002b9da9e5258106d0d0e26492"
+      },
+      "favicon-head.html": {
+        "content": "d6572f30c4d22742309825352a59443b09d439ab0b84ffa397f6cec691e562fd",
+        "sha256": "29014b57ece6901ea145462692a70bf403d2b7337f958074eeac921c234c071f"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
-    "color": 4,
+    "color": 5,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Worried eyes, cheeks and the orange crater all show at 16px",
+    "distinctiveness": "A volcano trying not to erupt is a character no mountain mark has",
+    "balance": "It is symmetrical, with the puff just off centre",
+    "color": "Violet and orange are strong on every ground",
+    "scalability": "The eyes are redrawn for 16px and the mood survives",
+    "craft": "The lava edge and side plane are clean"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:49+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "0a1364f79024edb1496af6b2904edbb316b2856b2298d61cca1c3f6b91f6451e",
+    "ladder_sha256": "047c2c36bf71293fa184ccdb15575e03d94e16ed7110c481ed5aa2946c90b98a",
+    "targets_sha256": "e9d2e57c77694f6e7202ef1d9bad7cd54f7acca990f49a4cb67ee8283448d582"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "4aed8a31e73d4ea7b07706a1851892e93213729fc3be12d82a3641038ab4ffab",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

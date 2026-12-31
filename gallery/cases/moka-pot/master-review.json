@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "ffda7d6e29d8243d12647aff5e07143ef756de360b7b4c50753b1686d6ea64cd",
-  "contract_sha256": "a497bf4573c7596eee40f898e120511c66fd408d76bf9615b797752dca55348b",
+  "source_sha256": "71606e10ca5f565146b0bd6f8e249104178d473bbf5fa0a21fca2ade656fc54e",
+  "contract_sha256": "6409a694ee44261ed66d59d1acae42ef373c09486328d187b684b3c39bac521b",
   "project": "Moka Pot",
   "user_job": "brew a small pot of coffee for the household",
   "essence": "warmth",
   "personality": "specific, clear, crafted",
-  "signature_device": "A 262-unit angular coral handle carries the recognizable grip gap.",
+  "signature_device": "The spout, lid and steam act out a pot holding its breath",
   "cliches": [
     "a generic takeaway cup"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#46BDB2",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "49aaf3115ee9d652bf753e0b3a3c6dbe8e9863325cd3f345f48d763c3cc4b810",
+    "artifact_digest": "4713ccd6f707057f1d5460dc07aed640ba8e1889e825a1ae73870d736c819f11",
+    "provenance_digest": "8a5322a5041671b7b838f2c4bc4821f15a212fcf67e20e34e23e8e39653c95b4",
+    "files": {
+      "favicon.svg": {
+        "content": "71606e10ca5f565146b0bd6f8e249104178d473bbf5fa0a21fca2ade656fc54e",
+        "sha256": "c391d875b8ad5e99081148f58a4dc45b4402de8a9c3f557bb9a89ff6fd90d7d4"
+      },
+      "favicon.ico": {
+        "content": "07b6f2c9281e0d281193caee985ca17ed3710623d18e0af2629b54ec4956d3d7",
+        "sha256": "a8b0386e251b351dc8652fce1d5c26ec8b819da79896baf1c903a6b51e86f792"
+      },
+      "apple-touch-icon.png": {
+        "content": "2de74ffa4ddb4d75cefa4dca73e42892ac3a975ec79daa0202bd55a9efccff41",
+        "sha256": "a8c80980181a1c80dbb23fc308153aca6c95f936c1e86ad0c3bf79e0fcf68771"
+      },
+      "icon-192.png": {
+        "content": "6b35e84235d668a52556a83dc23ad6be6ea6d16a7ef17b30905fd2962a4031ef",
+        "sha256": "7f1dc8a841ecb83583acd2bdb76320c7b89fe57cc706fcd7e132726264c08273"
+      },
+      "icon-512.png": {
+        "content": "82f143f8a1d11f41cf90a8d59f220189cff209ddd9f126700fefa7dd05c3f78c",
+        "sha256": "453ea71b536a5aeadf2bf9c2029c92f88d6b63339427eeaa13b4d8ffe7137e78"
+      },
+      "icon-512-maskable.png": {
+        "content": "818b3c04518813dd19c5b9ba4c6b2c11f8d5e4f665e4ae757f2c958a9553af73",
+        "sha256": "e019c8e14c684412ebeda8f27c9884e92eaa3cae38f15ebd81e10e84b5174c30"
+      },
+      "site.webmanifest": {
+        "content": "e7679f0f2523f785502108184a525c70144f8ec63dd1dacee2b825b50281bf58",
+        "sha256": "ccbb69497bdc0933fde798757d070f0c415190aaf8a84f1f7d9e03ce4faa135c"
+      },
+      "favicon-head.html": {
+        "content": "24de60e9a28b0c334d5036d97ea52ea3f364978eaa34e8afdbaeb40d96289a1b",
+        "sha256": "da9074b4d094f6564e846de5b086a61ad799f4e344a126b32d178f44d7dac835"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Waist, spout and coral handle name the pot at 16px; the eyes become two blocks",
+    "distinctiveness": "A pot holding its breath is not a coffee cup or a bean",
+    "balance": "Lid and splash lean against the handle and the waist sits on centre",
+    "color": "Mint and coral hold on both grounds; only the navy lid softens on dark",
+    "scalability": "The squeeze shows from about 48px and the pot reads below that",
+    "craft": "Two flat planes shade the body without a gradient"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:43+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "1a1b65bebf50e8d09a1786f689604e3533263e4641530c5c5e662554cd996301",
+    "ladder_sha256": "d4ede9d177737ccb0e96765cf0e430ffd33de413e54772fc73ce4a56e99a3b9c",
+    "targets_sha256": "488e2e49e387e2831b5026fef79ef45d265af6bc9e390859bf0daabbd984f631"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "ba1f3d53af185f44e00b2bd5ef3486fd572c85d7dfae5fe4c966908f18910b06",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -345,7 +345,7 @@ instrument where a plain ring is generic; add exactly one accent blip:
 ## 13. Building a story mark
 
 The construction behind [`STORY_MARKS.md`](STORY_MARKS.md). Sources to open:
-`gallery/second-look/*/master.svg`.
+the twelve cases named in `gallery/retakes.json`.
 
 **One shading plane.** Repeat the right-hand edge of the outline and close it
 through the body. It gives volume without a gradient and survives at 16px:

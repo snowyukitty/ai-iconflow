@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 654,
+  "count": 685,
   "strings": {
     "iconflow-free-app-icon-and-favicon-toolkit-o.2f4787a6": {
       "text": "IconFlow: free app icon and favicon toolkit, one SVG to every size",
@@ -727,198 +727,426 @@
         "index.html"
       ]
     },
-    "not-a-letter-on-a-square.3edfa5bf": {
-      "text": "Not a letter on a square.",
+    "twelve-of-them-came-back-for-retakes.32933637": {
+      "text": "Twelve of them came back for retakes.",
       "kind": "text",
       "where": "section#works div.section-shell div.works-head",
       "pages": [
         "index.html"
       ]
     },
-    "every-icon-starts-from-what-somebody-does-wi.973201ef": {
-      "text": "Every icon starts from what somebody does with the app, then looks for a shape nobody else has. Nine of the hundred finished cases, each with its source and its review.",
+    "our-august-icons-were-tidy-and-easy-to-forge.0ae37bcd": {
+      "text": "Our August icons were tidy and easy to forget. In December we drew the same subjects again, and this time something is happening in each one. Press a photo to swap it with the first sitting.",
       "kind": "text",
       "where": "section#works div.section-shell div.works-head",
       "pages": [
         "index.html"
       ]
     },
-    "keepsake-knot-icon-with-teal-and-coral-bands.68afbc84": {
-      "text": "Keepsake Knot icon with teal and coral bands woven around an offset opening",
-      "kind": "attr:alt",
-      "where": "div.works-grid article.work span.specimen-tile",
+    "shared-umbrella-show-the-first-sitting.92ce1dc7": {
+      "text": "Shared Umbrella: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "two-people-keep-one-ritual-no-heart-no-chat.4779c890": {
-      "text": "Two people keep one ritual. No heart, no chat bubble.",
+    "the-big-one-is-getting-wet.dfae2d89": {
+      "text": "The big one is getting wet.",
       "kind": "text",
-      "where": "div.section-shell div.works-grid article.work",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "at-16-px.6252c5a9": {
-      "text": "at 16 px",
+    "data-cassette-show-the-first-sitting.9268d3c3": {
+      "text": "Data Cassette: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "its-own-tape-is-slipping-out.dee3cacb": {
+      "text": "Its own tape is slipping out.",
       "kind": "text",
-      "where": "div.works-grid article.work footer",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "source.6da13add": {
-      "text": "Source",
+    "moka-pot-show-the-first-sitting.6c011e7b": {
+      "text": "Moka Pot: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "it-can-t-hold-it-in-much-longer.7b23c588": {
+      "text": "It can’t hold it in much longer.",
       "kind": "text",
-      "where": "div.works-grid article.work footer",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
-        "index.html",
-        "getting-started/index.html",
-        "how-icons-are-made/index.html",
-        "archive/index.html"
+        "index.html"
       ]
     },
-    "review.e29a79fe": {
-      "text": "Review",
+    "dungeon-portcullis-show-the-first-sitting.ce49884c": {
+      "text": "Dungeon Portcullis: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "it-is-very-pleased-to-see-you.13b12ee3": {
+      "text": "It is very pleased to see you.",
       "kind": "text",
-      "where": "div.works-grid article.work footer",
-      "pages": [
-        "index.html",
-        "how-icons-are-made/index.html"
-      ]
-    },
-    "catnap-focus-icon-showing-a-clay-like-curled.f317ea4a": {
-      "text": "Catnap Focus icon showing a clay-like curled sleeping cat",
-      "kind": "attr:alt",
-      "where": "div.works-grid article.work span.specimen-tile",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "a-focus-timer-that-would-rather-you-settled.a2f3ce89": {
-      "text": "A focus timer that would rather you settled down.",
+    "ramen-bowl-and-chopsticks-show-the-first-sit.8da1cdb8": {
+      "text": "Ramen bowl and chopsticks: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "it-is-having-its-hair-done.cf8fedbb": {
+      "text": "It is having its hair done.",
       "kind": "text",
-      "where": "div.section-shell div.works-grid article.work",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "trail-tail-icon-drawn-as-one-continuous-side.d903dd5a": {
-      "text": "Trail Tail icon drawn as one continuous side-view dog contour",
-      "kind": "attr:alt",
-      "where": "div.works-grid article.work span.specimen-tile",
+    "running-shoe-show-the-first-sitting.258dd83b": {
+      "text": "Running shoe: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "the-walk-is-the-dog-in-one-unbroken-line.78b57a0a": {
-      "text": "The walk is the dog, in one unbroken line.",
+    "a-snail-going-for-a-personal-best.b13ba2e7": {
+      "text": "A snail, going for a personal best.",
       "kind": "text",
-      "where": "div.section-shell div.works-grid article.work",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "koi-return-icon-with-a-stained-glass-side-vi.f16cc220": {
-      "text": "Koi Return icon with a stained-glass side-view koi swimming upstream",
-      "kind": "attr:alt",
-      "where": "div.works-grid article.work span.specimen-tile",
+    "cat-bell-show-the-first-sitting.a7399f6a": {
+      "text": "Cat Bell: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "daily-practice-swimming-upstream.1687bd22": {
-      "text": "Daily practice, swimming upstream.",
+    "the-clapper-is-the-tongue.0f09b724": {
+      "text": "The clapper is the tongue.",
       "kind": "text",
-      "where": "div.section-shell div.works-grid article.work",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "quiet-hero-icon-showing-an-original-cel-shad.741351a9": {
-      "text": "Quiet Hero icon showing an original cel-shaded character in asymmetric profile",
-      "kind": "attr:alt",
-      "where": "div.works-grid article.work span.specimen-tile",
+    "scored-sourdough-loaf-show-the-first-sitting.88316731": {
+      "text": "Scored sourdough loaf: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "you-know-the-collar-before-you-see-the-face.56b1cb49": {
-      "text": "You know the collar before you see the face.",
+    "proving-do-not-disturb.dcf75c97": {
+      "text": "Proving. Do not disturb.",
       "kind": "text",
-      "where": "div.section-shell div.works-grid article.work",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "sky-courier-icon-showing-an-ink-brush-messen.9ceb3fbc": {
-      "text": "Sky Courier icon showing an ink-brush messenger satchel whose flap becomes a wing",
-      "kind": "attr:alt",
-      "where": "div.works-grid article.work span.specimen-tile",
+    "stork-embroidery-scissors-show-the-first-sit.28cdbb8e": {
+      "text": "Stork Embroidery Scissors: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "a-new-chapter-carried-by-hand.84f25739": {
-      "text": "A new chapter, carried by hand.",
+    "it-has-been-waiting-to-open-this.216a4fc9": {
+      "text": "It has been waiting to open this.",
       "kind": "text",
-      "where": "div.section-shell div.works-grid article.work",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "co-op-lock-icon-with-two-unequal-glass-keyca.0df38a64": {
-      "text": "Co-op Lock icon with two unequal glass keycaps sharing one opaque square counter",
-      "kind": "attr:alt",
-      "where": "div.works-grid article.work span.specimen-tile",
+    "tomato-pincushion-show-the-first-sitting.18f5b49c": {
+      "text": "Tomato Pincushion: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "two-players-ready-at-different-times.1848fe1d": {
-      "text": "Two players, ready at different times.",
+    "every-pin-was-a-present.292806a2": {
+      "text": "Every pin was a present.",
       "kind": "text",
-      "where": "div.section-shell div.works-grid article.work",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "forest-familiar-icon-showing-a-horned-owl-ca.cf5a834e": {
-      "text": "Forest Familiar icon showing a horned owl carved as a woodcut relief field",
-      "kind": "attr:alt",
-      "where": "div.works-grid article.work span.specimen-tile",
+    "volcanic-ridge-show-the-first-sitting.0efd4b56": {
+      "text": "Volcanic ridge: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "an-owl-who-walks-you-home.748d40ea": {
-      "text": "An owl who walks you home.",
+    "one-small-puff-got-out.9eb4e25f": {
+      "text": "One small puff got out.",
       "kind": "text",
-      "where": "div.section-shell div.works-grid article.work",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "boss-helm-icon-with-hard-chrome-bands-ember.3fed3529": {
-      "text": "Boss Helm icon with hard chrome bands, ember visor, and one broken horn",
-      "kind": "attr:alt",
-      "where": "div.works-grid article.work span.specimen-tile",
+    "balcony-watering-can-show-the-first-sitting.74e82e1b": {
+      "text": "Balcony Watering Can: show the first sitting",
+      "kind": "attr:aria-label",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "the-raid-was-won-the-horn-was-not-saved.f7486c33": {
-      "text": "The raid was won. The horn was not saved.",
+    "on-duty-until-the-sprout-says-so.3b7a70ad": {
+      "text": "On duty until the sprout says so.",
       "kind": "text",
-      "where": "div.section-shell div.works-grid article.work",
+      "where": "div.section-shell ul.retakes li.retake",
       "pages": [
         "index.html"
       ]
     },
-    "0-see-all-100-cases-0-1-see-all-137-marks-1.b5fa541b": {
-      "text": "<0>See all 100 cases</0><1>See all 137 marks</1>",
+    "0-see-all-100-cases-0-1-see-all-137-marks-1.641367d7": {
+      "text": "<0>See all 100 cases</0><1>See all 137 marks</1><2>How we redrew them</2>",
       "kind": "text",
       "where": "main#main section#works div.section-shell",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "these-ones-grew-up-and-got-jobs.e8fb3a63": {
+      "text": "These ones grew up and got jobs.",
+      "kind": "text",
+      "where": "section#jobs div.section-shell div.works-head",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "twenty-four-icons-at-work-on-real-apps-and-s.2bcd93df": {
+      "text": "Twenty-four icons at work on real apps and sites, all made by the person behind IconFlow. Press a badge to visit them.",
+      "kind": "text",
+      "where": "section#jobs div.section-shell div.works-head",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "helps-your-screens-match-in-brightness.8f3176da": {
+      "text": "Helps your screens match in brightness",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "waits-at-the-stop-until-every-agent-is-back.262ebb23": {
+      "text": "Waits at the stop until every agent is back",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "shrinks-heavy-photos-and-videos.7351bef8": {
+      "text": "Shrinks heavy photos and videos",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "did-not-push-the-mug.94d35d35": {
+      "text": "Did not push the mug",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "watches-memory-prices-in-japan.2522a0fc": {
+      "text": "Watches memory prices in Japan",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "prints-things-in-many-colours-at-home.33932220": {
+      "text": "Prints things in many colours at home",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "is-a-cat-professionally.d1ba2e1b": {
+      "text": "Is a cat, professionally",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "finds-an-ai-video-tool-for-each-shot.e78ec218": {
+      "text": "Finds an AI video tool for each shot",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "picks-up-channel-points-on-twitch.c33f4df0": {
+      "text": "Picks up channel points on Twitch",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "shows-what-a-good-page-does.3d99e74b": {
+      "text": "Shows what a good page does",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "measures-ai-models-by-the-evidence.0db0f818": {
+      "text": "Measures AI models by the evidence",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "makes-toys-out-of-plain-text.79325a54": {
+      "text": "Makes toys out of plain text",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "finds-the-ai-chats-your-pc-closed.aa13df34": {
+      "text": "Finds the AI chats your PC closed",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "takes-a-red-dot-for-a-walk.51f32197": {
+      "text": "Takes a red dot for a walk",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "cooks-game-sounds-from-recipes.0c66f83b": {
+      "text": "Cooks game sounds from recipes",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "spots-the-games-people-are-waiting-for.5321ce89": {
+      "text": "Spots the games people are waiting for",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "reads-twitch-chat-aloud-translated.2d5aadd0": {
+      "text": "Reads Twitch chat aloud, translated",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "introduces-things-people-made.60a1a7a5": {
+      "text": "Introduces things people made",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "mixes-your-microphone-with-your-apps.648c51d3": {
+      "text": "Mixes your microphone with your apps",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "draws-one-sentence-four-ways.0e37a0d5": {
+      "text": "Draws one sentence four ways",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "lets-you-finish-it-tomorrow.1644255d": {
+      "text": "Lets you finish it tomorrow",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "listens-for-a-good-name.ad7f6c2a": {
+      "text": "Listens for a good name",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "looks-up-brand-marks.590f906b": {
+      "text": "Looks up brand marks",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
+      "pages": [
+        "index.html"
+      ]
+    },
+    "cuts-a-dictionary-out-of-paper.194a75fb": {
+      "text": "Cuts a dictionary out of paper",
+      "kind": "text",
+      "where": "ul.badges li a.badge",
       "pages": [
         "index.html"
       ]
@@ -1764,6 +1992,17 @@
       "pages": [
         "index.html",
         "getting-started/index.html",
+        "archive/index.html"
+      ]
+    },
+    "source.6da13add": {
+      "text": "Source",
+      "kind": "text",
+      "where": "body footer.site-footer nav",
+      "pages": [
+        "index.html",
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
         "archive/index.html"
       ]
     },
@@ -3085,6 +3324,14 @@
     },
     "checks.5098dd19": {
       "text": "Checks",
+      "kind": "text",
+      "where": "html body.method-body nav.page-nav",
+      "pages": [
+        "how-icons-are-made/index.html"
+      ]
+    },
+    "review.e29a79fe": {
+      "text": "Review",
       "kind": "text",
       "where": "html body.method-body nav.page-nav",
       "pages": [

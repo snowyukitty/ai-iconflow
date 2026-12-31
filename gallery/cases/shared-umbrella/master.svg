@@ -1,5 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Shared umbrella</title><desc>A broad umbrella with an off-center shared panel and hooked handle.</desc>
-  <path fill="#25243A" fill-rule="evenodd" d="M512 96c233 0 408 167 408 382H104c0-215 175-382 408-382Zm-56 320h112v338c0 54 31 88 76 88 40 0 72-31 72-72h120c0 111-85 192-194 192-107 0-186-77-186-188V416Z"/>
-  <path d="M512 96c104 0 198 36 270 98L640 478H512V96Z" fill="#F05D52"/><path d="M512 198c41 0 78 9 112 26l-74 194h-38V198Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style><title>The small one stays dry</title><desc>Two penguins and one umbrella. Look at who is getting wet.</desc>
+<path d="M590 270L640 800" stroke="#5A3420" stroke-width="44" stroke-linecap="round" data-lod="glyph mark plate" />
+<path d="M170 500C170 370 230 300 330 300S490 370 490 500V830Q490 930 330 930T170 830Z" fill="#3F55B5" data-lod="glyph mark plate" />
+<path d="M250 520C250 450 290 430 340 450C400 430 460 450 460 530V800Q460 880 350 880T250 800Z" fill="#fff" data-lod="glyph mark plate" />
+<path d="M440 620Q540 600 630 560" stroke="#3F55B5" stroke-width="84" stroke-linecap="round" data-lod="glyph mark plate" />
+<path d="M670 760C670 660 720 610 800 610S930 660 930 760V850Q930 930 800 930T670 850Z" fill="#8C97B8" data-lod="glyph mark plate" /><path d="M720 770C720 710 760 690 800 706C840 690 884 710 884 770V830Q884 890 800 890T720 830Z" fill="#fff" data-lod="glyph mark plate" />
+<path d="M340 330C360 150 540 40 730 90C920 140 1010 320 960 490Q900 420 820 450Q760 360 660 400Q600 320 500 350Q420 290 340 330Z" fill="#FF4B3E" data-lod="glyph mark plate" /><path d="M730 90C680 170 660 280 660 400Q600 320 500 350C540 220 620 130 730 90Z" fill="#FFC42E" data-lod="glyph mark plate" />
+<circle cx="310" cy="510" r="30" fill="#3F55B5" data-lod="glyph mark plate" /><circle cx="410" cy="510" r="30" fill="#3F55B5" data-lod="glyph mark plate" /><path d="M330 550H396L363 596Z" fill="#FF9A1F" data-lod="glyph mark plate" />
+<circle cx="762" cy="752" r="26" fill="#3F55B5" data-lod="glyph mark plate" /><circle cx="842" cy="752" r="26" fill="#3F55B5" data-lod="glyph mark plate" /><path d="M776 784H828L802 820Z" fill="#FF9A1F" data-lod="glyph mark plate" />
+<g stroke="#4C9BFF" stroke-width="44" stroke-linecap="round" data-lod="glyph mark plate"><path d="M210 90L190 170M100 260L80 340M80 560L60 640M270 200L256 254" /></g>
+<path d="M230 940H320M370 940H450M740 940H790M830 940H880" stroke="#FF9A1F" stroke-width="40" stroke-linecap="round" data-lod="glyph mark plate" />
 </svg>

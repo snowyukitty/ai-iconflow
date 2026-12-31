@@ -54,6 +54,12 @@ floating ornaments. No invented numbers, quotes or customer logos. No promise
 that a passed icon is a good one: the tool can only show that somebody looked.
 No remote fonts or scripts (the CSP and `tests/test_website.py` hold that line).
 
+## Past sittings
+
+A mark that was drawn again shows its first version beside it. The badges below
+are real products by the same author, with their own art direction, and each one
+opens the product. They are not customers and the copy must not suggest it.
+
 ## Where it comes from
 
 - **The one bold decision:** the archive poses for a class photo and the

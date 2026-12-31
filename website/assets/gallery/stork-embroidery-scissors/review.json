@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "d2fec1ff6d528a4500316cdc74a2839fa39c34d318162d61f1908e23a0a0f8b2",
-  "contract_sha256": "6232a057bec52103038b14b23f9f35c532e63da239637598e604ee3bb9988f82",
+  "source_sha256": "0796c3c344329160abab9ecff132b207dd13624273821389a5d6eb906170a06a",
+  "contract_sha256": "50b2e563df64ad6277cc61e686d5a95a75e1a789f2b98b939827d297004c1af9",
   "project": "Stork Embroidery Scissors",
   "user_job": "clip fine thread precisely with a treasured craft tool",
   "essence": "finesse",
   "personality": "specific, clear, crafted",
-  "signature_device": "A 152-unit coral beak pivot turns the scissors into a stork profile.",
+  "signature_device": "The stork's eye is the scissors' pivot",
   "cliches": [
     "generic crossed shears or a needle-and-thread glyph"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#FF5638",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.68
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "ef675f9c96fe44852e6ba00773d3949be28a6eed416782accc3a98cb9533137f",
+    "artifact_digest": "b0ee067fbf5fb564a6299467ad77ce400e38f84cbb72b5c5d248b966b99f946c",
+    "provenance_digest": "c6311cdfb1f980c55b31486d9c2a2075e8aa1e68173fee466e89181ce28ee1c0",
+    "files": {
+      "favicon.svg": {
+        "content": "0796c3c344329160abab9ecff132b207dd13624273821389a5d6eb906170a06a",
+        "sha256": "0cecfead855b7236d1171509132bd8d8177d09482cfa172b9cc8880e5b8392ad"
+      },
+      "favicon.ico": {
+        "content": "df52cb8932b7b6070dd41df6a83d7d58702b5f0925d0e7373ab67ce37237044a",
+        "sha256": "b44ea396c882cbbdcc935c111a158a5108a75a5431fd9c8213c29fb3348451b0"
+      },
+      "apple-touch-icon.png": {
+        "content": "e55ac2edf3b8995039b8f41146bcf8c49524e27027b7098e5db02bb62087a7c9",
+        "sha256": "6197c9fcce72032863890161116f9c5f073a11b3437a636478f4af03d0f13d1b"
+      },
+      "icon-192.png": {
+        "content": "5bc3c0cd0d8340c765f8fa800c477dfbbf50615677708fb6249204716911ec0c",
+        "sha256": "69e1b294027d70a23f6b32bd8481375a2bfe495619e1969a722f53fe01c89fe2"
+      },
+      "icon-512.png": {
+        "content": "124dbe8b1c832017ad06609116101c679880d90c9b2592056453bb9904cd2252",
+        "sha256": "f437260060e9cd2a6421f2a5a8aa8b9495e25300971679cce3a7367442002c19"
+      },
+      "icon-512-maskable.png": {
+        "content": "17c0bf828c735ecbee2669726ed430a86e4265e4ef38cd8e0882a52735415927",
+        "sha256": "46e8921b7c1132212844c708253942dd972004e83381c969c4fee330f061f9c0"
+      },
+      "site.webmanifest": {
+        "content": "2a6fcd93c8e2f355098eea0c0a2cf380cf394c81408bcc33f9960613242b9172",
+        "sha256": "52474303a0b086ba24cd289c6963e0c43f1d9ce8ded970a15f0e354dfbc28901"
+      },
+      "favicon-head.html": {
+        "content": "8b04fa68307307bf49daedbe6612d176df8a301eacaf3c8eccf23510f2711bab",
+        "sha256": "f28137186d01943abb7dab66085d3aab794d505a0a814b892ed6052a9702b4ab"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Two rings, one eye and an open beak are visible at 16px",
+    "distinctiveness": "The pivot is the eye, so bird and tool cannot be separated",
+    "balance": "It is symmetrical across the blades with the ribbon as counterweight",
+    "color": "Coral, orange and blue hold on both grounds; the thin dark ring softens on dark",
+    "scalability": "The ribbon blurs at 16px and the bird does not",
+    "craft": "The arms end inside the rings and the blades meet at the pivot"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:48+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "14a1afd22cd142e15c29609987715da4ffd3a9dba96db2cfd209a84e6728b317",
+    "ladder_sha256": "c51871d8b00d7610e1c1aa3a731ad0c68ecb6a8604457c1c748d9ce27684c47d",
+    "targets_sha256": "2d151ac43ee0f8a19f6b46d1e874b17f471049ee150efd52de6a76aff39c1cf0"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "2e59cd7c00f22a81a8b5c64ef1fb8f1b767abcb3a8340da4e5d20e2e9ed7934f",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

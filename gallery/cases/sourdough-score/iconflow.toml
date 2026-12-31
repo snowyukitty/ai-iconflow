@@ -14,17 +14,17 @@ essence = "rise"
 personality = ["specific", "clear", "crafted"]
 
 [design]
-palette = ["#864C2D", "#E9B64B"]
+palette = ["#E28A34", "#E28A34", "#FFE9C4"]
 cliches = ["generic bread slice"]
-signature_device = "large slash scoring"
+signature_device = "The baker's scores are tabby stripes"
 device_family = "negative-space-cut"
-device_detail = "large slash scoring"
+device_detail = "The baker's scores are tabby stripes"
 concept_lens = "specific-object"
 
 [build]
 targets = ["web"]
-theme_color = "#864C2D"
-background_color = "#E9B64B"
+theme_color = "#E28A34"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""

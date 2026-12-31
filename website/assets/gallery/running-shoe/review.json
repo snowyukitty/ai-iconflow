@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "e12c773869a585292dfafcb1b237f41746255bf976d6831e4ba2222e263fa8c3",
-  "contract_sha256": "a88a5825c3f12d97efc5176eb21d036100faa76418bb14ef17b56622e359f813",
+  "source_sha256": "90f934a0a9c589d1fdd67647c4b56c315bbeb4da7e94f7304488d3729750ed4c",
+  "contract_sha256": "d534a9fc0c5769f91e1477eb539c628057b44f0ae4a1243de9bee9efc43b95bd",
   "project": "Running shoe",
   "user_job": "move",
   "essence": "stride",
   "personality": "specific, clear, crafted",
-  "signature_device": "forward sole wedge",
+  "signature_device": "The snail's body is the sole of the shoe",
   "cliches": [
     "generic sneaker outline"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#3B5C86",
-    "background_color": "#E6B84D",
+    "theme_color": "#F23D5E",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.68
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "6ea5e94a3ef3e09bfa13599139b5ac505eedb6634fc26a8d9aaf80cf3a98329a",
+    "artifact_digest": "5b34a27c6daa9430e47df62af2a144efd1dd3ce6ccee7c5505263906844f6a13",
+    "provenance_digest": "4c2b60d4824dd98579e91127d66c73add4c2acad4462133a1d4a47b51c71afdb",
+    "files": {
+      "favicon.svg": {
+        "content": "90f934a0a9c589d1fdd67647c4b56c315bbeb4da7e94f7304488d3729750ed4c",
+        "sha256": "9b47339e9dc3d061b00fc66e3a98ef1724d2cbfd8dff87533f8f301d1e56a00b"
+      },
+      "favicon.ico": {
+        "content": "3725cd266d9cc6235d1cf5afc330f25747e1ccae7b8ff575af5ec72386436a1c",
+        "sha256": "7d9e2cec88a04d87c0be582f2ffc831c60bd1ea627ce87a35d907536a3460a8c"
+      },
+      "apple-touch-icon.png": {
+        "content": "2ec3dc3926b1f8a4bf5a04a726bffdb3ab25cbe61c1e8b2d36e7d00ee64256f8",
+        "sha256": "557072e8141a48e620e02fe76383883f9cf82791096e0af14fb5a0f2c130155f"
+      },
+      "icon-192.png": {
+        "content": "82859e0f8d31bee012708a6752e5d907761d55f5a8ccc4f55c25e635d529faa9",
+        "sha256": "88791dea7042b4f73d9decfd62dddb66446b72e35ca5929cf5014ebd13e8a73e"
+      },
+      "icon-512.png": {
+        "content": "173008407223bcfa1f9e0e148ed110e1f065c0b856b0fbfde0af867f82975079",
+        "sha256": "4e12c23febb3e92e180306cf5eda583abfa8cad535ab965814959636c802f927"
+      },
+      "icon-512-maskable.png": {
+        "content": "48c33eab23ca67f5d235ba26eda8f5bba1a725f47e98105992822274a0018b3a",
+        "sha256": "f6b5e4c566a5ac161e60ec43cdfcd7cb2a4eea62290e193f6a68f3b04f9121dc"
+      },
+      "site.webmanifest": {
+        "content": "bf57d02ceecf05ad275cd9a0ee98e5fead270762fbce0c0ac6862987b586eb18",
+        "sha256": "895f080e6f3f5492eb54654cb42032f6545130fe68d045c20a6794dce9da052f"
+      },
+      "favicon-head.html": {
+        "content": "c586ae33a87ba2f544462d9ce6525ca0bf0978a8fa7f1e655891880e6beecc71",
+        "sha256": "39cc78a462855eec5812a48bdda56500b55236fffe58d64ebcc3dee589f5bd07"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Shoe and eyestalks separate at 16px on both grounds",
+    "distinctiveness": "Sole and snail are one shape, which no shoe mark shares",
+    "balance": "The tall head balances the heel",
+    "color": "Pink on yellow is bright on both grounds and the white band divides them",
+    "scalability": "The laces fade below 48px and nothing depends on them",
+    "craft": "One path runs under the shoe and up into the head"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:43+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "fbc359f6c9557c16f14be0379cdab8742b432ffaf07602a2b35dc3fcbe66294d",
+    "ladder_sha256": "7a357517ef5179fe3a9f32b726f88069f5020d4f68148597419755dbb29cefe5",
+    "targets_sha256": "a1f3d2beefa12c8a7ee05d6321b9a4247ce91c1f7c44a1ba6d0bc3634cab32ea"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "80e4ecc747eb71e6d51bc351fdbd87b06f76bd78526d9c5955fcd3b0c64877e1",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

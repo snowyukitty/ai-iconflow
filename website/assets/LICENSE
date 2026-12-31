@@ -14,6 +14,8 @@ These are finished works published as evidence of what the IconFlow method
 produces. They are not stock assets and not a free icon pack. No commercial
 use, no derivatives, attribution required.
 
+The icons in products/ are not covered: see products/LICENSE.
+
 TO START YOUR OWN ICON, DO NOT COPY THESE
 -----------------------------------------
 Use `iconflow init` and `iconflow new <preset>`. The technique scaffolds in

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "c348323012c7bcbd36796210b3c1d8f825801551e1840d97dbfae1071ce1b7c3",
-  "contract_sha256": "9bc597c11d2c81e48b28ed034440774bdc7a941ec54155cadde0df7174caa8ff",
+  "source_sha256": "0c06f036cbaf9429e0783f7f51a3172b142a78c33d261fad6ddd19d1c1b48005",
+  "contract_sha256": "10b6f39bfba593c1b3f7a8d7410390fcbbdc82274e43f341e2f282604e64a148",
   "project": "Balcony Watering Can",
   "user_job": "tend a small shared garden with a controlled pour",
   "essence": "nurture",
   "personality": "specific, clear, crafted",
-  "signature_device": "A 214-unit coral rose caps the low left spout.",
+  "signature_device": "The elephant's trunk is the spout",
   "cliches": [
     "a sprout in a circle"
   ],
@@ -15,14 +15,60 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#35A7C9",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "df0ab4b95eb095a1041a07e91e26173338e23242e2f7bfd6f28e466be8943f73",
+    "artifact_digest": "5648d488c8fa3d305681a83ccbeff3992203764457d656c1eccec1b2418cae9d",
+    "provenance_digest": "38a28ff4494957ab45594d921b5a679c45191222a099e7e239c00d7579f80e4c",
+    "files": {
+      "favicon.svg": {
+        "content": "0c06f036cbaf9429e0783f7f51a3172b142a78c33d261fad6ddd19d1c1b48005",
+        "sha256": "d0967aa96d668e393ffb33385ab8723b4c0f1c3f3bd638cae774cb1efc42a040"
+      },
+      "favicon.ico": {
+        "content": "783796e412f98fec90cfcbc7094211af148eec2840071b40e5cb44ec8891cad1",
+        "sha256": "ca7fd49de50671ddb289d337e7da0a75c1fc313b837e306ae46356c8f022f78a"
+      },
+      "apple-touch-icon.png": {
+        "content": "5e56aaf8fd5b5b07b155f7811f23a597c0199ed139862d305df1b9a6bfdb0041",
+        "sha256": "71f8eaedbd18525edcaf6438fdc6727a7ce00c9b46ba726227e0b18d532a531a"
+      },
+      "icon-192.png": {
+        "content": "8b86e63afaa1bde50a816edfa1b136a64dfc234a8a461ca6edee7bd9902dd0b4",
+        "sha256": "479f9b3dfc6ec3bccb5d3b9df4684a99587f947b5543429981218a0af2d0b2f3"
+      },
+      "icon-512.png": {
+        "content": "c91c03887d1f8ce6e64bc5a3461ace7f6274998f52c66bbcf00bfbe98e5991cc",
+        "sha256": "386873424a9600086d520b3d5fc221bdef20e6c4a35eefd6af9419fa6ebeb587"
+      },
+      "icon-512-maskable.png": {
+        "content": "650680302880d4902f7f443b6c21d7c148f59c383da6e2e38ffef2f28549217b",
+        "sha256": "507fd6acc8d0b18cad2e4fae5df89edb43a5e40930b6fb1809a56f16efb87c05"
+      },
+      "site.webmanifest": {
+        "content": "d9afae11d34f50ccdffabf4a5417e981a216fca6f474a48c3e56707fec637ece",
+        "sha256": "cee2c336514d6c3b89bc224630954d3ef54f5b7eda0ded9522c45561d57685e5"
+      },
+      "favicon-head.html": {
+        "content": "8648bbeb099f46abca339e434b6396c5b5e8d2356a6152cc53c77617ee272d34",
+        "sha256": "3b4de9d63557fb935291ce6cd6c9a4aa2203df66e3309884a0cfc315e98393e6"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +77,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Can, spout and handle are clear at 16px",
+    "distinctiveness": "An elephant can is a known idea; the sprout and the look at it make it this one",
+    "balance": "The sprout weighs the left against the handle",
+    "color": "Blue with a yellow rose holds on both grounds",
+    "scalability": "The drops merge at 16px and the can does not need them",
+    "craft": "The trunk grows out of the body without a seam"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:54+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "6743f3eba9dc92bf39d3ca1ec387a5a6659731021d605cd3bf12ee393197381c",
+    "ladder_sha256": "91212db4f02352aeec5c816d21a4bddf0e61126ed5dbe66c00eae9c6345864a0",
+    "targets_sha256": "fddd31759900c7c3e60a3109f14598e3e99667d2cc6f928337e75ed4924b6feb"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "61f0c13a6985eb217736b06e0b1fd4b014f9f436a5bd962e07cccc1abd1b5150",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

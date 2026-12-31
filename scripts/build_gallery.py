@@ -539,10 +539,10 @@ def _verify_tracked_case(number: int, item: object, rasterizer: Rasterizer) -> N
             raise ValueError(f"{slug}: missing source or deploy evidence for {name}")
         if source_asset.read_bytes() != deploy_asset.read_bytes():
             raise ValueError(f"{slug}: source and deploy evidence differ for {name}")
-    warnings = check(master, rasterizer=rasterizer)
+    config = load_config(config_path)
+    warnings = check(master, rasterizer=rasterizer, maskable_scale=config.maskable_scale)
     if warnings:
         raise ValueError(f"{slug}: IconFlow check warnings: {warnings}")
-    config = load_config(config_path)
     receipt = load_review_receipt(receipt_path, config)
     if item.get("source_sha256") != receipt.source_sha256:
         raise ValueError(f"{slug}: catalog source hash drift")

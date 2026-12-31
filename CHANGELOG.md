@@ -11,9 +11,13 @@ The command line tool and the files it builds are unchanged.
 - **Story marks.** `docs/STORY_MARKS.md` is the new first read for designing an
   icon: write a sentence with a verb, build the second idea from a part the
   object already has, and draw the 16px face separately. Twelve dated gallery
-  marks are redrawn as evidence in `gallery/second-look/`. The playbook no
+  marks are redrawn as evidence in the gallery, with the August
+  drawings kept in `gallery/first-sitting/`. The playbook no
   longer offers gradients and glows as the default finish.
 
+- **Retakes and badges.** The homepage shows those twelve beside their first
+  sitting, and 24 icons at work on real products by the same author, each linked.
+  `build_gallery.py --verify-only` now respects a case's own `maskable_scale`.
 - **Picture day.** The homepage is a class photo: 39 archive marks pose in front
   of a painted backdrop and the visitor takes the picture. The proof sheet that
   comes out holds every mark's real 16px file, and pressing a face puts that

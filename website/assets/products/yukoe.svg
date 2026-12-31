@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Yukoe listening puff</title>
+  <desc id="desc">A round snow-puff friend whose oversized shell-shaped ear makes listening part of its silhouette.</desc>
+  <g id="iconflow-mark">
+    <path id="iconflow-core" fill="#FFF9FB" stroke="#3A315F" stroke-width="50" stroke-linejoin="round" d="M397 188C485 142 603 154 689 208C776 263 833 357 832 466C889 520 885 613 824 659C806 755 727 824 631 838C557 891 451 877 395 817C296 823 216 754 210 665C127 627 99 530 145 460C119 364 183 270 281 254C310 221 350 199 397 188Z"/>
+    <g id="iconflow-signature">
+      <path fill="#F6B6CA" stroke="#3A315F" stroke-width="42" stroke-linejoin="round" d="M172 382C98 421 75 520 118 592C152 649 218 673 271 642C319 614 338 553 315 500C294 451 235 424 196 454C166 477 162 521 187 548C204 566 230 572 251 560C270 549 280 527 272 507"/>
+    </g>
+    <ellipse cx="459" cy="477" rx="34" ry="42" fill="#3A315F"/>
+    <ellipse cx="649" cy="477" rx="34" ry="42" fill="#3A315F"/>
+    <path d="M508 567Q553 608 598 567" fill="none" stroke="#3A315F" stroke-width="34" stroke-linecap="round"/>
+    <ellipse cx="390" cy="568" rx="54" ry="27" fill="#F6B6CA" opacity=".72"/>
+    <ellipse cx="708" cy="568" rx="54" ry="27" fill="#F6B6CA" opacity=".72"/>
+  </g>
+</svg>

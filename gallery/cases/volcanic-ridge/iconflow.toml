@@ -14,17 +14,17 @@ essence = "ridge"
 personality = ["specific", "clear", "crafted"]
 
 [design]
-palette = ["#48556A", "#D66B42"]
+palette = ["#6A3FD1", "#C9D3F5", "#6A3FD1"]
 cliches = ["generic mountain badge"]
-signature_device = "lava notch in peak"
+signature_device = "Puffed cheeks hold back an eruption"
 device_family = "negative-space-cut"
-device_detail = "lava notch in peak"
+device_detail = "Puffed cheeks hold back an eruption"
 concept_lens = "specific-object"
 
 [build]
 targets = ["web"]
-theme_color = "#48556A"
-background_color = "#D66B42"
+theme_color = "#6A3FD1"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""

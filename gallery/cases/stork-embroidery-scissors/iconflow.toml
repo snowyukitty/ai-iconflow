@@ -14,17 +14,18 @@ essence = "finesse"
 personality = ["specific", "clear", "crafted"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#FF5638", "#FFA51F", "#E8730C"]
 cliches = ["generic crossed shears or a needle-and-thread glyph"]
-signature_device = "A 152-unit coral beak pivot turns the scissors into a stork profile."
+signature_device = "The stork's eye is the scissors' pivot"
 device_family = "object-silhouette"
-device_detail = "A 152-unit coral beak pivot turns the scissors into a stork profile."
+device_detail = "The stork's eye is the scissors' pivot"
 concept_lens = "specific-object"
 
 [build]
+maskable_scale = 0.68
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#FF5638"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""

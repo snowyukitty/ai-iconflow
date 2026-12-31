@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "checked_on": "2026-12-31",
+  "products": [
+    {
+      "id": "lumen-deck",
+      "name": "LumenDeck",
+      "job": "Helps your screens match in brightness",
+      "url": "https://lumen-deck.pages.dev/",
+      "icon": "lumen-deck.svg",
+      "ground": "#ffd97a"
+    },
+    {
+      "id": "agentorch",
+      "name": "Agent Orchestrator",
+      "job": "Waits at the stop until every agent is back",
+      "url": "https://agentorch.pages.dev/",
+      "icon": "agentorch.svg",
+      "ground": "#a5e3d3"
+    },
+    {
+      "id": "morflo",
+      "name": "Morflo",
+      "job": "Shrinks heavy photos and videos",
+      "url": "https://morflo.pages.dev/",
+      "icon": "morflo.svg",
+      "ground": "#ffb3a7"
+    },
+    {
+      "id": "nekology",
+      "name": "Nekology",
+      "job": "Did not push the mug",
+      "url": "https://nekology.pages.dev/",
+      "icon": "nekology.svg",
+      "ground": "#cdb7f2"
+    },
+    {
+      "id": "ramarket",
+      "name": "ramarket",
+      "job": "Watches memory prices in Japan",
+      "url": "https://ramarket.pages.dev/",
+      "icon": "ramarket.svg",
+      "ground": "#ffe08a"
+    },
+    {
+      "id": "shapeiron",
+      "name": "ShapeIron",
+      "job": "Prints things in many colours at home",
+      "url": "https://shapeiron.pages.dev/",
+      "icon": "shapeiron.svg",
+      "ground": "#a9d8ff"
+    },
+    {
+      "id": "snowyukitty",
+      "name": "snowyukitty",
+      "job": "Is a cat, professionally",
+      "url": "https://snowyukitty.pages.dev/",
+      "icon": "snowyukitty.svg",
+      "ground": "#ffc3d4"
+    },
+    {
+      "id": "ai-video-compass",
+      "name": "AI Video Compass",
+      "job": "Finds an AI video tool for each shot",
+      "url": "https://ai-video-compass.pages.dev/",
+      "icon": "ai-video-compass.svg",
+      "ground": "#a9d8ff"
+    },
+    {
+      "id": "watchest",
+      "name": "Watchest",
+      "job": "Picks up channel points on Twitch",
+      "url": "https://watchest.pages.dev/",
+      "icon": "watchest.svg",
+      "ground": "#a5e3d3"
+    },
+    {
+      "id": "a-good-page",
+      "name": "Website Art",
+      "job": "Shows what a good page does",
+      "url": "https://a-good-page.pages.dev/",
+      "icon": "a-good-page.svg",
+      "ground": "#ffd97a"
+    },
+    {
+      "id": "mastrolabe",
+      "name": "Astrolabe",
+      "job": "Measures AI models by the evidence",
+      "url": "https://mastrolabe.pages.dev/",
+      "icon": "mastrolabe.svg",
+      "ground": "#ffe0c2"
+    },
+    {
+      "id": "typeweft",
+      "name": "Typeweft",
+      "job": "Makes toys out of plain text",
+      "url": "https://typeweft.pages.dev/",
+      "icon": "typeweft.svg",
+      "ground": "#ffb3a7"
+    },
+    {
+      "id": "recovergent",
+      "name": "Recovergent",
+      "job": "Finds the AI chats your PC closed",
+      "url": "https://recovergent.pages.dev/",
+      "icon": "recovergent.svg",
+      "ground": "#a9d8ff"
+    },
+    {
+      "id": "topicture",
+      "name": "Topicture",
+      "job": "Takes a red dot for a walk",
+      "url": "https://topicture.pages.dev/",
+      "icon": "topicture.svg",
+      "ground": "#c5e8a8"
+    },
+    {
+      "id": "pinponpanpon",
+      "name": "pinponpanpon",
+      "job": "Cooks game sounds from recipes",
+      "url": "https://pinponpanpon.pages.dev/",
+      "icon": "pinponpanpon.svg",
+      "ground": "#ffc3d4"
+    },
+    {
+      "id": "game-radar",
+      "name": "Game Hype Radar",
+      "job": "Spots the games people are waiting for",
+      "url": "https://game-radar.pages.dev/",
+      "icon": "game-radar.svg",
+      "ground": "#ffe08a"
+    },
+    {
+      "id": "yukoe",
+      "name": "yukoe",
+      "job": "Reads Twitch chat aloud, translated",
+      "url": "https://yukoe.pages.dev/",
+      "icon": "yukoe.svg",
+      "ground": "#cdb7f2"
+    },
+    {
+      "id": "dearworld",
+      "name": "Dearworld",
+      "job": "Introduces things people made",
+      "url": "https://dearworld.pages.dev/",
+      "icon": "dearworld.svg",
+      "ground": "#ffb3a7"
+    },
+    {
+      "id": "wavematrix",
+      "name": "WaveMatrix",
+      "job": "Mixes your microphone with your apps",
+      "url": "https://wavematrix.pages.dev/",
+      "icon": "wavematrix.svg",
+      "ground": "#c5e8a8"
+    },
+    {
+      "id": "promptych",
+      "name": "Promptych",
+      "job": "Draws one sentence four ways",
+      "url": "https://promptych.pages.dev/",
+      "icon": "promptych.svg",
+      "ground": "#ffe0c2"
+    },
+    {
+      "id": "deskdeck",
+      "name": "DeskDeck",
+      "job": "Lets you finish it tomorrow",
+      "url": "https://deskdeck.pages.dev/",
+      "icon": "deskdeck.svg",
+      "ground": "#a5e3d3"
+    },
+    {
+      "id": "namelody",
+      "name": "namelody",
+      "job": "Listens for a good name",
+      "url": "https://namelody.pages.dev/",
+      "icon": "namelody.svg",
+      "ground": "#ffd97a"
+    },
+    {
+      "id": "logonary",
+      "name": "Logonary",
+      "job": "Looks up brand marks",
+      "url": "https://logonary.pages.dev/",
+      "icon": "logonary.svg",
+      "ground": "#ffc3d4"
+    },
+    {
+      "id": "lexdict",
+      "name": "Lexdict",
+      "job": "Cuts a dictionary out of paper",
+      "url": "https://lexdict.pages.dev/",
+      "icon": "lexdict.png",
+      "ground": "#c5e8a8"
+    }
+  ]
+}

@@ -8186,15 +8186,15 @@
   {
    "id": "house/gallery/balcony-watering-can",
    "set": "house",
-   "title": "Balcony watering can",
+   "title": "Elephant on watering duty",
    "source": "website/assets/gallery/balcony-watering-can/master.svg",
-   "source_sha256": "c348323012c7bcbd36796210b3c1d8f825801551e1840d97dbfae1071ce1b7c3",
+   "source_sha256": "0c06f036cbaf9429e0783f7f51a3172b142a78c33d261fad6ddd19d1c1b48005",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000028888888600000004gggggggd000008cfgg0008ggc1000ggggg0008ggg9000ggggg0008gd81000ggcgggggggc00000b34gggggggc00000004gggggggc0000000000000000000000000000000000000000000000000000",
-    "components": 1,
-    "holes": 1,
-    "coverage": 0.2495,
-    "aspect": 1.7
+    "grid": "000000000000000000000000000000000000000000000000003700000000000007gf05accca500002fgg6gggggggc800339gcgggggggdf90b77ggggggggg48g0058ggggggggg78g0960dgggggggg9ea02206gggggggggf307264dggggggge300fgg7cgggggggc0003fa1dgggggggf0000c002444444420000200000000000000",
+    "components": 4,
+    "holes": 0,
+    "coverage": 0.4407,
+    "aspect": 1.25
    }
   },
   {
@@ -8298,15 +8298,15 @@
   {
    "id": "house/gallery/cat-bell",
    "set": "house",
-   "title": "Side-sitting cat with bell",
+   "title": "The cat is the bell",
    "source": "website/assets/gallery/cat-bell/master.svg",
-   "source_sha256": "9fbbffccc7603aa9c79f9494e41a4e9379c9a9d446747ee8eb6cc8251fdc947c",
+   "source_sha256": "64493df2df8356b331598a656b12c5211c4c67057851cb05c672bc98f569a2b8",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000220001c0000000004f788fc0000000000gggggd0000000001gggggg700000000cg302agf00000002gc0001fg40000007gc0000cg40000008gggggggg40000008gggggggg00000004ccccccc90000000000000000000000000000000000000000000000000000",
-    "components": 1,
-    "holes": 1,
-    "coverage": 0.2107,
-    "aspect": 0.897
+    "grid": "000009300000000000000gd10000110000005ggc8518f80000009gggggggg4700300egggggggg3a74e02ggggggggg04c9709ggggggggd00cc43gggggggggc00255fgggggggggc0006gggggggggggc000bgggggggggggg300158cgggggggggb00000006ggeggggg20000008gg0148bb00000002c8000000000000000000000000",
+    "components": 3,
+    "holes": 0,
+    "coverage": 0.4832,
+    "aspect": 1.069
    }
   },
   {
@@ -8508,15 +8508,15 @@
   {
    "id": "house/gallery/data-cassette",
    "set": "house",
-   "title": "Data Cassette",
+   "title": "Cassette, tangled",
    "source": "website/assets/gallery/data-cassette/master.svg",
-   "source_sha256": "e8dcd2be50dcaf2a4cdbeade185dae36ea580b7d8a13e9e8bc324fcfe47fe9c3",
+   "source_sha256": "98d7153106f5354fcf5e134fd3740ccbc286daa0ca1d58f356f1cd45cfd03df1",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000fggggggggf000000gfggggggfg000000gcccggcccg000000gc00fd00cg000000gc000000cg000000ge888888eg000000gggggggggg000000gggggggggg0000006fggggggf6000000024444442000000000000000000000000000000000000",
-    "components": 1,
+    "grid": "000000000000000000000000000000000000000000000000000000000000000000003300003300000007gga00agg7000000fg002200gf000000fg001200gf0000004e610016e40000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "components": 2,
     "holes": 1,
-    "coverage": 0.2896,
-    "aspect": 1.081
+    "coverage": 0.071,
+    "aspect": 2.353
    }
   },
   {
@@ -8564,15 +8564,15 @@
   {
    "id": "house/gallery/dungeon-portcullis",
    "set": "house",
-   "title": "Dungeon Portcullis",
+   "title": "The castle is pleased to see you",
    "source": "website/assets/gallery/dungeon-portcullis/master.svg",
-   "source_sha256": "6e0462659df6d2b70baa6ceb758c1c8c6fde97afe827e56299ecb9858e6b08f1",
+   "source_sha256": "3c703e601c487460e3733dd61660d2a0e84636fab2ef2e9707d338f56f288e87",
    "field": {
-    "grid": "000000000000000000000000000000000008888888888000000gggggggggg000000gggggggggg0000008geaggaeg80000000gc5ggcgg00000000gfgggggg00000000gggggeeg00000000gggggggg00000000gggggggg00000000gggggggg00000000gggggggg0000000078888887000000000000000000000000000000000000",
-    "components": 1,
+    "grid": "00000000000000000000000000000000000000000000000000000000000000000001630000361000000bd940049db000000c51800815c00000067640046760000004444444444000000gggggggggg0000009gg9009gg90000000dd0000dd00000000110000110000000000000000000000000000000000000000000000000000",
+    "components": 3,
     "holes": 0,
-    "coverage": 0.3569,
-    "aspect": 0.909
+    "coverage": 0.1338,
+    "aspect": 1.29
    }
   },
   {
@@ -8984,15 +8984,15 @@
   {
    "id": "house/gallery/moka-pot",
    "set": "house",
-   "title": "Moka pot",
+   "title": "Moka pot, any second now",
    "source": "website/assets/gallery/moka-pot/master.svg",
-   "source_sha256": "ffda7d6e29d8243d12647aff5e07143ef756de360b7b4c50753b1686d6ea64cd",
+   "source_sha256": "71606e10ca5f565146b0bd6f8e249104178d473bbf5fa0a21fca2ade656fc54e",
    "field": {
-    "grid": "0000000000000000000004444430000000002gggggg200000000afccccfa00000000bc8888db000000007ggggggggf7000006gggggggggg20000bd8888db1eg40002g600006g2cg40001g600006g1eg40000e80000agggg40000bd4444dgggd000008gggggga440000004gggggg4000000000444444000000000000000000000",
-    "components": 1,
+    "grid": "0000003200000000000003gd42000000000008ggggc00d000001dgggfb73c0000004fegggb528000006bgggggggdcb30006ggggggggggge00003fgggggd00cg000005gggggb00cg00000agggggf42df00000agggggg2bg900000agggggg213000000dgggggg500000000ggggggg800000003gggggggc00000000444444430000",
+    "components": 2,
     "holes": 1,
-    "coverage": 0.333,
-    "aspect": 0.92
+    "coverage": 0.4324,
+    "aspect": 0.897
    }
   },
   {
@@ -9138,15 +9138,15 @@
   {
    "id": "house/gallery/ramen-bowl",
    "set": "house",
-   "title": "Ramen bowl and chopsticks",
+   "title": "Ramen, combed",
    "source": "website/assets/gallery/ramen-bowl/master.svg",
-   "source_sha256": "1b7350b951c0c8b99f5155a60aaff3bffc09faba9cf56a479e4ce38f39f5a9c9",
+   "source_sha256": "6ff559e3eb3eb6fa80a26243e8f4a1db6f6415ad29ebc1237edd8f1b754b7f65",
    "field": {
-    "grid": "0000000000000000000000000000000000000000001000000000000001fa5000000000000bcg3000000000007fe7000000000003fcc00000004g8005bf18g400002gf100011fg200000ege6447ege0000005gggggggg400000005egggge500000000003443000000000000000000000000000000000000000000000000000000",
-    "components": 2,
+    "grid": "00000000000001720000000000006fc300000000686ec9eb0000024agggbce600001cggggggge100000eggggggggg500004gggggggggg80007egggggggggge700bggggggggggggb000gggggggggggg0000dggggggggggd00005gggggggggg500000agggggggga00000007fggggf70000000003gggg3000000000014444100000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.1655,
-    "aspect": 1.105
+    "coverage": 0.4922,
+    "aspect": 0.983
    }
   },
   {
@@ -9194,15 +9194,15 @@
   {
    "id": "house/gallery/running-shoe",
    "set": "house",
-   "title": "Running shoe",
+   "title": "Personal best",
    "source": "website/assets/gallery/running-shoe/master.svg",
-   "source_sha256": "e12c773869a585292dfafcb1b237f41746255bf976d6831e4ba2222e263fa8c3",
+   "source_sha256": "90f934a0a9c589d1fdd67647c4b56c315bbeb4da7e94f7304488d3729750ed4c",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007ec800000000000028880000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "00000000000000000000000000ab29c20000000004ggbgg80000007000ag2ce308ea8bg8000f3c5008gggggf200abg2008ggggggc00egga008ggggggga4gggf008ggggggggfgggg008gggggggggggge008ggggggggggggc008gggggggggggg901cgggggggggggg407gggggggggggga0038888888888840000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.0164,
-    "aspect": 2.5
+    "coverage": 0.533,
+    "aspect": 1.132
    }
   },
   {
@@ -9278,15 +9278,15 @@
   {
    "id": "house/gallery/shared-umbrella",
    "set": "house",
-   "title": "Shared umbrella",
+   "title": "The small one stays dry",
    "source": "website/assets/gallery/shared-umbrella/master.svg",
-   "source_sha256": "18085cd40dce53dd5ba1a63c46ca75063e9bb3507878a7ca137aa0801d720c13",
+   "source_sha256": "08edfb9ff241d1bac12f50524039ad9ac56a4d24b06354265ef38b5728adf1ef",
    "field": {
-    "grid": "000000000000000000000378873000000001bggggggb1000001dggggggggd10000bgggggggggga0002gggggggggggg2007gggggagggggg500488888ag88888400000000gg00000000000000gg00000000000000gg00000000000000gg00000000000000gg31gg2000000000aggggc00000000001cggc10000000000001200000",
-    "components": 1,
+    "grid": "000000000000000000000000002200000000000006d00000000000003g90000000000000cg600000000000004840000000000000000000000000be90000000000000cda4000000000000gg50000000000000gge3000000000000ggg40007c7000000ggg3000beb0000009c800009g90000000000000000000000000000000000",
+    "components": 3,
     "holes": 0,
-    "coverage": 0.3286,
-    "aspect": 0.945
+    "coverage": 0.1191,
+    "aspect": 0.78
    }
   },
   {
@@ -9334,15 +9334,15 @@
   {
    "id": "house/gallery/sourdough-score",
    "set": "house",
-   "title": "Scored sourdough loaf",
+   "title": "Cat loaf",
    "source": "website/assets/gallery/sourdough-score/master.svg",
-   "source_sha256": "f7b220fef26173b134b98d859813e6dfbf57d0db63e18e047beb577db9178ddd",
+   "source_sha256": "b2e041e909d100441614e67510aeca71f1a802948d60ef3656107c7c50488c92",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000017cccc8c30000006fggggggg9000002fgd4ga7g8e100006gg40d21d1c500008ggfagdbgeg800008gggggggggg800008gggggggggg800005gggggggggg500000cggggggggb000000000000000000000000000000000000000000000000000",
+    "grid": "0000000000000000000000000000000000580003c000000000bga25fg200000001gggggggge8000006ggggggggggd10009gggggggggggb000cgggggggggggg300cgggggggggggg900cggggggggggggc00cggggggggggggc00bgggggggggggga017gggggggggggg611gggggggggggggg104888888888888400000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.3086,
-    "aspect": 1.257
+    "coverage": 0.5454,
+    "aspect": 1.16
    }
   },
   {
@@ -9362,15 +9362,15 @@
   {
    "id": "house/gallery/stork-embroidery-scissors",
    "set": "house",
-   "title": "Stork embroidery scissors",
+   "title": "Stork at the ribbon",
    "source": "website/assets/gallery/stork-embroidery-scissors/master.svg",
-   "source_sha256": "d2fec1ff6d528a4500316cdc74a2839fa39c34d318162d61f1908e23a0a0f8b2",
+   "source_sha256": "0796c3c344329160abab9ecff132b207dd13624273821389a5d6eb906170a06a",
    "field": {
-    "grid": "000000000000000000000000000003000000000000003f80000000000003ff2000000000403fg50000000008gafg90000000002ggggd100000000007gggc1000003egg9dgfggd00001fgggggg54e500007gc13gba3000000ggg901g088000000ggggaeg795000000gg9fgggg300000005203bfb3000000000000000000000000",
+    "grid": "000000000006860003992000000cgc003gfff200000cgc008g11g800000cgc008g33g800003dgfc52fgggcfggggggga00177bgggggggf7000000bggggge810000000cgggggd600000155aggggggge4001dgggegggggggg608g45g724246egfg58g11g800000cgc004geeg300000cgc0004bb4000000cac000000000000030300",
     "components": 1,
-    "holes": 1,
-    "coverage": 0.2644,
-    "aspect": 1.113
+    "holes": 0,
+    "coverage": 0.4307,
+    "aspect": 1.0
    }
   },
   {
@@ -9474,15 +9474,15 @@
   {
    "id": "house/gallery/tomato-pincushion",
    "set": "house",
-   "title": "Tomato pincushion",
+   "title": "Hedgehog pincushion",
    "source": "website/assets/gallery/tomato-pincushion/master.svg",
-   "source_sha256": "a1943fb7655a24b43526d8cb243eacd840c9bbe8120e0415a363638bd77ad3ee",
+   "source_sha256": "21ce3da285bfe6093c934156c7d5666039061ad751838b78ff6f5467ad400093",
    "field": {
-    "grid": "00000000000000000000000220000000000000099000000000004ccffcc400000006fggggggf6000003gggggggggf30000agggggggggga0000fggggggggggf0000gggggggggggg0000fggggggggggf0000agggggggggga00004gggggggggg4000006gggggggg600000005egggge5000000000034430000000000000000000000",
+    "grid": "0000007705b20000000223gg4cg80000003gf0be17e3df30002gg00b0550fg500002953ecgd7a60000000eggggggd6f700005ggggggggggb0000dggggggggg910001gggggggggga00007ggggggggggc03c8fggggggggggc07ggggggggggggg9004fggggggggggg20002acdgggggge300000004gf34ag80000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.4314,
-    "aspect": 0.941
+    "coverage": 0.5164,
+    "aspect": 1.034
    }
   },
   {
@@ -9516,15 +9516,15 @@
   {
    "id": "house/gallery/volcanic-ridge",
    "set": "house",
-   "title": "Volcanic ridge",
+   "title": "Volcano, trying not to",
    "source": "website/assets/gallery/volcanic-ridge/master.svg",
-   "source_sha256": "678c770973b68ce76004f3d14f90c565f00c431f689a71d84ac5b31e02b43e1a",
+   "source_sha256": "79c6631ca67409686b867423d4b79d12b45a2f65da4a475f8f0e04faf73c24bf",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000000011000000000000007c00100000000000ag56d000000004a0fgefg20000000cgcggggg70000004ggggggggd000000cggggggggg200004gggggggggg7000058888888888600000000000000000000000000000000000000000000000000",
+    "grid": "00000017781000000000007ggg8000000000007ggg6000000000078bbg80000000000gggggg0000000003gggggg4000000006gggggg600000003fggggggf3000004fggggggggf40005gggggggggggg500egggggggggggge02gggggggggggggg13gggggggggggggg20egggggggggggge003acccccccccca300000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.209,
-    "aspect": 1.484
+    "coverage": 0.5024,
+    "aspect": 1.018
    }
   },
   {

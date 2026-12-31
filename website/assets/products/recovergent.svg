@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Recover AI Sessions: a lifebuoy that is also a speech bubble</title>
+  <path fill="#16233f" stroke="#16233f" stroke-width="64" stroke-linejoin="round" fill-rule="evenodd" d="M512 64A416 416 0 1 0 652 872L896 944L828 752A416 416 0 0 0 512 64ZM512 288A192 192 0 1 0 512 672A192 192 0 1 0 512 288Z"/>
+  <path fill="#ff5a36" fill-rule="evenodd" d="M512 64A416 416 0 1 0 652 872L896 944L828 752A416 416 0 0 0 512 64ZM512 288A192 192 0 1 0 512 672A192 192 0 1 0 512 288Z"/>
+  <circle cx="512" cy="480" r="304" fill="none" stroke="#fff4dc" stroke-width="224" stroke-dasharray="190 287.52" stroke-dashoffset="95"/>
+</svg>

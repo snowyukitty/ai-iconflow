@@ -14,17 +14,17 @@ essence = "comfort"
 personality = ["specific", "clear", "crafted"]
 
 [design]
-palette = ["#B84C43", "#EBC05B"]
+palette = ["#E93E3A", "#FFF8E8", "#FF8A1F"]
 cliches = ["generic bowl icon"]
-signature_device = "crossed chopsticks as rim cue"
+signature_device = "Chopsticks comb the noodles like hair"
 device_family = "object-silhouette"
-device_detail = "crossed chopsticks as rim cue"
+device_detail = "Chopsticks comb the noodles like hair"
 concept_lens = "specific-object"
 
 [build]
 targets = ["web"]
-theme_color = "#B84C43"
-background_color = "#EBC05B"
+theme_color = "#E93E3A"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""

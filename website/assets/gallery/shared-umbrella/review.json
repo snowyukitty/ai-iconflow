@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "18085cd40dce53dd5ba1a63c46ca75063e9bb3507878a7ca137aa0801d720c13",
-  "contract_sha256": "be9c4900ec8de4070087816113a7b8ad8903f92aca214c228cef4a65d1dfb64b",
+  "source_sha256": "08edfb9ff241d1bac12f50524039ad9ac56a4d24b06354265ef38b5728adf1ef",
+  "contract_sha256": "3f336ce2eeea0797dc67480be8b6d643f12ffd2fa578c3e263d17edad44c1f27",
   "project": "Shared Umbrella",
   "user_job": "shelter a companion while walking to a meetup",
   "essence": "together",
   "personality": "specific, clear, crafted",
-  "signature_device": "A 260-unit coral panel sits off center above the shared shaft.",
+  "signature_device": "The umbrella leans, so the big one gets wet",
   "cliches": [
     "two people under a heart-shaped canopy"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#3F55B5",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "d3d76bc3419d7b88df3573003040b9581bd33d3cba1ad36ecbe048a7c58a0857",
+    "artifact_digest": "01b1cdb7330c40e97b013cc86bfe9c6ef6c162b1a2eb8c5ad2e9a608d01dde7c",
+    "provenance_digest": "8db9eba44e01e5841d63f72b4265b3c92b5e4b64f035768b779fb574c324fe82",
+    "files": {
+      "favicon.svg": {
+        "content": "08edfb9ff241d1bac12f50524039ad9ac56a4d24b06354265ef38b5728adf1ef",
+        "sha256": "a8f2117eeb3968dc64c77756dc84b577d135d8d29814b74f46c26b648632fa40"
+      },
+      "favicon.ico": {
+        "content": "ffe5abab697eac62ecfbc3c50ef51173d657411d277660e6e30f4c5e49486b5c",
+        "sha256": "7cc86352a45ba96142212d78e9dd5d9fea17713aa1a265d0788c88bcaaf5abbb"
+      },
+      "apple-touch-icon.png": {
+        "content": "98e26ad62e02a9aadaa0a4fc013cc459d561f8f17c161b92488fd0e34363f4e2",
+        "sha256": "111a2823a7d9b6822dfeda9ed3abaad866cb7149b50d972a883d7313300d2a74"
+      },
+      "icon-192.png": {
+        "content": "4ebe35f8a8630b4488c945d028caadf4e6372da84ef843665e06bb9a50ce440e",
+        "sha256": "37f09a1569a9fdb87112f63ad4faa8eb162bae258ccd09226b94d445398bb996"
+      },
+      "icon-512.png": {
+        "content": "85a56875f01ccc9f80f6535744933a52e5217bf1dd9b2ade5526ce87914cc3bc",
+        "sha256": "d5bb6ecb2247ae6f0f06a01407c9f28900aa896858cad3e7656b510e5b3d17ce"
+      },
+      "icon-512-maskable.png": {
+        "content": "5dee4b0578e6d668dfbaf1b8e4927fc5fd3925e11f1f47e309e8bb0901a2ee43",
+        "sha256": "5818c4c551165b3416b5ac5559f5f3299ecd8a06d52b875bba65361929293673"
+      },
+      "site.webmanifest": {
+        "content": "f3fefce89565520fa80e0a47afb6022fea077e0e1ec602ce4e23b24ebce6c0dd",
+        "sha256": "1b9ba716751401868b4798aff1b2b8fd7cac6c8d27cd45025523eb6581a841ba"
+      },
+      "favicon-head.html": {
+        "content": "ef6684670f1a0e1bfeab8fae25e699c3c0b2f2e695bbf68645bf073778804384",
+        "sha256": "7c05858ca93d0632d6f9cf545d9f5d782cc8fef1c83f2dcb60f25970ae904382"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The red canopy and two bodies stay apart at 16px; the rain is only texture there",
+    "distinctiveness": "Who stays dry is the idea, and no other umbrella mark tells it",
+    "balance": "The tall figure on the left is answered by the canopy on the right",
+    "color": "Red over blue holds on white and on dark after the body was lightened",
+    "scalability": "The lean and both figures read from 16px to 256px",
+    "craft": "The arm meets the handle cleanly and the canopy scallops are even"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:43+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "d11490e74880710df5d7f6c1b0cbcb31c6cadbb31514aef493aef7177474d250",
+    "ladder_sha256": "435084e3e2936dfa428a76d35260a1aa928d178c58aff685d5a3c918d1c9912d",
+    "targets_sha256": "52ce1e297cc4796c31ff84ddae3ff1d095d09a3a8fc81ba28f093294c4dd3eb1"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "34749ef60775d94a5fb1e4caa0505e5f085e3b60af8f0089513989c7cbb14612",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

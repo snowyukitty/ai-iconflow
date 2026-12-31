@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "9fbbffccc7603aa9c79f9494e41a4e9379c9a9d446747ee8eb6cc8251fdc947c",
-  "contract_sha256": "ee54aa680bb9b420c8a4380421674b853c5e84489a827f077bea7e49ff15a005",
+  "source_sha256": "64493df2df8356b331598a656b12c5211c4c67057851cb05c672bc98f569a2b8",
+  "contract_sha256": "37842ce466fc9f1880be2fcddfa623a0646727d2103225d16ded224eb732fc9d",
   "project": "Side-sitting cat with bell",
   "user_job": "notice",
   "essence": "poise",
   "personality": "specific, clear, crafted",
-  "signature_device": "offset bell accent",
+  "signature_device": "The clapper is the cat's tongue",
   "cliches": [
     "generic cat head"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#26354A",
-    "background_color": "#E9A83A",
+    "theme_color": "#FFBC0A",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "9bdbf5ba9dbf527c3aa2b686ca5925027a815e3cb62cfc478a84798e6fa23f3a",
+    "artifact_digest": "2cd96039ccde56de28e20ffde9e9545364207d205ec786783c1ec1e386bd1058",
+    "provenance_digest": "26eb2c1a6e17afc0b9afafb6130438cdfc40980fffbf7c571b8354c5835fef21",
+    "files": {
+      "favicon.svg": {
+        "content": "64493df2df8356b331598a656b12c5211c4c67057851cb05c672bc98f569a2b8",
+        "sha256": "ece7fd05bce85f5c5c504977a86c4af4c9408f21c8c97505c0cbf8b5ccf07d31"
+      },
+      "favicon.ico": {
+        "content": "9faa2f31416d3c6f322280ed1da00c76d492ce5b6d973ab0f34991a6d52ab29c",
+        "sha256": "35c1ee488d80f9caef5883e410164da309e36fc36ba8a2dbf8274f1fed00d892"
+      },
+      "apple-touch-icon.png": {
+        "content": "742cdec809279c72af0614049a8d1d82aa5b1167bb1387168fb1130418452ff9",
+        "sha256": "dac56576e48eabdce2131eba02d4ca31f63d60b706d226bd88115a0d7dc3f077"
+      },
+      "icon-192.png": {
+        "content": "e9db92d7d3c6ada8a388e240e1de07e9c88edf48484becccb75de80a27a33f53",
+        "sha256": "eb1fa7da2ab79faffa4e37b69aa0df10991f794f23914b9b147021e3021916b4"
+      },
+      "icon-512.png": {
+        "content": "7d8695b12f171e8d56f2d676b6f24ba992439e4e8f6a9e883ec14a37ea3371ae",
+        "sha256": "faecb3db0ba958d0127977031db1af5311e7a01a2261c45974e63fbf4c3977b2"
+      },
+      "icon-512-maskable.png": {
+        "content": "8d8871981be84b2cdacca696e6242565456ad5c6e46cbab7596bb7711c6ca5a3",
+        "sha256": "5b626237562e11010efc5f98735e6b6125cdce79ba9a304e683e3274efde77a0"
+      },
+      "site.webmanifest": {
+        "content": "907a554df2c594124744b3f1ec247c603e79d847cff9643747474c85daf1a73b",
+        "sha256": "ff4db081a2d179eed57b0145555acba6675705ac1f6687c2c5263e785b064a16"
+      },
+      "favicon-head.html": {
+        "content": "373d899ff6487939c08a038c4ce2fa0f46161432ae773731925898201f44423e",
+        "sha256": "0c96f6ca1c348ecb3f55ba8e9abb024345e650c1f4378f1ee16b41916499d65a"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
-    "color": 4,
+    "color": 5,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Ears, flare and tongue are visible at 16px",
+    "distinctiveness": "Cat and bell share one outline; at a glance it can read as a cat first",
+    "balance": "The tilt is centred and the sound marks sit on both sides",
+    "color": "Solid yellow holds on white, grey and dark",
+    "scalability": "The same drawing works from 16px to 256px",
+    "craft": "The shaded side follows the outline exactly"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:49+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "b06ca6d3dedd313fa3053804024689b175c65ee4162534c178845c61fac0204e",
+    "ladder_sha256": "5f617a9e978362efc903ea32a6d928142a93a6a7b0ed962803b47df019d19fe1",
+    "targets_sha256": "c74015ff24019e223d06fbac1d50d53d4b4bab2c18b20b2f162607e8d63c8e18"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "974a2236e8b861a63beb43c48892c61e5a09367ac7ce3d09a825125ff67ac8a8",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

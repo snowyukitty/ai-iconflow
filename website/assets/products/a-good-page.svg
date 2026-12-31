@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>A dog that wraps like a line of text</title>
+<path fill="#e5382f" d="M10 0h44a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10H10A10 10 0 0 1 0 54V10A10 10 0 0 1 10 0"/>
+<path fill="#ffd02e" d="M64 12v18H22c-3 0-5-1-7-2H8a5 5 0 0 1-2-9l7-4c3-4 7-6 12-6 4 0 7 1 9 3z"/>
+<path fill="#7a3b17" d="M23 12c6-2 11 2 11 9 0 6-2 11-6 11s-7-5-7-10c0-4 0-8 2-10"/><circle cx="7.500" cy="20" r="3.500" fill="#141d45"/>
+<path fill="#ffd02e" d="M0 38h42c4 0 6-2 7-6l1-3a3 3 0 0 1 6 1c0 7-2 11-5 14v7a5 5 0 0 1-5 5H0z"/>
+<path fill="#3560dd" d="M42 12h9v18h-9zM8 38h9v18H8zM26 38h9v18h-9z"/></svg>

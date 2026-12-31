@@ -14,17 +14,17 @@ essence = "warmth"
 personality = ["specific", "clear", "crafted"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#46BDB2", "#1D2B53", "#FF5A3C"]
 cliches = ["a generic takeaway cup"]
-signature_device = "A 262-unit angular coral handle carries the recognizable grip gap."
+signature_device = "The spout, lid and steam act out a pot holding its breath"
 device_family = "negative-space-cut"
-device_detail = "A 262-unit angular coral handle carries the recognizable grip gap."
+device_detail = "The spout, lid and steam act out a pot holding its breath"
 concept_lens = "specific-object"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#46BDB2"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""

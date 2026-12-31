@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "6e0462659df6d2b70baa6ceb758c1c8c6fde97afe827e56299ecb9858e6b08f1",
-  "contract_sha256": "04c3b729131bd4d541c1c6b5bb4be789814a093d8b4aca5894f0ba66d35349ac",
+  "source_sha256": "3c703e601c487460e3733dd61660d2a0e84636fab2ef2e9707d338f56f288e87",
+  "contract_sha256": "29f297eeb55ec15df144b560755c4b984a9dce328213e3888d8843686c5f1edd",
   "project": "Dungeon Portcullis",
   "user_job": "mark which route has been opened without exposing the whole map",
   "essence": "unlock",
   "personality": "specific, clear, crafted",
-  "signature_device": "one lifted tooth creates a route-width opening at the lower edge",
+  "signature_device": "The portcullis is a grin and the red carpet is a tongue",
   "cliches": [
     "key",
     "padlock",
@@ -18,22 +18,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#F2B84B",
+    "theme_color": "#5468FF",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "3b8fb840b1db0d2e316e2ca9e8f7e171088854faa45d19e332985a41998004df",
+    "artifact_digest": "5ecef32c5db2d85dfa4a24ddb4a1168f04567b95c58997df194a2fb02dcc2bcc",
+    "provenance_digest": "c0be8ee16db03cb4a6265f541a0ee0f5c5c1ce3324345d3988bb89f1b0906d57",
+    "files": {
+      "favicon.svg": {
+        "content": "3c703e601c487460e3733dd61660d2a0e84636fab2ef2e9707d338f56f288e87",
+        "sha256": "a136b9d2ea816a09286fa5a4bda5fe5fb23cc41cfc3b66820040475f5d059b8f"
+      },
+      "favicon.ico": {
+        "content": "19970b874a741e3995918614326b816ebe4b144e63209bfd661a71661660fb48",
+        "sha256": "a39565ee60169c66bc5785cd5007d38eb8e996df42c16886bc05a0be068d5ef6"
+      },
+      "apple-touch-icon.png": {
+        "content": "c502256bb0ddecc23f770efcfe9773a132be019d2081dd6fc07ea7b997654860",
+        "sha256": "2a6e63af097169e62bef64403bba7f3b2e9734316927ba70449996dc7df04b6b"
+      },
+      "icon-192.png": {
+        "content": "7833b18ef6b4fa0a22ea38c3b20f93a34205cd88fb892a61f3b306c6f800ede0",
+        "sha256": "74f9e63abd6a20cd9a58540e917dda30504cc3668c2c35ff47fba3539ade2131"
+      },
+      "icon-512.png": {
+        "content": "97f95b13c77d1d20381121336fb424711e12d7ba35eca11d7fbdfa820f1397c8",
+        "sha256": "f0629ecc85c9ff1e9574f2b99e38d8afe1219e664e6c9825ef44140d06c882a3"
+      },
+      "icon-512-maskable.png": {
+        "content": "6cfe73952e86e43f1b6bc6b20e5cc8cc267eea35e268f3773a0e6589a2b27974",
+        "sha256": "bc6020b7cf736dc3afb79175003d8be1f6f2864bb6a166a8fae16da8857ef337"
+      },
+      "site.webmanifest": {
+        "content": "d8b827db1fa7bbbdbb9e15d7e49fa06bd2661ce2fa7f69cca1df6befece8d325",
+        "sha256": "df0a723a747d468bf5dc4e69d8dd17749c6a5978c9352065a9870dba8a3ddeff"
+      },
+      "favicon-head.html": {
+        "content": "857e5aa76cfaeb858ac4a6eea4f085167c4435b72ba13e3cecf5322d69c4022a",
+        "sha256": "f7b958dbbaf8478eec3f5f780ae1f8e45b59eb8382bcd1ab2f49c7c9c03bfcff"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
-    "color": 4,
-    "scalability": 4,
+    "color": 5,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Eyes, teeth and tongue are all present at 16px",
+    "distinctiveness": "A gate that grins is specific, though a square monster is a near neighbour",
+    "balance": "Battlements and carpet share one centre line",
+    "color": "Yellow windows on blue are strong on every ground",
+    "scalability": "Six teeth become two at 16px and the grin is unchanged",
+    "craft": "Battlements are evenly spaced and the side plane is one path"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:44+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "9e1838a1b60c900f4bfe53b332ad1d2cc63e419db60359574595139fd9c5803c",
+    "ladder_sha256": "33f0bec15eb689df52f4bd0084f84ef8b49e188b20c054be88e09adf6978d704",
+    "targets_sha256": "7c9d071d0e5c4fb381ec8b1ca8a7499ded7218eadae742460abc026c6b599d8d"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "9334ba63b70dafdde84454b8421da38919924686b0a54f0ce9a8163d0bfbfb2b",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

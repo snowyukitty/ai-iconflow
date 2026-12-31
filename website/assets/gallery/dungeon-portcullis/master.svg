@@ -1,10 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="woodcut">
-  <title>Dungeon Portcullis</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M196 170h632v170h-74v514H586V650H438v204H270V340h-74Zm168 170v202h76V340Zm224 0v202h76V340Z"/>
-    <path fill="#F2B84B" d="M244 218h536v74H244Z"/>
-    <path fill="#FFF4E8" d="m270 520 168-82v112l-168 82Zm316-94 168-86v112l-168 86Z"/>
-    <path fill="#FF5A4F" d="M438 650h148v204H438Z"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style><title>The castle is pleased to see you</title><desc>A gatehouse with lit windows, a portcullis grin and the red carpet already out.</desc>
+<path d="M72 80Q72 56 96 56H248V196H400V56H624V196H776V56H928Q952 56 952 80V880Q952 904 928 904H96Q72 904 72 880Z" fill="#5468FF" data-lod="glyph mark plate" />
+<path d="M776 56H928Q952 56 952 80V880Q952 904 928 904H776Z" fill="#3646CC" data-lod="glyph mark plate" />
+<path d="M200 480V396Q200 290 306 290T412 396V480ZM612 480V396Q612 290 718 290T824 396V480Z" fill="#FFD43B" data-lod="glyph mark plate" />
+<circle cx="330" cy="404" r="50" fill="#1C1747" data-lod="glyph mark plate" /><circle cx="694" cy="404" r="50" fill="#1C1747" data-lod="glyph mark plate" />
+<path d="M192 560H832V640C832 810 710 904 512 904S192 810 192 640Z" fill="#1C1747" data-lod="glyph mark plate" />
+<path d="M192 560H832V640L768 730L704 640L640 730L576 640L512 730L448 640L384 730L320 640L256 730L192 640Z" fill="#fff" data-lod="mark plate" />
+<path d="M392 846Q512 770 632 846L716 990H308Z" fill="#FF3F5B" data-lod="glyph mark plate" /><path data-lod="mark plate" d="M512 850V990" stroke="#C81F45" stroke-width="28" />
+<g data-lod="glyph"><path d="M192 560H832V640L704 800L576 640H448L320 800L192 640Z" fill="#fff" /></g></svg>

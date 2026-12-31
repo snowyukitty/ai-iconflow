@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "a1943fb7655a24b43526d8cb243eacd840c9bbe8120e0415a363638bd77ad3ee",
-  "contract_sha256": "e46bc1255d0a6e53595684317f66272e5197fa4a6632761478bdd230a71bfb01",
+  "source_sha256": "21ce3da285bfe6093c934156c7d5666039061ad751838b78ff6f5467ad400093",
+  "contract_sha256": "4695747c6b3311b592ef2e413b0afeb2c0b0b3262d34befa25603853a06e299d",
   "project": "Tomato Pincushion",
   "user_job": "keep hand-sewing tools located and ready",
   "essence": "readiness",
   "personality": "specific, clear, crafted",
-  "signature_device": "A 256-unit dark calyx spreads across the coral cushion.",
+  "signature_device": "The pins are a hedgehog's spines",
   "cliches": [
     "crossed needle and thread"
   ],
@@ -15,22 +15,98 @@
     "web"
   ],
   "build": {
-    "theme_color": "#F05D52",
-    "background_color": "#25243A",
+    "theme_color": "#F0453F",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
     "tray_source_sha256": null
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "73410f2ea750c3ef518a26ddf96511cd0b2c5fb2ca29147f9e2b0d7e035edafe",
+    "artifact_digest": "4e54f574462f1ae12697fe4eaaec9e8518b2eda315bc490852a25908e0b4547b",
+    "provenance_digest": "98f2a65a485f528875497ce78cbcc98c27eacb000571a257f5490f72bc042e80",
+    "files": {
+      "favicon.svg": {
+        "content": "21ce3da285bfe6093c934156c7d5666039061ad751838b78ff6f5467ad400093",
+        "sha256": "36977171075000aeff9b71dc658c54ea917e8f16e7eca56ebc4b8c01bac82cba"
+      },
+      "favicon.ico": {
+        "content": "44bdcb4c6925eb7c9bfadecca17a5d78873b4a8b4903020b912ef49fb6c870ab",
+        "sha256": "0cb28adb39b6ad4bbdcaa561dce659dacb401082105c5bfb08bec929207b3ebe"
+      },
+      "apple-touch-icon.png": {
+        "content": "8ce3cf28a28c6576d81b544e4dd8a8d997882cf40987f630b1aeacaa2ac854e2",
+        "sha256": "b0e8b8e9a04741c7461d1c7efdabd4a98d74b98dc3a3cd0539b0ee746dcf0ba9"
+      },
+      "icon-192.png": {
+        "content": "940b17bb3a61ba5d310e9056f848f15e6b909093f6a0e76e061bd85065d03dfb",
+        "sha256": "e82b641048673aaea2eb52fd1e6f7f858e4516649881fc9d9625a550437df96c"
+      },
+      "icon-512.png": {
+        "content": "ec47c3ef104d7dbd138e1d1d382a1175dba2ed52b4da5c230ae58d666a009c6d",
+        "sha256": "768582ce0ca0bbf75a62a3f31d177c2bcd85cdfda75173dbf6366c3894099374"
+      },
+      "icon-512-maskable.png": {
+        "content": "b68a56cbb874397abe631b0e7dcae45a3851485651b7967215022159708e5da9",
+        "sha256": "93016f308aef46c92cdab1d7ca5fedef990bc30045d2a29380a99ae45d70f755"
+      },
+      "site.webmanifest": {
+        "content": "11a8b80b612f086e6525d2924f6788e310ef593aedb08d4be9204ce03abd44cc",
+        "sha256": "0f3a6273aa71322e1da064fd36dc7dd280c094a162de9c1c721d8a807bda4dd0"
+      },
+      "favicon-head.html": {
+        "content": "e43f73799e6e127c2759fe244afce34a9c892d8d099d223192c676bf9f7130f0",
+        "sha256": "c65e1e815d602ed1232116ce08e4580e2ad6646847e284d96e89662feaf084a9"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Redrawn from the August 2026 case and scored by its maker from the evidence sheets; the owner accepted the set of twelve.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Snout, red body and coloured pins separate at 16px",
+    "distinctiveness": "A pincushion worn as spines is a joke only this object can make",
+    "balance": "The snout points left and the pins fan to the right",
+    "color": "Red with four small colours stays ordered on both grounds",
+    "scalability": "The pin stems thin out at 16px while their heads stay",
+    "craft": "The leaf and segments follow the body"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code",
+    "declared_at": "2026-12-31T13:35:49+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "1eca8ae4bab4a0406daa238ddcf0a8f51fbba3403e9a3ce541e04171e6b95968",
+    "ladder_sha256": "5b9d1a0c29a28761ab6d79eefec972697407f91b0f051fa8f1bb687fbf6036ee",
+    "targets_sha256": "73ba22e40b83e410351d63ada4e3c9ac2207efdd995de23053aad35d9400a031"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "eb474b06be6bab81509f1f5d9dd2a8e955c4fa7f9fc4da8fe7acad5fcf78cf82",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

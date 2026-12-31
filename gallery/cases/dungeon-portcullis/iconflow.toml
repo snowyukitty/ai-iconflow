@@ -14,17 +14,17 @@ essence = "unlock"
 personality = ["specific", "clear", "crafted"]
 
 [design]
-palette = ["#191A20", "#F2B84B"]
+palette = ["#5468FF", "#3646CC", "#FFD43B"]
 cliches = ["key", "padlock", "castle tower", "quest marker"]
-signature_device = "one lifted tooth creates a route-width opening at the lower edge"
+signature_device = "The portcullis is a grin and the red carpet is a tongue"
 device_family = "negative-space-cut"
-device_detail = "one lifted tooth creates a route-width opening at the lower edge"
+device_detail = "The portcullis is a grin and the red carpet is a tongue"
 concept_lens = "specific-object"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#F2B84B"
+theme_color = "#5468FF"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""

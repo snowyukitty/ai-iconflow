@@ -1,5 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Balcony watering can</title><desc>A squat watering can with a faceted rose large enough to name the tool.</desc>
-  <path fill="#25243A" fill-rule="evenodd" d="M254 356h492v78l126 90-56 92-70-43v259H254V650L78 754v-184l176-94V356Zm122 86v198h246V442H376Zm-122 96-86 48v60l86-50v-58Z"/>
-  <path d="m74 488 174-32 40 178-214 120Z" fill="#F05D52"/><path d="m133 552 82-24 16 72-98 54Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style><title>Elephant on watering duty</title><desc>A watering can that waters with its trunk and carries itself by the tail.</desc>
+<path d="M720 400C960 300 990 640 760 720" fill="none" stroke="#1F6F8F" stroke-width="76" stroke-linecap="round" data-lod="glyph mark plate" />
+<path d="M400 700C250 700 260 520 230 420C214 350 180 320 150 310" fill="none" stroke="#35A7C9" stroke-width="124" stroke-linecap="butt" data-lod="glyph mark plate" />
+<path d="M54 330L214 210L250 290L104 400Z" fill="#FFC52E" data-lod="glyph mark plate" />
+<path d="M330 330H760L820 850Q824 900 774 900H316Q266 900 270 850Z" fill="#35A7C9" data-lod="glyph mark plate" />
+<ellipse cx="545" cy="330" rx="216" ry="56" fill="#1F6F8F" data-lod="glyph mark plate" />
+<path d="M560 420C740 380 820 520 790 650C770 750 640 770 580 700C540 640 520 480 560 420Z" fill="#7FD6EA" data-lod="glyph mark plate" />
+<circle cx="426" cy="530" r="50" fill="#14263F" data-lod="glyph mark plate" /><circle data-lod="mark plate" cx="442" cy="512" r="16" fill="#fff" />
+<path d="M352 640Q410 690 470 660Q440 750 366 762Q330 730 352 640Z" fill="#FFF6E2" data-lod="glyph mark plate" />
+<path d="M110 960V820M110 860C40 860 20 800 24 760C90 760 110 800 110 860C110 790 150 750 210 756C210 820 170 860 110 860Z" fill="#33B35A" stroke="#33B35A" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" data-lod="glyph mark plate" />
+<g fill="#3C7BFF" data-lod="glyph mark plate"><circle cx="50" cy="470" r="34" /><circle cx="130" cy="520" r="34" /><circle cx="60" cy="620" r="34" /></g>
 </svg>

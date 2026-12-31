@@ -1071,7 +1071,7 @@ object already has. Do this before any pixel budget.
 way through them is a tidy dark object with one accent. A hundred cases took it.
 *Evidence:* twelve gallery subjects from August 2026 redrawn with the same nouns
 ([before and after](STORY_MARKS.md)). The owner had called the originals dated;
-both generations pass the automated check. The redraws are not yet owner-approved.
+both generations pass the automated check. The owner accepted all twelve redraws on 2026-12-31.
 Folded into `STORY_MARKS.md`, `CONCEPTING.md` and `REVIEW_CHECKLIST.md`.
 
 ## L68 — Near-black is not a safe body colour
