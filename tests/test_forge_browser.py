@@ -90,6 +90,8 @@ class ForgeInTheBrowser(unittest.TestCase):
         page.on("console", lambda m: m.type in ("error", "warning") and problems.append(f"{m.type}: {m.text}"))
         page.on("requestfailed", lambda r: problems.append(f"requestfailed: {r.url}"))
         page.goto(f"{self.base}/forge/")
+        # Leaving while scene.js still loads aborts it, which counts as a problem.
+        self.settle(page)
         page.evaluate("() => localStorage.clear()")
         page.goto(f"{self.base}/forge/")
         page.wait_for_function("() => document.querySelectorAll('[data-forge-checks] li').length >= 6")
