@@ -7,9 +7,9 @@
 > remembered — which is the whole point, because the checklist this
 > replaces spent three days insisting the PyPI name was still free.
 
-Observed 2026-11-08 11:02 UTC.
+Observed 2026-12-31 03:51 UTC.
 
-`25 pass · 0 fail · 0 open gates · 0 unknown`
+`23 pass · 2 fail · 0 open gates · 0 unknown`
 
 An **open gate** is a decision waiting on a person, not a defect, and
 never fails this report. **Unknown** means a probe could not run: it is
@@ -36,8 +36,8 @@ is worse than no tick at all.
 | `PASS` | Live site serves current /robots.txt | byte-identical to the checkout |
 | `PASS` | Live site serves current /llms.txt | byte-identical to the checkout |
 | `PASS` | Live site serves current /sitemap.xml | byte-identical to the checkout |
-| `PASS` | Live site serves current /reference/icon-sizes/ | byte-identical to the checkout |
-| `PASS` | Live site serves current /reference/tray-icons/ | byte-identical to the checkout |
+| `FAIL` | Live site serves current /reference/icon-sizes/ | deployed copy differs (repo e06df93c159d, live 5f0e4266b89b) — redeploy |
+| `FAIL` | Live site serves current /reference/tray-icons/ | deployed copy differs (repo bdc605544425, live 5730f238e8d5) — redeploy |
 | `PASS` | Live site serves current /forge/forge.js | byte-identical to the checkout |
 | `PASS` | Live site serves current /forge/model.js | byte-identical to the checkout |
 | `PASS` | Live site serves current /emotes/catalog.json | byte-identical to the checkout |
@@ -47,7 +47,7 @@ is worse than no tick at all.
 
 | | Check | Detail |
 |---|---|---|
-| `PASS` | PyPI carries this version | checkout is 0.10.1; PyPI latest is 0.10.1 (published) |
+| `PASS` | PyPI carries this version | checkout is 0.10.2; PyPI latest is 0.10.2 (published) |
 | `PASS` | PyPI first-proof copy is truthful | install and demo commands present; no stale pre-release warning |
 | `PASS` | Release attestations resolve | signed provenance for 2 artifacts |
 
@@ -59,7 +59,7 @@ is worse than no tick at all.
 | `PASS` | Discovery topics are set | 20 of GitHub's 20 topic slots used |
 | `PASS` | Repository social preview is uploaded | custom Open Graph image set |
 | `PASS` | Discussions decision | enabled |
-| `PASS` | CI is green on main | latest main run: success (c9bd9ab) |
+| `PASS` | CI is green on main | latest main run: success (bfcf945) |
 
 ## Waiting on a person
 
