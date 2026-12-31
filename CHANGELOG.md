@@ -7,6 +7,7 @@ first published release remains under `Unreleased`.
 ## Unreleased
 
 The command line tool and the files it builds are unchanged.
+The agent plugin moves to 0.10.3 so installed copies pick up the new design guide.
 
 - **Story marks.** `docs/STORY_MARKS.md` is the new first read for designing an
   icon: write a sentence with a verb, build the second idea from a part the
