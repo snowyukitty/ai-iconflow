@@ -780,6 +780,14 @@ def sync_page(route: str, document: str) -> str:
     page = next((page for page in PAGES if page.route == route), None)
     text = product_metadata(document)
     if page:
+        # Keep the one-use language handoff in sync across translated pages.
+        def version_script(match: re.Match) -> str:
+            name = match[1]
+            data = (SITE / name).read_text(encoding="utf-8").encode("utf-8")
+            return f'src="/{name}?v={hashlib.sha256(data).hexdigest()[:12]}"'
+
+        text = re.sub(r'src="/(app\.js|archive\.js|how-icons-are-made/starters\.js|picture-day\.js)\?v=\w+"',
+                      version_script, text)
         if page.changefreq:
             text = replace_between(text, MARK_ALTERNATES, "\n" + alternates_block(route) + "\n  ")
         text = replace_between(text, MARK_SWITCH, switch_block(route))

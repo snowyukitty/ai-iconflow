@@ -107,6 +107,16 @@ so a link to `#case-fox-curl` stays on the fox across editions. Previous
 `/zh-hans/` choices migrate to `/zh-hant/`. The site middleware sends
 old links to the corresponding Traditional Chinese page with a 301.
 
+When the reader changes languages, `app.js` bookmarks the block two fifths
+down the screen and returns keyboard focus to the language button. This
+follows the current paragraph or card even after scrolling away from a
+fragment. Page scripts attach their controls to the `langswitch` event.
+The gallery restores the same search results until the next edit and
+signals `langsettled` once the cards are in order. New input stops scroll
+corrections. The handoff uses tab-local session storage, is consumed once
+and expires after 30 seconds. Without storage the links still work.
+Reloads and history navigation keep the browser's own scroll behavior.
+
 English is the source. The five editions cover the homepage, Getting
 Started, method, gallery, archive and 404 pages.
 

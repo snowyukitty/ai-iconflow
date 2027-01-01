@@ -22,13 +22,19 @@ const views = document.querySelector('[data-gallery-views]');
 const fold = (text) => text.toLocaleLowerCase(document.documentElement.lang)
   .normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC');
 
+// The reader's term may only exist in the previous translation. Keep the
+// matching case IDs across editions until the next edit to the search box.
+let priorMatches;
+const matchesTerm = (card, query) => priorMatches
+  ? priorMatches.has(card.id) : card.dataset.search.includes(query);
+
 const render = () => {
   const query = fold(search.value.trim());
   let count = 0;
   cards.forEach((element) => {
     const matchesWorld = !worldFilter.value || element.dataset.world === worldFilter.value;
     const matchesTechnique = !techniqueFilter.value || element.dataset.technique === techniqueFilter.value;
-    const matchesQuery = !query || element.dataset.search.includes(query);
+    const matchesQuery = !query || matchesTerm(element, query);
     element.hidden = !(matchesWorld && matchesTechnique && matchesQuery) || (comparing() && !element.dataset.original);
     if (!element.hidden) count += 1;
   });
@@ -50,11 +56,7 @@ const resumeReading = (card) => {
   (target || empty).scrollIntoView({ block: 'start', behavior: 'instant' });
 };
 
-views.addEventListener('click', (event) => {
-  const button = event.target.closest('[data-view]');
-  if (!button) return;
-  const here = readingPlace();
-  const mode = button.dataset.view;
+const setView = (mode) => {
   grid.dataset.view = mode;
   cards.forEach((element) => {
     const image = element.querySelector('.gallery-art img[data-color]');
@@ -78,11 +80,26 @@ views.addEventListener('click', (event) => {
     image.height = size;
   });
   render();
+  views.querySelectorAll('button').forEach((item) => item.setAttribute('aria-pressed', String(item.dataset.view === mode)));
+};
+
+views.addEventListener('click', (event) => {
+  const button = event.target.closest('[data-view]');
+  if (!button) return;
+  const here = readingPlace();
+  setView(button.dataset.view);
   resumeReading(here);
-  views.querySelectorAll('button').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
 });
 
-document.querySelector('[data-order]').addEventListener('change', (event) => {
+const order = document.querySelector('[data-order]');
+languageMenu.addEventListener('langswitch', ({ detail }) => {
+  if (!cases.length) return;
+  const query = fold(search.value.trim());
+  detail.gallery = { view: grid.dataset.view, order: order.value, query: search.value,
+    world: worldFilter.value, technique: techniqueFilter.value,
+    matches: query ? cards.filter(card => matchesTerm(card, query)).map(card => card.id) : null };
+});
+order.addEventListener('change', (event) => {
   const here = readingPlace();
   const ordered = event.target.value === 'number' ? cases.map((item) => cardFor(item.id)) : cards;
   grid.append(...ordered);
@@ -91,6 +108,7 @@ document.querySelector('[data-order]').addEventListener('change', (event) => {
 
 const startView = (mode) => {
   if (!cases.length) return;
+  priorMatches = null;
   search.value = worldFilter.value = techniqueFilter.value = '';
   views.querySelector('[data-view="' + mode + '"]').click();
 };
@@ -162,12 +180,16 @@ const openCase = (item) => {
 worldFilter.addEventListener('change', render);
 techniqueFilter.addEventListener('change', render);
 document.querySelector('[data-gallery-reset]').addEventListener('click', () => {
+  priorMatches = null;
   search.value = worldFilter.value = techniqueFilter.value = '';
   render();
   search.focus();
 });
 
-search.addEventListener('input', render);
+search.addEventListener('input', () => {
+  priorMatches = null;
+  render();
+});
 
 document.querySelector('[data-featured]').addEventListener('click', (event) => {
   if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -212,7 +234,17 @@ fetch('/assets/gallery/catalog.json?v=' + grid.dataset.edition)
     views.hidden = false;
     document.querySelector('[data-compare]').hidden = false;
     renderFilters();
-    render();
+    const saved = languageVisit?.gallery;
+    if (saved) {
+      search.value = saved.query;
+      if (Array.isArray(saved.matches)) priorMatches = new Set(saved.matches);
+      worldFilter.value = saved.world;
+      techniqueFilter.value = saved.technique;
+      order.value = saved.order;
+      if (order.value === 'number') grid.append(...cases.map(item => cardFor(item.id)));
+      setView(saved.view || 'color');
+      document.dispatchEvent(new Event('langsettled'));
+    } else render();
   })
   .catch((error) => {
     grid.setAttribute('aria-busy', 'false');

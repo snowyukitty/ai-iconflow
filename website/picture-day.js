@@ -104,6 +104,15 @@
       countdown.hidden = true;
       shutter.classList.remove('is-counting');
     }
+    printPhoto();
+    // Below the camera on small screens, the print needs a little more room.
+    const room = restingPlace().bottom - innerHeight + 16;
+    if (room > 0 && shutter.getBoundingClientRect().bottom > 0) {
+      window.scrollBy({ top: room, behavior: calm.matches ? 'instant' : 'smooth' });
+    }
+  };
+
+  const printPhoto = () => {
     studio.classList.add('has-print');
     void sheet.offsetWidth;
     sheet.classList.remove('is-away');
@@ -112,13 +121,7 @@
     shutter.textContent = shutter.dataset.labelAgain;
     shutter.removeAttribute('aria-disabled');
     busy = false;
-    // Below the camera on small screens, the print needs a little more room.
-    const room = restingPlace().bottom - innerHeight + 16;
-    if (room > 0 && shutter.getBoundingClientRect().bottom > 0) {
-      window.scrollBy({ top: room, behavior: calm.matches ? 'instant' : 'smooth' });
-    }
   };
-
 
   const wear = (vector, pixels) => {
     document.querySelectorAll('link[rel="icon"]').forEach((link) => link.remove());
@@ -163,18 +166,18 @@
     return above > below ? 'above' : 'below';
   };
 
-  const answer = (id) => {
-    const face = sheet.querySelector(`[data-face="${id}"]`);
+  const answer = (id, animate = true) => {
+    const face = [...sheet.querySelectorAll('[data-face]')].find(item => item.dataset.face === id);
     const sitter = sitters.find((item) => item.dataset.sitter === id);
     if (!face || !sitter) return;
     sheet.querySelectorAll('.face').forEach((item) => item.setAttribute('aria-pressed', String(item === face)));
     sitters.forEach((item) => item.classList.toggle('is-called', item === sitter));
-    hop(sitter, sitter === whale ? 4 : 23, { duration: 480 });
+    if (animate) hop(sitter, sitter === whale ? 4 : 23, { duration: 480 });
     caller.src = sitter.firstElementChild.getAttribute('src');
     actions.hidden = false;
     caller.hidden = !isCovered(sitter);
     caller.dataset.side = roomiestSide();
-    if (!caller.hidden && !calm.matches) {
+    if (animate && !caller.hidden && !calm.matches) {
       caller.animate([{ transform: { above: 'translateY(70%)', below: 'translateY(-70%)', beside: 'translateX(-70%)' }[caller.dataset.side] }, { transform: 'none' }], { duration: 420, easing: spring });
     }
     const pixels = face.firstElementChild.getAttribute('src');
@@ -189,6 +192,18 @@
       sheet.scrollIntoView({ block: 'nearest', behavior: 'instant' });
     }
   };
+
+  languageMenu.addEventListener('langswitch', ({ detail }) => {
+    if (!busy && studio.classList.contains('has-print')) {
+      detail.print = sheet.querySelector('[aria-pressed="true"]')?.dataset.face || '';
+    }
+  });
+  if (languageVisit?.print != null) {
+    stage.classList.add('is-shot');
+    sheet.hidden = false;
+    printPhoto();
+    if (languageVisit.print) answer(languageVisit.print, false);
+  }
 
   shutter.addEventListener('click', takePhoto);
   sheet.addEventListener('click', (event) => {

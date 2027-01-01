@@ -116,6 +116,97 @@ class WebsiteRefinementTests(unittest.TestCase):
                 if saved == "/zh-hans/":
                     self.assertEqual(page.evaluate("localStorage.getItem('iconflow-lang')"), expected)
 
+    def test_language_switch_returns_to_the_reader_and_the_trigger(self):
+        for width in (390, 1440):
+            with self.subTest(width=width), self.browser.new_page(
+                viewport={"width": width, "height": 820}, reduced_motion="reduce",
+            ) as page:
+                # A fragment can describe where the reader started, several screens back.
+                suffix = "?via=demo#choose"
+                page.goto(self.base + "/getting-started/" + suffix)
+                page.evaluate("document.fonts.ready")
+                prompt = page.locator("#agent-prompt")
+                prompt.evaluate("e => scrollBy({top: e.getBoundingClientRect().top - 275, behavior: 'instant'})")
+                trigger = page.locator(".lang-menu summary")
+                trigger.evaluate("e => e.focus({preventScroll: true})")
+                for key in ("ArrowDown", "ArrowDown", "ArrowDown"):
+                    page.keyboard.press(key)
+                self.assertEqual(page.evaluate("document.activeElement.lang"), "zh-Hant")
+                page.keyboard.press("Enter")
+                page.wait_for_url(self.base + "/zh-hant/getting-started/" + suffix)
+                page.evaluate("document.fonts.ready")
+                page.evaluate("new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))")
+                self.assertAlmostEqual(prompt.bounding_box()["y"], 275, delta=2)
+                self.assertTrue(trigger.evaluate("e => e === document.activeElement"))
+                self.assertIsNone(page.evaluate("sessionStorage.getItem('iconflow-reading')"))
+                page.evaluate("window.sameDocument = true")
+                trigger.click()
+                page.locator(".lang-menu a[aria-current]").click()
+                self.assertTrue(page.evaluate("window.sameDocument"))
+                self.assertTrue(trigger.evaluate("e => e === document.activeElement && !e.parentNode.open"))
+                self.assertAlmostEqual(prompt.bounding_box()["y"], 275, delta=2)
+
+    def test_language_switch_restores_the_gallery_after_catalog_load(self):
+        with self.browser.new_page(viewport={"width": 390, "height": 844}) as page:
+            page.goto(self.base + "/fr/gallery/")
+            page.locator("[data-order]").select_option("number")
+            page.locator('[data-view="compare"]').click()
+            card = page.locator(".gallery-card:visible").nth(45)
+            card.evaluate("e => scrollBy({top: e.getBoundingClientRect().top - 225, behavior: 'instant'})")
+            name = card.get_attribute("id")
+            page.locator(".lang-menu summary").click()
+            page.locator('.lang-menu a[lang="ja"]').click()
+            page.wait_for_url(self.base + "/ja/gallery/")
+            page.wait_for_selector('[data-gallery-grid][data-view="compare"]')
+            page.evaluate("document.fonts.ready")
+            self.assertEqual(page.locator("[data-order]").input_value(), "number")
+            self.assertEqual(card.get_attribute("id"), name)
+            self.assertAlmostEqual(card.bounding_box()["y"], 225, delta=3)
+            page.locator("[data-gallery-search]").fill("茶筅")
+            page.locator(".lang-menu summary").click()
+            page.locator('.lang-menu a[lang="en"]').click()
+            page.wait_for_url(self.base + "/gallery/")
+            page.wait_for_selector('[data-gallery-grid][data-view="compare"]')
+            self.assertEqual(page.locator("[data-gallery-search]").input_value(), "茶筅")
+            self.assertEqual(page.locator(".gallery-card:visible").count(), 1)
+            self.assertTrue(page.locator("#case-tea-whisk").is_visible())
+            page.locator("[data-gallery-search]").fill("curled sleeping fox")
+            self.assertTrue(page.locator("#case-fox-curl").is_visible())
+            self.assertFalse(page.locator("#case-tea-whisk").is_visible())
+
+    def test_language_switch_keeps_the_photo_and_respects_new_input(self):
+        with self.browser.new_page(viewport={"width": 390, "height": 844}, reduced_motion="reduce") as page:
+            page.goto(self.base + "/ja/")
+            page.locator("[data-shutter]").click()
+            face = page.locator('[data-face="whale-breach"]')
+            face.click()
+            trigger = page.locator(".lang-menu summary")
+            trigger.click()
+            page.locator('.lang-menu a[lang="fr"]').click()
+            page.wait_for_url(self.base + "/fr/")
+            self.assertTrue(face.is_visible())
+            self.assertEqual(face.get_attribute("aria-pressed"), "true")
+            self.assertTrue(trigger.evaluate("e => e === document.activeElement"))
+
+            page.goto(self.base + "/gallery/")
+            page.locator('[data-view="compare"]').click()
+            page.locator(".gallery-card:visible").nth(45).scroll_into_view_if_needed()
+            pending = []
+            page.route("**/assets/gallery/catalog.json*", lambda route: pending.append(route))
+            trigger.click()
+            with page.expect_request("**/assets/gallery/catalog.json*"):
+                page.locator('.lang-menu a[lang="ja"]').click()
+            page.wait_for_url(self.base + "/ja/gallery/")
+            page.keyboard.press("Home")
+            # Chromium scrolls asynchronously. Wait in the page without unsafe-eval.
+            page.evaluate("""async () => {
+              for (let i = 0; scrollY && i < 90; i++) await new Promise(requestAnimationFrame);
+            }""")
+            self.assertEqual(page.evaluate("scrollY"), 0)
+            pending.pop().continue_()
+            page.wait_for_selector('[data-gallery-grid][data-view="compare"]')
+            self.assertEqual(page.evaluate("scrollY"), 0)
+
     def test_language_menu_and_deep_links(self):
         for width in (320, 1440):
             with self.subTest(width=width), self.browser.new_page(viewport={"width": width, "height": 680}) as page:

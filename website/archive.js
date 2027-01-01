@@ -74,5 +74,10 @@
     open(card);
   };
   window.addEventListener('hashchange', jump);
-  jump();
+  languageMenu.addEventListener('langswitch', ({ detail }) => {
+    detail.round = chips.find(chip => chip.classList.contains('is-active'))?.dataset.filter;
+  });
+  // A closed detail leaves its permalink behind. Only direct visits reopen it.
+  if (languageVisit) applyFilter(languageVisit.round || 'all');
+  else jump();
 })();
