@@ -58,9 +58,10 @@ master.svg (1024 grid)
 
 ## 1. Brief: extract these six things first
 
-0. **What is happening?** One sentence with a verb
-   ([`STORY_MARKS.md`](STORY_MARKS.md)). The rest of this playbook makes a mark
-   survive. This line is why anybody would want it to.
+0. **What changes or holds in balance?** Write one sentence and underline
+   the part that has to survive at 16px ([story marks](STORY_MARKS.md)).
+   Try it without eyes. If the job calls for a character, let its pose
+   carry the verb even with the eyes covered.
 
 1. **What is it?** (app / website favicon / system-tray app) → drives the
    format set and whether the semantic master needs a mark-only target variant.
@@ -184,6 +185,13 @@ Mixing families produces mush. If a brand needs both (e.g. a glossy mascot),
 commit to one as the base and borrow at most one technique from another.
 Weight, fill, and palette are parameters inside a family; they do not count as
 new styles by themselves.
+
+**Try the technique on your own subject.** Read the Job, Keep and Swap
+comments in the starter SVG. In `line-mark`, a hook stays open and a sock
+interrupts the wire. What else depends on a bend and a gap? Try a paper clip
+catching the corner of a letter. Draw the return bend, replace the original
+paths, title and description, and check that the clip stays open on both
+grounds. If you have to explain the gap, try a different angle.
 
 **Material-layer gate.** Before approving a material family, hide the optical
 effect—glass transparency, carved texture, brush distress, chrome reflection,

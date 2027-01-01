@@ -26,4 +26,4 @@ grew from 94 to 112 units to stay two eyes at 16px, and a caret on the cap says 
 ## Lessons
 <!-- One reusable rule per bullet. `- [ ]` = not yet distilled into the docs;
      flip to `- [x]` after promoting it (see docs/EVOLUTION.md). -->
-- [ ] An owner's handle is not a brief. Take the theme from what the product does; the author's name belongs in the signature.
+- [x] An owner's handle is not a brief. Take the theme from what the product does; the author's name belongs in the signature.

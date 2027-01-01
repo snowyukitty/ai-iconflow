@@ -53,6 +53,15 @@ Three tests decide any change:
 2. **Would somebody show it to a friend?** Correct and forgettable is a failure.
 3. **Is it still itself small?** Check at 390px wide and in all five languages.
 
+## Read the wall as a picture
+
+After each batch, put all the native tabs back on one sheet. Look for the
+same gesture, angle, material or colour pairing. In the third sitting the
+subjects varied sooner than the surfaces did. Amber beside teal and a white
+slash across metal kept returning. For the next brief, try a rough edge, a
+fold or a view from underneath before choosing a new palette. Keep a quiet
+neighbour if it already reads. The sleeping cat makes the breach feel bigger.
+
 ## System
 
 | Part | Rule |

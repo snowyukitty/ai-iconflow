@@ -4,7 +4,7 @@ description: Design and generate high-quality app icons, website favicons, PWA i
 license: CC-BY-SA-4.0
 compatibility: Requires Python 3.10+, filesystem and shell access, and network access for one-time dependency and Playwright Chromium setup. Works with `iconflow` on PATH (uv tool / pipx / pip) or a source checkout's venv interpreter. Rendering and builds are local afterward. The icons you design with it are yours: no attribution, no share-alike, commercial use unrestricted.
 metadata:
-  version: "0.10.2"
+  version: "0.11.0"
 ---
 
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0
@@ -77,15 +77,23 @@ the project you are working on.
    design from a neutral user-job verb (`reveal`, `route`, `discover`) rather
    than a sensitive category noun.
 
+   Before drawing, describe one event or physical contrast and name the
+   single cue that must survive at 16px. Check how the real object works.
+   Hide the author's name and make sure the idea still fits the product.
+   Try a version where the material or the pose carries the feeling.
+
 3. **Diverge for distinctiveness.** Read `iconflow docs CONCEPTING`. Generate
    4+ concepts through different lenses, apply the cliché filter, add ONE
    signature device. **Distinctiveness = specificity:** the mark must BE a
    specific object whose silhouette names a thing (a tag, a gem, a folded map, a
    cat), not a bare letter on a gradient tile (the *monogram trap*). Study
-   CONCEPTING's exemplar gallery first. Draft 2–3 finalist SVGs into
+   CONCEPTING's exemplar gallery first. For independent sketches that
+   converge on one idea, keep the identifying cue and change the mechanism
+   or event. A new palette or expression alone counts as the same concept. Draft 2–3 finalist SVGs into
    `work/<slug>/` — or start from a technique family and add your own signature
    device: `iconflow styles`, then
-   `iconflow new <preset> --out work/<slug>/a.svg`. **A preset is a starting
+   `iconflow new <preset> --out work/<slug>/a.svg`. Read Job, Keep and Swap in the 0.11
+   starters. Replace the subject, title and description. **A preset is a starting
    grammar, never a finished icon**: a recolored scaffold is exactly the
    generic result this step exists to prevent, so a preset-derived finalist has
    to carry one signature device that is not in the preset, and you must be
@@ -95,7 +103,11 @@ the project you are working on.
    drew two:
    `iconflow compare work/<slug>/a.svg work/<slug>/b.svg [work/<slug>/c.svg] --out work/<slug>/bake.png`
    → **read that `bake.png`**, run the silhouette and row tests, and promote the
-   most distinctive-yet-legible winner to `master.svg`. Apply the name-the-thing
+   most distinctive-yet-legible winner to `master.svg`. For a set, ask a fresh reader to name
+   shuffled, unlabelled native 16px pairs on light and dark and flag twins.
+   Show 256px next, then names and originals. Check the whole set for repeated
+   poses and materials. If two revisions miss the same cue, change the idea.
+   Apply the name-the-thing
    test at both 128px and 16px: if the noun changes, change the viewpoint before
    adding detail. Strip color and test detached accents as punctuation — a
    vertical cut centered over a round accent reads as `!` at 16px, so offset

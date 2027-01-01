@@ -37,9 +37,16 @@ below — it is the vocabulary of moves that actually shipped well here.
 
 ## Step 0 — Write the sentence
 
-Read [`STORY_MARKS.md`](STORY_MARKS.md), then write one sentence with a verb:
-what is happening in the picture. The lenses below find objects. The sentence
-gives the object something to do. Two concepts with the same verb count as one.
+Read [Story marks](STORY_MARKS.md). Describe an event or a physical contrast.
+Write down what must survive at 16px. Check the actual joint, opening or tool
+edge that makes the action possible.
+
+When several people or models sketch independently, circle any repeated idea.
+Keep the cue that identifies the object and change what carries the action.
+An octopus arm lifting a boat on a wave is one idea however many expressions
+you draw. Try a sucker pulling a tile loose, or an ink cloud hiding the last
+arm. Two verbs can describe the same picture. Two ways of lifting a load can
+make very different silhouettes.
 
 ## Step 1 — Diverge: generate 4+ concepts through different lenses
 

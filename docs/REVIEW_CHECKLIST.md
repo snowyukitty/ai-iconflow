@@ -11,12 +11,18 @@ only when every axis is ≥4, `iconflow check` is clean, and the target-specific
 previews preserve the same idea.
 If any axis is <4, make the single highest-impact change and re-render.
 
+For a set, show a fresh reader shuffled native 16px pairs on light and dark.
+Ask what each depicts and which look alike. Save the guesses before showing
+the 256px drawings, then the names and earlier marks. Rework a missing
+identifying cue. A small discovery can wait for 256px. Judge the new render
+again and base each score on the actual evidence.
+
 | # | Axis | What 5/5 looks like | Common 2/5 failure |
 |---|---|---|---|
 | 1 | **Legibility @16px** | one shape, instantly readable in the 16/32 cells and pixel-zoom | grey soup, filled-in counters, vanished strokes |
 | 2 | **Distinctiveness ★** | the blacked-out silhouette **names a specific object** (tag, gem, folded map, cat); one specific idea + signature device; stands out in a row of 8 competitors | stock glyph (gear/rocket/✦), **a bare letter or generic shape on a gradient tile**, generic silhouette, looks like 10 other apps |
 | 3 | **Balance & grid** | optically centered, sits in a keyline, has safe-area padding | off-center, touching edges, lopsided weight |
-| 4 | **Color & contrast** | holds on white AND #0b0d12; 1 hue + accent; clean gradient; ownable palette | invisible on one bg, muddy/rainbow gradient, default-blue |
+| 4 | **Color & contrast** | holds on white AND #0b0d12; clear masses and an identifiable palette | invisible on one bg, muddy/rainbow gradient, default-blue |
 | 5 | **Scalability** | same idea at 16 and 512; richness only where size allows | detail that only works huge; dies when small |
 | 6 | **Craft** | clean curves, even strokes, no stray nodes, intentional negative space | wobbly paths, uneven stroke weight, accidental gaps |
 

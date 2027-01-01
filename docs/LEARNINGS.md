@@ -1068,7 +1068,7 @@ Folded into `FAMILY.md`.
 Give the object something to do, and make the second idea out of a part the
 object already has. Do this before any pixel budget.
 *Why:* every gate in the toolkit asks whether a mark survives, so the easiest
-way through them is a tidy dark object with one accent. A hundred cases took it.
+way through them is a tidy dark object with one accent. It recurred across the first gallery.
 *Evidence:* twelve gallery subjects from August 2026 redrawn with the same nouns
 ([before and after](STORY_MARKS.md)). The owner had called the originals dated;
 both generations pass the automated check. The owner accepted all twelve redraws on 2026-12-31.
@@ -1079,3 +1079,23 @@ Do not build a transparent mark from ink with a small accent. On a dark tab the
 body goes and the accent is left floating. Give the largest mass a mid-tone.
 *Evidence:* the same twelve pairs at 16px on white and `#202124`: the ink-bodied
 originals (moka pot, umbrella, watering can, scissors) keep only their coral part.
+
+## L69 — Give the moving part room to change the outline
+Cover the interior. Can you still see which part moved? A swinging leaf seen
+edge-on disappears into its frame. Turn it towards the viewer until the gap
+opens. Keep small discoveries inside the shape once that motion is legible.
+
+*Evidence:* the [open door](../casebook/2026-12-31-open-door-landscape.md)
+lost its tombstone profile when the leaf swung out. The [bell](../casebook/2026-08-12-gathering-hand-bell.md)
+swings its ladle past the rim. The [jar](../casebook/2026-08-12-honeycomb-jar.md)
+gives its raised lid the space a diving bee had occupied.
+
+## L70 — Check the brief without the author's name
+Hide the signature and repeat the product job. If the theme disappears,
+start again from the action. Keep a persona when people come for that
+character (L10).
+
+*Evidence:* [Somebody under the key](../casebook/2027-01-01-somebody-under-the-key.md)
+lost the snow and gained a response to a keypress. The
+[planning site](../casebook/2026-06-19-tgs-planning-site.md) likewise got
+its folded map from the task of finding a route.

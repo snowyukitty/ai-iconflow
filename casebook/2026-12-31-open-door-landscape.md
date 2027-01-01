@@ -30,4 +30,4 @@ showed a step of frame under the leaf and a curled end on the hill. Both were re
 Reviewed from the headless sheets, not in the interactive lab.
 
 ## Lessons
-- [ ] An arched door seen from the front blacks out as a tombstone; swing the leaf towards the viewer so its flared edge breaks the outline, and the silhouette says open door.
+- [x] An arched door seen from the front blacks out as a tombstone; swing the leaf towards the viewer so its flared edge breaks the outline, and the silhouette says open door.
