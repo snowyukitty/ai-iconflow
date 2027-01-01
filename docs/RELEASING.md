@@ -31,23 +31,19 @@ learned it only in that commit.
 
 ## 1. Clear owner-controlled gates
 
-- Confirm that `LICENSE`, `NOTICE`, `TRADEMARKS.md`, and
-  `THIRD_PARTY_NOTICES.md` match the intended release and that built metadata
-  reports the SPDX expression `Apache-2.0` plus all four legal files.
-- Confirm the release version in `pyproject.toml`, `iconflow/__init__.py`, and
-  `CHANGELOG.md`.
-- Re-render the generated reference page, which carries the version and the
-  build code's own output list: `python scripts/build_reference.py`. The
-  website tests fail on a stale one, so this is a step, not a suggestion.
+- Check the licence expression and eight legal files in `pyproject.toml`
+  against `scripts/verify_distribution.py`. The engine, starters, methodology
+  and imagery have separate licences. Inspect both built distributions.
+- Match the version in `pyproject.toml`, `iconflow/__init__.py`, the skill
+  metadata, proof action defaults and examples, and `CHANGELOG.md`. Check
+  the plugin version whenever its content changes.
+- Run `python scripts/build_reference.py`, `python scripts/build_tray_reference.py`
+  and `python scripts/build_i18n.py` to propagate the package version.
+  For changed English copy, use `--extract-only` on the last command first
+  and update the four translation catalogs before rebuilding.
 - Enable GitHub private vulnerability reporting before broad announcement.
-- Confirm that the package name is still available on PyPI. A 404 project page
-  is evidence that no public distribution exists, not a reservation guarantee.
-
-For the first public release, `v0.5.0` is the recommended tag: that version has
-been consistent since the repository's first commit and has never been tagged
-or published. Move the current `Unreleased` changelog entries into `0.5.0`
-before tagging. Use `v0.5.0` only if the maintainer deliberately wants to treat
-the July 2026 repository state as an internal 0.5.0 baseline.
+- Verify the existing project on PyPI and TestPyPI. Check that neither
+  index has the proposed version and that the release tag is unused.
 
 ## 2. Verify the checkout
 
@@ -120,28 +116,12 @@ create a GitHub Release or upload to PyPI.
 
 Review the workflow artifact and CI results before any publication decision.
 
-## 5. Claiming the name on PyPI
+## 5. Verify the publication destination
 
-**PyPI has no way to reserve a name.** There is no "register this name" button,
-and a *pending publisher* explicitly does not hold it — the PyPI documentation
-says a pending publisher "does not create a project or reserve a project's name
-until it is actually used to publish", and warns that if someone else registers
-the name first, the pending publisher becomes invalid.
-
-Two consequences worth stating before anyone plans around them:
-
-1. **The name becomes yours at the moment of the first successful upload, and
-   not before.** Configuring everything in advance is preparation, not a claim.
-2. **Uploading is publishing.** The sdist and the wheel both carry the full
-   source, so there is no order of operations that claims the name while keeping
-   the code private. The reason to reach PyPI before the GitHub repository goes
-   public is narrower than it sounds: it removes the window in which someone who
-   noticed the public repository could take the name first.
-
-Name status, checked 2026-08-22: both `iconflow` and `iconflow` return HTTP
-404 on `https://pypi.org/pypi/<name>/json`, meaning both are unregistered.
-Re-check immediately before publishing; this is the one fact that can change
-without warning.
+The project is `iconflow` on both indexes. The GitHub repository is
+`snowyukitty/ai-iconflow`. Check that the release commit is the green
+`main` head and inspect the Publish workflow before dispatch. A version
+uploaded to either index cannot be replaced on that index.
 
 ## 6. Publish only after explicit approval
 
@@ -151,40 +131,9 @@ release-candidate verification first, authenticates with Trusted Publishing
 and runs the upload inside a GitHub Environment so a required reviewer can hold
 it.
 
-One-time setup, in this order:
-
-1. **PyPI account with 2FA.** PyPI requires two-factor authentication on every
-   account that uploads. Set up a TOTP app or a hardware key at
-   <https://pypi.org/manage/account/#two-factor>.
-2. **Add a pending publisher** at
-   <https://pypi.org/manage/account/publishing/> with exactly these values:
-
-   | Field | Value |
-   |---|---|
-   | PyPI project name | `iconflow` |
-   | Owner | `snowyukitty` |
-   | Repository name | `iconflow` |
-   | Workflow name | `publish.yml` |
-   | Environment name | `pypi` |
-
-   Repeat on <https://test.pypi.org/manage/account/publishing/> with environment
-   name `testpypi` to rehearse first.
-3. **The two GitHub Environments already exist** — `pypi` and `testpypi` were
-   created on 2026-08-22 and need no further action for Trusted Publishing to
-   work; the environment name only has to match what the pending publisher
-   declares.
-
-   What is *not* yet in place is the human gate. Adding a **required reviewer**
-   to an environment on a **private** repository needs a paid GitHub plan
-   (attempting it returns *"Please ensure the billing plan supports the required
-   reviewers protection rule"*). The rule is free once the repository is public,
-   which is the plan anyway — so the moment the repo goes public, add yourself
-   as a required reviewer on `pypi` at `Settings → Environments → pypi`.
-
-   Until then the workflow's own safeguards are what stand between a stray click
-   and an irreversible upload: `workflow_dispatch` defaults to TestPyPI, and
-   reaching the real index needs either an explicit `index: pypi` choice or a
-   published GitHub Release.
+Existing publishers use `publish.yml` with the `testpypi` and `pypi`
+environments. Check the current reviewer rules before starting. A release
+approval covers only the named release. Leave publisher settings alone.
 
 Then, to release:
 
@@ -195,23 +144,20 @@ Then, to release:
    costs nothing and is the only way to find a packaging problem *before* the
    version number is spent — a PyPI version can never be re-uploaded.
 
-   Done once already, on 2026-08-22 (run `32516576257`): both jobs green, the
-   OIDC handshake worked on the first attempt, and `iconflow 0.5.0` installed
-   from TestPyPI into a clean venv and answered `iconflow doctor` with
-   *IconFlow is ready*. Install from TestPyPI needs
-   `--extra-index-url https://pypi.org/simple/`, because Playwright and Pillow
-   are not mirrored there.
-
-   Note what actually gets published: the workflow **builds in CI from the
-   checked-out commit**, so the files uploaded are not the ones in a local
-   `dist/`. Their digests will differ from a local build — the reproducibility
-   `cmp` inside the workflow is what proves the CI build is self-consistent.
-4. Create the signed or annotated `v<version>` tag.
+   In a fresh environment, install the runtime dependencies from PyPI first,
+   then use `pip install --no-deps --index-url https://test.pypi.org/simple/ iconflow==<version>`.
+   Check the downloaded wheel hash against the workflow artifact. Run
+   `pip check` and the smoke test above.
+4. Create and push the signed or annotated `v<version>` tag at the rehearsed
+   commit. Wait for CI and Release candidate. Verify the downloaded checksums
+   and compare the wheel and sdist members with the rehearsal.
 5. Create the GitHub Release with changelog notes and the candidate artifacts;
    publishing the Release triggers the workflow against the real index.
 6. Approve the waiting `pypi` environment.
 7. Install from PyPI in a new environment and repeat the CLI/browser smoke test.
 
-Never upload a locally different rebuild after the candidate was reviewed. The
-workflow builds from the tagged commit and verifies reproducibility, so the
-files it uploads are the files that were reviewed.
+The Publish workflow rebuilds from the tag. Compare the published wheel
+byte for byte with the candidate, and compare sdist member paths and contents.
+Keep the signed index hashes separate from the candidate archive checksums.
+Never substitute a local upload. After deployment, run
+`python scripts/state.py --write` and check that every probe passes.

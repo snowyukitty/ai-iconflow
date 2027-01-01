@@ -74,7 +74,7 @@ on every rung. A flat master that reads at both sizes is complete.
 
 For the December characters, simplifying the faces helped.
 
-- Eyes become- Eyes become blocks about two pixels wide (128 units), aligned to the
+- Eyes become blocks about two pixels wide (128 units), aligned to the
   64-unit grid. A round pupil with a highlight turns grey.
 - Six teeth become two.
 - White behind a pupil has to sit on a coloured field, never on cream.

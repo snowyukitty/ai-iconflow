@@ -6,36 +6,38 @@ first published release remains under `Unreleased`.
 
 ## Unreleased
 
-The command line tool and the files it builds are unchanged.
-The agent plugin moves to 0.10.3 so installed copies pick up the new design guide.
+## 0.11.0 - 2027-01-02
 
-- **Story marks.** `docs/STORY_MARKS.md` is the new first read for designing an
-  icon: write a sentence with a verb, build the second idea from a part the
-  object already has, and draw the 16px face separately. Twelve dated gallery
-  marks are redrawn as evidence in the gallery, with the August
-  drawings kept in `gallery/first-sitting/`. The playbook no
-  longer offers gradients and glows as the default finish.
+### Twenty new starting points
 
-- **Retakes and badges.** The homepage shows those twelve beside their first
-  sitting, and 24 icons at work on real products by the same author, each linked.
-  `build_gallery.py --verify-only` now respects a case's own `maskable_scale`.
-- **Gallery.** Compare the August drawing and the current mark side by side,
-  see native 16px files on white and charcoal, or switch to silhouettes without
-  losing your place. Later sittings keep the subject, case number and original.
-- **Picture day.** A whale tears through the paper during a class photo. Press
-  the shutter to print all five icons at their actual size. Each frame can
-  change your tab icon or give you the original 16px PNG. See
-  `docs/DESIGN_DIRECTION.md` for both compositions.
-- Every page moved from the dark theme to daylight, each with its own colour.
-  The X-ray, the Forge and the remix lab stay dark. Nothing waits for a scroll
-  to appear.
-- Plainer copy in all five languages, and a homepage title and description that
-  say what IconFlow is.
-- One language menu in place of a row of links. A first visit to the root opens
-  in Japanese from Japan and in Traditional Chinese from Taiwan; a language
-  picked from the menu wins.
-- Two self-hosted display fonts, subset to the headings (SIL OFL 1.1).
-- `docs/OUTPUT_TARGETS.md` no longer says iOS is not a target.
+- Each of the 20 CC0 SVG starters now has its own subject. Bend a wire hanger
+  in `line-mark`, light a balloon from the inside in `gradient-glow`, or balance
+  fractions on a seesaw in `flat-geometric`. Job, Keep and Swap comments explain
+  which parts to redraw. Run `iconflow styles --gallery styles.png` to compare
+  the large drawings and their native 16px files on white and charcoal.
+- Preset names, CLI syntax and output targets stay the same. Running
+  `iconflow new` now copies different artwork. Keep your editable master if
+  you need to reproduce an earlier result. Existing project files stay put.
+
+### Design and review
+
+- The playbook and the 0.11.0 agent skill start with an action or a physical
+  contrast and one cue to protect at 16px. The new story guide shows how
+  weight, a hinge or a tool mark can carry the story without a face.
+- For a set, try a blind read of the small files before revealing the large
+  artwork and names. The six scoring gates and receipt requirements still apply.
+
+### On the website
+
+- [The gallery](https://ai-iconflow.com/gallery/) keeps all 100 subjects and
+  permanent links. Compare 94 redraws with their August originals at actual
+  size, on two backgrounds and in silhouette. Six originals remain in place.
+- A whale breaks through the [class photo](https://ai-iconflow.com/).
+  Press the shutter to save any of five real 16px PNGs.
+- [Explore the starters](https://ai-iconflow.com/how-icons-are-made/#svg)
+  in English, Japanese, Traditional Chinese, Spanish or French. Old Simplified
+  Chinese links redirect to their Traditional Chinese equivalents. The root
+  defaults to Japanese in Japan and English elsewhere until you pick a language.
 
 ## 0.10.2 - 2026-12-31
 

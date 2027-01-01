@@ -3785,8 +3785,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "the-two-small-images-show-the-same-16px-file.377dba6e": {
-      "text": "The two small images show the same 16px file on white and charcoal. These drawings are a preview of the next PyPI release.",
+    "the-two-small-images-show-the-same-16px-file.733c4dfe": {
+      "text": "The two small images show the same 16px file on white and charcoal. These starters ship with IconFlow 0.11.0.",
       "kind": "text",
       "where": "div.method-columns div.reveal figure.figure-wide",
       "pages": [

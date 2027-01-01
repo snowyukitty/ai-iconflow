@@ -72,13 +72,13 @@ jobs:
         run: |
           git fetch --no-tags --depth=1 origin "$BASE_SHA"
           git diff --name-only "$BASE_SHA" HEAD > "$RUNNER_TEMP/changed-files.txt"
-      - uses: snowyukitty/ai-iconflow/.github/actions/proof@v0.10.2   # pin a tag or, better, a commit SHA
+      - uses: snowyukitty/ai-iconflow/.github/actions/proof@v0.11.0   # pin a tag or, better, a commit SHA
         with:
-          install: iconflow==0.10.2
+          install: iconflow==0.11.0
           changed-files: ${{ runner.temp }}/changed-files.txt
 ```
 
-Until `iconflow` is on PyPI, `install` can be any pip spec:
+To test an unreleased change, `install` also accepts a pinned source or wheel. Use
 `git+https://github.com/snowyukitty/ai-iconflow@<sha>` or a vendored wheel
 path. Omit `changed-files` to prove every `iconflow.toml` in the repository on
 each run, or pass `configs:` to name them explicitly.
@@ -87,7 +87,7 @@ each run, or pass `configs:` to name them explicitly.
 
 | Input | Default | Meaning |
 |---|---|---|
-| `install` | `iconflow==0.10.2` | pip requirement spec; `.` inside this repo |
+| `install` | `iconflow==0.11.0` | pip requirement spec; `.` inside this repo |
 | `python-version` | `3.12` | handed to `actions/setup-python` |
 | `configs` | empty | newline/space-separated `iconflow.toml` paths; empty = discover (skips `.git`, `.venv`, `node_modules`, `work/`) |
 | `changed-files` | empty | path to a newline-separated changed-file list; restricts discovery to configs whose directory, master, or tray source changed |

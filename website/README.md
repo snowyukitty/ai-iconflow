@@ -89,8 +89,8 @@ It leaves the surrounding English prose in your hands. Write the translations
 in the catalogs and refresh the display fonts after changing a heading.
 Check all twenty choices on white and charcoal. Copy a command and confirm it
 fits on one line when pasted. Check a narrow phone with scripting disabled.
-The phrase about the next PyPI release belongs to this preview. Update it in
-the English source and the translations when the new wheel goes live.
+The caption names the first version that shipped this set of drawings.
+Change it in the English source and translations when the set changes.
 
 ## Languages
 
