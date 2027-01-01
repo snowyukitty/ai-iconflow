@@ -285,9 +285,8 @@ class SkillProcedureTest(unittest.TestCase):
         self.assertIn(f'version: "{__version__}"', self.text)
 
     def test_never_assumes_the_maintainers_workspace(self):
-        for leak in ("AI_Projects", "<AI_PROJECTS>", "D:\\AI_Projects"):
-            with self.subTest(leak=leak):
-                self.assertNotIn(leak, self.text)
+        self.assertNotIn("ai_projects", self.text.casefold())
+        self.assertNotRegex(self.text, r"(?i)\b[a-z]:[\\/](?:users|home)[\\/]")
 
     def test_never_tells_an_agent_to_cd_into_the_toolkit(self):
         # Milestone v0.5 acceptance 4: the shell stays in the consuming project,
