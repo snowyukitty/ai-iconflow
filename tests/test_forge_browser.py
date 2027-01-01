@@ -73,12 +73,37 @@ class ForgeInTheBrowser(unittest.TestCase):
         cls.base = f"http://127.0.0.1:{port}"
         cls.playwright = sync_playwright().start()
         cls.browser = cls.playwright.chromium.launch(args=WEBGL_ARGS)
+        # On Windows, Chromium 161 can report a compositor readback even
+        # on a blank canvas. Establish that independently of Forge. Keep
+        # every application warning and any other graphics diagnostic.
+        cls.driver_readback = False
+        if os.name == "nt":
+            with cls.browser.new_page() as probe:
+                messages = []
+                probe.on("console", lambda m: messages.append(m))
+                probe.set_content('<canvas width="450" height="330"></canvas>')
+                probe.evaluate("""() => {
+                    const gl = document.querySelector('canvas').getContext(
+                        'webgl2', {preserveDrawingBuffer: true});
+                    if (gl) gl.clear(gl.COLOR_BUFFER_BIT);
+                }""")
+                probe.screenshot()
+                cls.driver_readback = any(cls.is_readback(m) for m in messages)
+
+    @staticmethod
+    def is_readback(message):
+        return (message.type == "warning" and message.location["lineNumber"] == 0
+                and message.location["columnNumber"] == 0 and re.fullmatch(
+                    r"\[\.WebGL-0x[\da-f]+\]GL Driver Message \(OpenGL, Performance, "
+                    r"GL_CLOSE_PATH_NV, High\): GPU stall due to ReadPixels"
+                    r"(?: \(this message will no longer repeat\))?", message.text))
 
     @classmethod
     def tearDownClass(cls) -> None:
         cls.browser.close()
         cls.playwright.stop()
         cls.httpd.shutdown()
+        cls.httpd.server_close()
 
     def open(self, **context):
         """A fresh page on /forge/ with storage cleared, collecting every problem."""
@@ -87,7 +112,13 @@ class ForgeInTheBrowser(unittest.TestCase):
         page = ctx.new_page()
         problems: list[str] = []
         page.on("pageerror", lambda e: problems.append(f"pageerror: {e}"))
-        page.on("console", lambda m: m.type in ("error", "warning") and problems.append(f"{m.type}: {m.text}"))
+        def console(message):
+            if self.driver_readback and self.is_readback(message):
+                return
+            if message.type in ("error", "warning"):
+                problems.append(f"{message.type}: {message.text}")
+
+        page.on("console", console)
         page.on("requestfailed", lambda r: problems.append(f"requestfailed: {r.url}"))
         page.goto(f"{self.base}/forge/")
         # Leaving while scene.js still loads aborts it, which counts as a problem.

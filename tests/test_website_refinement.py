@@ -243,6 +243,9 @@ class WebsiteRefinementTests(unittest.TestCase):
                     self.assertEqual(selected.count(), 1)
                     # This is a single command even when the label wraps.
                     self.assertEqual(selected.locator("code").inner_text(), f"iconflow new {slug}")
+                    # Keep the selected lazy images in view after a tap on
+                    # a distant row scrolls the phone to the swatch.
+                    selected.scroll_into_view_if_needed()
                     page.wait_for_function("""() => {
                         const images = document.querySelectorAll(".starter-radio:checked ~ div img");
                         return images.length === 3 && [...images].every(i => i.complete && i.naturalWidth);

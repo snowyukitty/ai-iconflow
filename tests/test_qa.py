@@ -31,7 +31,7 @@ class _NoRender:
 #: Spellings whose parse was compared with Chromium's own (F6-02).
 VIEWBOX_SPELLINGS = (
     "0 0 24+24", "0 0 24 24", " 0,0,1024,512 ", "0 0 1.024e3 5.12e2", "1e999 0 24 24",
-    "0 0 24 24,", "0 0 1. 2", "0,,0 1 1", "0 0 1024", "0 0 24-24", ".5.5 1 1",
+    "0 0 24 24,", "0 0 1. 2", "0,,0 1 1", "0 0 1024", "0 0 24-24", "0 0 -24 24", "-1 -1 24 24", ".5.5 1 1",
     "0 0 1024.", "0\t0\n24 24", "0 0 1e 2", "0 0 24 24 5", "+0 -0 +1e+1 1E1",
     # Blink keeps 32-bit floats (F7-01): rounding, range, and plain fractions.
     "0 0 100000000+100000001", "1e39 0 24 24", "0 0 3.4e38 3.4e38", "0 0 0.1 0.3",
@@ -49,6 +49,28 @@ VIEWBOX_SPELLINGS = (
 @unittest.skipUnless(__import__("os").environ.get("ICONFLOW_BROWSER_TESTS") == "1",
                      "set ICONFLOW_BROWSER_TESTS=1 after installing Chromium")
 class ViewBoxOracleTests(unittest.TestCase):
+    def assert_chromium_box(self, value, box, negative_probe):
+        # Chromium 149 exposes the parsed negative side. Chromium 161
+        # discards the entire invalid rectangle. Probe the browser once
+        # and require its exact behaviour for every sample in this run.
+        self.assertIn(negative_probe, ([0, 0, 1, -1], [0, 0, 0, 0]))
+        numbers = qa._viewbox_numbers(value)
+        expected = numbers if numbers is not None else [0, 0, 0, 0]
+        if min(expected[2:]) < 0:
+            self.assertEqual(qa._root_viewbox(f'<svg viewBox="{value}"/>'), (value, None))
+            if negative_probe == [0, 0, 0, 0]:
+                expected = [0, 0, 0, 0]
+        self.assertEqual(expected, box)
+
+    @staticmethod
+    def negative_probe(page):
+        return page.evaluate("""() => {
+            const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+            s.setAttribute('viewBox', '0 0 1 -1');
+            const b = s.viewBox.baseVal;
+            return [b.x, b.y, b.width, b.height];
+        }""")
+
     def test_F6_02_viewbox_numbers_agree_with_chromium(self):
         from playwright.sync_api import sync_playwright
 
@@ -56,15 +78,14 @@ class ViewBoxOracleTests(unittest.TestCase):
             browser = playwright.chromium.launch()
             try:
                 page = browser.new_page()
+                probe = self.negative_probe(page)
                 for value in VIEWBOX_SPELLINGS:
                     page.set_content(f'<svg id="s" xmlns="http://www.w3.org/2000/svg" viewBox="{value}"></svg>')
                     box = page.evaluate(
                         "() => { const b = document.getElementById('s').viewBox.baseVal;"
                         " return [b.x, b.y, b.width, b.height]; }")
-                    ours = qa._viewbox_numbers(value)
                     with self.subTest(value=value):
-                        # Chromium leaves an unusable value as 0 0 0 0.
-                        self.assertEqual(ours if ours is not None else [0, 0, 0, 0], box)
+                        self.assert_chromium_box(value, box, probe)
             finally:
                 browser.close()
 
@@ -81,7 +102,9 @@ class ViewBoxOracleTests(unittest.TestCase):
         with sync_playwright() as playwright:
             browser = playwright.chromium.launch()
             try:
-                boxes = browser.new_page().evaluate("""(values) => values.map(v => {
+                page = browser.new_page()
+                probe = self.negative_probe(page)
+                boxes = page.evaluate("""(values) => values.map(v => {
                     const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
                     s.setAttribute('viewBox', v);
                     const b = s.viewBox.baseVal;
@@ -90,9 +113,8 @@ class ViewBoxOracleTests(unittest.TestCase):
             finally:
                 browser.close()
         for value, box in zip(values, boxes):
-            ours = qa._viewbox_numbers(value)
             with self.subTest(value=value):
-                self.assertEqual(ours if ours is not None else [0, 0, 0, 0], box)
+                self.assert_chromium_box(value, box, probe)
 
 
 class QaTests(unittest.TestCase):
