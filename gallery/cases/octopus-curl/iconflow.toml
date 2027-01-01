@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for animals"
 user_job = "adapt"
 essence = "curl"
-personality = ["specific", "clear", "crafted"]
+personality = ["buoyant", "curious", "close"]
 
 [design]
-palette = ["#714C82", "#E3A34B"]
+palette = ["#EE3350", "#101B35", "#FFF1D2"]
 cliches = ["generic octopus badge"]
-signature_device = "one arm curls into a hook"
-device_family = "character-silhouette"
-device_detail = "one arm curls into a hook"
-concept_lens = "specific-object"
+signature_device = "An octopus sticks one arm to the aquarium glass and swings from it"
+device_family = "physical-contrast"
+device_detail = "One pale sucker comes straight at us, with a tight curl and a coral mantle behind it"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#714C82"
-background_color = "#E3A34B"
+theme_color = "#EE3350"
+background_color = "#101B35"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.68
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

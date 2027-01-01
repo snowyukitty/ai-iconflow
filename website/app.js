@@ -3,6 +3,7 @@ document.documentElement.classList.add('js');
 const header = document.querySelector('[data-header]');
 const menuButton = document.querySelector('[data-menu]');
 const nav = document.querySelector('#site-nav');
+const languageMenu = document.querySelector('.lang-menu');
 
 const updateHeader = () => header?.classList.toggle('is-scrolled', window.scrollY > 24);
 updateHeader();
@@ -13,6 +14,7 @@ window.addEventListener('scroll', updateHeader, { passive: true });
 const label = (element, name, fallback) => element?.dataset?.[name] || fallback;
 
 const setMenu = (open) => {
+  if (open && languageMenu) languageMenu.open = false;
   menuButton.setAttribute('aria-expanded', String(open));
   menuButton.setAttribute(
     'aria-label',
@@ -58,11 +60,65 @@ document.querySelectorAll('[data-copy-command]').forEach((copyButton) => {
   });
 });
 
-// A language somebody picked beats the one guessed from their country.
-document.querySelectorAll('.lang-menu a').forEach((link) => link.addEventListener('click', () => {
-  const root = /^\/(?:es|ja|zh-hant|zh-hans)\//.exec(link.pathname)?.[0] || '/';
-  try { localStorage.setItem('iconflow-lang', root); } catch { link.search = '?lang=chosen'; }   // storage refused: say it in the address
-}));
-document.addEventListener('click', (event) => {
-  document.querySelectorAll('.lang-menu[open]').forEach((menu) => { if (!menu.contains(event.target)) menu.open = false; });
-});
+// A gallery case can point directly to a radio in the starter sheet.
+// Preserve normal keyboard behavior and never add a history entry per arrow key.
+const starters = document.querySelector('.starter-grid');
+if (starters) {
+  const showStarter = () => {
+    const radio = document.getElementById(location.hash.slice(1));
+    if (!radio?.matches('.starter-radio') || !starters.contains(radio)) return;
+    radio.checked = true;
+    radio.focus({ preventScroll: true });
+    starters.scrollIntoView({ block: 'center', behavior: 'instant' });
+  };
+  window.addEventListener('hashchange', showStarter);
+  window.addEventListener('load', showStarter, { once: true });
+  starters.addEventListener('change', (event) => {
+    const radio = event.target;
+    if (radio.matches('.starter-radio:checked') && location.hash.startsWith('#starter-')) {
+      history.replaceState(history.state, '', '#' + radio.id);
+    }
+  });
+}
+
+// Native details and plain links still work without scripts. Carry a visitor's
+// exact place across translations, including shared gallery case anchors.
+if (languageMenu) {
+  const trigger = languageMenu.querySelector('summary');
+  const links = languageMenu.querySelectorAll('a');
+  const keepPlace = () => links.forEach((link) => {
+    link.search = location.search;
+    link.hash = location.hash;
+  });
+  keepPlace();
+  languageMenu.addEventListener('toggle', () => {
+    if (!languageMenu.open) return;
+    keepPlace();
+    if (menuButton) setMenu(false);
+  });
+  window.addEventListener('hashchange', keepPlace);
+  links.forEach((link) => link.addEventListener('click', () => {
+    try {
+      localStorage.setItem('iconflow-lang', link.dataset.home);
+    } catch {
+      if (link.pathname === '/') {
+        const destination = new URL(link.href);
+        destination.searchParams.set('lang', 'chosen');
+        link.href = destination.href;
+      }
+    }
+    languageMenu.open = false;
+  }));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && languageMenu.open) {
+      languageMenu.open = false;
+      trigger.focus();
+    }
+  });
+  document.addEventListener('click', (event) => {
+    if (!languageMenu.contains(event.target)) languageMenu.open = false;
+  });
+  document.addEventListener('focusin', (event) => {
+    if (!languageMenu.contains(event.target)) languageMenu.open = false;
+  });
+}

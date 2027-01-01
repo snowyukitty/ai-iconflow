@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "568c5bcff51f15de308f2de11a07b9c055cdd72fc55383ea49bdbd1d8509f89e",
-  "contract_sha256": "27c425556c7e91f68df97a5c75f2977122f27651ba459e5400674c588559035e",
+  "source_sha256": "c2ba455697f5fcab33cf34a197fc340eb7e0712c5593a50bd063ca836848c0fb",
+  "contract_sha256": "94467ce22a0edff516840e74ce7f06db8f5d19b9973489140762a9e0dd17470e",
   "project": "Marionette Crossbar",
   "user_job": "rehearse which motion cue belongs to which puppet limb",
   "essence": "coordinate",
-  "personality": "specific, clear, crafted",
-  "signature_device": "two broad control tapes exchange levels once around an offset wooden crossbar",
+  "personality": "theatrical, agile, playful",
+  "signature_device": "A marionette crossbar makes two empty tap shoes dance a step on their own",
   "cliches": [
     "theater masks",
     "puppet face",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#F2B84B",
+    "theme_color": "#F08415",
+    "background_color": "#FFFCF3",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.704
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "350abf9a4b33e2f7311375693d25bab39bb52292c450e3018de6cd274cf84f22",
+    "artifact_digest": "aa19dd7838ef0d9fdd4eec6c7e4f87024a455dcd0e0165acacf69a963343b645",
+    "provenance_digest": "89a49d3d07d4c691342d129a2886b50b59f09ed2375bce4a2baf379e7eedb1f6",
+    "files": {
+      "favicon.svg": {
+        "content": "c2ba455697f5fcab33cf34a197fc340eb7e0712c5593a50bd063ca836848c0fb",
+        "sha256": "13f37ac8cec62cc2055d0d42e602527a5e8c7541776d36069ae0e99f3043ccd0"
+      },
+      "favicon.ico": {
+        "content": "0af13a9d4b431bf5983c4a18ba4324b7f956e2adb04ec772f89d012db5cd4d36",
+        "sha256": "f5e4dde676ab4d3419123ff2d09a14b6ddfd9e724b04c66cdb10ce687949ff5c"
+      },
+      "apple-touch-icon.png": {
+        "content": "5b66883a9c3b43255368403455f565c871b257a125cba4f60e4c2454ef3e0311",
+        "sha256": "cf2fe8a5829edbd7124d15e3193fe94192d59e1ebf6bfba5cb598cdb52ef7ab7"
+      },
+      "icon-192.png": {
+        "content": "7da44e064598959ef23c3168d8587a3ebda15c429974fc0322fb685a93366b9b",
+        "sha256": "be3713972aaa6fe696201e7bc7fd4a59b438c95ea2f66f52dd08cc72b6311f28"
+      },
+      "icon-512.png": {
+        "content": "504e9149292710fc11bac2678931a0ae0efe78fa4e4cf3791db8c734b70489b5",
+        "sha256": "b7c93f36bfd9c29515ac4e8db8e7f96ccb496fc97a2d93f6f72f3cfa0e0d6603"
+      },
+      "icon-512-maskable.png": {
+        "content": "25441b2ee70afca15bf879557d0e543580b8989de35dd8ec8e40325e7a5eedda",
+        "sha256": "00fa3a1085af41dfa1cc09f90ccddc5bf69d17b75933b69b0da942ee0022ab5d"
+      },
+      "site.webmanifest": {
+        "content": "39d34176070907bd71a14e283e84f358e6e884b7805ac37824ee25712ee39400",
+        "sha256": "bf76cec0d86c9ed26cccec7c8a264da413b94edc54a2bb24b9ab28f5ad92f197"
+      },
+      "favicon-head.html": {
+        "content": "ac1326985dc7e5ea1ea51c130b9cd991463964457fd547fd7da394b116288f91",
+        "sha256": "764be6c01a973f4ee108f6ef71db6381edd144e057d3c6753ffb6ccc0bca61a3"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is weakest because the lifted right boot softens into a wedge, and replacing the old T-shaped blocks with boots is the decisive gain.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At native 16 two red boots hang below an orange bar on both grounds, with the left boot clearest.",
+    "distinctiveness": "The empty boots step beneath a tilted crossbar, and the crossed control bars reveal an unseen puppet second.",
+    "balance": "The wide bar sits over two spread boots, and every tip stays inside the grey ring and round crop.",
+    "color": "Orange and crimson hold on white and charcoal, while the mauve legs and purple soles dim on charcoal.",
+    "scalability": "The bar, legs and both boots persist from 16 to 512 while laces, leg stripes and bar slots arrive later.",
+    "craft": "Bar edges, boot curves and the open centre stay clean at 256, with slight fringing on the legs at 16."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T02:05:53+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "ecfc73091762d0fe65747b7dc9169a0d419de8557d417673f75cd0cf06538993",
+    "ladder_sha256": "95b3b71f87a762df8c92e168acdc73cdb795eece0e00d3a64f64d7e1b2ca5dcd",
+    "targets_sha256": "5ce63bb059259e99ac4e5e7f5b1fbab2a62468f2628c14c266b437f985dacd2d"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "5b0f63fa64704491c993a8ca8be07733a26ed1bc6c61c996452ac03ad0970bc9",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

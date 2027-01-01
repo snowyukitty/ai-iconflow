@@ -1,5 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Block plane</title><desc>A compact joiner's plane with an exposed diagonal blade wedge.</desc>
-  <path fill="#25243A" fill-rule="evenodd" d="M112 430h166c24-124 118-212 236-212 104 0 194 72 226 174l172 38v358H112V430Zm112 128v104h576V558H224Z"/>
-  <path d="m500 238 198 550H520L408 414Z" fill="#F05D52"/><path d="m496 402 77 260h-54l-72-218Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>As thin as this</title>
+  <desc>One cut lifts a single curl of wood. The same bend repeats in the grain along the heel.</desc>
+  <g data-lod="glyph mark plate">
+    <path d="M66 557L126 495H877L957 559V813H66Z" fill="#D9803C"/>
+    <path d="M66 557L126 495H877L957 559Z" fill="#FFC76A"/>
+    <path d="M206 521H781L560 814H345Z" fill="#492534"/>
+    <path fill="#234662" d="M354 816L795 195L964 335L526 816Z"/>
+    <path fill="#64AACE" d="M354 816L795 195L914 294L461 816Z"/>
+    <path fill="#BCE8EC" d="M354 816L795 195L858 247L435 816Z"/>
+    <path data-lod="mark plate" fill="#284766" d="M648 495Q616 474 640 444L746 305C781 259 843 306 811 349L701 487Q681 515 648 495Z"/>
+    <circle data-lod="mark plate" fill="#FFAE3A" cx="693" cy="439" r="52"/>
+    <path d="M664 416L722 462" data-lod="mark plate" stroke="#943A22" stroke-width="13"/>
+    <g transform="translate(17 15) scale(1.018 .994)">
+      <path d="M301 793Q333 530 154 411C-69 260 84 29 297 83C504 132 481 351 361 378C414 222 269 145 183 208C118 258 165 330 227 346Q410 440 367 790Z" fill="#993718"/>
+      <path d="M284 731Q310 508 142 394C-32 264 56 72 236 76Q371 79 419 217Q278 147 191 196C77 264 185 350 211 364Q342 458 319 770Z" fill="#FFC74E"/>
+      <path d="M215 343Q406 444 366 788L313 764Q334 467 215 343Z" fill="#D27E30"/>
+    </g>
+    <path d="M66 556H227L293 704L379 781H500L698 558H957V820H66Z" fill="#8F3525"/>
+    <path d="M66 556H151L225 716L267 808H66ZM957 558H835L630 819H957Z" fill="#BE5024"/>
+    <path d="M66 749H283L367 815H66ZM548 813L601 743H957V815Z" fill="#6C2B25"/>
+    <path d="M66 810H957L919 867H112Z" fill="#3B6992"/>
+    <path d="M356 812L379 780H461L438 812Z" fill="#BCE8EC"/>
+  </g>
+  <g data-lod="mark plate">
+    <path fill="none" stroke="#A6511B" stroke-width="13" d="M128 164C-47 350 298 345 293 572 M192 125Q252 103 307 140"/>
+    <path fill="none" stroke="#73391D" stroke-width="17" d="M745 700Q826 637 931 620 M652 774Q762 702 866 698"/>
+    <path fill="#ED9B41" d="M676 683Q767 581 929 581Q777 615 676 683ZM89 585H112L158 722H129Z"/>
+  </g>
 </svg>

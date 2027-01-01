@@ -8160,27 +8160,27 @@
    "set": "house",
    "title": "Accordion Bellows",
    "source": "website/assets/gallery/accordion-bellows/master.svg",
-   "source_sha256": "75fb8e9a84c9e43fbcb58361a1537a00e1e7a1881be2343d2a5b29192b672bd1",
+   "source_sha256": "be8e02ea9f279fd984513863e6a2882cc1d705579ae4085f73432a2b3a248e7f",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000cg001100gc000000cg74dd47gc000000cg8gggg8gc000000cg8fggf8gc000000cg51aa15gc000000cg000000gc00000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-    "components": 3,
+    "grid": "00000000000000000000000004000000000000052d9a8700001a766d7ggggg5005fgeebgeggggg800ggggggggggggg800gggggggggggggb04gggggggggggggc04gggggggggggggc04ggggggggggggga01ggggggggggggg800ggggfeggggggg8007ega86e7ggggg40000311151aac970000000000010000000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.1406,
-    "aspect": 1.583
+    "coverage": 0.5244,
+    "aspect": 1.077
    }
   },
   {
    "id": "house/gallery/anemone-tidepool",
    "set": "house",
-   "title": "Tidepool anemone",
+   "title": "The rising tide",
    "source": "website/assets/gallery/anemone-tidepool/master.svg",
-   "source_sha256": "2e79a8bb3afcdbcb7765b6413960dd5b2178ccf02c1bb255e9acb9bb458b1c30",
+   "source_sha256": "620a8d83b5040ef0f516c36f1839b1d032934bc1c3662cedd9d7cac881582e47",
    "field": {
-    "grid": "000000000000000000000000000000000000000330000000000016077061000000000c9bb9c00000000446gggg6440000003cggddggc300000004ed00de400000006cbd00dbc6000000009fbbf90000000000b3993b38100000011055019g4000000000110014000000000000000000000000000000000000000000000000000",
-    "components": 2,
-    "holes": 1,
-    "coverage": 0.1545,
-    "aspect": 1.025
+    "grid": "0000000000000000000077006f3000000000fg308g80000000406g208g50890006g7da04fa00cg000af5g46gd107gd000af5g5fg41dgd2b108gfgcgg6cga5bg309ggggggegedgga0007gggggggggfe7006bggggggggg600007gggggggggg400000dgggggggggf100003afggggggf500000003bbegea100000000000000000000",
+    "components": 1,
+    "holes": 0,
+    "coverage": 0.4531,
+    "aspect": 1.0
    }
   },
   {
@@ -8214,15 +8214,15 @@
   {
    "id": "house/gallery/block-plane",
    "set": "house",
-   "title": "Block plane",
+   "title": "As thin as this",
    "source": "website/assets/gallery/block-plane/master.svg",
-   "source_sha256": "77491192fdfdfa1e04db328a604ab96b884a778b6d54931d6c0ed9e890c32f61",
+   "source_sha256": "af9e549b225a40c7a145117fee2d95ea7ac8cbc9697e2d8d4049f724a8379b22",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000004aa600000000000agggga0000000005gggggg600000144cgggggggc82004gggggggggggg4004gecccggfcceg4004g8000dgf108g4004gecccfggdceg4004gggggggggggg400288888888888820000000000000000000000000000000000000000000000000",
+    "grid": "0000000000000000006bc710000000000aggggd1000000000gg64bg70002e3000gd001g8000cgg6009gb20f2008ggge000agf31003gggf30014agc444eggg7000dggggggggggggc00gggggggggggggg00gggggggggggggg00gggggggggggggg00gggggggggggggg006cccccccccccc7000000000000000000000000000000000",
     "components": 1,
     "holes": 1,
-    "coverage": 0.3242,
-    "aspect": 1.351
+    "coverage": 0.4778,
+    "aspect": 1.12
    }
   },
   {
@@ -8242,43 +8242,43 @@
   {
    "id": "house/gallery/brace-drill",
    "set": "house",
-   "title": "Brace drill",
+   "title": "Breakthrough",
    "source": "website/assets/gallery/brace-drill/master.svg",
-   "source_sha256": "4ca04b1943f7b14784658014a22c18b38de39da82228f36288f46e75dd2d6c2d",
+   "source_sha256": "dc6888c2378756b5c62f5107208aadbd14f32e04a3fe6da6904477b6c999a856",
    "field": {
-    "grid": "00000000000000000006cccc900000000008ggggc000000000048ega6000000000000cg40000000000000cg500000000000007ge5bgg3000000001dggggg400000000017dggg4000000000000cgg4000000000005egg40000000005eggf51000000004gge810000000000bga0000000000000eg7000000000000039100000000",
+    "grid": "00003888100000000009gggga474000000069ggggggg4000000009ggfcgge1000000003000ggg6000000000000egg50000000028bdggf000000003fggggg600000000eggd420000000000bggc0300000000004dg38b60000000005fg8e88820000248dggggggg400008gggggfca851000048846g700000000000000410000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.2075,
-    "aspect": 0.603
+    "coverage": 0.3108,
+    "aspect": 0.733
    }
   },
   {
    "id": "house/gallery/braided-key-fob",
    "set": "house",
-   "title": "Braided key fob",
+   "title": "Cut to match",
    "source": "website/assets/gallery/braided-key-fob/master.svg",
-   "source_sha256": "ada8f780bd75dbc3d142b5195edef26fa60d971461d52fcebfc64437b9b7726b",
+   "source_sha256": "17a49eab175f002780a2c661b620fbf1a732594e9804cbbf5564d4c86eca93d4",
    "field": {
-    "grid": "000000000000000000003c30000000000003fgc230000000000dggfggf800000003gggggggg90000007ggggb4dgg2000008gggg102gg7000008gggf000gg8000005gggg466gg8000001fgggggggg80000009ggggggggg0000001dgggggggg00000001aggggggg00000000024accc600000000000000000000000000000000000",
+    "grid": "0000000267200000000017agggg90000001agggg207g8000004gbgcga00de100004g8g8gf08gg800003fddggf8fgg5000003gggfccggge0009ddgg8200gggg300cgggg1000aggf10004agf0000bggg0004cegc00007ggc0008ggga00004gg900016gg800004gee00000df300006e800000002000000000000000000000000000",
     "components": 1,
     "holes": 1,
-    "coverage": 0.3503,
-    "aspect": 0.84
+    "coverage": 0.3716,
+    "aspect": 0.945
    }
   },
   {
    "id": "house/gallery/build-crate",
    "set": "house",
-   "title": "Build Crate",
+   "title": "The inspector",
    "source": "website/assets/gallery/build-crate/master.svg",
-   "source_sha256": "4b42e36e40aa233ed693ed4780e71bb00060469850aa24b29aabd1581d464d30",
+   "source_sha256": "e185c7121c7a11a853e071ab47ef668cc9055bc40cd6c3eb85e436c06377a669",
    "field": {
-    "grid": "00000000000000000000000000000000000014444441000000008d8888d800000015g400005g5100000ggdccccdgg000000g748gggg44000000g1004fgg00000000c10001b500000000cd30000004000000cgf603cddc0000008gg7135gg90000008gc44668d8000000000000000000000000000000000000000000000000000",
+    "grid": "0000000000000000000000000002440000041000018ggg6001bgggdc9dgggg000dgggggggggggg300ggggggggggggg800ggggggggggggge00gggggggggggggf00gggggggggggggb00ggggggggggggg500ggggggggggggc000ggggggggggge1000ggggggggggg40000014589cdf63000000000000000000000000000000000000",
     "components": 1,
-    "holes": 1,
-    "coverage": 0.1982,
-    "aspect": 1.024
+    "holes": 0,
+    "coverage": 0.5374,
+    "aspect": 1.143
    }
   },
   {
@@ -8326,43 +8326,43 @@
   {
    "id": "house/gallery/chanterelle-cap",
    "set": "house",
-   "title": "Chanterelle mushroom",
+   "title": "Room for two",
    "source": "website/assets/gallery/chanterelle-cap/master.svg",
-   "source_sha256": "460b1f21cb49cbbb793f390c3c9b7ea82766b70ed70c42c7dfe4e0cc3cb9e44c",
+   "source_sha256": "60045f4c7240f226f5a06eb27128b768cb17b1e6736fb38e5e1243c0fd9fe201",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000007cc700000000001dggggd1000000007egggge7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "000000300000000000002dgf81144000028afggggggggd003ggggggggggggg405ggggggggggggg401fgggggggggggg4006gggggggggggg20006fggggggggg9000002dggggggggab200001ggggdggggg400000dggd1eggga000000dggb07gg6000001aggg804gd000008cfggge8agea00001agggggggf91000000024410000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.0576,
-    "aspect": 2.727
+    "holes": 1,
+    "coverage": 0.5457,
+    "aspect": 1.017
    }
   },
   {
    "id": "house/gallery/chapter-lantern",
    "set": "house",
-   "title": "Chapter Lantern",
+   "title": "The place you left",
    "source": "website/assets/gallery/chapter-lantern/master.svg",
-   "source_sha256": "81d03defa0c56b7023f0698dc1aaa5be7b69d7cbab8035976521598ebceaf579",
+   "source_sha256": "2efc1a00bf51d52bfbf6b99ca2c4de08e8fe6a4ada1a38e32fe1889170728103",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000028887000000000006ggg8000000000008ggc100000000000cggc000000000000fggf000000000000gggg0000000000002992000000000000000000000000000000000000000000000000000000",
+    "grid": "0000028bb820000000008gd88dg800000005f300004f5000000c70acca07c000001ddcggggcdd10002fggggggggggf200ag46gggggg64ga00cc00gggggg00cc00fc04gggggg40ce00cd08gggggg70dc009g58gggggg86g9002fgdggggggdgf20002cggggggggc2000008gggggggg80000001accegfcc60000000000421000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.0859,
-    "aspect": 0.8
+    "holes": 3,
+    "coverage": 0.4895,
+    "aspect": 0.918
    }
   },
   {
    "id": "house/gallery/citrus-wedge",
    "set": "house",
-   "title": "Citrus wedge",
+   "title": "One Sip",
    "source": "website/assets/gallery/citrus-wedge/master.svg",
-   "source_sha256": "7e7d97809cf03268dd7f62ae79960d49ed92e1a183b09bc55ea68a2f1378c029",
+   "source_sha256": "b9c33473fbb60ec88f9e6bc0ceaa6978110d8d2b2fe2efed4dd034a64efb9afb",
    "field": {
-    "grid": "000000000000000000000000000000000000017bcb61000000005fgggggf50000006gggggggg6000002fgggggge30000009ggggggb10000000eggggg7200000000gggge3a900000000gggb780000000000cg70530000000000530000000000000000000000000000000000000000000000000000000000000000000000000000",
-    "components": 3,
+    "grid": "000000000000000000000000000000000000000058bcc00000000007ggggf0000000002fg6400000000000cg80000000084105ge000000000gggefg8000000000ggggggggd9630000fgggggggggggfb00agggggggggggga002gggggggggggg20007gggggggggg6000007gggggggg700000002afggfa200000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.2158,
-    "aspect": 1.132
+    "coverage": 0.3777,
+    "aspect": 1.077
    }
   },
   {
@@ -8382,57 +8382,57 @@
   {
    "id": "house/gallery/cnc-collet",
    "set": "house",
-   "title": "CNC Collet",
+   "title": "Collet Driving a Cutter Through Brass",
    "source": "website/assets/gallery/cnc-collet/master.svg",
-   "source_sha256": "2b412404ad77c36261ea2725a67634aefa4ea74f9bb1110d0dcd1913b86cd5e5",
+   "source_sha256": "54191962f50dd3c8e9c95dbccb93d28a86bf083ceee5647fa76c87315eee8f26",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000001881000000000006egge6000000002cggccggc20000004gf6006fg40000004gc0000cg40000004gc0000cg40000004gc0000cg40000004gd2000cg400000004cga008400000000003a00000000000000000000000000000000000000000000000000000000",
-    "components": 1,
-    "holes": 0,
-    "coverage": 0.1499,
-    "aspect": 0.895
+    "grid": "000000000000000000003cccccc3000000007gggggg700000000cggggggd000000008gggggg800000003cggggggc30000031bggggggb100006g903dggd30090006gg40cggc02dg5000ag80cggc0ege30007c30cggc036000006888egge88860000cggggggggggc0000bggggggggggb0000068888888860000000000000000000",
+    "components": 3,
+    "holes": 1,
+    "coverage": 0.4136,
+    "aspect": 1.0
    }
   },
   {
    "id": "house/gallery/co-op-lock",
    "set": "house",
-   "title": "Co-op Lock — shared keycaps",
+   "title": "Second player ready",
    "source": "website/assets/gallery/co-op-lock/master.svg",
-   "source_sha256": "6c79ab7bf61df58fede089b32c9e59cfec12eab3389fe08aabb9aec1b5713c0a",
+   "source_sha256": "03acb561c054dbb4d5d9e27b7d46df243ddb57b39472d9464908125deae693d7",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000006cccccc900000000cggggggg00000000cgggggggdcc60000cggggggggggc0000cggggfcegggc0000cggggc08gggc0000cggggd4agggc00003888ggggggc900000000ggggga3a000000004888888200000000000000000000000000000000000000000000000000",
+    "grid": "00001103621100000000cfggggfe00000006gggggggg5000002ggfeggfdge000007gg318a24gg400008gg000004gg400008gg4100dggge1004gggggc9ggggg4008gggggggggggg800cggggggggggggb00egggggggggggge00gggggggggggggg00gggggggggggggg00fggggggggggggf005888888888888400000000000000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.3318,
-    "aspect": 1.243
+    "holes": 1,
+    "coverage": 0.5708,
+    "aspect": 1.0
    }
   },
   {
    "id": "house/gallery/coop-camp-stove",
    "set": "house",
-   "title": "Co-op Camp Stove",
+   "title": "Last one up",
    "source": "website/assets/gallery/coop-camp-stove/master.svg",
-   "source_sha256": "222c33064ffc6edf6b9433ab9678f82f9d35bf390f6512e7a796319bad2fd8c9",
+   "source_sha256": "19bf248b86e9d970c2703546505dfb0155697881c5ac987ade1a56ed9c6d5a27",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000000000000000000003444444300000007egggggge7000000cggggggggc000000cggd00dggc000000aggdccdgga000000cggggggggc000000gggfggfggg000002fge5cc5egf2000003fggggggf3000000028888882000000000000000000000000000000000000",
-    "components": 1,
+    "grid": "0000000005dgc100000000005ggge100006gggc34fb5000002egggg70047ac50009gggggggggge300382147d8b86100008g446df894g800008g08ggggf1g800008gggggggggg8000016egggggge51000009gggggggga000000gggggggggg200000gggggggggg400000gggggggggg4000009cccccccca00000000000000000000",
+    "components": 2,
     "holes": 0,
-    "coverage": 0.2905,
-    "aspect": 1.2
+    "coverage": 0.4673,
+    "aspect": 0.881
    }
   },
   {
    "id": "house/gallery/coral-branch",
    "set": "house",
-   "title": "Branching coral",
+   "title": "Now you see it",
    "source": "website/assets/gallery/coral-branch/master.svg",
-   "source_sha256": "25e936b06e6f0a45d245c58f2c770541827a82c8181af816d47d3320319d2972",
+   "source_sha256": "8df4b74bd080ff8f47c1647368d2bdc3006dd102fef8bc2d28eb0bb2d0b1abe7",
    "field": {
-    "grid": "00000000000000000000000000000000000000120ab00000000000bd5g7200000000002ffe7gb00000000008gggd600000000418gf60000000000ddcge300000000003fg9ff100000000006g415000000000000g400000000000000a200000000000000200000000000000000000000000000000000000000000000000000000",
+    "grid": "000005a10000000000000cg40009100000002eggcc9g80000008gggggggggb10008gggggggd54000019gggggd7000200ag2378gg21307g70agb072ag9ag5bg602gg8gabgf4ffgf10bggggggggddggfa05eggggcgggggggf00034734ggggd8b000001bbegggggg8000004ggggggge500000005cccc85000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.1206,
-    "aspect": 0.738
+    "coverage": 0.4685,
+    "aspect": 1.017
    }
   },
   {
@@ -8452,29 +8452,29 @@
   {
    "id": "house/gallery/costume-trunk",
    "set": "house",
-   "title": "Costume Trunk",
+   "title": "Black tie required",
    "source": "website/assets/gallery/costume-trunk/master.svg",
-   "source_sha256": "81d6c2ec6d676971d482deaa8a3e43b84d063444d25fccfd3305517a52aeb226",
+   "source_sha256": "ed13fdb79382a455425689712f69abb4a8e79919242b8b1de789e2388bf37f43",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000028888888888200004gggggggggg400004gggggggggg400004gggggggggg400004gggggggggg400004gggggggggg400004gggggggggg400004gggggggggg400004gggggggggg400004gggggggggg400000000000000000000000000000000000000000000000000",
+    "grid": "000019ccc830000000002gggggg9000000986gggggg50000008gggggggg8710003fggggggggggf300cggggggggggggd00gggggggggggggg00gggggggggggggg00gggggggggggggg00gggggggggggggg00gggggggggggggg00gggggggggggggg006fggggggggggg60003cccccccccc30000000000000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.3896,
-    "aspect": 1.105
+    "coverage": 0.6167,
+    "aspect": 1.037
    }
   },
   {
    "id": "house/gallery/courier-satchel",
    "set": "house",
-   "title": "Courier Wing Satchel",
+   "title": "A satchel takes flight",
    "source": "website/assets/gallery/courier-satchel/master.svg",
-   "source_sha256": "776f30ef0e4b3fb0e930a80c8f45c948fcae1d2c5a0ed4ffe33c3e65bc8c3728",
+   "source_sha256": "1d37c1fa632d01a0572a471f44fd70869642fb0cc4ce16158114c6d4c1d78f87",
    "field": {
-    "grid": "0000000000000000000000000000000000000000357300000000006egggge50000001aggggga51000000aggggd3000000005gggggdfca100000egggggggc3000003ggggggg700000008ggggggd83000000cggggggggc3000009ggggggd2000000018888881000000000000000000000000000000000000000000000000000000",
+    "grid": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002580000000000455bgg00000004446ggggg30000002fgf57ggg4000000bdgc01gge5000000bggg9ba5000000000023000000000000000000000000000000000000000000000000000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.2856,
-    "aspect": 1.15
+    "coverage": 0.1191,
+    "aspect": 1.652
    }
   },
   {
@@ -8482,27 +8482,27 @@
    "set": "house",
    "title": "Cue Light Hood",
    "source": "website/assets/gallery/cue-light-hood/master.svg",
-   "source_sha256": "35fddab67e436491e01d70b4efd12c32da688f1f0beb80695bd13cd6d8004406",
+   "source_sha256": "37a1efff0e82eb7d41d9260aec7c3dd76a5d712499696f6ed22b89be1ba6fc77",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000014444444200000001fggggggge30000004ggggggggf1000000cgggggggg5000000egggggggg8000000fgggggggg8000000bgggggggg7000001fgggggggg200000bgggggggg60000028888888720000000000000000000000000000000000000000000000000000",
+    "grid": "0000000000000000000000027bcb7000000148agggggga00049egggggggggga00cggggggggggge810ggggggggggggg100ggggggggggggg600fgggggggggggg800cgggggggggggg5005gggggggggggf10002gggeeggggf300000cgg406ab71000000dgga888300000002ggggggggc5000002ccccccccc80000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.311,
-    "aspect": 1.229
+    "coverage": 0.5422,
+    "aspect": 1.056
    }
   },
   {
    "id": "house/gallery/darning-mushroom",
    "set": "house",
-   "title": "Darning mushroom",
+   "title": "A secret in the stem",
    "source": "website/assets/gallery/darning-mushroom/master.svg",
-   "source_sha256": "8c155f879cb10419f77140749e7f1ea755c038378528d261318893f2ea96411b",
+   "source_sha256": "6ed4d57ded97c30bd522b2668334b834f53c4d5d4f00a6969a860941f6980f06",
    "field": {
-    "grid": "0000000000000000000000000000000000000000005000000000000000db100000000000008gb00000000000004gg40000000000003cc700000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "000000000000000000017dgggd700000003egggggggc100001egggggggggfc1006ggggggggggb4a008ggggggfb6240e006gdcagga05fg3c0000000321bgge3d000000145fc9a3e7000000fggf1000000000007ggd0000000000004gga0000000000007ggd000000000000cggg200000000000cggg30000000000028950000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.0339,
-    "aspect": 0.882
+    "coverage": 0.3506,
+    "aspect": 0.915
    }
   },
   {
@@ -8522,15 +8522,15 @@
   {
    "id": "house/gallery/digital-caliper",
    "set": "house",
-   "title": "Digital Caliper",
+   "title": "Caliper Holding an Acorn",
    "source": "website/assets/gallery/digital-caliper/master.svg",
-   "source_sha256": "5aeda629568efc7d20882f26f43b52d6a13c50b4b17b629fc84531149c050f2c",
+   "source_sha256": "02e5e72b4bb5760b49398938f83ea2282dd0cf0d5ac6ac539e5e7030954eae98",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000c8c9c8c9c8000008gggggggggg800008gggggggggg800001444ggg4444100000000ggg8881000006cccgggggg4000008ggggggggg4000004888gggggg4000000000ggg0000000000000ggg0000000000868aca868600000042434243420000000000000000000",
-    "components": 7,
-    "holes": 0,
-    "coverage": 0.303,
-    "aspect": 0.978
+    "grid": "000000000000000000007000070000000000g7005g0000000000gf10eg8886000eggggggggggggc00gggggggggggggc00ggg000058gggg400ggg000300ggc8200dgg029e20gg60000agg6gggg6gg400006gggggggggg100002ggdggggdgg000000gg5gggg6gc000000eg0dggd1gc0000000001bb100000000000000000000000",
+    "components": 1,
+    "holes": 1,
+    "coverage": 0.4114,
+    "aspect": 1.019
    }
   },
   {
@@ -8550,15 +8550,15 @@
   {
    "id": "house/gallery/drop-spindle",
    "set": "house",
-   "title": "Drop spindle",
+   "title": "Changing hands",
    "source": "website/assets/gallery/drop-spindle/master.svg",
-   "source_sha256": "a519c94b9211fda0f30de9c6ff68e5542c99a23d45bf5ec6b8e2b8177649d4b8",
+   "source_sha256": "7f7bc00e59019c43351cb6ad012d551d4c8b2af92d304ca536cc465d1755e3ff",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000f400000000000000gg90000000000000gc9400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "000000000000000000000003gb0000000000027bgf8000000002bgd7gge00000003fb308ggb2000000c900cggggg600002g106ggggggg40004g00eggggggg80004g20fggggggg70002g508ggggggg50000a54bgggggggg700000cggggggggg800000bggggggec710000003447gc00000000000002gc000000000000006400000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.0249,
-    "aspect": 1.077
+    "holes": 1,
+    "coverage": 0.3767,
+    "aspect": 0.879
    }
   },
   {
@@ -8578,57 +8578,57 @@
   {
    "id": "house/gallery/eink-tag",
    "set": "house",
-   "title": "E-ink Field Tag",
+   "title": "Last known state",
    "source": "website/assets/gallery/eink-tag/master.svg",
-   "source_sha256": "6e5de6519547ec08ba07fd6b54ad1f98fd57bea79c2073fd204bb81836d68add",
+   "source_sha256": "b547d0cb1739c81705c83806b402f2a7415f651169a89b730a4405e4b3c6f84c",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000000000000000000008888888800000000g8888ggg00000000g8888ggg00000000g888888g00000000g888888g00000000g888gggg0000000080008g880000000000000g0000000000000008000000000000000000000000000000000000000000000000000000",
+    "grid": "00000000000000000000000000000000000000000000000000cgggcccfgggc0000gggc000000gg00008880000cgggg00008880000cgggg0000gggc000000gg0000bccc888bcccb000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.1445,
-    "aspect": 1.0
+    "holes": 1,
+    "coverage": 0.167,
+    "aspect": 2.087
    }
   },
   {
    "id": "house/gallery/emergency-safety-pin",
    "set": "house",
-   "title": "Emergency safety pin",
+   "title": "Caught before it fell",
    "source": "website/assets/gallery/emergency-safety-pin/master.svg",
-   "source_sha256": "30f1bf7127dbd3042d6df927a1c67539a8711a1a26fdc7011a23c277744f3603",
+   "source_sha256": "a87b87de4cc164ed8c5154849b746e1e15421180ec6959707c70ddd044b85675",
    "field": {
-    "grid": "000002gf0000000000000cg70000000000007gc0008996000002ff2002gggc00000cg70005gggc00007gc21007gggc0002fgfggc3ff886000cgggfgggg7000004gggb01fgd0000009gdg801fg5000000agage5agg20000006gdegggg800000000dggggg600000000018fgc300000000000000000000000000000000000000000",
+    "grid": "00000000000000000000000000001200000000000018d1000000001435fd1000000002fgggd1000000004egggg0000000008gggggg40000001dggfggge0000000cgaegdfc37gggb00gc02g8000289gg40ff59ga444445gg406ggggggggggggg30048888888egggd0000000000034440000000000000000000000000000000000",
     "components": 1,
     "holes": 1,
-    "coverage": 0.3237,
-    "aspect": 0.964
+    "coverage": 0.3037,
+    "aspect": 1.239
    }
   },
   {
    "id": "house/gallery/familiar-saddle",
    "set": "house",
-   "title": "Familiar Saddle",
+   "title": "A shirt-button saddle",
    "source": "website/assets/gallery/familiar-saddle/master.svg",
-   "source_sha256": "ec52c4a54d4b38c2021877c858e6362f758302f8ef78488acbe04af643a9459f",
+   "source_sha256": "7b1a6e5f4bcaa8d874bf1c6f6c2527f44f07d4af122826711d9631c17f3d1eb8",
    "field": {
-    "grid": "0000000000000000000000000000000000000000002420000000000000ag9000000000000bfga000000000004gg6000000006ccdggg20000001cgggggggf5200008gggggggggg80000egggggggggg80000ggggggggggg80000gggeccccggg8000088840000688400000000000000000000000000000000000000000000000000",
+    "grid": "00000000000041000220000003fggb001fg6000003dge5000ggg600001dgf4000agggd88cfgggg6005ggggggggggggc00cggggggggggggf02gggggggggggggg30cggggggggggggd001agggggfeggfa1000001fggf20000000000bg79g80000000005ga00g8000000000cggc8gb0000000003aegggc0000000000002683000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.2781,
-    "aspect": 1.179
+    "coverage": 0.4595,
+    "aspect": 0.983
    }
   },
   {
    "id": "house/gallery/family-rolling-pin",
    "set": "house",
-   "title": "Family rolling pin",
+   "title": "Two Pairs of Hands",
    "source": "website/assets/gallery/family-rolling-pin/master.svg",
-   "source_sha256": "0b4b788252f1802869bcb6e3aaf666b3156451222591df8e517738cbac7b4a3d",
+   "source_sha256": "0be03e89826f088263f77a55bb2a8f418ab2334337c92fc49807f577afce13d5",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000000000000000000000000258ce730000148beggggggg403egggggggggggg70aggggggggggggga9gggggggggggggc37ggggggggggggd303eggggggeb841000007dc852000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "0000000000000000000000000000000000100001agg8000004fd011dgggge10008ggcgdgggggg400019eggggggggg200000bgggggggg80000006gggggggg1000001egggggggf3000007gggggggggb00000aggggggggge81000cggggggdgcgg8000bgggggf110dg40003cgggg5000120000002784000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.3159,
-    "aspect": 1.938
+    "coverage": 0.4231,
+    "aspect": 1.04
    }
   },
   {
@@ -8648,43 +8648,43 @@
   {
    "id": "house/gallery/fiddlehead-fern",
    "set": "house",
-   "title": "Fiddlehead fern",
+   "title": "An inch overnight",
    "source": "website/assets/gallery/fiddlehead-fern/master.svg",
-   "source_sha256": "fb3ebcf525fb74e69383d83171d8d24520c5b25d7545be4cbf41b6ec240d45db",
+   "source_sha256": "e8237a65f67abada75bba74a50dad7331eedf4ff27c3f19317db997a8bdf2475",
    "field": {
-    "grid": "000000000000000000000000000000000000018cb3020000000009g9df5g800000000dc04g8b400000000bg27g70000000000155gf2000000000006gg6000000000006gf6000000000001fe30000000000007f10000000000000c600000000000000c00000000000000000000000000000000000000000000000000000000000",
-    "components": 2,
+    "grid": "0000006830000000000009ggg750000000002eggggb000000003fgggggd20000001fggc8aggf5c10007ggb0563fgfg4000bgg36gg79ggga200cgg1cgg59gggg300agg5cg54fggga00aaggc8gggggge4009gggg49ggggge2002fggge028a52000006fggg9dge100000002bggggc20000000003gg9300000000000022000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.1152,
-    "aspect": 0.81
+    "coverage": 0.4365,
+    "aspect": 0.966
    }
   },
   {
    "id": "house/gallery/field-compass",
    "set": "house",
-   "title": "Field compass",
+   "title": "On course",
    "source": "website/assets/gallery/field-compass/master.svg",
-   "source_sha256": "bec5ab5e8ec29291139248454b8b3904b02cda3b0f961b2c9ffad6caed3b9dc3",
+   "source_sha256": "d2a4f373be5377357d7a3e15a2a0dd95844eaf4f7d4c1b65816278aa42121605",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c300000000000007g80000000000002fe1000000000000cg40000000000001d90000000000000021000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "0000200000000000003fgc300000486000b9aggggccgggc006fgggggggggggc00cggggggggggggc00cggggggggggggc00cggggggggggggc00cggggggggggggc00cggggggggggggc00cggggggggggggf00cggggggggggggg00cggggggggggggg00cggggggggggggg00cggggggggggga20034412479cfa20000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.0332,
-    "aspect": 0.762
+    "coverage": 0.6562,
+    "aspect": 0.965
    }
   },
   {
    "id": "house/gallery/fold-antenna",
    "set": "house",
-   "title": "Fold Antenna",
+   "title": "Bad reception",
    "source": "website/assets/gallery/fold-antenna/master.svg",
-   "source_sha256": "3d3ac0f6d7bac5db3a8338cd7bae9c17a8daf95084dc76067405d3b15e0315f8",
+   "source_sha256": "a2d99ca73a0c47f3653ac665d09e332ca3a3925750c0d18358fde671ca455274",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000030020000000005bfc00cfa4000000cggc00cggc000000cggd44dggc000000cggggggggc000000cggggggggc000000cggd44dggc000000cggb00bggc00000098300002790000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "0000000002410000003810002fgd100000cg9006fggg7000007gd0148gggf100000eg4000eggggf00006ge100agga8300006gg601ggd30000000cge08gggg92000005gg5fga8gge000000egfgg405f90000007gggc000000002egggggggf4000004ggggggggg8000004ggggggggg8000002ccccccccc40000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.219,
-    "aspect": 1.188
+    "coverage": 0.3965,
+    "aspect": 0.911
    }
   },
   {
@@ -8704,141 +8704,141 @@
   {
    "id": "house/gallery/folding-fan",
    "set": "house",
-   "title": "Folding fan",
+   "title": "A fold in the moon",
    "source": "website/assets/gallery/folding-fan/master.svg",
-   "source_sha256": "7c9a232b7da68fec3c3445b5bc7a4dfc0cb025127d4121bffb9acb0d30179fd1",
+   "source_sha256": "97c7b1306c43b0d5eb5d7ee05ec0d5de7bed43951a8315f8b4fcf58dd932e967",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004300000000000000af60000000000000fg80000000000005ge0000000000000ag50000000000000fc00000000000000g20000000000000080000000000000001000000000000000000000000000000000000000",
+    "grid": "0000000000000000000000000000000000000144400000000006eggggf92000003dggggggggf60009fggggggggggg7003fgggggggggggg3002dggfdcfgggggd0001dgf9agaggggg70001bgggfgegggd600000aggggfa6100000000fg930000000000006e178990000000000cggggf10000000000275882000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.0481,
-    "aspect": 0.484
+    "coverage": 0.3855,
+    "aspect": 1.319
    }
   },
   {
    "id": "house/gallery/folding-ruler",
    "set": "house",
-   "title": "Folding ruler",
+   "title": "Folding Ruler One Cat Long",
    "source": "website/assets/gallery/folding-ruler/master.svg",
-   "source_sha256": "bae7ba3486da8a141068f2a8af2362d507bce267437aeb23143835a1915d8f46",
+   "source_sha256": "ad7f47d35706607fd5b59bb02bdc2084998cd45060341c7901f15bef3af947bf",
    "field": {
-    "grid": "000000000000000000000000000000000000000001000000000024420bd4000000008gg84gggb20000008gg8dggggg100000cggggg6ag9000004ggggga004100000dgc3cf2000000006gg3003000000001fga0000000000001af1000000000000002000000000000000000000000000000000000000000000000000000000000",
+    "grid": "0000000000000000000000000000000000000000000000000002003000009871000g34f00000ggg4000gggg00003ggg1003ggggb1e85ggf0003gggggbgc8ggc0002ggggggg7bgg90007ggggggf1cgg8000bggggggggggg4000cggggggggggg4000bggggggggggd00000000000000400000000000000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.1748,
-    "aspect": 1.316
+    "coverage": 0.3608,
+    "aspect": 1.3
    }
   },
   {
    "id": "house/gallery/forest-familiar",
    "set": "house",
-   "title": "Forest Familiar — horned trail owl",
+   "title": "Forest Familiar",
    "source": "website/assets/gallery/forest-familiar/master.svg",
-   "source_sha256": "60f53a61da7b662e3c20e5c517b6ca50f164df94f572eb97098771389d6faeb5",
+   "source_sha256": "f47777c99e1d5c3dfe45aa33984139db7b5506dd82a99ab7b914e370ba0c7311",
    "field": {
-    "grid": "00000000000000000000000000000000000001100000000000000b500050000000004fcccb90000000001dggggd1000000007ggffgg800000000314443350000000001bdda00000000003ggggge2000000002gggggg1000000000a5ff59000000000000880000000000000000000000000000000000000000000000000000000",
-    "components": 1,
+    "grid": "00000000000000000000000000000000000050000000000000008c91000030000004aggc9gec30000008gaebaeb700000006f04ce9d830000002857gf1a920000000274d699300000000000213200000000000069c75000000000009396400000000000ffga10000000000000000000000000000000000000000000000000000",
+    "components": 2,
     "holes": 0,
-    "coverage": 0.158,
-    "aspect": 0.732
+    "coverage": 0.146,
+    "aspect": 0.907
    }
   },
   {
    "id": "house/gallery/fox-curl",
    "set": "house",
-   "title": "Curled sleeping fox",
+   "title": "Sleeping Fox",
    "source": "website/assets/gallery/fox-curl/master.svg",
-   "source_sha256": "385e7fcf7dc6d68997bad4392920967b8da85265ed7fdbe06fd67abcfe8b91bc",
+   "source_sha256": "3383cbf5cde8d5e0e2a910b23f449de16c0f37dd746f354e44a1a9e7e49f3496",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000000000b100000000000006ga000000000018cfggg900000003fgggggb00000001fgggggg900000008gggd9dg80000000dgga14bf200000003cggggc3000000000014410000000000000000000000000000000000000000000000000000000",
-    "components": 1,
+    "grid": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002eb3000ad10000008a0002bga20000002fda40000000000002aef10000000000000000000000000000000000000000000000000000000000000000000000000",
+    "components": 2,
     "holes": 0,
-    "coverage": 0.1646,
-    "aspect": 1.212
+    "coverage": 0.0486,
+    "aspect": 2.25
    }
   },
   {
    "id": "house/gallery/gathering-hand-bell",
    "set": "house",
-   "title": "Gathering hand bell",
+   "title": "Swinging Soup Hand Bell",
    "source": "website/assets/gallery/gathering-hand-bell/master.svg",
-   "source_sha256": "a1d9f8aea168b5cef100285171b2ed52ecc3bcc58fbd9e2a8472f12a767e265f",
+   "source_sha256": "a7337f3e83f2279186c2c0973c99ecdcb5267e8af0c011a2e69aa389ffd0698b",
    "field": {
-    "grid": "00000000000000000000006886000000000009gggg80000000000bggggb00000000003fggf30000000000agggga0000000007gggggg700000000egggggge00000003gggggggg30000004gggggggg4000000agggggggg9000006gggggggggg60000cggggggggggc00000000bg8000000000000000000000000000000000000000",
+    "grid": "00000000000000000000000006ge2000000000000cgg4000000000003fga000000000000bgg20000000001dgggb0000000000bggggf400000002bgggggg6000003ggggggggg2000000agggggggg000000004cgggggg2000000000agggggd00000002eggf868700000002gggg7000000000006efa100000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.3391,
-    "aspect": 0.92
+    "coverage": 0.2861,
+    "aspect": 0.75
    }
   },
   {
    "id": "house/gallery/heron-step",
    "set": "house",
-   "title": "Stepping heron",
+   "title": "Heron at the Waterline",
    "source": "website/assets/gallery/heron-step/master.svg",
-   "source_sha256": "a681c7b77d7203253f73e0d26999a57f0b67478b311352f152de01ffeddcb108",
+   "source_sha256": "4ea21c00debebbe2d4c90cb79562057de3c7bcbc82dce914ddbb1ab74f851e3f",
    "field": {
-    "grid": "0000000000000000000000000000000000000011000000000000008800000000000001ff10000000000006ggfedb2000000000agggggb0000000004gedg80000000000ag70500000000000eg40000000000000gg50000000000000ag900000000000002a90000000000000000000000000000000000000000000000000000000",
+    "grid": "00000147741000000003cggggggc3000006gggggggggg60005gggggggggggg500egggggggggggge05gggggggggggggg52gggggggggggggg20cggggggggggggc006gggggggggggg6001fggggggggggf1000agggggggggga00004gggggggggg400000egggggggge0000007gggccggg70000002a300003a20000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.1172,
-    "aspect": 0.75
+    "coverage": 0.6069,
+    "aspect": 1.053
    }
   },
   {
    "id": "house/gallery/honeycomb-jar",
    "set": "house",
-   "title": "Honey jar",
+   "title": "A taste of the label",
    "source": "website/assets/gallery/honeycomb-jar/master.svg",
-   "source_sha256": "186f89dc8f636e6e123860d507b44425f607b379b57432009589f1396c9d55dc",
+   "source_sha256": "c235cd1a61ed0ef945a781b6c097f36ea92d6b61a52e15d544a124a1d622205f",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004eaae400000000008gggg8000000000018448100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "0002410000000000000fggfc96400000002ggggggggge10000069cfgggggg300000000024cgef000000004449fe00000000fggggggggg000000cggggggggc00000agggggggggga0004gggggggggggg3004gggggggggggg4004gggggggggggg4004gggggggggggg4001fggggggggggf10006fggggggggf6000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.0396,
-    "aspect": 1.818
+    "coverage": 0.5291,
+    "aspect": 0.877
    }
   },
   {
    "id": "house/gallery/hummingbird-thimble",
    "set": "house",
-   "title": "Hovering hummingbird",
+   "title": "As still as a drop",
    "source": "website/assets/gallery/hummingbird-thimble/master.svg",
-   "source_sha256": "593cbd579c1f49d12c1fe531b82e7583daa259ae346684eb6cd00c2935655f58",
+   "source_sha256": "c94101325cedd4fd2d965b22e841e74c30e29cea05230a7596296d2b12622fdf",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000017600000000000005bca0012000000000001007d000000000004eggd00000000004ggggg90000006dggggge60000000048ggd8100000000008f300000000000003300000000000000000000000000000000000000000000000000000000000000000000000000",
-    "components": 2,
+    "grid": "0000000000000000000009300000000009a30ff3000000000agg6cgggb64300005gggfgggggggg4000fggggggg974ba01bfggggggg300gg006fggggggg200330003cgggggf00000000003eggg800000000002gggd10000000001dggg30000000000bgggc000000000023d8g400000000000310a0000000000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.1096,
-    "aspect": 1.156
+    "coverage": 0.3235,
+    "aspect": 1.018
    }
   },
   {
    "id": "house/gallery/incense-censer",
    "set": "house",
-   "title": "Incense censer",
+   "title": "Cloud on a peak",
    "source": "website/assets/gallery/incense-censer/master.svg",
-   "source_sha256": "debb409b72f66ab726b7b190ad7bb744128eea74432dad8828090e8ecc9aca50",
+   "source_sha256": "518fe472fab3ea957398903a069138d0ced88439df7cdeeaa4f140da55aa869d",
    "field": {
-    "grid": "000000000000000000000000000000000000005gg5000000000001bggb10000000005fgfggf400000002fgg7gggf2000000agggabfgg90000007888888887000000gggggggggg000000gggggggggg0000009gggggggg90000000dggggggd000000001cggggc100000000007gg70000000000008cc80000000000000000000000",
-    "components": 2,
+    "grid": "000000006000000000003446g9000000002fggdb82000000004ggecb100000000007a89g50000000014000bgd9f304105gg4aagggggf5gg57g7dggggggggc8g72gggggggggggggg205bggggggggggb50000cgggggggga0000001cggggggb1000000005dggd50000000002agggga2000000008egggge800000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.3169,
-    "aspect": 0.784
+    "coverage": 0.416,
+    "aspect": 1.034
    }
   },
   {
    "id": "house/gallery/initiative-abacus",
    "set": "house",
-   "title": "Initiative Abacus",
+   "title": "The Bead That Faces You",
    "source": "website/assets/gallery/initiative-abacus/master.svg",
-   "source_sha256": "fefa1467263beec44632c8826928fa183e1ef4ddfb0cdf274c0d01bb3383e477",
+   "source_sha256": "bfd6d35bd6364d285d69a9287273152e3b9e2f67e1c183134c15d0301cd6e455",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000006710000000000000ab200000000000000000000000000000000fgf000000000000001442000000009cb0dgg80000000034308fg80000000000000000000000000000000000000000000000000000000000000000000",
-    "components": 4,
-    "holes": 0,
-    "coverage": 0.0576,
-    "aspect": 1.154
+    "grid": "00000000000000000000000000000000018000000000081008g7303dd3037g8008ggfceggecfgg8008ggc4cggc4cgg8008g2001991002g8008gfdg98888bfg8008ggggeccccfgg8008g7361000026g8008gf944448gdfg8008ggeccccegggg8001fea88889ecef10005cccccccccc50000000000000000000000000000000000",
+    "components": 1,
+    "holes": 2,
+    "coverage": 0.3828,
+    "aspect": 1.156
    }
   },
   {
@@ -8858,43 +8858,43 @@
   {
    "id": "house/gallery/keepsake-knot",
    "set": "house",
-   "title": "Keepsake Knot — passing loop",
+   "title": "A strand to keep",
    "source": "website/assets/gallery/keepsake-knot/master.svg",
-   "source_sha256": "f27c303aa0cd36aa36e58dc2ae5a0447437bc67aee2e116faf2a2439c0aaf305",
+   "source_sha256": "d759ecb9dc54c8dd7f99000b20a905c8849cc1353a1849f997a00015993b065d",
    "field": {
-    "grid": "0000000000000000000000000000000000003830000000000000da43000000000010gggggge500000030gggggggg50000000gecb8bgge0000000gc7000bgg0000000ggg000dgg0000000cgg30004900000068gggggga000000061dgggggg00000000017cccc60000000000000000000000000000000000000000000000000000",
+    "grid": "0000005cc5000000000005gggg50000000000cg55gc0000000000cg44gc00000004405gffg5044001dgge3bggb3eggd1agedgffggffgdegafg10bggbbggb01gfcg75fggffggf58gc5ggggbbggbagggg504ab8ffggff8ba4000004ggcbgg400000007fgf33fgf70000007egc00cge6000000016b0096100000000000000000000",
     "components": 1,
-    "holes": 1,
-    "coverage": 0.2302,
-    "aspect": 1.0
+    "holes": 0,
+    "coverage": 0.4448,
+    "aspect": 1.085
    }
   },
   {
    "id": "house/gallery/kintsugi-bowl",
    "set": "house",
-   "title": "Kintsugi bowl",
+   "title": "The branch that mended a bowl",
    "source": "website/assets/gallery/kintsugi-bowl/master.svg",
-   "source_sha256": "98c9c4c267a22401afeb2044442a0d05b7a492d6f7794f99e5758eacc21ef9f9",
+   "source_sha256": "3d839bea977b11fec3eeb27a067f7bc1690153b54c902c81e0c3db6adb1243fb",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000006888888888860000cggggggggggc0000agggggggggga00006gggggggggg600001fggggggggf1000007gggggggg700000009gggggg900000000039cc92000000000cccccccc000000008888888800000000000000000000",
-    "components": 2,
+    "grid": "00000000000000000000014444300000016bfgggggggc7101dggggggggggggd14gggggggggggggg44gggggggggggggg20gggggggggggggf00dggggggggggggb009gggggggggggg6002ggggggggggge00008gggggggggg4000008ggggggge400000002eggggd0000000000cggggc0000000000268862000000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.3054,
-    "aspect": 1.278
+    "coverage": 0.5439,
+    "aspect": 1.137
    }
   },
   {
    "id": "house/gallery/koi-arc",
    "set": "house",
-   "title": "Arcing koi fish",
+   "title": "One missing span",
    "source": "website/assets/gallery/koi-arc/master.svg",
-   "source_sha256": "d87cf392c2422d9fd256c52145f00d2e251517f2e8c5e1694483ce43c4b434fe",
+   "source_sha256": "fa32e4862ecc0fba5fcee6061fa3fae067d4cb9d5b3c6d77c3d16c952df6d112",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000000000000000000000000000065000000028dggfdg30000005fggggggg3000006gggccdgggd00002fgg7445d5000000049egfc6100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "00000000000000000000009100000000000068g7000000000006fecga400000000000009gg60000000000002c892000000000002c877000000006718deg80000000aggfb00dega00003ggggd5dgggf20000389g9fgggd300000007c4bg40000000000fgd98000000000005bb5000000000000000000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.1377,
-    "aspect": 1.957
+    "coverage": 0.2119,
+    "aspect": 0.92
    }
   },
   {
@@ -8914,71 +8914,71 @@
   {
    "id": "house/gallery/library-date-stamp",
    "set": "house",
-   "title": "Library date stamp",
+   "title": "Stamp pressing through a library book",
    "source": "website/assets/gallery/library-date-stamp/master.svg",
-   "source_sha256": "389a087a80dab2cc288cdb37762d53db95013157d2977a846d3838b82358aadb",
+   "source_sha256": "f0965bfbc218de1ce6f8e3fbccd062f68e903d73284878afcb8a22bb91bf5b48",
    "field": {
-    "grid": "000000000000000000004bccccb400000004gggggggg40000008gggggggg80000008gggggggg80000005gggggggg50000002gggggggg20000000fggggggf00000000cggggggc00000000dggggggd00000006gggggggg6000001fggggggggf100004gggggggggg400004gggggggggg40000144444444441000000000000000000",
-    "components": 1,
+    "grid": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000014444100000000004gggg4000000000014444100000000000000000000000000000000000000004ggggggfcg0000004ggggggc0g1000000000000000000000000000000000000000000000000000000000000000000",
+    "components": 2,
     "holes": 0,
-    "coverage": 0.4438,
-    "aspect": 0.808
+    "coverage": 0.0928,
+    "aspect": 1.52
    }
   },
   {
    "id": "house/gallery/loom-shuttle",
    "set": "house",
-   "title": "Loom shuttle",
+   "title": "Shuttle at Rest",
    "source": "website/assets/gallery/loom-shuttle/master.svg",
-   "source_sha256": "a44678784cd36b4cf2384b088934a6df66d8f4a3e8c50a59cc2c014a23647ceb",
+   "source_sha256": "98111b21f603803fbe99b38e5286cda7e25d153df43ff5573e03d35225cc9168",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008888200000000000g44d400000000000g44d4000000000008888200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "00000000000000000005d300000000000007gf944440000000009ggggggf10000000039cccgg30000000000005ge0000000188888fgb1000002dggggggggd30003fggggggggggf306fggggggggggggf6agggggggggggggg90bgggggggggggga001dggggggggggc00001fggggggggd10000024444444410000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.0366,
-    "aspect": 1.417
+    "coverage": 0.447,
+    "aspect": 1.189
    }
   },
   {
    "id": "house/gallery/marionette-crossbar",
    "set": "house",
-   "title": "Marionette Crossbar",
+   "title": "Tap shoes",
    "source": "website/assets/gallery/marionette-crossbar/master.svg",
-   "source_sha256": "568c5bcff51f15de308f2de11a07b9c055cdd72fc55383ea49bdbd1d8509f89e",
+   "source_sha256": "c2ba455697f5fcab33cf34a197fc340eb7e0712c5593a50bd063ca836848c0fb",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000008888888888000000gggggggggg000000gggggggggg0000000004aeg40000000000070cg4000000000ccc0cgdc00000000gggdfggg00000000ccdgggdc00000000004ggggg80000000004ggggg8000000000288200000000000000000000000000000000000000",
+    "grid": "00011000000000000006ga300016a500000cgggc9dgggb000004eggggggggg0008fggggggggg610008ggggfb6egc000004gf83000c920000008c00000c800000008c00000cb50000008c00002fggcfd008ggg2001fggggf308gggd6108gge71008gggggg41b4000007gggggg8000000002888888300000000000000000000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.2476,
-    "aspect": 1.0
+    "holes": 1,
+    "coverage": 0.3765,
+    "aspect": 1.018
    }
   },
   {
    "id": "house/gallery/mech-pauldron",
    "set": "house",
-   "title": "Loadout Pauldron",
+   "title": "Mech Pauldron, Wrench Grip",
    "source": "website/assets/gallery/mech-pauldron/master.svg",
-   "source_sha256": "b398002a47538a23a14843884739be86640bae009f2cca3cdb853d9d1be04eaa",
+   "source_sha256": "5567211fc2a2f57e9607cd5c5ac3bf3f036af8b3a43905e719cf9a11d4b04c90",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000006cb600000000001cggggd100000000cgggfccb10000003gggg800000000008gggg800000000009gggg800000000008gggg900000000004gggggggd00000000afggggg800000000006bfa200000000000000000000000000000000000000000000000000000",
+    "grid": "0000000000000000005egf8000a00a0005ggggg902g00g200dgggggg22gbbg300ggggggg70agga000fgggggg700gg00007gggggf100gg00001gggge5000gg00002ggggc0003gg40004ggggga8gggge5004gggggggggggg8004gggggggggggg8002gggggggggggg80005eggfccgcgg93000000000003gg3000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.2051,
-    "aspect": 0.923
+    "coverage": 0.5034,
+    "aspect": 0.964
    }
   },
   {
    "id": "house/gallery/medicinal-sachet",
    "set": "house",
-   "title": "Herbal sachet",
+   "title": "Half in the light",
    "source": "website/assets/gallery/medicinal-sachet/master.svg",
-   "source_sha256": "4709c65dfdf174077413d3230c537020375c2f8e6b0b9f73412d487afed89fcf",
+   "source_sha256": "2bf234cd83fa55f33771c97fb209152e2f1dc0a34142d9a5e1d66e72ddde3861",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000001444aa44410000001gggggggg10000000cggggggc00000000egggggge00000000gggggggg00000000gggggggg00000002gggggggg20000004gggggggg40000004gggggggg40000004gggggggg400000008cccccc8000000000000000000000000000000000000",
-    "components": 1,
+    "grid": "00000000000000000000047010000000001c5dg6800000000003f6g88000000000000014c300000000000003ge00000000009dc5950000000006ebe214300000000c803agad00000002gd23a8dg20000007gg2633ag40000008ga4ggggg40000007g6cggggg300000006aeggfc70000000000000000000000000000000000000",
+    "components": 4,
     "holes": 0,
-    "coverage": 0.3184,
-    "aspect": 0.791
+    "coverage": 0.2129,
+    "aspect": 0.7
    }
   },
   {
@@ -8998,99 +8998,99 @@
   {
    "id": "house/gallery/mortar-and-pestle",
    "set": "house",
-   "title": "Mortar and pestle",
+   "title": "First crack",
    "source": "website/assets/gallery/mortar-and-pestle/master.svg",
-   "source_sha256": "340fc8b5343056354c691c099dbfff4df5de6a01b20d1d06a8fc348df46da4c1",
+   "source_sha256": "44f1a36a4c832b81f2fe1c55dffccfb43713218612c70a790e7c08b3453465b1",
    "field": {
-    "grid": "00000000000000000000000001640000000000000cgg9000000000002gggg90000000000aggggc0000000002ggggg6000088888cgggg900000gggggggggd000000egggggggg6000000agggggggg30000006ggggggge00000000cgggggg4000000001aggge5000000000008gg0000000000000488000000000000000000000000",
+    "grid": "00000420000000000003egc000000000003fggg300000000008gggg900000000002ggggf100023000008gggg8000ed000000dgggf4agg100029dggggggggga201fggggggggggggf11gggggggggggggg10bggggggggggggc003gggggggggggf30006fgggggggge40000019ggggge600000000dgggggga00000000144444300000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.3091,
-    "aspect": 0.904
+    "coverage": 0.4834,
+    "aspect": 1.0
    }
   },
   {
    "id": "house/gallery/nest-egg",
    "set": "house",
-   "title": "Woven nest and egg",
+   "title": "Tucked in",
    "source": "website/assets/gallery/nest-egg/master.svg",
-   "source_sha256": "dbf7cb9c8464568b3190ddeddea6e56bc89bcca590989c2c999c5c7e793a635e",
+   "source_sha256": "0296f309c6e717cfcf056b99837a2ae89c6cfc3a573328088c5ce32a1b7336bf",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002ee20000000000008gg80000000000007gg7000000000000044000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "000000000000000000000000000000000000001881000000000003fggd004b0008101dgggg69gg001eeb7gggggfggd0044fcfgggggggg5635egggggggggga6g00egggggggggggg703egggggggggggg6005gggggggggggg7000bggggggggggf30009cbegggge94000000000269c92000000000000000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.0327,
-    "aspect": 0.923
+    "coverage": 0.4438,
+    "aspect": 1.311
    }
   },
   {
    "id": "house/gallery/octopus-curl",
    "set": "house",
-   "title": "Octopus with curled arm",
+   "title": "Against the glass",
    "source": "website/assets/gallery/octopus-curl/master.svg",
-   "source_sha256": "172a56f3bc6bf8dc3437e7b9ffc9016fc6c97a05d84b4699d29b69a609754e23",
+   "source_sha256": "14865da862a4f870476c2ab427d885002482d907884368cdb6b43c72500d4889",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000000588500000000001dggggd100000000cggddggc00000003gg8008gg20000005gg4004gg40000005gga00agg40000004gggffggg10000001fgggggg600000003fgggggf30000002fggegeggf1000005gg66g66gf100000000014000000000000000000000000",
+    "grid": "0000000000430000000000008fggd2000000000agggggd0003b6005ggggggg302fbf31cfgggggg307g352bceeggggc006g959105c75870001fggdfcfd987200003bceeedfgggg6000003eggggddggg401bcgg7ba9ggggg8008ca40000dg78gb00000000006g35ga00000000000dgggc200000000001bge600000000000000000",
     "components": 1,
-    "holes": 1,
-    "coverage": 0.2712,
-    "aspect": 0.907
+    "holes": 0,
+    "coverage": 0.4089,
+    "aspect": 1.035
    }
   },
   {
    "id": "house/gallery/oracle-cabinet",
    "set": "house",
-   "title": "Whisper Drawer Cabinet",
+   "title": "The wrong key",
    "source": "website/assets/gallery/oracle-cabinet/master.svg",
-   "source_sha256": "9ed57aad7ad3a2a86af6a47117f4f5cc0ca8e30872bd95740e834a7b6522d57b",
+   "source_sha256": "940dedd5d683399e9d4e33e74867f31e35f4b0db31a6914af84f66f17db7c8f3",
    "field": {
-    "grid": "0000000000000000000000000000000000000378873000000001cggggggc00000007gggggggg7000000cggggggggc000000cggggggggc000000cggggggggc000000cgggggggge800000cgggggggggg00000cgggggggggg00000cgggggggge80000037gd44dg7300000003c9009c3000000000000000000000000000000000000",
+    "grid": "0000000000000000000000000000000009gggggggggggg6001gggggggggggg5000gggggggggggdf100ggggggggggg8g400gggggggggggff100ggggggggggge4000ggggggggggg40000ggggggggggg70000gggggggggggga000gggggggggggec000gggggggggggd20000cgg100cgggg800008ge0009gd14300000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.3801,
-    "aspect": 0.956
+    "coverage": 0.5825,
+    "aspect": 1.077
    }
   },
   {
    "id": "house/gallery/patch-bay",
    "set": "house",
-   "title": "Patch Bay Merge",
+   "title": "Patch bay",
    "source": "website/assets/gallery/patch-bay/master.svg",
-   "source_sha256": "02ebfa45a755ae3eef881ad6d2309fa50a5caa03190beb57ac369258ab42c17c",
+   "source_sha256": "0464582d9428f5918b7a30d4ac53d8f8f64e5e677358f54293dfa3ee39e8cfa5",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000048038118000000008g08g44g000000002402411400000000000000000000000000008ggg0000000000008ggg000000000000244400000000000000000000000000000000000000000000000000000000000000000000",
-    "components": 4,
+    "grid": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000071170gg0gg000000g33g0gg0gg000000gddg087088000000000000000000000000000000000000",
+    "components": 3,
     "holes": 0,
-    "coverage": 0.0608,
-    "aspect": 1.304
+    "coverage": 0.0662,
+    "aspect": 3.333
    }
   },
   {
    "id": "house/gallery/picnic-basket",
    "set": "house",
-   "title": "Picnic basket",
+   "title": "Willow Spilling Into Gingham",
    "source": "website/assets/gallery/picnic-basket/master.svg",
-   "source_sha256": "0e8040f23ba49c8cf0660c1a8820f672cd9cec1ba1fc882261589080ae43c853",
+   "source_sha256": "4efc5b18b887492450c70ceb723f27e9882903226e4951aea1147dfbfeb1ebe7",
    "field": {
-    "grid": "000000000000000000000000000000000000000008810000000000001ca4000000000000084400000000000008440000000000001b840000000000000882000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "00000000000000000000028cc820000000006gggggg600000005gf5005fg5000000ef300003fd000002gebccccbeg10003fggggggggggf3000gggggggggggg0000cggggggggggc00009ggggggggggc00003gggggggggge00000egggggggggg200005eggggggggf000000024bggggf40000000003ege720000000000002000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.0288,
-    "aspect": 0.5
+    "holes": 1,
+    "coverage": 0.4531,
+    "aspect": 0.929
    }
   },
   {
    "id": "house/gallery/pinecone-cut",
    "set": "house",
-   "title": "Pinecone",
+   "title": "The last drop",
    "source": "website/assets/gallery/pinecone-cut/master.svg",
-   "source_sha256": "d7cdcbe09566f5fec8448a480ab1f53eae48445774a224f13edce599d0e07b29",
+   "source_sha256": "dc5d47636f92022b5790456ce106be0caf2aa099688769ba67f832fdc77af18b",
    "field": {
-    "grid": "0000000000000000000000000000000000000006600000000000006gg6000000000002fggf20000000000aggggb2000000000gggggd2000000004gggggd4000000004gggggf4000000002ggggfg2000000000efggfe00000000008gggd800000000000cggb000000000000088000000000000000000000000000000000000000",
+    "grid": "00000005b300000000000007gf100000000024degg9000000006gggggggd6000000eggggggggg4000004ggggggggg90003cggggggggge50003ggggggggggf300009ggggggggggb00003eggggggggge00009gggggggd4g5000002bgggggc5gc000000ggggg50cgg0000009gggg003e80000001cge400000000000002000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.2063,
-    "aspect": 0.565
+    "coverage": 0.4578,
+    "aspect": 0.833
    }
   },
   {
@@ -9110,15 +9110,15 @@
   {
    "id": "house/gallery/quest-satchel",
    "set": "house",
-   "title": "Quest Satchel",
+   "title": "The next pass",
    "source": "website/assets/gallery/quest-satchel/master.svg",
-   "source_sha256": "1095045233fc5b32fca778d6d55af54e740aa722e891f02bb09caa33afabb605",
+   "source_sha256": "7f4b49e592e17780dbe4dc46f93d4453a08c0b9e68d0c8cd5e9475772fb4dbc0",
    "field": {
-    "grid": "00000000000000000000000000000000000000366300000000000agggga0000000006gd55dg60000006cfgdccdgfc600008gggggggggg800008gggggggggg800008gggggggggg800007gggggggggg700000cggggggggc000000cggggggggc000000cggggggggc000000288888888200000000000000000000000000000000000",
+    "grid": "000001787100000000003fgggf6000000001fg849gg600000009g80006gg3000001gg70000age000004gg302489gg800007gedgggggggg4004gggggggggggg8006gggggggggggg8002ggggggggggggb000dgggggggggggb000cggggggggggg70007ggggggggggc00000dggggggge600000006bccc83000000000000000000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.3799,
-    "aspect": 1.0
+    "holes": 1,
+    "coverage": 0.4976,
+    "aspect": 0.93
    }
   },
   {
@@ -9152,43 +9152,43 @@
   {
    "id": "house/gallery/record-sleeve",
    "set": "house",
-   "title": "Record Sleeve Dig",
+   "title": "One More Side",
    "source": "website/assets/gallery/record-sleeve/master.svg",
-   "source_sha256": "3e13944d4b201d675e6fd0cfdc9c23f9c6d91b032e7b732117efd26c1a122aa6",
+   "source_sha256": "65492ac016efcef97c11c4a4e9377d5a9d7e737df489d5da3f0287407c9b8101",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000014444440000000004gggggg0000000004gggggg0000000004gggggg0000000004gggggg4000000004gggggg4000000004gggggg2000000004gggggg0000000004gggggg00000000014444440000000000000000000000000000000000000000000000000000",
+    "grid": "000000000343000000000004eggge4000000004ggggggg40000000eggggggge00gggggggggggggg30gggggggggggggg40gggggggggggggg30ggggggggggggge00ggggggggggggg400ggggggggggge4000gggggggggg300000gggggggggg000000gggggggggg000000gggggggggg0000000000000000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.21,
-    "aspect": 0.765
+    "coverage": 0.5632,
+    "aspect": 1.075
    }
   },
   {
    "id": "house/gallery/rice-paddle",
    "set": "house",
-   "title": "Rice paddle",
+   "title": "Save the crust",
    "source": "website/assets/gallery/rice-paddle/master.svg",
-   "source_sha256": "194484e78caaf55dc4c1d0c006ba1143a245ca69de62a99c19651b47a48c3b1f",
+   "source_sha256": "8fbd91b16f7eee2ef3bf5dbc7f1bd968a2d2667fc37eabd0f5270659e0c82cfb",
    "field": {
-    "grid": "00000000000000000003444444410000004ggggggggg600000agggggggggg50000cggggggggggb0000cggggggggggc0000agggggggggga00007gggggggggg700003gggggggggg300000gggggggggg000000bggggggggb0000003fggggggf3000000017fggf710000000000cggc0000000000009cc90000000000000000000000",
+    "grid": "0000000000000000000000000003000000000000000gd10000000000004ge10000000000008g40000001cfca20da00000009ggggb7g30000007ggggggfd0000000dggggf6e90000003gggea6ef20000002ggc9ege3000000005bcc96000000000000000000000000000000000000000000000000000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.4556,
-    "aspect": 0.885
+    "coverage": 0.1958,
+    "aspect": 1.15
    }
   },
   {
    "id": "house/gallery/rocking-cradle",
    "set": "house",
-   "title": "Rocking cradle",
+   "title": "Rocking Cradle",
    "source": "website/assets/gallery/rocking-cradle/master.svg",
-   "source_sha256": "f4f536c95e39f464eb2a87e90659107d427cf1bffa8d39a234e1acd651b4bf52",
+   "source_sha256": "d635fd83111fe52113fc0986de208365806fe82f3feb841818db2e9dd72ae2c7",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006cccccc6000000008ggf6gg8000000008ga104e800000000200000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "00000000000000000000059c840000000003dggggga00000000eggggggg60000004ggggggggf1000006ggggggggg5000017gggggggggd00005ggggggggggg30001fggggggggf5000008gggggggfg21300008ge87407g7cg30000gc00002gggd005g8gd00001fgf2003fggg445afgf300001aggggggga20000000268885000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.0608,
-    "aspect": 2.333
+    "holes": 1,
+    "coverage": 0.4578,
+    "aspect": 0.965
    }
   },
   {
@@ -9208,71 +9208,71 @@
   {
    "id": "house/gallery/sandpiper-probe",
    "set": "house",
-   "title": "Sandpiper probing shore",
+   "title": "Between waves",
    "source": "website/assets/gallery/sandpiper-probe/master.svg",
-   "source_sha256": "095fee53b3e3006672d54285ab04b00aefdde9d36c55df546618c9796e03b61d",
+   "source_sha256": "6b47ad00ba95aa2791ef9da0f6a665f164cea413655ebcf05ba53ea96e6e7d80",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000003000004000000000840428g4000000002ffe03b2000000000gg90000000000004gggb10000000000cgddd10000000006gg6000000000007ggd000000000002fgc10000000000001500000000000000000000000000000000000000000000000000000000000",
-    "components": 2,
-    "holes": 0,
-    "coverage": 0.1064,
-    "aspect": 1.056
+    "grid": "000000000000000000002782000000000002fggg600000000009ggggg2000000006gggggge71004105gfggggggggggf10eb2ggggggggggd15a00aggggggggd1040001fggggggf300000028gggggc3000001eggd544g5000009eac10005f100000bgggeb01f700000006dggf6af10000000000008a84000000000000000000000",
+    "components": 1,
+    "holes": 1,
+    "coverage": 0.3723,
+    "aspect": 1.113
    }
   },
   {
    "id": "house/gallery/save-cartridge",
    "set": "house",
-   "title": "Save Relay Cartridge",
+   "title": "Same checkpoint",
    "source": "website/assets/gallery/save-cartridge/master.svg",
-   "source_sha256": "68dd34f8ac79cdfc98a4e3da161eb36f23af428bb14d7eef8a82e6b23aebc8d4",
+   "source_sha256": "cb8e71cf59d50155c8531fcca0e10735b8235532969abc082badf1671f00fa71",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000004gggggggg4000000dgdccccdgd000000gg400004gg000000gg400004gg000000gg720027gg000000ggg8008ggg000000gfc6006cfg000000g80000019g000000g800000cgg0000009b88888ee9000000003444430000000000000000000000000000000000000",
-    "components": 1,
-    "holes": 1,
-    "coverage": 0.2297,
-    "aspect": 0.976
+    "grid": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014440000000000047ggg00000000000ggg0000000006cccg4400000000048888000000000000g4g4g4g400000000g4g4g4g400000000g4g4g4g400000000g4g4g4g4000000000000000000000000000000000000",
+    "components": 5,
+    "holes": 0,
+    "coverage": 0.1323,
+    "aspect": 1.03
    }
   },
   {
    "id": "house/gallery/sea-turtle-swim",
    "set": "house",
-   "title": "Swimming sea turtle",
+   "title": "Against the current",
    "source": "website/assets/gallery/sea-turtle-swim/master.svg",
-   "source_sha256": "a56146ff422a2f6ea7ed1f47efb8d9baf3a57be38321445446a6fa3eb2a8940e",
+   "source_sha256": "1e529dbff7aa371e1422162a2e5af341a095ae78bd791765864b821ee7a52721",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000004304884034000000eg9ggggage0000002d4fggggd2000000055ggggg500000005f1gggggf5000000dfcggggdfd000000213dggd31200000000003300000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "000000000000000000000000000000000000000006fd10000005cc702fgg400000aggggdeggf100009ggggggggg700034gd9cgggggga01ab447aeggggggfdgg403gggggggggggga0002bgggggggcb60001dggggggga0000006fdfgggga00000000003egg700000000000007g600000000000001c700000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.1785,
-    "aspect": 1.481
+    "coverage": 0.376,
+    "aspect": 1.173
    }
   },
   {
    "id": "house/gallery/seed-pod",
    "set": "house",
-   "title": "Milkweed seed pod",
+   "title": "Lift",
    "source": "website/assets/gallery/seed-pod/master.svg",
-   "source_sha256": "2b53e484725178f6ce0b05cbc859a3483af831b547ad40b0f784f71383b17fd1",
+   "source_sha256": "f7d9a61854c1bb37a34f5b37411f4d637c20ff05d9f2d09637d883bd67aa1074",
    "field": {
-    "grid": "000000000000000000000000000000000000000880000000000000agga550000000008gffggf000000001fg33gg4000000005ga00ag5000000008g5005g8000000008g5005g8000000005ga00ag5000000001fg33gf10000000008gffg800000000000agga000000000000088000000000000000000000000000000000000000",
-    "components": 1,
-    "holes": 1,
-    "coverage": 0.1731,
-    "aspect": 0.652
+    "grid": "00000000000160000000000005eee950000000004ggggg800100000006gggfa004c40110009gb10004ggff8002fg000004ggggg603f8000004gggggf5000000009gggggggc7100000agggggggge0000000egggggggb00000008gggggggd00000009ggggggg5000000001agggg6000000000007gd200000000000006300000000",
+    "components": 2,
+    "holes": 0,
+    "coverage": 0.3523,
+    "aspect": 0.933
    }
   },
   {
    "id": "house/gallery/sensor-buoy",
    "set": "house",
-   "title": "Sensor Buoy",
+   "title": "The plug at the bottom of the sea",
    "source": "website/assets/gallery/sensor-buoy/master.svg",
-   "source_sha256": "4c5ec683c96ce90d37455ee227b8d60e7e767d3eb94e5dd604cff41691f69596",
+   "source_sha256": "28e35c78a3bd15ee4c505000ac1fba1c2a0468036b3a424bbeadf8ae58868b64",
    "field": {
-    "grid": "000000000000000000000004400000000000000gg00000000000017gg7100000000008gggg80000000001fg88gf1000000007gc44cg700000000cggggggc000000007gc44cg7000000001gf88gg1000000000aggggc30000000008gabggg4000000008gbcggg7000000004gggga8000000000048830000000000000000000000",
+    "grid": "00000000000000000000420001c80000005fgf200egd100004gggg802ggg10000cggc5509gg600001ggg703aggg800004ggge5ggggge10004ggggggggggg90004gggggggggggd6b44gggggggggggggg10fggggggggggggd00agggggggggggg6001fggggggggggd00003fggggggggd1000002agggggg910000000026886100000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.2446,
-    "aspect": 0.635
+    "coverage": 0.5403,
+    "aspect": 1.0
    }
   },
   {
@@ -9292,43 +9292,43 @@
   {
    "id": "house/gallery/sky-courier",
    "set": "house",
-   "title": "Sky Courier — wing satchel",
+   "title": "Sky Courier",
    "source": "website/assets/gallery/sky-courier/master.svg",
-   "source_sha256": "d8d13119bc8d8419f0a7d59df8d3569a1da25e9591e4ebbdb28db6e5b0789380",
+   "source_sha256": "66d07107d096eef79bcfe14ccf573d38ff488bb3616a8dab9ccb8427bab59cad",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000000000468300000000001c50000000000001dg21000000003facggcb020000006ggggggdcc0000009gg224agg4000000cggca8dg60000000dgggggd4000000000027gf20000000000000650000000000000000000000000000000000000000000000000000000",
-    "components": 1,
+    "grid": "0000000000000000000000000000000000000000000000000000040000000000000009500000000000000c800000000000001f500095000000001f0004gf00000000010006ga00000000000000020000000000002200000000000006eg90000000000004df200000000000003300000000000000000000000000000000000000",
+    "components": 3,
     "holes": 0,
-    "coverage": 0.1648,
-    "aspect": 1.026
+    "coverage": 0.0605,
+    "aspect": 0.725
    }
   },
   {
    "id": "house/gallery/soil-sampler",
    "set": "house",
-   "title": "Soil core sampler",
+   "title": "One slice of earth",
    "source": "website/assets/gallery/soil-sampler/master.svg",
-   "source_sha256": "2988845c872060f599c56dd53f1ffb3f747f55a4fe912a50242eb64f61eec59d",
+   "source_sha256": "6a2cf8627da4282cc16090683681ad36a35a1f03180793b12e4abcd8b64e9637",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014300000000000004gg00000000000004gg00000000000004gf00000000000000c50000000000000010000000000000000000000000000000000000000",
-    "components": 1,
-    "holes": 0,
-    "coverage": 0.0325,
-    "aspect": 0.5
+    "grid": "0004430000344000003gggggggggg400001ccb8gg8bcc100000000agga000000000000gggg000000000000gggg000000000000gggg000000000000gggg031000004210gggd0bac00079gd701430cgfa00fgggg0000dgggd007gggg0000gggg7000dggg0000gggd10001dgg5345ggb10000006cfggfb600000000000000000000",
+    "components": 2,
+    "holes": 1,
+    "coverage": 0.3557,
+    "aspect": 0.982
    }
   },
   {
    "id": "house/gallery/solder-spool",
    "set": "house",
-   "title": "Solder Spool",
+   "title": "Last turn",
    "source": "website/assets/gallery/solder-spool/master.svg",
-   "source_sha256": "8aea759883ce2901ee0958eb05eaf2bb11a104e6c39b28e876b8c6749a8087d1",
+   "source_sha256": "1a0e2be88dcace5b5f66473fa870142a88742b2a91fbb4559458e653216496ca",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000gggggggggg000000gggggggggg000000gggggggggg000000gggggggggg000000gggggggggg000000gggggggggg500000gggggggggg800000gggggggggg8000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "000002200000000000000ed100000000000006gd10000000001bb36gd200000000agga03ff30000002gggf952df2571007gggggggdgegga00cggggggggggggc00fggggggggggggc00ggggggggggggg803ggggggggggggg600ggg8cgggggggg1005b600149dgggc000000000000fgg40000000000008fa0000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.3176,
-    "aspect": 1.312
+    "coverage": 0.4407,
+    "aspect": 0.982
    }
   },
   {
@@ -9348,15 +9348,15 @@
   {
    "id": "house/gallery/stage-cue-fan",
    "set": "house",
-   "title": "Stage Cue Fan",
+   "title": "Three beats to fly",
    "source": "website/assets/gallery/stage-cue-fan/master.svg",
-   "source_sha256": "50a3567efd588140821191fffcca9ea5cf4508ff7190ba93fecf19347f3a6cc4",
+   "source_sha256": "8366bb2ab603404f5cc052b443f4936107d6e371666379ce2bf0dc13eb8af41b",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000004300000000000009gg700000000000agggga0000000007gggggg500000001fgggggge00000006gggggggg6000000aggggggga100000027dgggf50000000000027810000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "0000000000000000000000000000000000000489cc7300000003dgggggggc100008ggggggggggf5004ggggggggggggg31fggggggggggggg28gggggded6dggg609ggggc0bc01fg90005egg608f09gc0000019gg95g6gd100000004egegff300000000018ggg6000000000000agg30000000000001740000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.1841,
-    "aspect": 1.156
+    "coverage": 0.3948,
+    "aspect": 1.245
    }
   },
   {
@@ -9378,27 +9378,27 @@
    "set": "house",
    "title": "Storm Parasol",
    "source": "website/assets/gallery/storm-parasol/master.svg",
-   "source_sha256": "c691c472d48509211a01baf83d1b315eeba9be09e779df7f8fb71cc834a0ceb5",
+   "source_sha256": "9bb5349a9efa82db889b5e43df2fc4c90c87bcd7f9a1d491b1cfa3658259f874",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000000000644500000000001dg88ge300000000cgg88ggf100000007fg88gg6000000000241143000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
-    "components": 2,
+    "grid": "0000000000000000000000003fa0000000000005fgg70000000005cggggg80000005egggggggg900006ggggggggggg2003gggggggggggg700bgggggggggggg80088egggggggggg800001f97fggggggc00000000cf02d81400005500fc0000000000ce02g80000000000agdeg300000000001bff6000000000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.0764,
-    "aspect": 2.2
+    "coverage": 0.3813,
+    "aspect": 0.982
    }
   },
   {
    "id": "house/gallery/sunflower-disc",
    "set": "house",
-   "title": "Sunflower seed disc",
+   "title": "The first seed",
    "source": "website/assets/gallery/sunflower-disc/master.svg",
-   "source_sha256": "35b38fa51586581bfafc204902ddba4008bb7ec6cd89e204144fcae5a8e20e9b",
+   "source_sha256": "c9781b952a87e1320decfc8760d9ee881c0d2521caed5066e5e0e736b1bd7c7d",
    "field": {
-    "grid": "00000000000000000000000000000000000000005300000000000003g9c10000000000dbgfg86000000004b88egg620000001b2661egf5000000097gg68gd20000000begg68g95000000059f66dc60000000007c86a0100000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "000000065900000000004eggggc300000000egggggge60000008ggggggggb000000dggggggggf300000eggggggggg700004gggggggggg800000dgggggggggf000009gggggggggg2002e84eggggeggg4005gg0375gb1ggg100agd0000500ggc0002fgcabcccagg400006ggggggggg60000003cgggggc400000000034841000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.1479,
-    "aspect": 1.059
+    "holes": 1,
+    "coverage": 0.5022,
+    "aspect": 0.852
    }
   },
   {
@@ -9418,57 +9418,57 @@
   {
    "id": "house/gallery/teardrop-door-knocker",
    "set": "house",
-   "title": "Teardrop door knocker",
+   "title": "Teardrop Door Knocker",
    "source": "website/assets/gallery/teardrop-door-knocker/master.svg",
-   "source_sha256": "c5f12d988f35defa0dd5458b0d17f74020d739f1ac0aed84026ca4628fc624b8",
+   "source_sha256": "f48c97650168efb26d7ba897673d070c4cb920d1dc9c93c145ba573663c677ce",
    "field": {
-    "grid": "0000000000000000000006cccccc100000000dgggggg000000002ggggggd000000002fgggggb0000000007ggggf30000000007gggg70000000005gg66gg400000000egb00bge00000005gg3003gg40000008gg0000gg80000008gg0000gg80000007gg7447gg70000001fggggggf100000003egggge300000000004444000000",
+    "grid": "0000000254000000000004eggda7100000004gggggggd0000000cgggggggf500019egggggggggg400aggggggggggggc009gggggggggggg50018ggggggggggg70005gd447gggggg8000ef20009ggggf4000gc00004gggf30000gc00004ggg600000cg9547dge50000003fggggga0000000003eggg900000000000013000000000",
     "components": 1,
     "holes": 1,
-    "coverage": 0.3228,
-    "aspect": 0.643
+    "coverage": 0.4668,
+    "aspect": 0.932
    }
   },
   {
    "id": "house/gallery/tempo-wedge",
    "set": "house",
-   "title": "Tempo Wedge",
+   "title": "The other half of the beat",
    "source": "website/assets/gallery/tempo-wedge/master.svg",
-   "source_sha256": "941fa8bb63db9c83ce9951cf58736e8d7a5a5a6d426f7a2fb2627081ade23134",
+   "source_sha256": "b351f2e37a6fc05e9ca7cbdd9c889596e7319c0aaccb213b62b6b01100dff4fd",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000008b86300000000000eggg700000000002gg9e100000000006gg2000000000000agf0000000000000egb0000000000002gg80000000000004cc303440000000000000fgg600000000000288860000000000000000000000000000000000000000000000000000",
-    "components": 2,
+    "grid": "000000000000000000000009cc1000000000002ggg600000006c208ggga00000008ge0fggge0000003fgg9ggggg3000000acggggggg700000000aggggggc00000000aggggggg00000002gggggggg50000008gggggggg9000001fggggggggd000004gggggggggg500008gggggggge930000000000000000000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.1108,
-    "aspect": 0.892
+    "coverage": 0.3862,
+    "aspect": 0.922
    }
   },
   {
    "id": "house/gallery/thermal-shutter",
    "set": "house",
-   "title": "Thermal Shutter",
+   "title": "A warm trail",
    "source": "website/assets/gallery/thermal-shutter/master.svg",
-   "source_sha256": "3a674706b7c48345f7ef44838acf2249589b9281f9a5fb49a5c8ae31919e0730",
+   "source_sha256": "256e1be8ce143b5ff0b2a2bfe9971ace1d3dfb1cadbca85742ebdb2cf8c59d03",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000000000000000000014444444410000008gggggggg40000008ggd444ag70000008ggc0008g80000008ggc0008g80000008ggd444ag70000008gggggggg400000024444444410000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "0000001688400000000007fgggge300000009gggggggg3000004ggggggggge00000bgggggggggg60000fgggggggggg90014gggggggggggb01egggggggggggg804ggggggggggggg301ggggggggggggb000dga3fggggggc10009gga4aeggd6000003fgggd841000000003dggggggg700000001bgggggc300000000004484000000",
     "components": 1,
-    "holes": 1,
-    "coverage": 0.1741,
-    "aspect": 1.385
+    "holes": 0,
+    "coverage": 0.554,
+    "aspect": 0.933
    }
   },
   {
    "id": "house/gallery/tiffin-carrier",
    "set": "house",
-   "title": "Tiffin carrier",
+   "title": "Tiffin Carrier",
    "source": "website/assets/gallery/tiffin-carrier/master.svg",
-   "source_sha256": "d57e34ba58fbc19990737a3d62681d3415ba23a08e25c6a2b6a6d04c10cb1bab",
+   "source_sha256": "eecd72a717bfd379cb3fa00abd541ff1440b3b258edc3538ac73cbdc61722519",
    "field": {
-    "grid": "0000000000000000000000000000000000004cccccc400000000bggggggd82000000bg8888ggg40000008g0000ggg40000008g8888ggg40000008gccccggg40000008g0000ggg40000008g0000ggg40000008gggggggg40000008g4444ggg40000008g0000ggg40000006ggggggdc20000000688886000000000000000000000",
-    "components": 1,
-    "holes": 3,
-    "coverage": 0.3081,
-    "aspect": 0.735
+    "grid": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000004bdfc10000000002ggggge00000000018ccccc000000000000000000000000000000000000000005000000000000000ggdcccc700000000ggggggg80000000037acccb3000000000000000000000000000000000000",
+    "components": 2,
+    "holes": 0,
+    "coverage": 0.126,
+    "aspect": 0.857
    }
   },
   {
@@ -9488,29 +9488,29 @@
   {
    "id": "house/gallery/trail-tail",
    "set": "house",
-   "title": "Trail Tail — continuous walking dog",
+   "title": "I know the way",
    "source": "website/assets/gallery/trail-tail/master.svg",
-   "source_sha256": "8f828f22ad794bec3402d88d1c7492d077c58d9346e7a7d98a795c545fdfb25d",
+   "source_sha256": "1c96b5a3ae2b766e667e9f1ae74820f61662ed4d33a0f5fb5cd23b0c475bb4b8",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000000000000000000002a20000000000000ee40488850300000g4eggdccggf00000ce365002dcd00000175c1005cbg300004bggggggge300000147gg88cgc000000000ag008f300000000004002200000000000000000000000000000000000000000000000000000",
-    "components": 2,
-    "holes": 1,
-    "coverage": 0.1682,
-    "aspect": 1.406
+    "grid": "0000000000000000000000000000000000000000000016000001789c91002g4006ceggggga000d800bgggggggg004g8007gggggggg99fg602gdggggggggggf10994g8ggggggggd00c70g4cgggggggf008daf9dgff45gggb01aa2bgb6g59gb9700000030bgagg6000000000000000000000000000000000000000000000000000",
+    "components": 1,
+    "holes": 0,
+    "coverage": 0.3779,
+    "aspect": 1.381
    }
   },
   {
    "id": "house/gallery/tuning-machine",
    "set": "house",
-   "title": "Tuning Machine",
+   "title": "One key to go",
    "source": "website/assets/gallery/tuning-machine/master.svg",
-   "source_sha256": "8ec0a5d98bc2088766b4558563598d7897067ce56d315358cafa18d41f4e50d3",
+   "source_sha256": "88d2b67fa93bc900f1ad5af68c8f0f5c572f25bcdfb16dbf32fdbb58af9ab7ac",
    "field": {
-    "grid": "00000000000000000000000000000000000024443000000000008gggc00000000086cgggc86868000048cggge8850000008ggggggggg3000008gggggggggf300008gggggggggf300008ggggggggg50000048cggge885000000c8egggcc8c8b0000008gggc0000000000024443000000000000000000000000000000000000000",
-    "components": 5,
+    "grid": "0000000002000000000003a9fgb00000004600gggggc300000fga7ggggggb00000gggggggggg200000231agggggf869200000cgggggeggg70dd10gggggg11dg23ggfdgggggc000001bb9eggggga0000000008ggggggfcb1000009gggge59fg200000dgggg90003000001ggggg50000000002cfggg10000000000003790000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.3181,
-    "aspect": 1.143
+    "coverage": 0.4348,
+    "aspect": 0.983
    }
   },
   {
@@ -9973,6 +9973,20 @@
     "holes": 0,
     "coverage": 0.3037,
     "aspect": 1.263
+   }
+  },
+  {
+   "id": "house/site/language-globe",
+   "set": "house",
+   "title": "language-globe",
+   "source": "website/assets/language-globe.svg",
+   "source_sha256": "271420d914169b612808d03a6ab580ae15380db928de1f6aa9ed3e42d7b4d9d5",
+   "field": {
+    "grid": "0000000000000000000001588500000000008fggggf70000000agggggggga000008gggggggggg80001fggggggggggf1006gggeege4eggg5008ggg44gc0cggg8008ggg88ggccggg8005ggggcgg60cgg5000fggc02306ggf00007ggga44bggg700000agggggggga00000008fggggf8000000000168861000000000000000000000",
+    "components": 1,
+    "holes": 0,
+    "coverage": 0.4617,
+    "aspect": 1.0
    }
   },
   {

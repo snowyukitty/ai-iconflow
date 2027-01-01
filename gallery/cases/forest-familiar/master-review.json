@@ -1,18 +1,116 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "60f53a61da7b662e3c20e5c517b6ca50f164df94f572eb97098771389d6faeb5",
-  "contract_sha256": "afde4f48c647d82fc8a7064865ed8dcedb3dcbfe08aa6a88c9b1c5eabfcd4be0",
+  "source_sha256": "f47777c99e1d5c3dfe45aa33984139db7b5506dd82a99ab7b914e370ba0c7311",
+  "contract_sha256": "8599531b31383a8b26bb9fd3e3a5069f4e84fed76a56a9558005007167e30cf8",
   "project": "Forest Familiar",
   "user_job": "guide a small companion home along a remembered trail",
   "essence": "return",
-  "personality": "watchful, earthy, protective",
-  "signature_device": "unequal ear tufts and two broad edge-open wing gouges define a full-body owl",
-  "cliches": ["generic animal head", "fox repeat", "tree badge", "map pin"],
-  "targets": ["web"],
-  "build": {"theme_color": "#202126", "background_color": "#E7C58E", "electron_radius": 0.0, "tray_template_mode": "auto", "color_scheme": "light", "tray_source_sha256": null},
+  "personality": "protective, alert, tender",
+  "signature_device": "Two owls are learning the same way home and the chick under the wing is copying the tilt of the larger head",
+  "cliches": [
+    "generic animal head",
+    "fox repeat",
+    "tree badge",
+    "map pin"
+  ],
+  "targets": [
+    "web"
+  ],
+  "build": {
+    "theme_color": "#765BB7",
+    "background_color": "#FFF6DE",
+    "electron_radius": 0.0,
+    "tray_template_mode": "auto",
+    "color_scheme": "light",
+    "tray_source_sha256": null,
+    "maskable_scale": 0.795
+  },
   "warnings": [],
-  "scores": {"legibility": 5, "distinctiveness": 4, "balance": 5, "color": 5, "scalability": 5, "craft": 5},
-  "notes": "The marten became a generic running animal and the side-view owl became origami. The third pass moves the horned owl's unequal ear tufts, broad breast, and split tail into the outer contour; two edge-open gouges now read as relief cuts without naming the bird.",
-  "status": "ready"
+  "plan": {
+    "schema": 1,
+    "digest": "4e6e6194e07b67c255823629fa2490c63682876a26f9b2f307253b58f743dae6",
+    "artifact_digest": "e5d476c60fd8c9f8db2e135ca6495d06ee7ab3167c25460ff721730edc6f1694",
+    "provenance_digest": "f227a4eb8c145d8912ff6c2109d599ee0b577615dd5fdbd6ce99840746b31327",
+    "files": {
+      "favicon.svg": {
+        "content": "f47777c99e1d5c3dfe45aa33984139db7b5506dd82a99ab7b914e370ba0c7311",
+        "sha256": "2e1d9265a212de3f443f474c6c3ce3be0a49d72b514f21a9db38d3f81834f27e"
+      },
+      "favicon.ico": {
+        "content": "47ec534ba72b9f3692ce7610769b465c4c631db7255bf76467189ac8606c7774",
+        "sha256": "91b783cb0f59c88655dec296e003000cb6e503a5034ca3d9d1074d7d0176e026"
+      },
+      "apple-touch-icon.png": {
+        "content": "1e3ab58e044d041da657775f1ee48451561771cb33de7c506e37ab442493fec1",
+        "sha256": "7cfc9703436159202015b861a64458156558bc1e2044597cdb9130e728fda3fa"
+      },
+      "icon-192.png": {
+        "content": "fe48274575010b04a7afed356571e212d0fdbd8768b4ff145345eac226b8a500",
+        "sha256": "acd6c75c71a7e95add58feb720ba4dab5b58f30141c24b39ffbedc97b11d786c"
+      },
+      "icon-512.png": {
+        "content": "47ce8e69985f91dde60918adccf760a771b1561217e33395a8dc7a6cb39d891e",
+        "sha256": "5fd39fa85f2d87854610897800d2f2f44df9c1cd15572dcbc308321715fa7fa6"
+      },
+      "icon-512-maskable.png": {
+        "content": "9d98fd592c7d1890c312e3487fea39c92977fbc42c856f1de5120cfb95e18256",
+        "sha256": "0c7ea712330d2b225d0f024ce14491026a84cf7313b0d92073b884e187184eb8"
+      },
+      "site.webmanifest": {
+        "content": "2f18f0f0dca5b9b0c9e29314cef300674746fd440dc0fd24455c54c8f581d5b3",
+        "sha256": "885e0dce66a692fdb9d7b6db49e8b76f4d04b249cbd042ddbd2e356bf01f9364"
+      },
+      "favicon-head.html": {
+        "content": "bb4bb1c209cf43743e97b872c64603a51fc155871616398c68e97a075999b320",
+        "sha256": "37129cfb024c22ff1d664ebfaac62b349b52c70f3726fa7279a3b3aa22450e77"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
+  "scores": {
+    "legibility": 4,
+    "distinctiveness": 5,
+    "balance": 4,
+    "color": 4,
+    "scalability": 5,
+    "craft": 4
+  },
+  "notes": "Weakest axis is balance. Reshaping the tan emblem into this owl was decisive, and a slight nudge right evens clearance.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Yellow eyes, ear tufts, and an orange beak read as an owl at 16px on both grounds.",
+    "distinctiveness": "The horned, winged silhouette escapes round bird icons, revealing a cradled baby owlet up close.",
+    "balance": "All feathers clear the grey ring in every crop, with tighter upper-left tuft and lower-left wing clearance.",
+    "color": "Violet, magenta, and yellow pop on white, and bright eyes and wings hold on near-black beside a softer cheek.",
+    "scalability": "The same owl and owlet persist from 16px to 512px, dropping catchlights and feather lines when small.",
+    "craft": "Smooth eye rims, peach brows, and neat owlet joins hold at 512px beside a small lower-left wing pinch."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T05:01:14+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "2bffaf227883d6991eb36914be18c4021db59607bd8f8ddbe43dd76b45310559",
+    "ladder_sha256": "7676b38ef9b2858c28e9f6c46b2e1b8aaace4be2f9329e8cb730a5c5bc465e3e",
+    "targets_sha256": "b7045f172edc65690d657fd68ce48e0749284b90579f5ca3e65f6f9032e18d32"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "af2cb2520accc6367104c10768cdfee7f74784999bf9349e7fb64a330ba463ab",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

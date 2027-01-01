@@ -1,1 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Field compass</title><path fill="#334C58" d="M512 152c196 0 360 164 360 360S708 872 512 872 152 708 152 512s164-360 360-360Zm0 122c-129 0-238 109-238 238s109 238 238 238 238-109 238-238-109-238-238-238Z"/><path fill="#E6B547" d="m621 307 66 96-180 263-72-75 186-284Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>On course</title>
+  <desc>A small footbridge lies upstream, in line with the needle of a field compass.</desc>
+  <defs>
+    <clipPath id="paper">
+      <path d="M77 241L404 125L661 147L937 86L953 825L693 951L335 897L82 916Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#paper)">
+    <g data-lod="glyph mark plate">
+      <path d="M77 241L404 125L661 147L937 86L953 825L693 951L335 897L82 916Z" fill="#CFD988"/>
+      <path fill="#BACA6A" d="M404 125L661 147L693 951L335 897Z"/>
+      <path fill="#639C51" d="M0 468V0H486C536 248 312 311 332 429Q193 532 24 468ZM648 1000Q601 862 738 721Q852 628 1000 581V1000H752Z"/>
+      <path fill="none" stroke="#E9ECD0" stroke-width="116" d="M718 -40Q943 93 748 286L488 546L243 791Q158 890 225 1035"/>
+      <path fill="none" stroke="#2D83B7" stroke-width="79" d="M718 -40Q943 93 748 286L488 546L243 791Q158 890 225 1035"/>
+    </g>
+    <g data-lod="mark plate">
+      <path stroke="#FFF8C4" stroke-width="44" fill="none" d="M457 80C561 292 620 118 718 189L838 275C979 355 776 370 918 480L990 499"/>
+      <path fill="#678435" opacity=".4" d="M404 125L419 126L335 897Z M661 147L678 949L693 951Z"/>
+      <path fill="none" stroke="#FFF1CB" stroke-width="14" d="M-10 425C240 505 185 315 321 273S544 85 419 -15M-10 352Q92 372 185 195Q277 87 280 -10M51 -32Q207 223 -31 247M782 1064Q660 876 820 777Q904 700 1023 707M848 1004Q758 824 1026 791"/>
+    </g>
+  </g>
+  <g>
+    <g data-lod="glyph mark plate">
+      <g transform="rotate(-31 489 546)">
+        <path fill="#16434D" d="M420 197H563V254H420Z"/>
+        <circle cx="488" cy="142" r="109" stroke="#2C7382" stroke-width="58" fill="none"/>
+        <circle cx="488" cy="583" r="324" fill="#193840"/>
+        <circle cx="488" cy="546" r="324" fill="#3A565B"/>
+        <circle cx="488" cy="546" r="261" fill="#FFFDE8"/>
+      </g>
+    </g>
+    <g data-lod="mark plate">
+      <g transform="rotate(-31 489 546)">
+        <path d="M423 178H554V229H423Z" fill="#9CAD9C" stroke="#173747" stroke-width="9"/>
+        <path d="M456 183V222M488 183V222M520 183V222" stroke="#48585D" stroke-width="12"/>
+      </g>
+      <clipPath id="dial">
+        <circle cx="488" cy="546" r="261"/>
+      </clipPath>
+      <path clip-path="url(#dial)" fill="none" stroke="#70C6DB" stroke-width="48" d="M748 286C620 414 427 331 367 450C302 578 673 512 598 647C529 772 372 663 243 791"/>
+      <path fill="#EC3733" d="M450 231Q490 224 526 231L489 273Z" transform="rotate(45 488 546)"/>
+      <circle cx="488" cy="546" r="233" fill="none" stroke="#8A846C" stroke-width="27" stroke-dasharray="11 54 11 54 11 54 11 54 11 54 11 54 11 54 11 54 11 201" transform="rotate(-30 488 546)"/>
+    </g>
+    <g data-lod="glyph mark plate">
+      <path fill="#1B3856" d="M334 700L414 472L562 620Z"/>
+      <path fill="#EC2B24" d="M414 472L642 392L562 620Z"/>
+    </g>
+    <g data-lod="mark plate">
+      <g transform="translate(778 231) rotate(35) scale(.72 .61) translate(-817 -136)">
+        <path fill="#16688D" d="M746 177H877L857 209H721Z"/>
+        <path fill="#794016" d="M701 89H931V184H701Z"/>
+        <path stroke="#E79F5E" stroke-width="25" d="M717 93V181M750 93V181M783 93V181M817 93V181M850 93V181M883 93V181M916 93V181"/>
+        <path stroke="#462816" stroke-width="12" d="M705 97H926M705 168H926"/>
+        <path fill="none" stroke="#94271F" stroke-width="16" d="M685 79Q813 42 947 79M685 165Q813 128 947 165"/>
+        <path stroke="#581A1B" stroke-width="18" d="M711 54V99M924 54V99M711 137V182M924 137V182"/>
+      </g>
+      <path fill="#892708" d="M642 392L488 546L562 620Z"/>
+      <path fill="#60738F" d="M488 546L562 620L334 700Z"/>
+      <circle cx="488" cy="546" r="46" fill="#E9F9FF" stroke="#132D3A" stroke-width="15"/>
+    </g>
+  </g>
+</svg>

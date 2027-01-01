@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "a44678784cd36b4cf2384b088934a6df66d8f4a3e8c50a59cc2c014a23647ceb",
-  "contract_sha256": "edd5200b41cbf5a55563208ff3e0ac589db88afcd07b425a1401881931d93f95",
+  "source_sha256": "98111b21f603803fbe99b38e5286cda7e25d153df43ff5573e03d35225cc9168",
+  "contract_sha256": "a5863007c2f1a2fee79ea46c6b6a12ddf4362df62866e4eacab066df1e6e793e",
   "project": "Loom Shuttle",
   "user_job": "carry the weft cleanly through a loom shed",
   "essence": "passage",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 188-unit coral bobbin window interrupts the long pointed body.",
+  "personality": "polished, taut, loose",
+  "signature_device": "A maple shuttle stops but the end of its red thread keeps moving",
   "cliches": [
     "a decorative textile square"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#EF2149",
+    "background_color": "#FFF9EC",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.78
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "23ec8198d91b96c86cdab2b7f09f0ea49f622ca49130479e406262a3230fdd3f",
+    "artifact_digest": "401876f091e0b0ef8c1fb5630f60db548dc669113bc94cae213362e8c48e3453",
+    "provenance_digest": "28a619134559013edb424a53edf707b5d9845aa3ff3ab42d2cdd29173889e24c",
+    "files": {
+      "favicon.svg": {
+        "content": "98111b21f603803fbe99b38e5286cda7e25d153df43ff5573e03d35225cc9168",
+        "sha256": "245bd83f7577680df43ba528c454437124060d815a2ddffad087da52f47554ff"
+      },
+      "favicon.ico": {
+        "content": "1ef1b844274514dab98affb439c377abb5dccd9375fbc77fa9db754eceb30fb7",
+        "sha256": "72cd2d19e8b1b7db4d98dcd3609731950fc5aef0eca491872a2c8babacec1327"
+      },
+      "apple-touch-icon.png": {
+        "content": "3031278666b39a02d17f3f4574efe9344ee34f1cb1cf28f71510e8138cb75f6d",
+        "sha256": "1ccb8de4b56296c3b89fd6827ec31ae8ccb31ecb36cc6cfe35e71740f385de38"
+      },
+      "icon-192.png": {
+        "content": "a4aff86a495717aeb0b68d2d3864c5516a1905e359812e9150181753578801cd",
+        "sha256": "bc4191f5c1c21eede0b5c166efae90841b2963e92e52047914422d93b0451f6a"
+      },
+      "icon-512.png": {
+        "content": "708133d2ca8ec457ec385ba88d02d6347c8ab1732b7324723ea6d6cff44b472d",
+        "sha256": "99a7ad548a4dc77a220c4a8e2813888e510f6d16c35b25a2f40d089294792f81"
+      },
+      "icon-512-maskable.png": {
+        "content": "f6487ac1a9ab0d20bc5daa774332b351653b6e522c4187531fbdcd23ec882558",
+        "sha256": "4432825df25f32aa052b36024dd7f835365f755fa5b88b96e48fde0442ac360f"
+      },
+      "site.webmanifest": {
+        "content": "ddcd6a3492403cf75a661f2c1084eb972fbd69fe47fbb175f1b7c1bab5373d96",
+        "sha256": "250a069eb0813d3ac9a567759cee52a4d9b7e970fbabe9f204ffa5110e063540"
+      },
+      "favicon-head.html": {
+        "content": "34dafabfda0de34ded9573a94d4c0752641b4a4b455e6ca3f569ab1f8895bea9",
+        "sha256": "e7fe5bb48cbddc00f619b4c961e360107d353f6889431686e2a24537b5d3ce94"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is the weakest axis because the hull reads late at 16. The thick loose tail is the decisive improvement over the old eye shape.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Cream spool ends, a crimson band and a loose red tail read as thread on both grounds.",
+    "distinctiveness": "The pointed hull under a rising S of thread is specific, and dark end wells reveal a weaving shuttle second.",
+    "balance": "The tail offsets the low wide hull, and both tips sit just inside the grey ring without round crop clipping.",
+    "color": "Crimson and cream stay bright on white and charcoal, while the maroon wells sink into the dark ground.",
+    "scalability": "Hull, spool and tail persist from 16 to 512, with only fine highlights dropping away.",
+    "craft": "Hull corners and tail curves are clean at 256, though a pale fringe row softens the 16 pixel base."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T03:25:44+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "c1f4f69b5e45ae7dcc8afe05372831a1d0986577fa8a39ae46cb342d163b3ebb",
+    "ladder_sha256": "7b7059715f75c0daf8af2770a15dd6ac09a4ca64a3b9201edaa3ca833dd0d3fc",
+    "targets_sha256": "fe38a08ebee9a065abb2482ad023adc68d840b59eddf7a57ca929ce10dca6a31"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "f0455b28f9c766f50394b5ac6ffa9192b594be9a23148f763b962f4304625a9d",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

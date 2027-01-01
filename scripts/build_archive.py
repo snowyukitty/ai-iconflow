@@ -29,7 +29,8 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.site_chrome import primary_nav, write_text  # noqa: E402
+from scripts.build_i18n import sync_page  # noqa: E402
+from scripts.site_chrome import primary_nav, signature, write_text  # noqa: E402
 
 WORK = ROOT / "work" / "iconflow-logo-refresh"
 ASSETS = ROOT / "website" / "assets" / "archive"
@@ -424,7 +425,7 @@ def archive_page(catalog: dict) -> str:
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css?v=20261231a">
+  <link rel="stylesheet" href="/styles.css?v=20270101g">
   <link rel="stylesheet" href="/archive.css?v=20261231a">
   <script type="application/ld+json">
   {{
@@ -436,7 +437,7 @@ def archive_page(catalog: dict) -> str:
    "isPartOf": {{ "@id": "https://ai-iconflow.com/#website" }}
   }}
   </script>
-  <script src="/app.js?v=20261231a" defer></script>
+  <script src="/app.js?v=20270101g" defer></script>
   <script src="/archive.js?v=20261231a" defer></script>
 </head>
 <body class="archive-body">
@@ -508,7 +509,7 @@ def archive_page(catalog: dict) -> str:
     <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>Still itself at 16 pixels.</span></div></div>
     <p>Apache-2.0 code · archive artwork is IconFlow identity material, subject to the trademark policy.</p>
     <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/gallery/">Gallery</a><a href="/how-icons-are-made/">How it's made</a><a href="/reference/icon-sizes/">Icon sizes</a><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/TRADEMARKS.md">Trademark</a><a href="https://github.com/snowyukitty/ai-iconflow">Source</a></nav>
-    <!-- i18n:switch --><!-- /i18n:switch -->
+    {signature("/archive/")}
   </footer>
 </body>
 </html>
@@ -517,7 +518,7 @@ def archive_page(catalog: dict) -> str:
 
 def write_html(catalog: dict) -> None:
     ARCHIVE_PAGE.parent.mkdir(parents=True, exist_ok=True)
-    write_text(ARCHIVE_PAGE, archive_page(catalog))
+    write_text(ARCHIVE_PAGE, sync_page("/archive/", archive_page(catalog)))
 
 
 # ------------------------------------------------------------------- verify

@@ -1,12 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Trail Tail — continuous walking dog</title>
-  <desc id="desc">One continuous dog contour becomes a walking route and carries an off-axis coral clasp.</desc>
-  <path d="M214 620V498L296 422L390 436L468 388H640L708 438L788 410L752 486L804 534L752 566L704 548V684L646 748V620H410V748L350 684V566L286 612Z"
-        fill="none" stroke="#FFF4E8" stroke-width="156" stroke-linecap="square" stroke-linejoin="round"/>
-  <path d="M214 620V498L296 422L390 436L468 388H640L708 438L788 410L752 486L804 534L752 566L704 548V684L646 748V620H410V748L350 684V566L286 612Z"
-        fill="none" stroke="#252731" stroke-width="84" stroke-linecap="square" stroke-linejoin="round"/>
-  <path d="M214 498C138 446 148 350 232 320" fill="none" stroke="#FFF4E8" stroke-width="156" stroke-linecap="square"/>
-  <path d="M214 498C138 446 148 350 232 320" fill="none" stroke="#252731" stroke-width="84" stroke-linecap="square"/>
-  <rect x="650" y="460" width="126" height="126" rx="24" fill="#FFF4E8" stroke="#FF5A4F" stroke-width="64" transform="rotate(12 713 523)"/>
-  <circle cx="712" cy="522" r="22" fill="#252731"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>I know the way</title>
+  <desc>A long hound carries its lead in its mouth. Both ends of the lead are coming along for the walk.</desc>
+  <g transform="translate(995 24) scale(-.91 .953)">
+    <g data-lod="glyph mark plate">
+      <path fill="#A95232" d="M133 538L290 518Q279 655 138 755C39 759 23 658 104 645L143 614ZM545 531H662L514 742Q611 759 564 839H442Q424 776 464 707Z"/>
+      <path fill="#DF7733" d="M137 509Q66 405 75 285L155 263C184 364 233 421 331 420L540 421L578 335Q613 237 718 211Q815 204 862 293L936 320L906 404Q857 448 821 439L742 537Q732 628 674 657L698 670Q814 655 795 738Q745 815 671 777L578 710L548 653L316 648L337 746Q440 770 381 843H239L209 728Q83 666 137 509Z"/>
+      <path fill="#FFDD9C" d="M74 297Q76 228 111 183Q158 128 183 160Q204 185 175 222Q155 247 159 275Z"/>
+      <path d="M271 578Q509 647 680 577Q630 640 550 653L316 648Z" fill="#FFCB80"/>
+      <path d="M745 494Q665 549 518 388" fill="none" stroke="#526DE3" stroke-width="77"/>
+      <path fill="#FFEDBB" d="M944 408Q878 532 744 389L782 363Z"/>
+      <path fill="#582238" d="M768 390L916 381L925 431Q849 490 768 390Z"/>
+      <path fill="none" d="M892 412C1117 475 1057 851 856 679C780 605 907 527 906 415M860 421C839 545 735 511 614 489" stroke="#526DE3" stroke-width="62" stroke-linejoin="round"/>
+      <ellipse cx="878" cy="426" rx="45" ry="20" fill="#3836A5"/>
+      <path fill="#FFD13B" d="M591 453L657 483L640 554L563 526Z"/>
+      <path fill="#FFEDBB" d="M831 270L987 285L947 404Q840 443 757 379Q803 365 807 246Z"/>
+      <path fill="#32243C" d="M897 269L980 277Q1039 341 960 392Q877 405 877 339Z"/>
+      <circle cx="720" cy="308" r="51" fill="#30253A"/>
+      <path fill="#893B54" d="M675 223C534 159 408 210 396 360Q379 465 295 442C317 604 478 638 551 505Q615 395 601 331Q682 292 675 223Z"/>
+    </g>
+    <g data-lod="mark plate">
+      <circle cx="737" cy="295" r="12" fill="#FFFFFF"/>
+      <path d="M852 351L828 348M946 301L963 305" stroke="#E6AC77" stroke-width="12" stroke-linecap="round"/>
+      <path fill="#EE9E69" d="M592 247Q450 233 446 384Q480 286 592 247Z"/>
+    </g>
+  </g>
 </svg>

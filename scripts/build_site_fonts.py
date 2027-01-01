@@ -3,7 +3,7 @@
 """Subset the two display faces to the characters the site's headings use.
 
 Body text stays on system fonts. Headings, the shutter and the countdown use
-Dela Gothic One (en, es, ja) and Chiron GoRound TC Black (zh), both under the
+Dela Gothic One (en, es, fr, ja) and Chiron GoRound TC Black (zh), both under the
 SIL Open Font License 1.1. Give it the folder holding the two upstream files:
 
     uv run --no-project --with fonttools --with brotli \\
@@ -21,9 +21,9 @@ from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / "website"
 OUT = SITE / "assets" / "fonts"
-FACES = {"display-latin-ja": ("dela.ttf", ("en", "es", "ja")),
-         "display-zh": ("goround.ttf", ("zh-Hant", "zh-Hans"))}
-ROOTS = {"en": "", "es": "es/", "ja": "ja/", "zh-Hant": "zh-hant/", "zh-Hans": "zh-hans/"}
+FACES = {"display-latin-ja": ("dela.ttf", ("en", "es", "fr", "ja")),
+         "display-zh": ("goround.ttf", ("zh-Hant",))}
+ROOTS = {"en": "", "es": "es/", "ja": "ja/", "zh-Hant": "zh-hant/", "fr": "fr/"}
 ALWAYS = "".join(map(chr, range(0x20, 0x7F))) + "áéíóúüñÁÉÍÓÚÑ¿¡’‘“”–…×·　、。，！？：「」"
 
 
@@ -54,7 +54,7 @@ def wanted(languages) -> set[str]:
     found = set(ALWAYS)
     for code in languages:
         for page in sorted((SITE / ROOTS[code]).rglob("*.html")):
-            if code == "en" and page.relative_to(SITE).parts[0] in ("es", "ja", "zh-hant", "zh-hans"):
+            if code == "en" and page.relative_to(SITE).parts[0] in ("es", "fr", "ja", "zh-hant"):
                 continue
             parser = Headings()
             parser.feed(page.read_text(encoding="utf-8"))
@@ -80,7 +80,8 @@ def build(folder: Path) -> None:
     held = {}
     for face, (name, languages) in FACES.items():
         need = wanted(languages)
-        font = TTFont(folder / name)
+        # Preserve the source date. A local clock tick must not change shipped bytes.
+        font = TTFont(folder / name, recalcTimestamp=False)
         has = need & {chr(c) for c in font.getBestCmap()}
         options = subset.Options(flavor="woff2", layout_features=["kern", "liga", "palt", "ccmp", "locl"], hinting=False)
         tool = subset.Subsetter(options)

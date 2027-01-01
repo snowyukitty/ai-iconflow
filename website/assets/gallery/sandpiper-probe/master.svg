@@ -1,1 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Sandpiper probing shore</title><path fill="#3F4B58" d="M190 707c112-69 185-175 208-316l-62-162 103 112 151-47-67 122 131 90-157-21c-17 151-93 252-214 302l-93-44Zm289-251 99 53 80 7-63 57-116-43v-74Z"/><circle cx="730" cy="303" r="54" fill="#E4B54D"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Between waves</title>
+  <desc>A sandpiper reaches with one toe to test a small breaking wave.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#DB7834" d="M603 532L674 523L724 696L614 876L680 910L600 918L537 947L557 916L443 942L548 858L653 691Z"/>
+    <path fill="#DC6736" d="M471 486L539 535L440 683L301 701L235 765L250 694L174 711L202 658L374 619Z"/>
+    <path fill="#AC542F" d="M220 263Q239 118 358 105Q514 73 627 307Q744 396 982 370L870 494Q766 659 554 652C382 654 294 544 249 359Z"/>
+    <path fill="#FCD798" d="M220 263Q394 370 463 357Q534 300 725 437L859 521Q706 692 496 643Q292 601 242 342Z"/>
+    <path fill="#386781" d="M407 358Q517 210 756 330L968 310Q919 441 713 523Q553 569 407 358Z"/>
+    <path fill="#63B6AE" d="M421 364L542 312Q687 291 787 369Q559 482 421 364Z"/>
+    <path fill="#B85229" d="M251 223L312 311Q137 417 38 546Q42 375 251 223Z"/>
+    <path fill="#F29827" d="M162 296Q201 258 251 223L312 311Q247 352 201 390Z"/>
+    <circle cx="340" cy="225" r="63" fill="#271F35"/>
+    <path fill="#117A9F" d="M65 779Q153 777 196 815L437 832Q465 842 485 868Q251 951 65 779Z"/>
+    <path fill="#50BECB" d="M65 779Q129 669 209 754Q278 705 347 783Q384 819 446 773Q436 844 316 848Q190 857 65 779Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <path d="M293 155Q367 100 445 158Q379 129 293 155Z" fill="#F3C57E"/>
+    <circle cx="317" cy="212" r="18" fill="#FFFFFF"/>
+    <path d="M578 443Q639 460 714 416M698 468Q753 449 822 410M556 335Q621 345 653 332M602 373Q661 390 706 362" stroke="#F4D897" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <path d="M361 454L375 473M430 497L453 519M445 444L457 460M506 540L526 552" stroke="#D18C46" stroke-width="21" fill="none" stroke-linecap="round"/>
+    <path d="M151 758L178 775M266 792Q316 774 347 822" stroke="#D4F9F3" fill="none" stroke-width="20" stroke-linecap="round"/>
+  </g>
+</svg>

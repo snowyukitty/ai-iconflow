@@ -1,11 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="blueprint">
-  <title>Tuning Machine</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M292 184h258v170h170l142 158-142 158H550v170H292V670H162V354h130Z"/>
-    <path fill="#5177E8" d="M348 248h146v170h194l86 94-86 94H494v170H348V606H226V418h122Z"/>
-    <path fill="#FFF4E8" d="M494 450h166l56 62-56 62H494Z"/>
-    <circle cx="421" cy="512" r="66" fill="#FF5A4F"/>
-    <path d="M144 286h736M144 738h736" fill="none" stroke="#7894F2" stroke-width="32" stroke-dasharray="64 48"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>One key to go</title>
+  <desc>A cobalt ukulele tilts to one side. Two tomato red tuning keys stand clear on each side. The lower right key is caught halfway through a turn and its string is going slack.</desc>
+  <g transform="rotate(14 512 512)">
+    <g data-lod="glyph mark plate" fill="none">
+      <path d="M200 336H360M664 336H824M200 632H360M664 632H824" stroke="#D48C0D" stroke-width="84"/>
+      <g fill="#EB471D">
+        <rect x="80" y="256" width="132" height="160" rx="60"/>
+        <rect x="812" y="256" width="132" height="160" rx="60"/>
+        <rect x="80" y="552" width="132" height="160" rx="60"/>
+        <rect x="812" y="578" width="132" height="108" rx="50"/>
+      </g>
+      <path fill="#3566C7" d="M280 130Q395 137 439 77Q504 24 586 74Q630 128 740 126Q686 257 686 444V636C686 700 672 712 672 764V976H352V768C352 693 325 679 325 631V419Q330 260 280 130Z"/>
+      <path fill="#2A4F9A" d="M352 832H672V976H352Z"/>
+      <path fill="#FFC83D" d="M352 768H672V832H352Z"/>
+      <path d="M416 336L479 768V976M608 336L546 768V976" stroke="#FFF4DC" stroke-width="36" stroke-linejoin="round"/>
+      <path d="M377 632L398 768V976M636 632C715 675 562 694 626 771V976" stroke="#FFF4DC" stroke-width="32"/>
+      <circle fill="#FFBD32" cx="416" cy="336" r="56"/>
+      <circle fill="#FFBD32" cx="608" cy="336" r="56"/>
+      <circle fill="#FFBD32" cx="377" cy="632" r="45"/>
+      <circle fill="#FFBD32" cx="636" cy="632" r="45"/>
+    </g>
+    <g data-lod="mark plate" fill="none">
+      <path d="M402 140Q446 128 476 96Q512 80 548 96" stroke="#ACC6F3" stroke-width="16" stroke-linecap="round"/>
+      <path d="M298 294V378M724 294V378M301 590V674M704 590V674" stroke="#B56F00" stroke-width="22"/>
+      <path d="M352 893H383M413 893H463M493 893H530M561 893H610M642 893H672" stroke="#FFC83D" stroke-width="12"/>
+      <g stroke="#FFF7D0" fill="#AD5B25" stroke-width="14">
+        <circle cx="416" cy="336" r="39"/>
+        <circle cx="608" cy="336" r="39"/>
+        <circle cx="377" cy="632" r="33"/>
+        <circle cx="636" cy="632" r="33"/>
+      </g>
+      <path d="M401 333L431 330M595 347L617 322M363 618L387 647M620 636L651 629" stroke="#FFCE5F" stroke-width="14"/>
+      <path d="M114 308V360M846 308V360M114 604V656M846 606H910" stroke="#FFB09E" stroke-width="18" stroke-linecap="round"/>
+      <path d="M842 656H914" stroke="#B82A18" stroke-width="22" stroke-linecap="round"/>
+    </g>
   </g>
 </svg>

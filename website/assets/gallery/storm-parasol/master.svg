@@ -1,9 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="stained-glass">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
   <title>Storm Parasol</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" fill-rule="evenodd" d="M132 504Q190 174 514 164q268 10 378 276L742 598H560v166q0 72 76 42l42 88q-254 88-254-130V598H246L132 504Zm120-58 102 72h120V284Q326 304 252 446Zm302-160v232h134l90-94q-78-108-224-138Z"/>
-    <path fill="#7658D8" d="M252 446q74-142 222-162v234H354Z"/>
-    <path fill="#E96391" d="M554 286q146 30 224 138l-90 94H554Z"/>
+  <desc>Snow piles into a mountain on one side of a parasol. Footprints climb to the peak and ski tracks run down the far side to a tiny skier.</desc>
+  <g data-lod="glyph mark plate">
+    <g fill="none" stroke-width="92" stroke-linecap="round">
+      <path stroke="#FFA51F" d="M540 560L492 800Q470 912 365 906Q255 898 258 790"/>
+      <path stroke="#E0530A" d="M365 906Q255 898 258 790"/>
+    </g>
+    <path fill="#6251FE" d="M72 545C100 350 300 245 520 255C760 265 930 430 945 665Q872 590 755 700Q645 565 520 678Q410 530 290 640Q200 490 72 545Z"/>
+    <path fill="#4744C8" d="M520 678Q410 530 290 640Q330 420 520 255ZM945 665Q872 590 755 700Q740 450 520 255C760 265 930 430 945 665Z"/>
+    <path fill="#4D96DB" d="M148 401Q192 293 330 250Q495 196 585 88Q622 46 660 86Q763 206 826 255C907 323 927 414 921 518Q872 493 813 489Q737 531 668 488Q534 410 444 424Q381 430 328 399Q256 350 148 401Z"/>
+    <path fill="#3775C1" d="M642 73Q652 77 660 86Q763 206 826 255C907 323 927 414 921 518Q872 493 813 489L779 410L700 330L680 210Z"/>
+    <path fill="#BFE8FF" d="M566 143Q597 104 619 138L648 209L600 289L534 272L458 343L341 351Q517 255 566 143Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g fill="#143063">
+        <path transform="translate(245 325) rotate(-12)" d="M-17-8H-7V8H-17Q-22 0-17-8ZM-2-8C10-13 21-12 21 0S10 13-2 8Z"/>
+        <path transform="translate(312 342) rotate(-8)" d="M-17-8H-7V8H-17Q-22 0-17-8ZM-2-8C10-13 21-12 21 0S10 13-2 8Z"/>
+        <path transform="translate(365 290) rotate(-21)" d="M-17-8H-7V8H-17Q-22 0-17-8ZM-2-8C10-13 21-12 21 0S10 13-2 8Z"/>
+        <path transform="translate(432 290) rotate(-20)" d="M-17-8H-7V8H-17Q-22 0-17-8ZM-2-8C10-13 21-12 21 0S10 13-2 8Z"/>
+        <path transform="translate(474 232) rotate(-40)" d="M-17-8H-7V8H-17Q-22 0-17-8ZM-2-8C10-13 21-12 21 0S10 13-2 8Z"/>
+        <path transform="translate(534 222) rotate(-37)" d="M-17-8H-7V8H-17Q-22 0-17-8ZM-2-8C10-13 21-12 21 0S10 13-2 8Z"/>
+        <path transform="translate(552 157) rotate(-45)" d="M-17-8H-7V8H-17Q-22 0-17-8ZM-2-8C10-13 21-12 21 0S10 13-2 8Z"/>
+        <path transform="translate(599 140) rotate(-46)" d="M-17-8H-7V8H-17Q-22 0-17-8ZM-2-8C10-13 21-12 21 0S10 13-2 8Z"/>
+      </g>
+      <path stroke="#173F83" stroke-width="13" d="M642 111C621 290 739 281 763 427M667 135C680 239 772 248 812 450"/>
+      <path stroke="#BDE9FF" stroke-width="17" d="M550 330L603 364L647 355L679 393L696 397"/>
+      <path stroke="#102758" stroke-width="16" d="M746 431L877 479Q897 486 897 462"/>
+      <g transform="translate(-191 -112) scale(1.2)">
+        <path stroke="#102758" stroke-width="22" d="M837 478L866 433L812 422"/>
+        <path stroke="#F51238" stroke-width="34" d="M812 422L836 376"/>
+        <path stroke="#FFDC6D" stroke-width="12" d="M829 378Q788 347 742 384"/>
+        <path stroke="#102758" stroke-width="12" d="M829 389L858 403L871 389"/>
+      </g>
+      <path stroke="#8C7BFF" stroke-width="16" d="M298 610Q320 520 372 466M518 645Q522 550 515 452M753 668Q748 600 737 536"/>
+      <path stroke="#FFD88A" stroke-width="16" d="M494 705L473 798Q462 850 428 870"/>
+    </g>
+    <circle cx="822" cy="303" r="25" fill="#102758"/>
+    <path fill="#FCE494" d="M822 298H843V309H822Z"/>
   </g>
 </svg>

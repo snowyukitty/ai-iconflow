@@ -1,11 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="cut-paper">
-  <title>Quest Satchel</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#D9A73E" d="M210 390h604v390q0 72-72 72H282q-72 0-72-72Z"/>
-    <path fill="#191A20" d="M278 358q32-186 234-186t234 186h-100q-26-92-134-92t-134 92Z"/>
-    <path fill="#F4C85A" d="M170 348h684v272l-192 72-150-64-150 64-192-72Z"/>
-    <path fill="#FF5A4F" d="m512 628 92-40v156H420V588Z"/>
-    <path fill="#FFF4E8" d="M662 348h192v160l-128-40Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>The next pass</title>
+  <desc>A mountain route stitched into the flap of a canvas satchel ends exactly where its clasp lifts.</desc>
+  <g data-lod="glyph mark plate" transform="rotate(-12 512 512)">
+    <path fill="none" stroke="#DA7733" stroke-width="103" d="M183 483Q181 481 310 241C475 -29 745 21 862 565"/>
+    <path fill="#9E3835" d="M540 94C686 117 786 303 841 470L772 460Q703 232 540 94"/>
+    <path fill="#ECAD44" d="M222 277L281 173L406 247L348 341Z"/>
+    <path fill="#512C4E" d="M158 425Q210 355 733 393Q922 413 927 556L887 764Q844 927 512 932Q103 931 113 653Z"/>
+    <path fill="#77355E" d="M144 480Q338 435 776 506L774 800C771 901 348 959 190 814Q119 731 144 480Z"/>
+    <path fill="#8F426C" d="M113 459Q106 347 334 366L683 387Q812 395 812 477L789 606Q775 692 538 726L348 717Q119 665 116 538Z"/>
+    <path fill="#FFA86F" d="M139 577L301 450L392 515L570 402L768 548Q748 676 550 690L323 691Q161 653 139 577Z"/>
+    <path fill="#C14D59" d="M166 606L268 548L411 640L649 491L773 551Q737 709 495 712Q240 684 166 606Z"/>
+    <path fill="#FFF3C9" d="M381 701Q491 649 432 585Q389 550 498 514Q599 478 554 426Q662 469 517 537Q465 554 543 587Q573 633 494 699Z"/>
+    <path fill="#BC522E" d="M372 704H522L511 814L436 860L371 805Z"/>
+    <rect x="352" y="659" width="191" height="118" rx="30" fill="#FABE67"/>
+  </g>
+  <g data-lod="mark plate" transform="rotate(-12 512 512)">
+    <path fill="none" stroke-linecap="round" d="M163 666Q203 728 310 744M581 752Q722 740 774 690" stroke-dasharray="12 24" stroke="#EBA97C" stroke-width="16"/>
+    <path fill="#FEF2C9" d="M479 459L570 402L650 461L608 446L570 460L546 433Z"/>
+    <path fill="none" d="M849 488Q903 541 853 664L829 765" stroke="#AF7293" stroke-width="17"/>
+    <path fill="#722640" d="M379 692H516V745H379Z"/>
+    <path fill="#FABE67" d="M432 718H462V755H432Z"/>
+    <path fill="#722640" d="M262 266L293 217L360 257L332 299Z"/>
   </g>
 </svg>

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "2e79a8bb3afcdbcb7765b6413960dd5b2178ccf02c1bb255e9acb9bb458b1c30",
-  "contract_sha256": "7e8c6f3afb7ca3fa4cdaca9d9d7b9660dcc9607125c6cfa5f3676de16652d209",
+  "source_sha256": "620a8d83b5040ef0f516c36f1839b1d032934bc1c3662cedd9d7cac881582e47",
+  "contract_sha256": "160c5531fa739ca8dbea7de1b9a7b021bef1612db83698a23fb79c47324b10dc",
   "project": "Tidepool anemone",
   "user_job": "observe",
   "essence": "pulse",
-  "personality": "specific, clear, crafted",
-  "signature_device": "tentacle starburst",
+  "personality": "tidal, glowing, alert",
+  "signature_device": "At the first rush of the tide the long tentacles lift off together while the foot holds fast",
   "cliches": [
     "generic flower"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#1E5961",
-    "background_color": "#D76D51",
+    "theme_color": "#791851",
+    "background_color": "#F2F5EF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "92c6f5c92f93ed70e85c90f2bb13d4e75139bfb57234751b050542ce8221af60",
+    "artifact_digest": "13be48f0c186f431b87bc9481632306e7547ecbe18a121996709df6e1ccea400",
+    "provenance_digest": "247b26da52124b1ee3df45042ec8d3749c25b28bd7d3ba4469545cd85fe8ac88",
+    "files": {
+      "favicon.svg": {
+        "content": "620a8d83b5040ef0f516c36f1839b1d032934bc1c3662cedd9d7cac881582e47",
+        "sha256": "5d83e9e92ab094f8984ba51c3269e3e0ebb2e8d3f85edb724ca32f4e70926f35"
+      },
+      "favicon.ico": {
+        "content": "04965b83b63a0b3dde88317873361fbeda5ec93b4a4b56b7c2c7c23d57c8850d",
+        "sha256": "d295bca1e47cada4fb1d3ef30027ad680e3c885d3bd4732a04c43453211161e9"
+      },
+      "apple-touch-icon.png": {
+        "content": "9bb3f2cf037dad2802b73cb26fcf5d96b769c8f5c1979e4583741356140e966d",
+        "sha256": "92c581c4edd2490d3f53ca9351db3d03e4dedbb1695c486cc5b3d1d6417b6b91"
+      },
+      "icon-192.png": {
+        "content": "739294aceed9f31464f9c8b28784161786b2eb1e355b285728da8c34fa88d62b",
+        "sha256": "afa951e1357e53576e7c9918242754c21cc3803002ee6486b2b03fbaef41df0b"
+      },
+      "icon-512.png": {
+        "content": "5db5b5a881d5aaf63aaa116b8dac86d7b600a4c36396d2439ec408c36ff37d51",
+        "sha256": "ba02bcc735f3e70e6fba507e5703bb540c92fad729f2dfc5981d5ecb64a58a43"
+      },
+      "icon-512-maskable.png": {
+        "content": "fb7b661e3d0a1e3203149566066f78580bf31914e32e66a66a76703f1ed52ba9",
+        "sha256": "94944768ea8bf160d6ee1d4a1e4027f7eddf88496a376988004bf9cd2a3cb009"
+      },
+      "site.webmanifest": {
+        "content": "2f38721ab6ddbc1169c090420a53719ca258e182bdb897a1a883d53e596ff2cb",
+        "sha256": "a97705d28e355b857ae465761a6cb47af053df154ab69ef28df3cdae9bd808b1"
+      },
+      "favicon-head.html": {
+        "content": "c040b0d844ebad6efdc6f52e03c662c038d80fcabce5bc2b8d8b7ae94071d328",
+        "sha256": "a0589dad9a2354fe3e0f50ba080ca66a8ff811e57f3920473760c712897aab01"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color is the weakest axis, and slightly lighter magenta roots would strengthen the 16px dark version.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Separate waving tentacles above a round coral body read as a sea creature at 16px on both grounds.",
+    "distinctiveness": "The uneven crown of curling arms gives a lively silhouette, and the faceted blue rock is a second discovery.",
+    "balance": "The spread of arms centers well over the low body, and every tip and rock corner sits inside the grey ring.",
+    "color": "Coral and orange glow on white and charcoal, while the magenta roots and navy rock dim on dark.",
+    "scalability": "Tentacles, cup body, dark mouth and blue base persist from 16px to 512px as highlights and body ticks drop away.",
+    "craft": "Tentacle curves and round tips stay smooth when enlarged, though the right front arm meets the rim in a thin pointed sliver."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T06:40:23+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "fccfd36148114ab0cdfc7b75048f34891093b07a02ad103729cf94fcbc085205",
+    "ladder_sha256": "cb45d050254b7b1dbc8e69a126340a920b77ecb4d74d7e38a40dda271942e06b",
+    "targets_sha256": "9ff2bc185019e9b9f963b3572236f724634a267ea4ca9ffbbfafe0b2883f2a6e"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "7fb6553df16e6bdbac19db6bc080195a6fa522a21f393e1eadf0590f2b463f9f",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

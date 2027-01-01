@@ -1,1 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Soil core sampler</title><path fill="#5B5547" d="M278 189h468v105H590v353l132 120-62 76H364l-62-76 132-120V294H278V189Zm178 105h112v377l-56 101-56-101V294Z"/><path fill="#C67E3D" d="M425 568h150v170l-75 112-75-112V568Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>One slice of earth</title>
+  <desc>A steel corer lifts a finger of soil from a field. Inside the tube a piece of root fits the cut ends on the bank.</desc>
+  <g data-lod="glyph mark plate">
+    <path d="M85 680L378 680V874Q507 916 642 874V678L937 676Q910 805 815 855Q721 952 509 952Q297 952 203 855Q113 784 85 680Z" fill="#773A27"/>
+    <path d="M144 783L378 799V874Q507 916 642 874V806L892 782Q868 827 815 855Q721 952 509 952Q297 952 203 855Q165 825 144 783Z" fill="#C96B30"/>
+    <path d="M203 855L378 844V874Q507 916 642 874V854L815 855Q721 952 509 952Q297 952 203 855Z" fill="#FEC563"/>
+    <path d="M89 705Q38 622 82 609L170 654L158 554Q228 552 260 614L309 566L344 629L379 624V724Q243 747 89 705ZM641 684L737 612Q720 522 759 489Q801 540 804 573Q832 514 897 536L871 625L959 594Q958 653 921 701Q810 721 641 736Z" fill="#7CA72D"/>
+  </g>
+  <g data-lod="glyph mark plate" transform="translate(1 14) scale(1 .91)">
+    <path fill="#4A94AF" d="M246 55H786V155H570V223L640 235V569L603 600V639L386 599V235L454 223V155H246Z"/>
+    <path fill="#167796" d="M205 40H363V171H205Q151 100 205 40ZM658 40H820Q870 100 820 171H658Z"/>
+    <path fill="#72BDDF" d="M386 252H555V578L605 590V639L386 599Z"/>
+    <path fill="#C4572A" d="M386 306H549V568H386Z"/>
+    <path fill="#713220" d="M386 283H549V422H386Z"/>
+    <path fill="#9ECF49" d="M386 277H549V319H386Z"/>
+    <path fill="#FFC465" d="M386 501H549V569H386Z"/>
+    <path fill="#265C7A" d="M386 569H549L603 590H386Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <path fill="none" d="M196 733L248 774L377 755M248 774L284 837M389 327L479 341L546 355M476 341L460 420L489 448M643 769L746 749L801 727M703 755L728 787L719 844" stroke="#FFDF94" stroke-width="17"/>
+  </g>
+  <g data-lod="mark plate" transform="translate(1 14) scale(1 .91)">
+    <path stroke="#A3DDDD" stroke-width="19" d="M231 82V134M287 82V134M735 82V134M786 82V134"/>
+    <path d="M566 312H638M581 376H638M566 440H638M581 504H638" stroke="#153E5D" stroke-width="22"/>
+    <path d="M479 159V219" stroke="#C6EEF8" stroke-width="24"/>
+  </g>
+</svg>

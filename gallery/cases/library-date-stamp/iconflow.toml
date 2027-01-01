@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for neighborhood library"
 user_job = "circulate shared books through a visible borrowing ritual"
 essence = "circulation"
-personality = ["specific", "clear", "crafted"]
+personality = ["forceful", "familiar", "resonant"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#5954AC", "#DB2038", "#FFD49C", "#EB751F", "#231748"]
 cliches = ["an open book or reading glasses"]
-signature_device = "A 160-unit coral ink face offsets the heavy stamp foot."
-device_family = "object-silhouette"
-device_detail = "A 160-unit coral ink face offsets the heavy stamp foot."
-concept_lens = "specific-object"
+signature_device = "A librarian stamps a book so firmly that the red impression reaches the back cover, a little fainter with each page"
+device_family = "physical-contrast"
+device_detail = "A broad red grip and a single bright window press straight down onto the cream stripe of the pages"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#5954AC"
+background_color = "#FFF8DE"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.757
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

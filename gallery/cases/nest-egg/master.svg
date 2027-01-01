@@ -1,1 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Woven nest and egg</title><path fill="#805B42" d="M169 665c57-143 174-220 343-220s286 77 343 220c-85 102-200 157-343 157s-258-55-343-157Zm130 9c66 54 138 80 213 80s147-26 213-80c-73-38-141-57-213-57s-140 19-213 57Z"/><path fill="#E5B74F" d="M412 571c0-78 43-125 100-125s100 47 100 125c0 38-15 68-46 89h-108c-31-21-46-51-46-89Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Tucked in</title>
+  <desc>A blue egg rests against a single feather. One last strand of grass holds the quill in place.</desc>
+  <g id="rim" transform="translate(0 274) scale(1 .63)">
+    <path data-lod="glyph mark plate" fill="#9c5840" d="M99 571Q76 279 241 232L325 211Q636 388 838 401L879 424Q1011 747 549 876Q122 828 99 571Z"/>
+    <path fill="#442935" d="M129 475C151 218 694 328 885 441Q947 588 650 709C370 784 95 670 129 475Z"/>
+    <path fill="#c38357" d="M114 247Q339 149 536 270Q338 218 134 331Z"/>
+    <path fill="#e3a16e" d="M665 396L895 370L831 445Z"/>
+    <path fill="#995033" d="M228 417L137 190L62 165L59 116L105 129L61 37L113 23L164 116L217 72L251 113L181 175Z"/>
+  </g>
+  <g id="egg" transform="translate(37 31) rotate(-10 434 383)">
+    <path fill="#41adbb" d="M209 434C243 277 429 100 538 144C680 206 693 512 534 637C362 725 171 608 209 434Z"/>
+    <path fill="#8deee2" d="M209 434C243 277 429 100 538 144C656 269 494 569 314 558Q187 537 209 434Z"/>
+    <path data-lod="mark plate" transform="translate(-29 -11)" fill="#217586" d="M342 430C316 414 341 370 371 389C398 410 374 446 342 430ZM296 484Q291 465 317 459Q343 490 312 498ZM432 501C442 480 466 482 466 508Q455 529 432 501ZM405 448Q392 438 415 422Q445 432 417 449ZM445 255Q446 235 467 244Q467 266 445 255ZM327 335Q337 314 353 331Q345 354 327 335Z"/>
+  </g>
+  <path id="back-strand" transform="translate(0 55) scale(1 .90)" fill="#9b5a3e" d="M131 484Q460 775 926 481Q824 936 433 868Q112 798 131 484Z"/>
+  <g id="feather" transform="translate(23 -3) rotate(6 658 594) translate(661 669) scale(1 1.10) translate(-661 -669)">
+    <path fill="#cca976" d="M427 669C532 617 544 536 580 442L612 493L612 400Q664 318 818 236Q866 379 773 466L716 500L776 493Q672 665 427 669Z"/>
+    <path fill="#ffe5ac" d="M427 669C532 617 544 536 580 442L612 493L612 400Q664 318 818 236Q727 541 427 669Z"/>
+    <path fill="#915942" d="M807 259Q738 571 373 712L314 709Q684 550 807 259Z"/>
+  </g>
+  <g id="weave" transform="translate(0 65) scale(1 .90)">
+    <path fill="#844730" d="M49 463Q329 753 926 581L815 787Q362 981 105 592Z"/>
+    <path fill="#e9ad71" d="M40 391Q267 681 856 651L796 714Q322 780 49 463Z"/>
+    <path fill="#b26e49" d="M127 771Q629 767 969 374L957 472Q782 805 164 832Z"/>
+    <path fill="#d58a49" d="M151 695Q489 858 959 679L872 772Q431 901 151 695Z"/>
+    <path fill="#ad6040" d="M38 564Q435 818 735 875L605 899Q219 843 38 564Z"/>
+    <path data-lod="mark plate" fill="#f7c990" d="M554 690Q766 618 914 486Q834 609 554 690Z M119 607L153 624L153 593L176 608L183 640L296 727Q154 667 119 607Z"/>
+  </g>
+</svg>

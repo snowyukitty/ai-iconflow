@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "75fb8e9a84c9e43fbcb58361a1537a00e1e7a1881be2343d2a5b29192b672bd1",
-  "contract_sha256": "085e70b6ca667394071641938803cfd894d45091fbbdeff8039791270c34d543",
+  "source_sha256": "be8e02ea9f279fd984513863e6a2882cc1d705579ae4085f73432a2b3a248e7f",
+  "contract_sha256": "2dac5810c67b7fab8fa8059d4420b351ea3588ce5d93f34734ced937fd1f8c73",
   "project": "Accordion Bellows",
   "user_job": "mark where a phrase should expand and contract",
   "essence": "breathe",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one off-axis bellows fold opens twice as wide as the rest",
+  "personality": "festive, rhythmic, expansive",
+  "signature_device": "Three paper dancers take each other by the hand when the bellows of an accordion open",
   "cliches": [
     "note",
     "lungs",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#7894F2",
+    "theme_color": "#D91832",
+    "background_color": "#FFF5DB",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.782
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "f0fe5a75dd02e1db174ff107bfab1ebaeafa0bbf65b152b5a7f3bea3250985ca",
+    "artifact_digest": "fe33c93c8a2a0a9c3f852e50a9b2df0c5691a97be9972e3d115196c140f4f2e3",
+    "provenance_digest": "c2d04e5099b7f79b0296352716b441e8c3282885dfd67b56626eb37378c1f03f",
+    "files": {
+      "favicon.svg": {
+        "content": "be8e02ea9f279fd984513863e6a2882cc1d705579ae4085f73432a2b3a248e7f",
+        "sha256": "3cfdb9758460d85a3fc8dba5c476439426d514c20a4e321531bc0a9a9da5aea5"
+      },
+      "favicon.ico": {
+        "content": "2b8dc4ea575789d81ef29e668ea96546442a757a4e804a0af80366869926dfd8",
+        "sha256": "63834405fe9499f9ce2c16b00f82d36ce638d1733db46d1dab9fb28d297e58e9"
+      },
+      "apple-touch-icon.png": {
+        "content": "6a4ae3c6ce33bc01ca367502a033c88c53965144a3520c8e4b2c260867eb7564",
+        "sha256": "e9bf2e67bdc401eb091d0c14632d42fe7b4d49f3c1909d21fe9a98d2df44ddac"
+      },
+      "icon-192.png": {
+        "content": "eca8db8beaf517040555a91344248f96442fb811e5e5bda442d6acf87af7b6a8",
+        "sha256": "e900d326904ba93779274d9cc9634ad93096d937d5e2c6c791ac5dae8027c0fb"
+      },
+      "icon-512.png": {
+        "content": "ab7b7a3c9ce609a262b9d113f4e0ed049844b4195b979c4d888acb615e673dd2",
+        "sha256": "1c8e7cb6e3c5f9626fef9ea5cef53d61532892833714c3b55fb2b8f7a3578295"
+      },
+      "icon-512-maskable.png": {
+        "content": "70913d1399a55043c8c8a2c07c74695ba5d0a7f2434709115c19c18817b58a74",
+        "sha256": "66094347f81b0476f07788377d35307465deb120872f7eea7d0c4cf1faf2d7d1"
+      },
+      "site.webmanifest": {
+        "content": "b392a6a56a6a0af7c7ac809781d6507f46b37522986662abc56f5915a2457c93",
+        "sha256": "85cfae7a666d68a7fd0ccd7c7c135c5c52854b7b4ed2dbde4e9f72d79160e918"
+      },
+      "favicon-head.html": {
+        "content": "d3d275c1da410c3d5fbb7b18284c4ff5e816d554ef3e3523e99bff456ccdb6f7",
+        "sha256": "a0e321ab0e3f3d6d9f6148ba095f52a2e61de294158c9644138cf1e936e78536"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is legibility, and thickening the right red keyboard rail would sharpen the 16px edge on white.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Red ends, teal pleats, and dark keys read as an accordion at 16px on light and dark.",
+    "distinctiveness": "Jagged bellows peaks form an unmistakable silhouette, enriched by three linked paper-doll figures across the pleats.",
+    "balance": "The accordion stays inside the safe ring unclipped, with taller right keyboard corners near the edge.",
+    "color": "Crimson, teal, and cream contrast strongly, with the right rail softening on white and dark pleats dimming on charcoal.",
+    "scalability": "The same accordion holds across all sizes with matched pleats, revealing the paper dolls at larger sizes.",
+    "craft": "Sharp folds, tapered cases, and creased dolls look crisp magnified, with the leftmost head grazing the bass edge."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T12:53:44+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "42b4e293934d2508a680a99e3c8b8eafeafa8ce4fa24b16d94135d146999f7fd",
+    "ladder_sha256": "3c4c7705048616451c8d263fee15edc86ac917c02215658bf5195dc3c7b91a3a",
+    "targets_sha256": "4fb1f244a17f5d448bea4029df72576f1536fd293f5503b8628837de1dfe2c51"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "6e414b1b8bd629d91e825e0cc73d61c625a2877e6e8b26d3fc0725c679edb387",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

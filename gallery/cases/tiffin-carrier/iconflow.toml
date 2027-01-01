@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for family meals"
 user_job = "carry a multi-course family meal without disposable packaging"
 essence = "provision"
-personality = ["specific", "clear", "crafted"]
+personality = ["generous", "packed", "bright"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#3F607F", "#0BA68A", "#FFB827", "#58A336"]
 cliches = ["a lunchbox with utensils"]
-signature_device = "A 168-unit full-height coral latch locks all three tiers."
-device_family = "object-silhouette"
-device_detail = "A 168-unit full-height coral latch locks all three tiers."
-concept_lens = "specific-object"
+signature_device = "Lunch spills out of its neat steel frame as the banana leaf opens over both sides of a stack of enamel tins"
+device_family = "physical-contrast"
+device_detail = "A rigid handle holds two bands of enamel together as a green leaf sticks out on each side"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#3F607F"
+background_color = "#FFF7DE"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.78
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

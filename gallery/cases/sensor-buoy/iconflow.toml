@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for technology"
 user_job = "see whether a remote field sensor is anchored and reporting"
 essence = "report"
-personality = ["specific", "clear", "crafted"]
+personality = ["tense", "stubborn", "buoyant"]
 
 [design]
-palette = ["#FFF4E8", "#191A20"]
+palette = ["#008996", "#077488", "#FFD123", "#EE3A12", "#FF5A2E"]
 cliches = ["wifi bars", "antenna tower", "map pin", "cloud", "generic status dot"]
-signature_device = "the anchor line returns into the buoy body as one broad reporting loop"
-device_family = "path-relationship"
-device_detail = "the anchor line returns into the buoy body as one broad reporting loop"
-concept_lens = "specific-object"
+signature_device = "The taut chain of a sensor buoy leads to the one rubber plug keeping the sea from draining away"
+device_family = "dual-reading"
+device_detail = "A bright yellow ball holds a tilted red and white beacon steady as a wave breaks overhead"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#FFF4E8"
-background_color = "#191A20"
+theme_color = "#008996"
+background_color = "#FCF8E0"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.799
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "dbf7cb9c8464568b3190ddeddea6e56bc89bcca590989c2c999c5c7e793a635e",
-  "contract_sha256": "a7007aa922752dc7d13c3e1efc98a04cd451b40094abe51e803c38b105a98562",
+  "source_sha256": "0296f309c6e717cfcf056b99837a2ae89c6cfc3a573328088c5ce32a1b7336bf",
+  "contract_sha256": "ab973620e25875f1a0f224329dbe112ca9442fdd1a9daa6a32b0d9810953a7c4",
   "project": "Woven nest and egg",
   "user_job": "protect",
   "essence": "hatch",
-  "personality": "specific, clear, crafted",
-  "signature_device": "egg breaks the rim",
+  "personality": "quiet, sheltered, tactile",
+  "signature_device": "One last strand of grass pins a feather beside a blue egg",
   "cliches": [
     "generic nest circle"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#805B42",
-    "background_color": "#E5B74F",
+    "theme_color": "#41ADBB",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.77
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "57da1656105f706c71fbb2f67a1bbc2963a67bace7305dd48f8845c63f0a4047",
+    "artifact_digest": "b8640f32aca8a766cbe73ea9bff04220cc897e42104495d93ba615fa8d61e552",
+    "provenance_digest": "61e5afad515858ab20012cc658c5e1e9ac44f61fdbc1aff11cc454d3bd1347f7",
+    "files": {
+      "favicon.svg": {
+        "content": "0296f309c6e717cfcf056b99837a2ae89c6cfc3a573328088c5ce32a1b7336bf",
+        "sha256": "7b15aedeb93ded18c7d2b5a66122734340fd3ec03fa633da1d65b78dc9890983"
+      },
+      "favicon.ico": {
+        "content": "eec4681a23069e81c8896492360c89ce6a5871f3da983e39fb2c129c7c10cc45",
+        "sha256": "caf554ad49489756dffb96bc605b9dfaaf502140b004088675c3cde209cd203c"
+      },
+      "apple-touch-icon.png": {
+        "content": "60ef9052e0822192942f034f9b8affcc60f3468105ca7c1c0f68a02f0f0ba265",
+        "sha256": "0c208772a677b00d5f7fbb36d448869cd186150c9e0cad937d7ae4dbed9c8fb8"
+      },
+      "icon-192.png": {
+        "content": "04e3b18294ccc3a14c45be95bb03ecaa83fbadb933b00db2ed20afd496109b57",
+        "sha256": "1fbef049feba89eabf945c781133140912d1eb315a9232fe357553f5689ba03c"
+      },
+      "icon-512.png": {
+        "content": "e475e7f09295ac4298902c68cabc276ea5a5c0f59fad0e591f4cd2559f6f1acc",
+        "sha256": "35676418775f157a4d9c7e11dcee7c654d850f84eb130f80e40912e06c35f178"
+      },
+      "icon-512-maskable.png": {
+        "content": "64ea28b451a82acfddc16c0c2557fecad5c0f452bf63b457e5e5b2eab007eb57",
+        "sha256": "f8317a6c2314b385f329fe72b93f73242443dcd17beba69623986beb42447e36"
+      },
+      "site.webmanifest": {
+        "content": "a092660ff41735be351c269ee7593000b0fca0dd064d74290a07f4e7dc1c5681",
+        "sha256": "c7ad0daa75f908e7ca56a9d37978a0c4381cd11e9712cbb537fe41470d61dd50"
+      },
+      "favicon-head.html": {
+        "content": "bdb45c64da9b51e7f71c0fc7b610db0924c097811d822574ea79d6346a2c7427",
+        "sha256": "5b5523b420be63d4e5d5b1f2f2210162cc841fbed324712678df6c7c0763cfd7"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is distinctiveness because an egg in a nest is a familiar subject. The decisive visible change is the large tilted cyan egg that replaced the old eye-like outline.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The cyan oval sits in a brown bowl and reads as an egg in a nest at native size on both grounds.",
+    "distinctiveness": "The forked twig and the cream feather shape break the bowl outline and give a second thing to find after the egg.",
+    "balance": "The egg anchors the centre while the twig and feather tips stay just inside the safe circle.",
+    "color": "Cyan stands out on white and charcoal, though the darkest straw sinks slightly into near-black.",
+    "scalability": "The egg, bowl and feather persist on every rung and only the speckles drop out at the smallest.",
+    "craft": "Straw ends are crisp and tapered, with a few crowded slivers along the lower rim."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T01:38:05+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "62413b7c22788497b49f0657dc8397a2212684a4bd503b0d28b97f99451cc50a",
+    "ladder_sha256": "5307fd2e3fdf0fdbfe4e1b0991631fbe762bf166220efa249ba2cabd70aaf4a2",
+    "targets_sha256": "b1dfc8ea11720ade4a5c6eed0cf74749d56a4e1c4c8a4e4a2dde2c89cfe664a9"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "48d58a352067ca7d8573bc5256fa1ebef5f993004b7fa7b82b1644629374a96d",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

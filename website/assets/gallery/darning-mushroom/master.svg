@@ -1,5 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Darning mushroom</title><desc>A wooden mending mushroom with a visible darned cap sector.</desc>
-  <path d="M510 116c-225 0-376 158-376 358h282v104c0 108-48 168-96 250-30 51 15 80 190 80s220-29 190-80c-48-82-96-142-96-250V474h282c0-200-151-358-376-358Z" fill="#25243A"/>
-  <path d="M628 153c126 42 217 145 251 279H695c-8-112-34-201-67-279Z" fill="#F05D52"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>A secret in the stem</title>
+  <desc>A lacquered darning mushroom lifts its red cap to let a needle out of the wooden handle. The thread has already found the groove.</desc>
+  <g data-lod="glyph mark plate">
+    <g transform="translate(-37 23)">
+      <path fill="#B45629" d="M382 600H614C537 765 620 779 624 888C612 995 381 1003 372 888C380 784 447 772 392 600Z"/>
+      <path fill="#E29D5A" d="M379 568H595C480 747 586 810 566 908C547 977 374 967 372 888C380 784 447 772 388 568Z"/>
+      <ellipse fill="#945129" cx="491" cy="595" rx="128" ry="60"/>
+      <ellipse fill="#473044" cx="491" cy="592" rx="81" ry="33"/>
+    </g>
+    <path d="M764 444Q758 519 701 554" fill="none" stroke="#075D61" stroke-width="28" stroke-linecap="round"/>
+    <g transform="translate(456 603) rotate(-29) scale(1.19 .81)">
+      <path fill="#88AAC1" stroke="#415B7C" stroke-width="24" stroke-linejoin="round" d="M-6 -8L257 -45C383 -62 393 68 255 46L9 12Z"/>
+      <path fill="#273250" d="M204 0L274 -22C356 -36 357 34 276 25Z"/>
+    </g>
+    <g transform="rotate(-12 441 350) translate(20 -34)">
+      <path fill="#D72A31" d="M78 387C73 9 752 9 809 387Q543 466 78 387Z"/>
+      <ellipse cx="444" cy="387" rx="366" ry="45" fill="#983529"/>
+      <path fill="#E3A058" d="M359 391Q439 406 519 391V481Q457 500 359 480Z"/>
+    </g>
+    <path d="M115 364Q469 351 748 231C1002 123 973 705 819 500Q790 456 765 432" fill="none" stroke="#009784" stroke-width="40" stroke-linecap="round"/>
+  </g>
+  <g data-lod="mark plate">
+    <g transform="rotate(-12 441 350) translate(20 -34)" fill="#FFF0CC">
+      <ellipse cx="472" cy="174" rx="64" ry="32"/>
+      <ellipse cx="236" cy="250" rx="38" ry="28"/>
+      <ellipse cx="657" cy="263" rx="38" ry="26"/>
+      <path fill="none" d="M359 428L518 405M359 457L518 431M384 480L518 458" stroke="#99502C" stroke-width="13"/>
+    </g>
+    <path fill="none" stroke="#E8EFF0" stroke-width="10" transform="translate(456 603) rotate(-29) scale(1.19 .81)" d="M43 -6L270 -33"/>
+    <path transform="translate(-37 23)" fill="none" stroke="#C3713F" stroke-width="10" d="M436 674C481 757 354 870 459 928M471 765C443 804 409 906 467 909Q501 898 484 871C461 850 476 822 484 793M462 867L464 879"/>
+  </g>
 </svg>

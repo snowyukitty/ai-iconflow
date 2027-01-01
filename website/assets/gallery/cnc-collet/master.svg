@@ -1,10 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="isometric">
-  <title>CNC Collet</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" fill-rule="evenodd" d="m512 142 338 194v390L512 882 174 726V336l338-194Zm0 156L310 414v222l202 92 202-92V414L512 298Zm0 112 104 60v118l-104 48-104-48V470l104-60Z"/>
-    <path fill="#5177E8" d="m512 202 278 160-128 74-150-86-150 86-128-74Z"/>
-    <path fill="#7894F2" d="m234 362 128 74v240l150 68v78L234 694Z"/>
-    <path fill="#FF5A4F" d="m662 436 128-74v332L662 752Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Collet Driving a Cutter Through Brass</title>
+  <desc>A steel spring collet with opposing slots holds a blue bit steady while chips fly from a brass block.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#FFA41D" d="M143 745H410L512 848L614 745H881V864L795 916H229L143 864Z"/>
+    <path fill="#BB4B03" d="M143 839H440L512 873L584 839H881V864L795 916H229L143 864Z"/>
+    <path fill="#103E76" d="M410 415H614V752L512 848L410 752Z"/>
+    <path fill="#67BDFF" d="M410 541L614 492V557L410 632ZM410 721L614 616V706L458 797L410 752Z"/>
+    <path fill="#F38B0C" d="M155 687C196 615 150 592 85 512L166 427C268 522 328 596 249 687ZM708 604L880 466L927 588L772 671Z"/>
+    <g transform="translate(-115 -39) scale(1.032 .891)">
+      <path fill="#8FB6D8" d="M422 132H794L854 368H792V432H864V488L776 552H440L352 488V432H424V368H362Z"/>
+      <path fill="#1E548B" d="M486 132V430a42 42 0 0 0 84 0V132ZM646 552V254a42 42 0 0 1 84 0V552Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <g transform="translate(-115 -39) scale(1.032 .891)">
+      <path fill="#F1FFFF" d="M442 156H465V368H394Z"/>
+      <path fill="#001E46" fill-opacity=".55" d="M745 132H794L854 368H784Z"/>
+      <path fill="#1E548B" fill-opacity=".4" d="M424 368H792V432H424Z"/>
+      <path fill="#0D1848" fill-opacity=".4" d="M352 488H864L776 552H440Z"/>
+    </g>
+    <path fill="#FFCB30" d="M155 687C188 632 249 641 249 687ZM708 604L880 466L896 507L731 630Z"/>
+    <path fill="#A65514" d="M410 752L512 843L614 752L605 816L512 874L419 816Z"/>
+    <path fill="#FFEB90" d="M143 745H410L433 771H143ZM614 745H881V771H591Z"/>
+    <path fill="#D4760A" d="M301 533L349 524L378 627L343 654ZM643 609L652 543L697 537L668 620Z"/>
   </g>
 </svg>

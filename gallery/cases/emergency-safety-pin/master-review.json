@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "30f1bf7127dbd3042d6df927a1c67539a8711a1a26fdc7011a23c277744f3603",
-  "contract_sha256": "2b50906d2cab6363261b559342af741ff4c90119a5d63398d96af3073a8f810e",
+  "source_sha256": "a87b87de4cc164ed8c5154849b746e1e15421180ec6959707c70ddd044b85675",
+  "contract_sha256": "6bed81a4b32b76191d45e14fd4a89ba0ff228fba2c9744ce04d480bea33f04ab",
   "project": "Emergency Safety Pin",
   "user_job": "make a temporary clothing repair away from home",
   "essence": "rescue",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 216-unit coral coil dominates the lower turn of the pin.",
+  "personality": "quick, bright, curved",
+  "signature_device": "An open safety pin catches a runaway button by one hole",
   "cliches": [
     "a medical cross or generic wrench"
   ],
@@ -15,14 +15,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#355D7C",
+    "background_color": "#FFFAEB",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.769
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "6fbe34abf702cbe2b6ecdeb10e5b46b753dd1da8cb492c1aec06cf62af1e607e",
+    "artifact_digest": "a066a0c5e5007dbc8ed6fb9a13b505d933e683503563de71eaacbef4b3b3c018",
+    "provenance_digest": "dcb5e0a58459fc3c998dad9d4953ca769ec0f4e1f31e308a31b52aa6029c7221",
+    "files": {
+      "favicon.svg": {
+        "content": "a87b87de4cc164ed8c5154849b746e1e15421180ec6959707c70ddd044b85675",
+        "sha256": "59839b65b76a3c53dcd9783a1176af543b12e0091a8de249ed8b9b430dd4909a"
+      },
+      "favicon.ico": {
+        "content": "2164fe711715e913793ab19b0ef037e6a79b2d60056c1ce3a7a218be701ace92",
+        "sha256": "4518e5e7dc83a591737e8f66b648fb42e50c55142a421d1bd9f05806acc29844"
+      },
+      "apple-touch-icon.png": {
+        "content": "241f6c83b48affcd418a5804d1af569aecb4b07cd93b5dbfa2e15db15675c28a",
+        "sha256": "23214e5a5074bd20a8612c01116aa2365089f6a8ff9be903eb7c081cac727d07"
+      },
+      "icon-192.png": {
+        "content": "1491da7a068a16d736e86b9119e6fb5aa0f9ea7e1419114bd621fffdc929ef7e",
+        "sha256": "9345ddfa2e1ff4501b0536941cdbe7c52679a738187486a855277352ff653bae"
+      },
+      "icon-512.png": {
+        "content": "adf581d47e942a595792444ce273699cf9f4e7597e6a71df4c819a211a8ddbc0",
+        "sha256": "4f07fc013d3d4312f16d771d188d3b8f76799762737a25bdb5b41aa446fb0a7d"
+      },
+      "icon-512-maskable.png": {
+        "content": "5f103a83d4644bd14b8041899e1510190fcd584e0393c20630466c47af4f6751",
+        "sha256": "952ed975b8a10a36d7d32657ce191bbc25b3cda2ace4c7e515605d9d5d1652ed"
+      },
+      "site.webmanifest": {
+        "content": "c610b8412d9d192b55b01fa292247601c8f4dd95426a6bcf839d02bcc000d7ba",
+        "sha256": "6242717ddd0a0e50f0547fb22900dc08fd9e91a9118ed3c7ba5c29df5913778c"
+      },
+      "favicon-head.html": {
+        "content": "11bb026c1f1208cc5359df214fd83869c23b57bcd0c260caf4898ed54a945ef4",
+        "sha256": "a016d5db0ec6185ef2062f0c527a088a990902b89b5b70b803e153f2151f3273"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +78,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is legibility, a narrow pass. Thicken and brighten the needle on the 16 rung. The open coil hole is the decisive visible cue.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Coil hole, lower bar, hooked clasp and raised needle survive at 16, though the needle tip fades on both grounds.",
+    "distinctiveness": "An open pin piercing a red button is specific, with the four button holes discovered second.",
+    "balance": "The low steel base supports the rising needle, while the clasp comes close to the safe circle edge.",
+    "color": "Red gives a strong focus on both grounds, while steel highlights pale on white and the needle dims on charcoal.",
+    "scalability": "Pin and button persist on all rungs, with button holes lost at 16.",
+    "craft": "Coil, clasp and needle edges are clean, though the thick arm changes abruptly to a thin needle behind the button."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T02:53:36+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "20dd4deefad01c7d5bfe79f8f4832e2be4749a3de767a8c6f21f277e10841cf5",
+    "ladder_sha256": "a6a3427271337db8ad00ec42458417a1d8e770737ec1e393dd87395435caec6d",
+    "targets_sha256": "05a0e0b3e6a9c0bbe052f577e1a891859932580dde5862e5b6e4d3dda85c805c"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "58df2ebd0c9eae544370b2a9d197c133115785ba4587d18432f314c9127d62f5",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

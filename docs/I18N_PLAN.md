@@ -5,17 +5,34 @@
      with IconFlow are entirely yours. See LICENSES.md section 1. -->
 # Site internationalization plan — five languages
 
-> Status: **Phases A and B are built and deployed (2026-08-21).** All four
-> target languages ship for `/`, `/getting-started/`, `/how-icons-are-made/`,
-> `/archive/` chrome, and the 404 page. Phase C (the 137 archive readings, the
-> gallery collections, per-language social previews) is still open. Languages,
-> in the owner's order: English (source), Spanish, Japanese, Traditional
-> Chinese, Simplified Chinese.
->
-> What shipped, and where it differs from the plan below, is recorded in
-> "Phasing" and "What actually happened" at the end of this document.
+## Current editions
 
-## Goals and non-goals
+The [website notes](../website/README.md#languages) cover the live routes,
+first visits, changes to the language menu and how to rebuild. English,
+Japanese, Traditional Chinese, Spanish and French share the home, Getting
+Started, method, gallery, archive and error pages. Older links to
+`/zh-hans/` move to the equivalent Traditional Chinese route.
+
+A gallery reader can search, filter, compare and inspect each of the 100
+cases in any edition. The name on a drawing stays the same. Its subject,
+purpose, signature, cliché and short descriptions follow the reader's
+language. The original reviews, archive readings and downloadable
+evidence stay as recorded. The additional collections and interactive
+tools remain in English.
+
+For new work, translate the English catalog against the
+[glossary](../website/i18n/GLOSSARY.md). Have another reader check meaning,
+register and the way each translated action fits its control. Test a real
+phone width. A complete catalog can still have a misleading verb, a missing
+qualification or a button that cannot be read.
+
+## Original plan from August 2026
+
+The following records the first rollout and its translation experiment.
+The languages, product availability, fonts and routing in this historical
+plan reflect that work. For current requirements use the sources above.
+
+### Goals and non-goals
 
 - Goal: every public page of `website/` readable in `en`, `es`, `ja`, `zh-Hant`,
   `zh-Hans`, with the same design, the same proofs, and honest copy in each
@@ -26,7 +43,7 @@
   the project language per `AGENTS.md`); machine-translating the 137-entry
   archive readings or the 100 gallery cases on day one (see "phasing").
 
-## URL and routing contract
+### URL and routing contract
 
 - English stays at the root: `/`, `/archive/`, `/getting-started/`, ….
 - Other languages live under a BCP-47 prefix: `/es/`, `/ja/`, `/zh-hant/`,
@@ -42,7 +59,7 @@
   detection). No automatic redirect by `Accept-Language`; at most a one-line
   "This page is available in …" hint driven by the static `hreflang` list.
 
-## Build approach (static, dependency-free, CSP-safe)
+### Build approach (static, dependency-free, CSP-safe)
 
 1. Keep `website/` as the English source of truth.
 2. Add `scripts/build_i18n.py`:
@@ -71,7 +88,7 @@
    styles/scripts, all local references resolving, and the same structured
    data types as its English twin; sitemap contains every language URL.
 
-## Translation process
+### Translation process
 
 - Division of labour (owner's choice): drafts come from three delegated
   models through ATD — Codex (`gpt-5.6-luna` when the route lists it, else
@@ -93,7 +110,7 @@
 - Honesty rules carry over: no invented claims, the same "temporary mark",
   "not on PyPI yet", and clean-room wording in every language.
 
-## Phasing
+### Phasing
 
 1. **Phase A — done.** Build script + catalogs + tests; `zh-Hant` and `ja` for
    `/`, `/getting-started/`, `/how-icons-are-made/`, `/archive/` (UI chrome),
@@ -106,7 +123,7 @@
    gallery collections (`/gallery/`, social signals, emoji matrix), and
    per-language social previews (the text on the image is English today).
 
-## What actually happened
+### What actually happened
 
 - **Keys.** `slug.sha1(text)[:8]`, global across pages, so shared chrome is
   translated once and an English copy edit retires its old translations
@@ -131,7 +148,7 @@
   the Latin display tracking is reset per `:lang()`, and below 560px the
   wordmark gives way to the five-language switcher.
 
-## The four-model benchmark (2026-08-21)
+### The four-model benchmark (2026-08-21)
 
 The first round gave each language to a different model, so "which model
 translates best" was unanswerable — the languages differed as much as the
@@ -179,7 +196,7 @@ because that provider rejects `--effort` for them, so it ran against the raw
 CLI in a sealed directory with the same task and inputs but without ATD's
 contract envelope. Discount its number somewhat; do not discount it to a tie.
 
-## Delegation facts worth not rediscovering
+### Delegation facts worth not rediscovering
 
 - `atd models list --target codex:default` reports the route's advertised
   model, **not** what the CLI accepts. `gpt-5.6-luna` routes fine even though
@@ -191,7 +208,7 @@ contract envelope. Discount its number somewhat; do not discount it to a tie.
   `claude-opus-4-6-thinking`, and ATD always sends one, so those models cannot
   be reached through ATD on this machine.
 
-## Decisions taken (small, by the session agent)
+### Decisions taken (small, by the session agent)
 
 - **No hint banner and no `Accept-Language` redirect.** Language selection is
   by link only, so a shared URL always shows the same page. The switcher sits
@@ -199,7 +216,7 @@ contract envelope. Discount its number somewhat; do not discount it to a tie.
 - **`/gallery/` stays English** in this phase, and translated pages link to it
   at its English URL rather than 404 on a prefixed one.
 
-## Open decisions for the owner
+### Open decisions for the owner
 
 - Whether `/zh-hant/` should be surfaced to Taiwan/Hong Kong visitors by a
   one-line hint banner driven by the static `hreflang` list. Not built: the

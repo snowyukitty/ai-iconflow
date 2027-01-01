@@ -81,10 +81,127 @@ class WebsiteRefinementTests(unittest.TestCase):
             self.assertEqual(page.locator('link[rel="icon"][href="/favicon.svg"]').count(), 1)
             self.assertFalse(errors)
 
+    def test_first_visit_keeps_explicit_choices_queries_and_fragments(self):
+        scenarios = [
+            ("JP", None, "/ja/"), ("TW", None, "/"), ("FR", None, "/"),
+            ("JP", "/", "/"), ("JP", "/es/", "/es/"), ("US", "/fr/", "/fr/"),
+            ("JP", "/zh-hans/", "/zh-hant/"), ("JP", "bad", "/ja/"),
+            ("error", None, "/"), ("after-choice", None, "/"),
+        ]
+        for location, saved, expected in scenarios:
+            with self.subTest(location=location, saved=saved), self.browser.new_page() as page:
+                requests = []
+
+                def trace(route):
+                    requests.append(route.request.url)
+                    if location == "after-choice":
+                        page.evaluate("localStorage.setItem('iconflow-lang', '/')")
+                    route.fulfill(status=503 if location == "error" else 200,
+                                  body="loc=" + ("JP" if location in {"after-choice", "error"} else location) + "\n")
+
+                page.route("**/cdn-cgi/trace", trace)
+                if saved:
+                    page.goto(self.base + "/fr/")
+                    page.evaluate("root => localStorage.setItem('iconflow-lang', root)", saved)
+                suffix = "?from=example%2B1#film"
+                try:
+                    page.goto(self.base + "/" + suffix)
+                except Exception as error:
+                    # A stored locale can replace the initial navigation before load.
+                    if "interrupted by another navigation" not in str(error):
+                        raise
+                page.wait_for_url(self.base + expected + suffix, timeout=5000)
+                self.assertEqual(page.url, self.base + expected + suffix)
+                self.assertEqual(len(requests), int(saved in (None, "bad")))
+                if saved == "/zh-hans/":
+                    self.assertEqual(page.evaluate("localStorage.getItem('iconflow-lang')"), expected)
+
+    def test_language_menu_and_deep_links(self):
+        for width in (320, 1440):
+            with self.subTest(width=width), self.browser.new_page(viewport={"width": width, "height": 680}) as page:
+                suffix = "?from=guide#case-catnap-focus"
+                page.goto(self.base + "/fr/gallery/" + suffix)
+                menu = page.locator(".lang-menu")
+                trigger = menu.locator("summary")
+                self.assertEqual(menu.count(), 1)
+                self.assertTrue(trigger.is_visible())
+                trigger.focus()
+                page.keyboard.press("Enter")
+                self.assertTrue(menu.locator("a").first.is_visible())
+                row = menu.locator("a").last.bounding_box()
+                self.assertLessEqual(row["x"] + row["width"], width)
+                self.assertGreaterEqual(row["x"], 0)
+                self.assertGreaterEqual(row["height"], 44)
+                page.keyboard.press("Tab")
+                page.keyboard.press("Escape")
+                self.assertTrue(trigger.evaluate("el => el === document.activeElement"))
+                self.assertFalse(menu.locator("a").first.is_visible())
+                trigger.click()
+                menu.locator('a[lang="zh-Hant"]').click()
+                page.wait_for_url(self.base + "/zh-hant/gallery/" + suffix)
+                self.assertEqual(page.evaluate("localStorage.getItem('iconflow-lang')"), "/zh-hant/")
+                menu.locator("summary").click()
+                menu.locator('a[lang="en"]').click()
+                page.wait_for_url(self.base + "/gallery/" + suffix)
+                self.assertEqual(page.evaluate("localStorage.getItem('iconflow-lang')"), "/")
+
+    def test_signature_and_multilingual_gallery_use_the_real_specimens(self):
+        for width, prefix, query in [(320, "/zh-hant", "茶筅"), (390, "/ja", "茶筅"),
+                                     (1440, "/fr", "fouet"), (390, "/es", "bambú")]:
+            with self.subTest(width=width, prefix=prefix), self.browser.new_page(
+                viewport={"width": width, "height": 820}, reduced_motion="reduce",
+            ) as page:
+                page.goto(self.base + prefix + "/gallery/")
+                page.evaluate("() => document.fonts.ready")
+                field = page.locator("[data-gallery-search]")
+                for term in (query, "Tea Whisk"):
+                    field.fill(term)
+                    self.assertTrue(page.locator("#case-tea-whisk").is_visible())
+                self.assertEqual(page.locator(".gallery-card:visible").count(), 1)
+                card = page.locator("#case-tea-whisk")
+                story = card.locator(".gallery-device").text_content()
+                card.locator("[data-open-case]").click()
+                self.assertEqual(page.locator("#case-dialog-title").inner_text().lower(), "tea whisk")
+                self.assertIn(story.strip(), page.locator("[data-case-detail]").text_content())
+                self.assertEqual(page.locator(".case-pixel-proof img").count(), 2)
+                detail = page.locator("[data-case-detail]")
+                detail.evaluate("el => el.scrollTop = el.scrollHeight")
+                bar = page.locator(".case-dialog form").bounding_box()
+                self.assertLessEqual(bar["y"] + bar["height"], detail.bounding_box()["y"] + 1)
+                self.assertTrue(detail.evaluate("el => el.scrollWidth <= el.clientWidth + 1"))
+                page.keyboard.press("Escape")
+                footer = page.locator(".site-signature")
+                footer.scroll_into_view_if_needed()
+                page.wait_for_function("""() => [...document.querySelectorAll('.site-signature img')]
+                    .every(i => i.complete && i.naturalWidth > 0)""")
+                sizes = footer.locator("img").evaluate_all("""els => els.map(el =>
+                    [el.clientWidth, el.clientHeight, el.naturalWidth, el.naturalHeight])""")
+                self.assertEqual(sizes, [[size] * 4 for size in [32, 16, 16, 32]])
+                link = footer.get_by_role("link", name="GitHub").bounding_box()
+                self.assertGreaterEqual(min(link["width"], link["height"]), 44)
+                self.assertLessEqual(link["x"] + link["width"], width)
+                self.assertGreaterEqual(footer.bounding_box()["x"], 0)
+
+    def test_chinese_redirect_keeps_the_page_and_query_in_one_hop(self):
+        with self.browser.new_page() as page:
+            page.goto(self.base + "/zh-hant/")
+            for host in ("ai-iconflow.com", "iconflow.pages.dev", "preview.iconflow.pages.dev"):
+                for alias, target in (("", "/"), ("/archive", "/archive/"),
+                                      ("/how-icons-are-made/index.html", "/how-icons-are-made/"),
+                                      ("/getting-started/", "/getting-started/"), ("/gallery/", "/gallery/")):
+                    with self.subTest(host=host, alias=alias):
+                        result = page.evaluate("""async url => {
+                            const {onRequest} = await import('/functions/_middleware.js');
+                            const r = await onRequest({request: new Request(url)});
+                            return [r.status, r.headers.get('location')];
+                        }""", f"https://{host}/zh-hans{alias}?a=b%2Bc")
+                        canonical = "ai-iconflow.com" if host == "iconflow.pages.dev" else host
+                        self.assertEqual(result, [301, f"https://{canonical}/zh-hant{target}?a=b%2Bc"])
+
     def test_phone_headlines_fit_and_favicon_action_matches_device(self):
         with self.browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True) as context:
             page = context.new_page()
-            for prefix in ("", "/es", "/ja", "/zh-hant", "/zh-hans"):
+            for prefix in ("", "/ja", "/zh-hant", "/es", "/fr"):
                 with self.subTest(language=prefix or "en"):
                     page.goto(self.base + prefix + "/")
                     page.evaluate("() => document.fonts.ready")
@@ -151,6 +268,9 @@ class WebsiteRefinementTests(unittest.TestCase):
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 page.goto(self.base + "/")
                 shutter = page.locator("[data-shutter]")
+                viewfinder = shutter.evaluate("el => getComputedStyle(el, '::before').backgroundImage")
+                self.assertIn(page.locator('[data-face="whale-breach"] img').get_attribute("src"), viewfinder)
+                self.assertTrue(shutter.evaluate("el => el.scrollHeight <= el.clientHeight"))
                 shutter.focus()
                 page.keyboard.press("Enter")
                 if motion == "no-preference":
@@ -213,10 +333,24 @@ class WebsiteRefinementTests(unittest.TestCase):
                 '.gallery-card:not([hidden]) .gallery-art img'
             )].slice(0, 2).every(img => img.complete && img.naturalWidth > 0)""")
             self.assertEqual(pair.first.bounding_box()["width"], pair.last.bounding_box()["width"])
+            # Each column has its own native raster on both grounds.
+            self.assertTrue(visible.first.evaluate("""async card => {
+                const imgs = [...card.querySelectorAll('.gallery-native img')];
+                await Promise.all(imgs.map(img => img.decode()));
+                const previous = card.dataset.august;
+                const current = card.querySelector('[data-color]').dataset.native;
+                return imgs.length === 4 && imgs.every((img, i) =>
+                    img.naturalWidth === 16 && img.naturalHeight === 16 &&
+                    img.width === 16 && img.height === 16 &&
+                    img.getAttribute('src') === (i < 2 ? previous : current)) &&
+                    imgs[1].getBoundingClientRect().right < imgs[2].getBoundingClientRect().left;
+            }"""))
             page.locator("[data-gallery-search]").fill("brayer")
             self.assertEqual(visible.count(), 1)
             page.locator('[data-view="native"]').click()
             self.assertTrue(visible.locator(".gallery-original").is_hidden())
+            self.assertTrue(visible.locator(".gallery-august").is_hidden())
+            self.assertEqual(visible.locator(".gallery-native img:visible").count(), 1)
             native = visible.locator("[data-color]")
             page.wait_for_function("""() => {
                 const img = document.querySelector('.gallery-card:not([hidden]) [data-color]');
@@ -230,6 +364,31 @@ class WebsiteRefinementTests(unittest.TestCase):
             self.assertEqual(page.locator(".gallery-number").all_text_contents(), [f"{n:03d}" for n in range(1, 101)])
             page.locator("[data-order]").select_option("curated")
             self.assertEqual(opening, cards.evaluate_all("(nodes) => nodes.map(n => n.id)"))
+
+    def test_case_opens_its_starter_and_keeps_the_new_selection_across_languages(self):
+        with self.browser.new_page(viewport={"width": 390, "height": 844}, reduced_motion="reduce") as page:
+            page.goto(self.base + "/fr/gallery/")
+            page.locator("[data-gallery-search]").fill("record sleeve")
+            card = page.locator("#case-record-sleeve")
+            self.assertEqual(card.locator(".gallery-style").inner_text(), "Aplats géométriques")
+            card.locator("[data-open-case]").click()
+            link = page.locator(".case-starter")
+            self.assertEqual(link.locator("code").inner_text(), "iconflow new flat-geometric")
+            link.click()
+            page.wait_for_url(self.base + "/fr/how-icons-are-made/#starter-flat-geometric")
+            radio = page.locator("#starter-flat-geometric")
+            self.assertTrue(radio.is_checked())
+            self.assertTrue(radio.evaluate("el => el === document.activeElement"))
+            stage = page.locator(".starter-stage:visible")
+            self.assertGreater(stage.bounding_box()["y"], 74)
+            self.assertIn("flat-geometric", stage.inner_text())
+            page.keyboard.press("ArrowRight")
+            self.assertTrue(page.locator("#starter-gradient-glow").is_checked())
+            page.locator(".lang-menu summary").click()
+            page.locator('.lang-list a[lang="zh-Hant"]').click()
+            page.wait_for_url(self.base + "/zh-hant/how-icons-are-made/#starter-gradient-glow")
+            self.assertTrue(page.locator("#starter-gradient-glow").is_checked())
+            self.assertIn("gradient-glow", stage.inner_text())
 
     def test_gallery_proof_and_permalink_stay_inside_every_card(self):
         with self.browser.new_page() as page:

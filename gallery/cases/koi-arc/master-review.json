@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "d87cf392c2422d9fd256c52145f00d2e251517f2e8c5e1694483ce43c4b434fe",
-  "contract_sha256": "323da504050133453eed1923fd8ad0a3aaf9f30b6a2c97eda03bb07eb193ca4d",
+  "source_sha256": "fa32e4862ecc0fba5fcee6061fa3fae067d4cb9d5b3c6d77c3d16c952df6d112",
+  "contract_sha256": "19901fdc07b83ee5e79868702393493720653cf4f79e889f0f7e5525455cb5fd",
   "project": "Arcing koi fish",
   "user_job": "flow",
   "essence": "current",
-  "personality": "specific, clear, crafted",
-  "signature_device": "body cut-out arc",
+  "personality": "supple, fluid, still",
+  "signature_device": "A koi glides under the reflection of a footbridge and for a moment the red saddle on its back completes the arch",
   "cliches": [
     "generic fish glyph"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#0E5A5B",
-    "background_color": "#F2B84B",
+    "theme_color": "#0C5775",
+    "background_color": "#E3F6EA",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "003361b8b240ea61e26203b8a322f1b8f779338df21fa05b5551300ee9ee19af",
+    "artifact_digest": "879425ed4d024483d5eaa7c92475bfcd1b3dc009e169295b433325acaf3e747b",
+    "provenance_digest": "b4dcae312e1ac98af6e55aa5ef74260467f66123a52aeafd4caa9b36c5b4f659",
+    "files": {
+      "favicon.svg": {
+        "content": "fa32e4862ecc0fba5fcee6061fa3fae067d4cb9d5b3c6d77c3d16c952df6d112",
+        "sha256": "1cb5b44c025107470b9ca638a1fd373142fd64be1a1bf21e130993f7d2e9d4d3"
+      },
+      "favicon.ico": {
+        "content": "9acb08bfdc59335c7fb8aaee06df3ab771d1fc8e3ca150b3c4f656ccb925984d",
+        "sha256": "c06d15be52bd185e1ae5e29aca41122fd75f0545ab22c089c9dccd430832383c"
+      },
+      "apple-touch-icon.png": {
+        "content": "c3cf227f4e2dd688ac5d9c139590b7eaec604d52ff17157e7661204ca8230d7e",
+        "sha256": "bbc21faa69acc6b0f309bb9c91fa6a7d5a74832161a4d146218177b762992475"
+      },
+      "icon-192.png": {
+        "content": "d7842269e05f431a457972c076284b8ef92345f2e337a13e6a9d2f9375c59551",
+        "sha256": "4c13c5c99b4af387ecc8d50dd66dc1aa662f3518692fab492dd15c6cfc964c1a"
+      },
+      "icon-512.png": {
+        "content": "f78460e3d4135d2a406a2401869d229c75ebb8b6bddedcdbc98ab209fda7e423",
+        "sha256": "31ef209dad10811bd55a8377b2064698371f2989a7b4fdf894e94553a3a94b0f"
+      },
+      "icon-512-maskable.png": {
+        "content": "787ed8873e014e69d5e8bcc00775df3afcccb8e358af055b26e05059226b7189",
+        "sha256": "cadda221686afc196b9bd2df53b79739cf8571120c22980287df83d003845fea"
+      },
+      "site.webmanifest": {
+        "content": "2a3640bb954943c12fc57f8946a5222bb9f86ef44c738156bb49f7e04adce8cf",
+        "sha256": "98019117222750f6e2e05031a16cf78030dcc893f19bc3e9d59ddf0e673b3e43"
+      },
+      "favicon-head.html": {
+        "content": "3820c34f6876898f2c0b7d4b4013ffe8d16e181e363cea5eef308e65fc458669",
+        "sha256": "5cc078e2510b04e2ac02665df8e1e08f7b937fb53551a6d5f1150e45742cf413"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
-    "balance": 4,
+    "balance": 5,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility depends on the thin tail, and a broader tail fork in the small drawing would strengthen the fish.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "A cream body with red patches and paired pale fins reads as a fish, although the tail fork blurs.",
+    "distinctiveness": "The outer shape is a plain disc, but the diving koi crossing a red railed bridge makes a specific scene.",
+    "balance": "The disc sits concentrically in the ring and the diagonal fish spreads its weight evenly through the center.",
+    "color": "Cream and vermilion stand out strongly from the blue, while the disc edge softens on charcoal.",
+    "scalability": "The same curved fish holds throughout, and the bridge, ripples and whiskers arrive as larger discoveries.",
+    "craft": "Body and fin curves are clean, but the bridge ends stop just short of the disc edge."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T07:35:10+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "6060e008dbebe943ce506b82f40729877526aaf3d70ab0ac575086deb156762b",
+    "ladder_sha256": "ed6bf03ff0e067d692001c0b5bd4a01b0b467060404975758627aeb693c01f19",
+    "targets_sha256": "cc9a9fe79ecd7ed5ab81a3d63d756e1af3be490dd73e558a35da46d755323a51"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "e5a00f07ef7f0051afa69749b47b0eb55286525fa381160b69b6d9979b0d71de",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "8c155f879cb10419f77140749e7f1ea755c038378528d261318893f2ea96411b",
-  "contract_sha256": "a43d01716249ae2d9acc042127686ef38a3d2b1cbfe7d535ec57414e4e4b7cd0",
+  "source_sha256": "6ed4d57ded97c30bd522b2668334b834f53c4d5d4f00a6969a860941f6980f06",
+  "contract_sha256": "acb1ab6ed36608824999b5b90a7ec5c0ddaadd0030e0129dc48118e67bf6b3be",
   "project": "Darning Mushroom",
   "user_job": "support a garment while repairing it by hand",
   "essence": "care",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 180-unit coral cap sector records the repaired area.",
+  "personality": "inventive, nimble, warm",
+  "signature_device": "The cap of a darning mushroom lifts to let a needle out of its hollow handle",
   "cliches": [
     "crossed needles or a sewing-machine outline"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#D72A31",
+    "background_color": "#FFF6DD",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "a76ad612c20f879a2c73369930aa587bc689986ec041057c26d029b9501d14f8",
+    "artifact_digest": "f308be0e2b668d300cb9aad446cc85b5f5fa843ab05a1d3f4b5293e981034ce6",
+    "provenance_digest": "9844e22257b7a4d093c70b0491666c850e0176f079042bc3d0a26ee83e0ab799",
+    "files": {
+      "favicon.svg": {
+        "content": "6ed4d57ded97c30bd522b2668334b834f53c4d5d4f00a6969a860941f6980f06",
+        "sha256": "39f20f785e98a2bbbcf46ce855c5af765c3f670f7b529b69da7bb137dcfb73f2"
+      },
+      "favicon.ico": {
+        "content": "4e71e4d80103093d580133f56c5b52574c71b716a4233adb930953e5d43af9ed",
+        "sha256": "c8dadb54ca6e7d92a1ad112b312feb9b0448c507a61b600628d23953bd597bbf"
+      },
+      "apple-touch-icon.png": {
+        "content": "d77b97a209c836f682a9e993ef867fbada5dd0734ccd9e1204928f7470193907",
+        "sha256": "40d9c38426049a218bb7ab1c74d08b52a148b1b72c8155fd063f925e1da09e0e"
+      },
+      "icon-192.png": {
+        "content": "a2d79c33b0c5a86e3707ddc01d8cfe9db75113664dc9e08c2f6018c8eb393abc",
+        "sha256": "fab894e0cea17a7bbd41671efe7ab3a26cae4b3580043541ae4d70eb3ba307d8"
+      },
+      "icon-512.png": {
+        "content": "344b692350e41e241957cba1904c6739d72f110e243e1d0743a89cf87789124f",
+        "sha256": "49def97e04d6a651c915fcdc00864eaf4fa60b1a7d8471f1519ebcd1098896d7"
+      },
+      "icon-512-maskable.png": {
+        "content": "ed7a1be9caa6efd8974f2a2bee9f03f9360acf503af07fc1262033fa1a949b34",
+        "sha256": "96812cde61c8aa2b17ed9961bbb12842fc924f1e58ccc267ec189c857e5f5ea3"
+      },
+      "site.webmanifest": {
+        "content": "324f63f67abb69bfed7f413ef90b01d0e3824db0ee595d830653b49f400bd7d5",
+        "sha256": "79ca0863308a04113fd5616702e273a23130704d4552e009790305d6ae5d82c1"
+      },
+      "favicon-head.html": {
+        "content": "f51ae1b366f904ab79de27a114568adc6e46b0bf199c51e884893d1fa6138d24",
+        "sha256": "9cbe80d74d4d587c06be5335352176b67ddb6c09d4f896a1c530edf4bdfb2cb2"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest point is the needle at 16px, which becomes a grey smear. A lighter and slightly thicker needle would reveal the action sooner. The sewing kit inside the mushroom is the second discovery.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The broad red cap over a tan stem says mushroom at once at 16px on both grounds.",
+    "distinctiveness": "The cap lifts off a wooden handle to reveal a threaded needle, a memorable and specific twist.",
+    "balance": "The cap anchors the tilt, and the thread loop on the right stays inside the ring above an open lower corner.",
+    "color": "Red and tan carry both grounds, while the teal thread and steel needle fade on charcoal at 16px.",
+    "scalability": "Cap, stem, needle and thread persist, while the cream spots appear only on the larger drawings.",
+    "craft": "The thread curve, needle eye and turned wood are tidy, with a clear gap under the cap."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T06:22:14+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "e87d6fb747a2452decf92bf88c64fa759ff51821fa12155d9b587fe7798e6c4e",
+    "ladder_sha256": "9d2cb51753bad9b316760ef753c244bc61b4aca998dbbb06b7dcc2518afc95f1",
+    "targets_sha256": "f0224e6fff46027656bfaf1245f2fe84491d0e5d25607b3f26b96133266e6e27"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "2932a17b1126a29c6d1f2051b5ad66ef95dd214a149712f220cd39c326ccfb8c",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "81d6c2ec6d676971d482deaa8a3e43b84d063444d25fccfd3305517a52aeb226",
-  "contract_sha256": "da589e5ccd8af714f0c188e1c6f53347ce385ad84df679145d301534aaec1a48",
+  "source_sha256": "ed13fdb79382a455425689712f69abb4a8e79919242b8b1de789e2388bf37f43",
+  "contract_sha256": "8f4003c81e6ffb57d8251b870edc1f007ebf1dbf32495ff294791ec8f34e2c6b",
   "project": "Costume Trunk",
   "user_job": "track which costume transformation is ready for a quick change",
   "essence": "change",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one corner opens into a broad quick-change wing rather than a lid line",
+  "personality": "dapper, theatrical, composed",
+  "signature_device": "The costume trunk is the first to dress for the show, fastening its bow tie with its own lock",
   "cliches": [
     "hanger",
     "dress silhouette",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#24B6A6",
+    "theme_color": "#157B68",
+    "background_color": "#FFF1E0",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.774
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "2f92a33de22ef7fae026e785cb7aa03cb5c7137c3a8cbd8403c64ae64535f7e0",
+    "artifact_digest": "cde7f910f1bb36a9670c4ed1cbd56cf5337424028aa9a4a7080aa49a688d1767",
+    "provenance_digest": "02b0bcbf757136a879096ca3f958f3377cb80e283e650ee9bc6f926ee9b50e0f",
+    "files": {
+      "favicon.svg": {
+        "content": "ed13fdb79382a455425689712f69abb4a8e79919242b8b1de789e2388bf37f43",
+        "sha256": "f24734b154cc2e2823ef12159eb112d91a8f0ce1785d43ffd0a758af2f0ffd53"
+      },
+      "favicon.ico": {
+        "content": "a83507d5e74b717f5144d4ec8a2a003d72bcbb8002d39908bac72909aace2e77",
+        "sha256": "46df8ef920ce6db6fc939733c300f1d938a39368bbe0436a2b1043f51200da80"
+      },
+      "apple-touch-icon.png": {
+        "content": "6fb907d8842ab3e2f0fa95a69bd41b4e451b53368c18e82af738b722a516379f",
+        "sha256": "8c17b7f52f329e1f823882533c3fb14a48f62d373f7decea4d9a8eadc7fe3a29"
+      },
+      "icon-192.png": {
+        "content": "da808b291a7a963fbf1ee0116770390cce6632b5651f7e82feedbe065214962a",
+        "sha256": "7eb44acc6f273c398eea59f1f397362b0a530f82088dbe479b6d0ab28c088a01"
+      },
+      "icon-512.png": {
+        "content": "7f5e889802f5a9c6587f68bfc676c291d62e3ceda800775980acac36c0e73f51",
+        "sha256": "67f90343c0a66a8fe3fb7609903d5a3d55f3fc91b6af7453611301f46cfb7354"
+      },
+      "icon-512-maskable.png": {
+        "content": "3b1b59a5d3e092a2bf130f4d252fef3584d68a032f3a7a55f9f967427e349d94",
+        "sha256": "888402a1942d23e478247bce5389759e1e533597f43a1c674380c70ff52c0b7d"
+      },
+      "site.webmanifest": {
+        "content": "ebf6de97927c43c14b70a9c449c980feca9d5642399eb927354ee12d1a032253",
+        "sha256": "d6b02b3ae64e568320a9af10e13b85adfc0920768f018d908353364be60cfd05"
+      },
+      "favicon-head.html": {
+        "content": "3843d66a3d0abbc8938c2e648ce4077591929d321c2013650329a36f75fe5dd6",
+        "sha256": "3f1c7cc53be4d1b0d2d3480c8e8ba861fccf02f7d2e14b81171de315c6a6cfe0"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is the closest call because the bow becomes red blocks at 16. Widening the keyhole foot there would strengthen the lock.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At native 16 a purple brimmed hat sits on a green chest with a yellow lock plate on both grounds.",
+    "distinctiveness": "The tilted hat makes a lopsided outline, and the red bow beside the keyhole turns the chest into a dressed performer.",
+    "balance": "The chest is centered and stable, though the hat lifts the artwork high and its left brim tip sits close to the ring without clipping.",
+    "color": "Yellow and red stay vivid on both grounds, while the purple crown and dark green straps recede on near-black.",
+    "scalability": "Hat, bow, lock plate and gold corners persist from 16 to 512.",
+    "craft": "Curves and corner joins are clean, with a faint pale row under the base at 32."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T07:11:31+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "d170130a36690e9015a636e79d9b2fd8248324c61fa681a966c9299b468484b7",
+    "ladder_sha256": "65e1a080be8ded7fa4196d2cd9264ddc23837afad24cae98b3110f8d7021ae2f",
+    "targets_sha256": "bc77720471d87746ef06a1099eb2230ed34d9351cae636ec2e85143ad244bf91"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "dc6ed97cdec820292312d855f7cf7a8759d85010f7befbe9545b343e449c0c1b",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

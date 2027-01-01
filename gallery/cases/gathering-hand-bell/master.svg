@@ -1,5 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Gathering hand bell</title><desc>A table bell whose coral clapper swings visibly off center.</desc>
-  <path d="M448 102h128c59 0 106 47 106 106 0 47-31 87-74 101 108 52 178 174 178 354l82 91v78H156v-78l82-91c0-180 70-302 178-354-43-14-74-54-74-101 0-59 47-106 106-106Z" fill="#4A496B"/>
-  <path d="M570 795a96 96 0 1 1-192 0h192Z" fill="#F05D52"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Swinging Soup Hand Bell</title>
+  <desc>A blue enamel hand bell swings by its long red handle while its ladle clapper hangs out of the mouth with a level bowl of golden soup.</desc>
+  <g data-lod="glyph mark plate">
+    <g transform="translate(-83 0) scale(1.16 1) rotate(23 512 512)">
+      <ellipse cx="512" cy="670" rx="300" ry="80" fill="#77D1F8"/>
+      <ellipse cx="512" cy="670" rx="248" ry="50" fill="#14265E"/>
+    </g>
+    <path fill="#DC3F30" d="M396 544H504L439 838H333Z"/>
+    <path fill="#DC3F30" d="M245 840C245 925 305 970 385 970C465 970 525 925 525 840Z" transform="translate(-12 19) scale(1.05 .96)"/>
+    <path fill="#9D2022" d="M525 840C525 925 465 970 385 970C450 940 470 890 472 840Z" transform="translate(-12 19) scale(1.05 .96)"/>
+    <ellipse cx="392.25" cy="825.4" rx="147" ry="56" fill="#FF8A5E"/>
+    <ellipse cx="392.25" cy="827" rx="117" ry="41" fill="#FFC83D"/>
+    <g transform="translate(-83 0) scale(1.16 1) rotate(23 512 512)">
+      <path fill="#DC3F30" d="M512 36C570 36 596 80 590 126C586 160 566 172 562 200C590 240 590 300 560 372H464C434 300 434 240 462 200C458 172 438 160 434 126C428 80 454 36 512 36Z"/>
+      <path fill="#9D2022" d="M543 41C579 54 595 89 590 126C586 160 566 172 562 200C590 240 590 300 560 372H520C548 300 540 240 520 200C540 160 556 110 543 41Z"/>
+      <path fill="#237DDD" d="M400 350C440 330 584 330 624 350C666 372 670 425 680 485C692 565 740 625 812 670L803 667A293 70 0 0 0 221 667L212 670C284 625 332 565 344 485C354 425 358 372 400 350Z"/>
+      <path fill="#164FC2" d="M560 338C590 340 612 344 624 350C666 372 670 425 680 485C692 565 740 625 812 670L803 667Q794 628 655 610C610 540 600 440 560 338Z"/>
+      <path fill="#77D1F8" d="M212 670A300 80 0 0 1 812 670H760A248 50 0 0 0 264 670Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <g transform="translate(-83 0) scale(1.16 1) rotate(23 512 512)">
+      <path fill="#6DF2EE" d="M412 384C386 400 386 470 376 515C368 550 356 575 336 594L392 588C420 540 424 450 436 380Z"/>
+      <path fill="none" stroke="#073B85" stroke-width="16" d="M429 516Q553 501 676 522"/>
+      <path fill="#FFA27C" d="M466 92C474 66 496 58 512 60C490 74 482 100 484 136C470 128 462 112 466 92ZM470 232C460 262 464 296 474 322H492C484 290 484 260 492 232Z"/>
+      <path fill="none" stroke="#8E2A1E" stroke-width="14" d="M470 196C496 206 528 206 554 196"/>
+    </g>
+    <path fill="none" stroke="#FF9C74" stroke-width="14" d="M400 664L380 763"/>
+    <g transform="translate(-12 19) scale(1.05 .96)">
+      <path fill="#FFC83D" d="M286 860C284 890 290 926 308 926C328 926 320 894 334 874Z"/>
+      <path fill="none" stroke="#FFF0B0" stroke-width="11" stroke-linecap="round" d="M312 832C336 818 370 813 404 816"/>
+      <path fill="#39864A" d="M384 856C398 832 430 830 450 842C436 864 406 870 384 856Z"/>
+    </g>
+  </g>
 </svg>

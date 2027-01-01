@@ -1,5 +1,5 @@
 {
   "version": 1,
   "include": ["/*"],
-  "exclude": ["/media/*"]
+  "exclude": ["/media/*", "/captions/*", "/assets/proof/*", "/assets/language-globe.svg"]
 }

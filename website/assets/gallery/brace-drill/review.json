@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "4ca04b1943f7b14784658014a22c18b38de39da82228f36288f46e75dd2d6c2d",
-  "contract_sha256": "2af974791e094a58b142caba3732da2346f690706cba0a22e1023e06402c13ba",
+  "source_sha256": "dc6888c2378756b5c62f5107208aadbd14f32e04a3fe6da6904477b6c999a856",
+  "contract_sha256": "b0ccb7aa6924892462216363441f79179242323f6706daeb299e35524a8dbc20",
   "project": "Brace Drill",
   "user_job": "bore a controlled hole without electricity",
   "essence": "leverage",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 190-unit coral crank grip interrupts the large C frame.",
+  "personality": "patient, sharp, purposeful",
+  "signature_device": "As one curl of wood comes up the screw tip gives the signal to stop by just peeping through the underside",
   "cliches": [
     "a power-drill silhouette"
   ],
@@ -15,14 +15,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#527D99",
+    "background_color": "#FFF5E3",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.75
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "848c23b38ce3a7f8231e1af8172a46fa2569583a35820a2ba96390a5ea8423d4",
+    "artifact_digest": "ab2cad11f1650fb8ac408417fddb2e5f0142e4e3aafa3dd3bddc12cded8df055",
+    "provenance_digest": "1de8f47c2464d15818a80955a710810310fdbfee6bb73fe46a2604b929ddb080",
+    "files": {
+      "favicon.svg": {
+        "content": "dc6888c2378756b5c62f5107208aadbd14f32e04a3fe6da6904477b6c999a856",
+        "sha256": "d3fd245672dda9907fc52c8b7679e22ab7c85c157dd3990b54a5d6684ef1d92f"
+      },
+      "favicon.ico": {
+        "content": "049da6f003d342e8223441d462116fcec5257991bbdfaa145a8aa0540eec727f",
+        "sha256": "22434e7c56654ef5b89e31bb52903c71038ad6d526b16379089d3029efdad91f"
+      },
+      "apple-touch-icon.png": {
+        "content": "9f2feb529e8fbd9e3b9ebc572abc9687e083e7f8e5b68517c90f8fa77e05a0b8",
+        "sha256": "f1e80ca8068f9da38b3d19b7dd7bb4f987a179400f548b18b808206ae543c965"
+      },
+      "icon-192.png": {
+        "content": "a7dc86eb040e3811e071e782025b4922ab13cd0d61802156cda7e3ee41bab260",
+        "sha256": "9510a391428d2adf3e6f1b15697947295fd133b9c51b7ded9076b8f3c1d80b81"
+      },
+      "icon-512.png": {
+        "content": "3b35ad834b897a0f7b3dca625a363c08ee51f5205465d08ea90fa60cded6786a",
+        "sha256": "8833c965972a6c1b87a553fc94fa4f87080650b7b4b011918692e78e81cb9f31"
+      },
+      "icon-512-maskable.png": {
+        "content": "5ef6471ed37958f21eed43b61b6743df0015c71911183e7299074cad65a364de",
+        "sha256": "62455025078d4100ac1935ec2e15277cbb33707adde38557b1d70d25b22ee4c9"
+      },
+      "site.webmanifest": {
+        "content": "2aff5f8b1664c00fec26ab8d64260009317b3c84f5ab78db21861d5f6496c14e",
+        "sha256": "549de520677273bd888f9d528e403d34edf9cb3982011d81bf0623faf043fb75"
+      },
+      "favicon-head.html": {
+        "content": "cdc2c7a20bbf740380508ad250094f901cbcfc941fd6db4e5bf5f5b94fb584dc",
+        "sha256": "e308accde372e21e0528a890a947119e09f2f6aa0c0eb6aa6821d4294ebeaac5"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +78,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is the weakest axis because the crank can suggest a figure 2 and the bit tip is only a few pale pixels. A longer, darker bit tip below the plank would strengthen the drilling action.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the red pad, stepped blue crank and orange plank read as a hand drill on both grounds.",
+    "distinctiveness": "The double bend crank gives an unusual outline, and the curled shaving is a specific second find.",
+    "balance": "The crank swings right while the plank extends left, and every end stays inside the ring.",
+    "color": "Red grips and the orange plank hold on both grounds, while the slate chuck dims on charcoal.",
+    "scalability": "Pad, crank, grip and plank persist from 16px to 512px, while the shaving becomes clear from 32px.",
+    "craft": "The crank bends are smooth and the bit passes cleanly through the plank with crisp splinters."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T04:44:43+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "f8da5f082b4771290a626420cc0b96f776e3c05d522666fe75e3a9e2759c462f",
+    "ladder_sha256": "4816dd9c737a7686e93555babfde376a109e61e8b0f3ae0cf01a40d5c2c9f7c1",
+    "targets_sha256": "a11417332e1b25d6f5aa012bc8cdb86d09fe695fac25846ee4a5f1ef2512b0e5"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "085a7e03409ac95351ebf856aa7c098b0f350a783436d32f80c49bc9336eab68",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,10 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="line-mark">
-  <title>Sensor Buoy</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path d="M512 162v126M420 288h184l90 190-78 190H408l-78-190 90-190Zm-12 380v112q0 88 100 88t100-88" fill="none" stroke="#FFF4E8" stroke-width="112"/>
-    <path d="M512 162v126M420 288h184l90 190-78 190H408l-78-190 90-190Zm-12 380v112q0 88 100 88t100-88" fill="none" stroke="#191A20" stroke-width="60"/>
-    <path d="M392 478h240" fill="none" stroke="#24B6A6" stroke-width="80"/>
-    <circle cx="700" cy="780" r="70" fill="#FF5A4F" stroke="#191A20" stroke-width="42"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>The plug at the bottom of the sea</title>
+  <desc>A yellow instrument buoy leans away from a breaking wave. Its taut bead chain runs to a rubber bath plug that keeps the whole sea from draining away.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#008996" d="M52 560C40 325 106 144 286 118C382 110 436 191 397 302C372 259 361 252 333 252Q331 292 306 301Q304 268 276 280C252 372 320 480 450 548C590 620 800 600 968 520C965 770 770 985 512 985C260 985 65 800 52 560Z"/>
+    <path fill="#6DDAD7" d="M397 302C372 259 361 252 333 252Q331 292 306 301Q304 268 276 280C252 372 320 480 450 548C300 530 190 420 196 300C202 190 366 122 397 302Z"/>
+    <g transform="translate(-180 -5) scale(1.158 1) rotate(15 640 560)">
+      <path fill="#FFB21A" d="M591 164V119A49 52 0 0 1 689 119V164Z"/>
+      <path fill="#FEF3CF" d="M579 190H701V340H579Z"/>
+      <path fill="#EE3A12" d="M557 153H723V236H557ZM579 309H701V354H579Z"/>
+      <circle cx="640" cy="550" r="211" fill="#FFD123"/>
+      <path fill="#EE9314" d="M745.5 367.3A211 211 0 0 1 534.5 732.7Q783 668 745.5 367.3Z"/>
+      <path fill="#DA3217" d="M543 313H737V383H543Z"/>
+    </g>
+    <path fill="#077488" d="M61 630C180 550 320 560 440 610C580 668 780 670 961 594C925 811 744 985 512 985C285 985 105 835 61 630Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <g transform="translate(21 -3) rotate(23 512 512)" fill="none" stroke-linecap="round">
+      <rect x="388" y="852" width="304" height="34" rx="17" fill="#BFD8E0"/>
+      <path fill="#0F2D50" d="M428 866H652L628 950Q540 964 452 950Z"/>
+      <path fill="#D9371B" d="M456 860H624L600 930H480Z"/>
+      <circle cx="540" cy="802" r="22" stroke="#BFD8E0" stroke-width="14"/>
+      <rect x="430" y="822" width="220" height="44" rx="18" fill="#FF5A2E"/>
+      <path stroke="#FFB08F" stroke-width="12" d="M456 838H560"/>
+      <path stroke="#FFC233" stroke-width="12" d="M540 626V782"/>
+      <path stroke="#FFD45A" stroke-width="34" stroke-dasharray="0 39" d="M540 652V773"/>
+    </g>
+    <g transform="translate(-180 -5) scale(1.158 1) rotate(15 640 560)">
+      <path fill="none" stroke="#FFF5BB" stroke-width="17" stroke-linecap="round" d="M610 129Q606 98 632 96"/>
+      <path fill="#142D52" d="M550 420H730V527H550Z"/>
+      <path fill="none" stroke="#8FD0F0" stroke-width="8" d="M597 424V523M642 424V523M687 424V523"/>
+      <path fill="#FFE58A" d="M528 472Q487 501 493 592Q517 535 541 480Z"/>
+    </g>
+    <g fill="none" stroke="#A5F1DD" stroke-width="16" stroke-linecap="round">
+      <path stroke-width="22" d="M385 590C538 659 706 680 858 629"/>
+      <path d="M669 760C770 761 802 735 850 694"/>
+      <path d="M652 837C706 838 763 812 797 793"/>
+      <path d="M143 365Q167 192 293 161"/>
+    </g>
   </g>
 </svg>

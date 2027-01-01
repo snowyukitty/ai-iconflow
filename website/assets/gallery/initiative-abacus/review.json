@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "fefa1467263beec44632c8826928fa183e1ef4ddfb0cdf274c0d01bb3383e477",
-  "contract_sha256": "5a78998d9ab1ffc864770ef3dfd744f560ca6b53c7a9a98e5e3e8cff9f792d79",
+  "source_sha256": "bfd6d35bd6364d285d69a9287273152e3b9e2f67e1c183134c15d0301cd6e455",
+  "contract_sha256": "7ebf350db24bc8c258d7e54fcdbd4627898d2e43dbe0a5b023dc87cf99d59d36",
   "project": "Initiative Abacus",
   "user_job": "reorder a tabletop encounter without losing the active turn",
   "essence": "sequence",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one escaped coral bead leaves the upper rail and docks in a side notch",
+  "personality": "orderly, playful, competitive",
+  "signature_device": "Only the active bead has turned toward the player to show the three pips of a die",
   "cliches": [
     "controller",
     "crossed swords",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#24B6A6",
+    "theme_color": "#445F83",
+    "background_color": "#FCF2DD",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.784
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "e7d54cf841f47025436d4275a30f5229f70a1e6644ba1f5829cd43ae37d24b84",
+    "artifact_digest": "03bd6a5426058296c437ab0ea9f57756192ef3036877ce794b7e96347598b694",
+    "provenance_digest": "60317e359560a16b2414395c467801b870728aeb0139f84b084661c2100f981f",
+    "files": {
+      "favicon.svg": {
+        "content": "bfd6d35bd6364d285d69a9287273152e3b9e2f67e1c183134c15d0301cd6e455",
+        "sha256": "9266287d6b9e022a2746e0401617239aef429d1062e18483fc26520bf4f011f4"
+      },
+      "favicon.ico": {
+        "content": "e0d2f388767a0f63a4bed00c6756163e2807a4d947b361692a25b5ad11b51d94",
+        "sha256": "24c60895329d924976b4604a2d8513b69574796a9cf69aa1a7753d0b88d22345"
+      },
+      "apple-touch-icon.png": {
+        "content": "6677b55b9b026a63670d4e99d4c4a65bac862ece3b11ed29ebacc8bbd2d8935d",
+        "sha256": "1c17016f0a0fc39582024a86c34ffef1ad3b8371785c9acee7e7eda1108098ed"
+      },
+      "icon-192.png": {
+        "content": "dcbd4d13d34c072da99d7cf75cdc3649224e72eadcb640c0cdbf577dc8d78026",
+        "sha256": "37f53af793481de16a58f488ae1a9d1565de916d8e5357ef50fe3f25453fed41"
+      },
+      "icon-512.png": {
+        "content": "7af0d297a6ae7053413b6d284152b7874764f4078dc21431cbe662e703a29c7d",
+        "sha256": "ff0ca2f3e193745e540730654886fc94dbc8bf608d9ae4a0dfe442c139372915"
+      },
+      "icon-512-maskable.png": {
+        "content": "83ec22658993437c99a3c60407e4fba390afae547f036f34d918694344eeefdd",
+        "sha256": "d7040fb5caf115e026c294da631d23b63c72233c8285c23933ffbeb5f8e7f2da"
+      },
+      "site.webmanifest": {
+        "content": "8c1b7e445c0adf1dd42db26a221a2e17de8ffae42cb2f37d0c778c2d862a7eeb",
+        "sha256": "0fb11d13008b14c3f29567784f58ab24d44e1c2a39c4c61ca4e1e872a1b75d80"
+      },
+      "favicon-head.html": {
+        "content": "a98c2cb9917a9ebc35317a17001aa105f18ca8514c5116a4e788c2a11d3111cd",
+        "sha256": "7e12d0107f3a7d2e11ae7bea3021e7f968585843c406bae143f093eede766223"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is balance from tight corners inside the safe ring, already transformed from the dark three-bar original.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the frame and three colored bead rows read on both grounds, with paired beads merging.",
+    "distinctiveness": "The open frame, asymmetric beads, and top disc escape generic counters, revealing a notched three-pip token.",
+    "balance": "Symmetrical rails and opposing bead groups center in squares, with four corners fitting tightly inside the safe ring.",
+    "color": "Orange, amber, and teal beads pop across grounds, with muted slate rails on charcoal and pale rods on white.",
+    "scalability": "The frame, rods, colored beads, and top ring span every rung, dropping pins, plaque, pips, and notches.",
+    "craft": "Crisp chamfers, rod-aligned pins, faceted bead planes, and even horizontal voids hold cleanly under magnification."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T06:17:23+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "fec2a72ddd6935a2b5ec40e0817fb83ad363ca7f053233a497ad701ee14e3361",
+    "ladder_sha256": "a21b33f3e809767315ed7e8c4be8218ab5550f0095cc264efc2d7b472c008586",
+    "targets_sha256": "1d6fc6ebb84473c72215c06cd8c4dc0ffb302627ea87fa2fe116b4be07f23032"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "fe7d62b7bbb4ee699c3eebde93f8c00cbbff8bd3feced55fc7cb86b7739ebc8c",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

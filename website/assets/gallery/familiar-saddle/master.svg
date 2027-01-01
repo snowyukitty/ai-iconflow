@@ -1,11 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="clay">
-  <title>Familiar Saddle</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" fill-rule="evenodd" d="M130 650q48-202 200-242 116 18 220-28l46-96h62l20-106h112l22 118-96 38-22 94q106 54 168 222v150H674l-66-126H402l-66 126H130V650Zm310-34h136l56 126H384l56-126Z"/>
-    <path fill="#24B6A6" d="M206 632q44-128 142-156 132 24 254-44l42-86 74 22-34 98q68 44 106 166H626l-42-74H424l-42 74Z"/>
-    <path fill="#168C81" d="M206 632h176l42-74h160l42 74h164v56H206Z"/>
-    <path fill="#FF5A4F" d="M670 500h192v220H670Z"/>
-    <path fill="#FFF4E8" d="M440 616h136l56 126H384Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="cl-title cl-desc">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title id="cl-title">A shirt-button saddle</title>
+  <desc id="cl-desc">A wide miniature red saddle over a two-tone blue pad. A shirt button buckles an orange strap and a bold blue metal stirrup, and the button's loose thread loops into a stitch in the saddle.</desc>
+  <path data-lod="glyph mark plate" fill="#2583AE" d="M130 340C96 400 42 468 67 509C96 580 170 628 256 638C350 648 430 616 512 616C600 616 690 650 784 632C880 612 948 556 963 502Q969 481 961 452Q943 385 920 350Z"/>
+  <path data-lod="glyph mark plate" fill="#66CFF2" d="M130 340C100 390 58 450 75 484C100 540 170 578 250 586C340 594 420 574 512 574C610 574 700 596 790 578C880 560 937 518 960 459Q944 384 920 350Z"/>
+  <g data-lod="mark plate" fill="none" stroke="#8BDEFF" stroke-width="13" stroke-linecap="round">
+    <path d="M112 486C140 522 176 544 222 554"/>
+    <path d="M826 538C872 520 910 490 934 456"/>
+  </g>
+  <path data-lod="glyph mark plate" fill="#BD263B" d="M128 330C120 400 150 480 214 510C300 540 420 530 512 530C620 530 730 540 812 508C880 480 912 430 920 350Z"/>
+  <path data-lod="mark plate" fill="#741532" d="M150 390C190 452 250 470 330 472L700 472C810 470 876 448 900 396Z"/>
+  <g transform="rotate(14 512 512)">
+    <path data-lod="glyph mark plate" fill="#187ED3" fill-rule="evenodd" d="M452 640C404 640 384 668 372 712L312 884C296 930 318 970 372 970L652 970C706 970 728 930 712 884L652 712C640 668 620 640 572 640ZM474 726C462 726 456 734 452 746L430 830C424 856 434 868 456 868L568 868C590 868 600 856 594 830L572 746C568 734 562 726 550 726Z"/>
+    <g data-lod="mark plate">
+      <path fill="#1553A0" d="M434 724L450 748L428 838L396 866Z"/>
+      <path fill="none" stroke="#74CDF8" stroke-width="16" stroke-linecap="round" d="M616 728L652 842"/>
+      <path fill="#74CDF8" d="M366 912C450 896 576 896 660 910C640 934 470 940 366 912Z"/>
+    </g>
+    <path data-lod="glyph mark plate" fill="#EB7324" d="M446 541L578 541L584 716C584 730 576 736 562 736L462 736C448 736 440 730 440 716Z"/>
+    <g data-lod="mark plate">
+      <path fill="#FFB45C" d="M441 702L583 702L584 716C584 730 576 736 562 736L462 736C448 736 440 730 440 716Z"/>
+      <path fill="#B5431C" d="M446 606L578 606L581 650C540 662 484 662 443 650Z"/>
+      <path fill="none" stroke="#FFE3A3" stroke-width="12" stroke-linecap="round" d="M468 668L467 690M556 668L557 690"/>
+    </g>
+  </g>
+  <path data-lod="glyph mark plate" fill="#F2472A" d="M62 196C58 140 122 104 176 130C236 160 262 236 330 268C420 308 566 300 644 240C682 210 694 180 694 148L800 148C802 204 836 232 886 262C934 290 956 340 936 380C912 424 820 444 700 446C640 448 400 452 320 444C240 446 176 420 142 366C106 312 66 262 62 196Z"/>
+  <g data-lod="mark plate">
+    <path fill="#A81C22" d="M296 296C370 322 470 328 560 304C644 282 700 240 704 200C708 266 648 330 524 350C430 360 350 338 296 296Z"/>
+    <path fill="#A81C22" d="M693 166L800 152L803 178C776 194 730 200 688 192Z"/>
+    <path fill="#FA7548" d="M108 176C120 150 160 146 184 170C204 192 216 222 238 250C196 234 150 214 108 176Z"/>
+  </g>
+  <rect data-lod="glyph mark plate" x="623" y="66" width="250" height="100" rx="46" fill="#F2472A" transform="rotate(-7 748 116)"/>
+  <path data-lod="mark plate" fill="none" stroke="#FA7548" stroke-width="20" stroke-linecap="round" d="M684 102L804 102" transform="rotate(-7 748 116)"/>
+  <circle data-lod="glyph mark plate" cx="512" cy="512" r="122" fill="#123F73"/>
+  <circle data-lod="glyph mark plate" cx="512" cy="512" r="104" fill="#82E0FD"/>
+  <circle data-lod="glyph mark plate" cx="512" cy="512" r="72" fill="#5DCBF9"/>
+  <g data-lod="mark plate" transform="rotate(25 512 512)">
+    <path fill="none" stroke="#F4FEFF" stroke-width="14" stroke-linecap="round" d="M430 480A88 88 0 0 1 480 430"/>
+    <circle cx="480" cy="480" r="23" fill="#072A4D"/>
+    <circle cx="544" cy="480" r="23" fill="#072A4D"/>
+    <circle cx="480" cy="544" r="23" fill="#072A4D"/>
+    <circle cx="544" cy="544" r="23" fill="#072A4D"/>
+  </g>
+  <g data-lod="mark plate" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#FFEDB8" stroke-width="14" stroke-dasharray="30 24" d="M672 408C760 406 840 390 892 352"/>
+    <path stroke="#FFEDB8" stroke-width="14" stroke-dasharray="30 24" d="M182 348C156 314 130 286 114 252"/>
+    <ellipse cx="214" cy="382" rx="17" ry="14" fill="#5C1431"/>
+    <path stroke="#5C1431" stroke-width="14" transform="translate(3 9)" d="M469 527C431 539 397 516 362 488C320 456 300 420 330 398C362 376 392 410 366 440C330 478 250 462 214 382"/>
+    <path stroke="#FFEDB8" stroke-width="15" d="M469 527C431 539 397 516 362 488C320 456 300 420 330 398C362 376 392 410 366 440C330 478 250 462 214 382"/>
+    <path stroke="#FFEDB8" stroke-width="16" transform="rotate(25 512 512)" d="M480 475L480 549M544 475L544 549"/>
   </g>
 </svg>

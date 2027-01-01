@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for original anime/story"
 user_job = "track a weather-bound journey in an original fantasy serial"
 essence = "shelter"
-personality = ["specific", "clear", "crafted"]
+personality = ["tilted", "breathless", "wintry"]
 
 [design]
-palette = ["#191A20", "#7658D8"]
+palette = ["#6251FE", "#4744C8", "#4D96DB", "#FFA51F", "#E51036"]
 cliches = ["cloud", "lightning bolt", "magical girl wand", "character portrait"]
-signature_device = "one missing canopy pane opens toward the direction of travel"
-device_family = "object-silhouette"
-device_detail = "one missing canopy pane opens toward the direction of travel"
-concept_lens = "specific-object"
+signature_device = "A drift on one side of a parasol is just high enough for one skier to climb up and ski back down"
+device_family = "dual-reading"
+device_detail = "A crooked peak tips the scalloped canopy over a deep orange hook"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#7658D8"
+theme_color = "#6251FE"
+background_color = "#FFF5DE"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.797
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

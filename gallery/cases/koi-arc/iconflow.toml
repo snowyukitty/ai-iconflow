@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for animals"
 user_job = "flow"
 essence = "current"
-personality = ["specific", "clear", "crafted"]
+personality = ["supple", "fluid", "still"]
 
 [design]
-palette = ["#0E5A5B", "#F2B84B"]
+palette = ["#0C5775", "#FFFBDF", "#EF492A", "#BFF0E3"]
 cliches = ["generic fish glyph"]
-signature_device = "body cut-out arc"
-device_family = "negative-space-cut"
-device_detail = "body cut-out arc"
-concept_lens = "specific-object"
+signature_device = "A koi glides under the reflection of a footbridge and for a moment the red saddle on its back completes the arch"
+device_family = "dual-reading"
+device_detail = "A pale body bends between two paddle fins, with a split tail above and two barbels below"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#0E5A5B"
-background_color = "#F2B84B"
+theme_color = "#0C5775"
+background_color = "#E3F6EA"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.799
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

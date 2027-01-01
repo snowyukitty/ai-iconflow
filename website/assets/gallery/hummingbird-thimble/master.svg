@@ -1,1 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Hovering hummingbird</title><path fill="#315B8A" d="M163 541 365 502c49-83 130-128 224-108 69 15 121 55 164 102l-115 42-87 67-137 32-92 97-42-39 54-89-171-33Zm393-35 83-206 52 22-27 221-108-37Z"/><path fill="#E68B42" d="M454 326c-83-119-188-113-244-44l153 14 91 30Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>As still as a drop</title>
+  <desc>The bill of a hovering hummingbird steadies a single drop of nectar as its wings describe a whole fan.</desc>
+  <defs>
+    <linearGradient id="flight" x2=".9" y2="1">
+      <stop stop-color="#B1F173"/>
+      <stop offset=".5" stop-color="#13AB87"/>
+      <stop offset=".85" stop-color="#1165AE"/>
+    </linearGradient>
+    <linearGradient id="ruby" x2=".82" y2=".62">
+      <stop stop-color="#FF7E74"/>
+      <stop offset=".52" stop-color="#FD2259"/>
+      <stop offset="1" stop-color="#962355"/>
+    </linearGradient>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <path fill="#36C790" d="M500 561C655 392 544 202 340 73C329 144 334 204 346 248Q320 311 366 410Q434 517 500 561Z"/>
+    <path fill="#147B79" d="M544 550Q411 393 381 193Q468 403 553 439Z"/>
+    <path fill="#298CCD" d="M339 643L576 612L413 961L356 828L230 925Z"/>
+    <path fill="#1D947D" d="M329 676L481 685L162 859Z"/>
+    <path fill="#1B89B7" d="M612 233L908 264L902 313L598 365Z"/>
+    <path fill="#176E8D" d="M632 336C654 446 686 717 319 772Q282 645 404 523C420 422 367 222 518 221Q620 208 672 316Z"/>
+    <path fill="url(#flight)" d="M319 772Q301 674 419 491C400 369 382 200 540 200Q654 200 674 317Q533 275 485 485Q512 671 319 772Z"/>
+    <path fill="#F2FFD1" d="M485 354C459 515 491 630 388 738Q679 663 620 356Z"/>
+    <path fill="url(#ruby)" d="M469 355Q567 360 630 332Q669 469 549 569Q456 499 451 435Z"/>
+    <path fill="#128F93" d="M473 521Q317 704 52 416Q348 367 473 521Z" opacity=".54"/>
+    <path fill="#125F8D" d="M468 550C304 568 166 480 182 413Q126 383 123 297Q81 217 93 153Q282 153 472 549Z"/>
+    <path fill="url(#flight)" d="M451 496C233 441 134 312 93 153Q297 147 451 496Z"/>
+    <circle cx="556" cy="288" r="43" fill="#09244C"/>
+    <path d="M649 258L905 280L897 297L641 314Z" fill="#51BED6"/>
+    <path fill="#F28D10" d="M898 292C913 360 959 360 959 411C959 486 830 478 830 411C830 363 881 355 897 299Z"/>
+    <path fill="#FAC33F" d="M897 332Q895 384 942 408Q944 459 891 450Q803 433 897 332Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <circle cx="570" cy="272" r="15" fill="#FAFFF7"/>
+    <path d="M429 330Q441 234 518 257Q459 257 429 330ZM175 230Q359 361 420 465Q243 310 175 230Z" fill="#BCF389"/>
+    <path d="M140 315Q237 453 372 507Q219 474 140 315Z M319 772L396 733L277 862Z" fill="#4BA9BE"/>
+    <path fill="#FFAB8F" d="M491 390L538 382L520 425ZM556 383L606 373L583 411Z M536 437L569 430L554 465Z"/>
+    <path d="M856 406Q855 389 873 379" stroke="#FFF7E1" stroke-width="17" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

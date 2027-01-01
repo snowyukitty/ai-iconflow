@@ -1,18 +1,116 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "d8d13119bc8d8419f0a7d59df8d3569a1da25e9591e4ebbdb28db6e5b0789380",
-  "contract_sha256": "ba22a8755004ca6850b3061ac8afab7e6949a0e88f61c0ae8405e6cbf99c73c7",
+  "source_sha256": "66d07107d096eef79bcfe14ccf573d38ff488bb3616a8dab9ccb8427bab59cad",
+  "contract_sha256": "6d09734707c40d179af4633c91cd34b4aabca8a2fc3c6d89afb93b3274ac4506",
   "project": "Sky Courier",
   "user_job": "anticipate the next chapter without spoilers",
   "essence": "anticipate",
-  "personality": "swift, literary, assured",
-  "signature_device": "the satchel flap becomes a swept wing with one broad edge-open dry cut",
-  "cliches": ["star", "wand", "play button", "calendar"],
-  "targets": ["web"],
-  "build": {"theme_color": "#202027", "background_color": "#F2E7D2", "electron_radius": 0.0, "tray_template_mode": "auto", "color_scheme": "light", "tray_source_sha256": null},
+  "personality": "brisk, expectant, warm",
+  "signature_device": "A winged satchel arrives with the next chapter, one wing still caught under its flap",
+  "cliches": [
+    "star",
+    "wand",
+    "play button",
+    "calendar"
+  ],
+  "targets": [
+    "web"
+  ],
+  "build": {
+    "theme_color": "#A51857",
+    "background_color": "#FFFAF1",
+    "electron_radius": 0.0,
+    "tray_template_mode": "auto",
+    "color_scheme": "light",
+    "tray_source_sha256": null,
+    "maskable_scale": 0.75
+  },
   "warnings": [],
-  "scores": {"legibility": 4, "distinctiveness": 5, "balance": 5, "color": 5, "scalability": 4, "craft": 5},
-  "notes": "The first swallow candidate lost its noun at 16 px. The wing-satchel keeps one concrete courier object, one tapered ink mass, and a two-pixel edge-open dry cut; the coral flap remains nested rather than crossing the silhouette.",
-  "status": "ready"
+  "plan": {
+    "schema": 1,
+    "digest": "6a88c7af15e689802b15ba062d16938b09138ab2f3c1f59087ee040545259d0a",
+    "artifact_digest": "21c2d9661d8fc8e79c3c09a539379bc6c48ccb62c8db99f482a26f9d6d8c4d1c",
+    "provenance_digest": "c130d5c113c12a8a40217b422e4e3ef27f8ba3f688314384b0f39d965e039c86",
+    "files": {
+      "favicon.svg": {
+        "content": "66d07107d096eef79bcfe14ccf573d38ff488bb3616a8dab9ccb8427bab59cad",
+        "sha256": "040bc8cd378be5bf3e42c685c110886d96ca8086f55c7041b01000c1a0930bb9"
+      },
+      "favicon.ico": {
+        "content": "3650fb5662ec3bafa049308d5ee57cc51282a587a487fbd0b9910bc5ca9a22b1",
+        "sha256": "77cbfa3c283bcc8009333fbb90329734fb76ba545ee79a3e0efc73cf847168d5"
+      },
+      "apple-touch-icon.png": {
+        "content": "7ba7f8112f767c35f9ed9fb3b3f1600b6bd07aef45f041ea2e21dee5984be1fb",
+        "sha256": "51a70fba328e67957b8cc0cc7feed57daaa27242f90dbd438f39d5fed7a97878"
+      },
+      "icon-192.png": {
+        "content": "8aac40642e59b92ea0f9cee01c221c2c403060b61bff4fa333dfe8863148d80e",
+        "sha256": "d81ff7bb3dd150b063daf48227d08309f9e554b284f5bed06c039af238bcaf49"
+      },
+      "icon-512.png": {
+        "content": "4ff94c744da548c4a7b1a1f9dfe136a801eed3ab6139178602bb0868b1d9414b",
+        "sha256": "100687c4c2daa02db8163e83f21c540b3f417089341e4e939b9e24fbb704f31c"
+      },
+      "icon-512-maskable.png": {
+        "content": "b20e4b18e0b67dc6a5fde855374437854b0b7b2e363b42f4016d32b1b2c7bfc7",
+        "sha256": "c1851ef9eaffd6d549cfd8190e73b095ea7eddb28771eb2fc24160e543b4e9f8"
+      },
+      "site.webmanifest": {
+        "content": "72aeb829152fa444d173ce8e26c041ae4f247502225c36f36032b5a520a85e64",
+        "sha256": "f1c252c4413153d29e904fc9a2b8cdee5d68187e4a5c29da8e45ac7801ba59dc"
+      },
+      "favicon-head.html": {
+        "content": "bacb70a1c4d747e8eee0b792903e8b33df52177a5e09d0bf3620936cffb7c01a",
+        "sha256": "efc4693ef515c1a6be02a9d7c42ba08e9367d9577dfb7fc6bdac9801356aba90"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
+  "scores": {
+    "legibility": 4,
+    "distinctiveness": 5,
+    "balance": 4,
+    "color": 5,
+    "scalability": 5,
+    "craft": 4
+  },
+  "notes": "Weakest axis is craft. Moving the small right wing behind the bag cleans that join.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Native 16px reads as a winged magenta bag with open handle and pale strap on both grounds.",
+    "distinctiveness": "The silhouette pairs handle void and left feathers, revealing a buckled strap and trailing wing second.",
+    "balance": "All ink stays inside the 512px safe circle and crops, with tight upper left feather clearance and wider space above the handle.",
+    "color": "Magenta, bright cyan wings, and cream strap separate vividly across white, charcoal, and neutral grey.",
+    "scalability": "All three rungs keep the winged bag and aligned overlays, dropping small wing lines, flap creases, and clasp detail below 49px.",
+    "craft": "Feather arcs and handle cutout stay sharp at 256px, and the small right wing overlaps the front corner."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T03:29:04+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "e3335539fa159eac8d3430ae755e36d1261be3d35296e20a5c01d3f9989472ee",
+    "ladder_sha256": "e46795065635c5d8b3530cda3456e4504e618de7dd1c86abc4d8c2115a2665ee",
+    "targets_sha256": "624ac0a3d0a60846d69809a9caab8326f6c5adb3e1fa04ef081ef320779ecb9f"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "91070c1eb9dbc263a26e50a42d6c737be4e7746a2b58bdc4c3701c53875e309c",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

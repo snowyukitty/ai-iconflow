@@ -16,23 +16,23 @@
       "user_job": "keep a small shared ritual tangible over time",
       "essence": "together",
       "noun": "interlaced ritual knot",
-      "technique": "woven",
+      "technique": "flat-geometric",
       "cliche": "heart, chat bubble, linked circles",
-      "signature": "two unequal bands share one offset opening",
+      "signature": "Two people renew the same silk knot each year, leaving a gold thread to follow from the outer loop to the fringe",
       "concepts": [
-        "Object: name the specific subject.",
-        "Verb: show the user's action.",
-        "Negative space: make the signature structural.",
-        "Silhouette: preserve the noun at native size."
+        "Bind an envelope",
+        "Tie a square weave",
+        "Make two frayed ends meet",
+        "Follow one new thread through the knot"
       ],
-      "source_sha256": "f27c303aa0cd36aa36e58dc2ae5a0447437bc67aee2e116faf2a2439c0aaf305",
-      "contract_sha256": "14d5aeb45216d4affbb9933c9cc14c9adc29b1fe32e03087ea6029a56261de76",
+      "source_sha256": "d759ecb9dc54c8dd7f99000b20a905c8849cc1353a1849f997a00015993b065d",
+      "contract_sha256": "18a43dbf7105105b42624c17551078c5a8874dddb7fdbba921cd3a8fa9ab8ece",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
-        "color": 5,
-        "scalability": 4,
+        "color": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -90,23 +90,23 @@
       "user_job": "recognize and return to a favorite walking route",
       "essence": "roam",
       "noun": "walking dog",
-      "technique": "line-mark",
+      "technique": "flat-geometric",
       "cliche": "paw, map pin, dog head",
-      "signature": "one dog contour becomes the route and carries an off-axis clasp",
+      "signature": "A hound takes itself for a walk with both ends of its own leash",
       "concepts": [
-        "Object: name the specific subject.",
-        "Verb: show the user's action.",
-        "Negative space: make the signature structural.",
-        "Silhouette: preserve the noun at native size."
+        "Disappear round a corner",
+        "Carry both ends of the leash",
+        "Turn around mid-stride",
+        "Trip on an ear"
       ],
-      "source_sha256": "8f828f22ad794bec3402d88d1c7492d077c58d9346e7a7d98a795c545fdfb25d",
-      "contract_sha256": "815338dae332f6abc60187b7d208796ede3d6e01355747984c101c5bedc8e116",
+      "source_sha256": "1c96b5a3ae2b766e667e9f1ae74820f61662ed4d33a0f5fb5cd23b0c475bb4b8",
+      "contract_sha256": "0cba57d17f92643eb5dc4c944cf811cff79962b99afd658db5b73d1cf43963a2",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 5,
+        "distinctiveness": 4,
         "balance": 4,
-        "color": 5,
-        "scalability": 4,
+        "color": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -201,24 +201,24 @@
       "user_job": "anticipate the next chapter without spoilers",
       "essence": "anticipate",
       "noun": "winged courier satchel",
-      "technique": "ink-brush",
+      "technique": "flat-geometric",
       "cliche": "star, wand, play button, calendar",
-      "signature": "the satchel flap becomes a swept wing with one broad edge-open dry cut",
+      "signature": "A winged satchel arrives with the next chapter, one wing still caught under its flap",
       "concepts": [
-        "Object: name the specific subject.",
-        "Verb: show the user's action.",
-        "Negative space: make the signature structural.",
-        "Silhouette: preserve the noun at native size."
+        "Land as softly as a nesting bird",
+        "Slip a chapter through the flap",
+        "Overlap two wings to make a buckle",
+        "Let a bookmark pin one wing down"
       ],
-      "source_sha256": "d8d13119bc8d8419f0a7d59df8d3569a1da25e9591e4ebbdb28db6e5b0789380",
-      "contract_sha256": "ba22a8755004ca6850b3061ac8afab7e6949a0e88f61c0ae8405e6cbf99c73c7",
+      "source_sha256": "66d07107d096eef79bcfe14ccf573d38ff488bb3616a8dab9ccb8427bab59cad",
+      "contract_sha256": "6d09734707c40d179af4633c91cd34b4aabca8a2fc3c6d89afb93b3274ac4506",
       "scores": {
         "legibility": 4,
         "distinctiveness": 5,
-        "balance": 5,
+        "balance": 4,
         "color": 5,
-        "scalability": 4,
-        "craft": 5
+        "scalability": 5,
+        "craft": 4
       },
       "assets": {
         "svg": "/assets/gallery/sky-courier/master.svg",
@@ -238,24 +238,24 @@
       "user_job": "coordinate lobby readiness without scanning avatars or check marks",
       "essence": "sync",
       "noun": "docked keycaps",
-      "technique": "glass-stack",
+      "technique": "flat-geometric",
       "cliche": "controller, check mark, two avatars, chain links",
-      "signature": "two unequal translucent keycaps lock around one shared opaque counter",
+      "signature": "One player presses a key before the other and their handshake closes the arch of the padlock",
       "concepts": [
-        "Object: name the specific subject.",
-        "Verb: show the user's action.",
-        "Negative space: make the signature structural.",
-        "Silhouette: preserve the noun at native size."
+        "Share a thumb groove",
+        "Interlock two unequal keys",
+        "Make a keyhole from two keys",
+        "Press the second key to close the lock"
       ],
-      "source_sha256": "6c79ab7bf61df58fede089b32c9e59cfec12eab3389fe08aabb9aec1b5713c0a",
-      "contract_sha256": "23d99badd5b0fb4301e35ff4d92bdf70571d10ba124563cfe89472ae69806c45",
+      "source_sha256": "03acb561c054dbb4d5d9e27b7d46df243ddb57b39472d9464908125deae693d7",
+      "contract_sha256": "21cadc4cdc5d67f7bc7fddee6d767421ddb9907f7be84c0910fcaf2deab21e96",
       "scores": {
-        "legibility": 5,
-        "distinctiveness": 5,
-        "balance": 5,
-        "color": 5,
-        "scalability": 5,
-        "craft": 5
+        "legibility": 4,
+        "distinctiveness": 4,
+        "balance": 4,
+        "color": 4,
+        "scalability": 4,
+        "craft": 4
       },
       "assets": {
         "svg": "/assets/gallery/co-op-lock/master.svg",
@@ -275,24 +275,24 @@
       "user_job": "guide a small companion home along a remembered trail",
       "essence": "return",
       "noun": "horned owl",
-      "technique": "woodcut",
+      "technique": "flat-geometric",
       "cliche": "generic animal head, fox repeat, tree badge, map pin",
-      "signature": "unequal ear tufts and two broad edge-open wing gouges define a full-body owl",
+      "signature": "Two owls are learning the same way home and the chick under the wing is copying the tilt of the larger head",
       "concepts": [
-        "Object: name the specific subject.",
-        "Verb: show the user's action.",
-        "Negative space: make the signature structural.",
-        "Silhouette: preserve the noun at native size."
+        "Ask for a lift",
+        "Point out the way with one wing",
+        "Let a dormouse sleep on the journey",
+        "Follow by copying every move"
       ],
-      "source_sha256": "60f53a61da7b662e3c20e5c517b6ca50f164df94f572eb97098771389d6faeb5",
-      "contract_sha256": "afde4f48c647d82fc8a7064865ed8dcedb3dcbfe08aa6a88c9b1c5eabfcd4be0",
+      "source_sha256": "f47777c99e1d5c3dfe45aa33984139db7b5506dd82a99ab7b914e370ba0c7311",
+      "contract_sha256": "8599531b31383a8b26bb9fd3e3a5069f4e84fed76a56a9558005007167e30cf8",
       "scores": {
-        "legibility": 5,
-        "distinctiveness": 4,
-        "balance": 5,
-        "color": 5,
+        "legibility": 4,
+        "distinctiveness": 5,
+        "balance": 4,
+        "color": 4,
         "scalability": 5,
-        "craft": 5
+        "craft": 4
       },
       "assets": {
         "svg": "/assets/gallery/forest-familiar/master.svg",
@@ -351,15 +351,15 @@
       "noun": "key fob",
       "technique": "woven",
       "cliche": "a house outline or generic keyhole",
-      "signature": "A 256-unit coral clasp closes an irregular broad loop.",
+      "signature": "The three cords of a house key fob are trimmed in steps that echo the cuts of the key",
       "concepts": [
-        "Object lens: an elongated braided fob with a square clasp.",
-        "Ritual lens: the key is returned to the same shared hook.",
-        "Negative-space lens: a narrow inner loop preserves the tactile opening.",
-        "Motion lens: the strap bends like a carried loop rather than a static ring."
+        "Use three household colors",
+        "End the braid in the profile of a key",
+        "Let the split ring twist the keys apart",
+        "Catch a loose strand on a tooth"
       ],
-      "source_sha256": "ada8f780bd75dbc3d142b5195edef26fa60d971461d52fcebfc64437b9b7726b",
-      "contract_sha256": "60c7ae3c1f90e8ec7c4a6eaf23054a687a51f59941e42a5326a57304f05042be",
+      "source_sha256": "17a49eab175f002780a2c661b620fbf1a732594e9804cbbf5564d4c86eca93d4",
+      "contract_sha256": "36cc98313936f99b899c33d51264a0b2b3d78910642f7d663cffcd851678d069",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -386,21 +386,21 @@
       "user_job": "mark repair as a valued continuation rather than damage",
       "essence": "renewal",
       "noun": "tea bowl",
-      "technique": "stained-glass",
+      "technique": "flat-geometric",
       "cliche": "a sparkle over a perfect bowl",
-      "signature": "A 142-unit coral repair plane crosses the rim and body as one broad shard.",
+      "signature": "A seam of gold climbs the side of a repaired tea bowl and joins the branches of a flowering plum, with one petal afloat in the tea",
       "concepts": [
-        "Object lens: a low tea bowl with a repaired wall.",
-        "Process lens: the seam widens where the structural break mattered.",
-        "Material lens: one colored shard behaves like joined ceramic.",
-        "Cliche-flip lens: imperfection, not polish, becomes the focal plane."
+        "Borrow a piece from a second bowl",
+        "Find a river in the crack",
+        "Follow the wake of a gold fish",
+        "Repair a flowering branch"
       ],
-      "source_sha256": "98c9c4c267a22401afeb2044442a0d05b7a492d6f7794f99e5758eacc21ef9f9",
-      "contract_sha256": "3459c865f2523730a725663adb80a27e1db9493790979c93733a8f9243451226",
+      "source_sha256": "3d839bea977b11fec3eeb27a067f7bc1690153b54c902c81e0c3db6adb1243fb",
+      "contract_sha256": "288b67757715e34ce54ec21eb1cfaea3d2b6cf3a95cb281a03857a056912ed6d",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
-        "balance": 4,
+        "balance": 5,
         "color": 4,
         "scalability": 4,
         "craft": 4
@@ -423,20 +423,20 @@
       "user_job": "support a garment while repairing it by hand",
       "essence": "care",
       "noun": "darning mushroom",
-      "technique": "woodcut",
+      "technique": "flat-geometric",
       "cliche": "crossed needles or a sewing-machine outline",
-      "signature": "A 180-unit coral cap sector records the repaired area.",
+      "signature": "The cap of a darning mushroom lifts to let a needle out of its hollow handle",
       "concepts": [
-        "Object lens: a domed wooden mending form with a stout handle.",
-        "Care lens: the marked cap is the place that receives pressure.",
-        "Heritage lens: the worn tool feels inherited rather than newly purchased.",
-        "Silhouette lens: mushroom cap and turned grip remain a single bold mass."
+        "Pull a sock tight over the dome",
+        "Shine through a hole",
+        "Weave a patch over exposed wood",
+        "Open the needle case inside the handle"
       ],
-      "source_sha256": "8c155f879cb10419f77140749e7f1ea755c038378528d261318893f2ea96411b",
-      "contract_sha256": "a43d01716249ae2d9acc042127686ef38a3d2b1cbfe7d535ec57414e4e4b7cd0",
+      "source_sha256": "6ed4d57ded97c30bd522b2668334b834f53c4d5d4f00a6969a860941f6980f06",
+      "contract_sha256": "acb1ab6ed36608824999b5b90a7ec5c0ddaadd0030e0129dc48118e67bf6b3be",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
@@ -499,21 +499,21 @@
       "noun": "censer",
       "technique": "gradient-glow",
       "cliche": "floating smoke curls detached from a bowl",
-      "signature": "A 202-unit crescent vent is cut directly into the lid.",
+      "signature": "The mountain on the lid of a bronze censer makes a cloud of its own",
       "concepts": [
-        "Object lens: a lidded footed incense vessel.",
-        "Light lens: a restrained interior glow replaces decorative smoke.",
-        "Negative-space lens: the crescent vent is structural, not an overlay.",
-        "Ritual lens: lid, belly, and foot create a deliberate start-stop object."
+        "Rest a smoking coal in a bowl",
+        "Hang a perforated globe",
+        "Find a dragon in the vapor",
+        "Make a cloud from a bronze mountain"
       ],
-      "source_sha256": "debb409b72f66ab726b7b190ad7bb744128eea74432dad8828090e8ecc9aca50",
-      "contract_sha256": "be06029a3c3b95f12edf14db80d340ee77b480a3299b2ee9f20273cd26ce7180",
+      "source_sha256": "518fe472fab3ea957398903a069138d0ced88439df7cdeeaa4f140da55aa869d",
+      "contract_sha256": "958b90b070bae862d0ddf9abb49aa39ed300417be4ec6ecb9133f4a293f57076",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -571,24 +571,24 @@
       "user_job": "call a shared table to attention without a screen",
       "essence": "gathering",
       "noun": "hand bell",
-      "technique": "enamel-pin",
+      "technique": "flat-geometric",
       "cliche": "a notification bell with a red dot",
-      "signature": "A 192-unit coral clapper swings below the broad bell body.",
+      "signature": "A hand bell calls everyone to supper with a ladle for a clapper and spills one drop of soup",
       "concepts": [
-        "Object lens: a hand bell with a solid turned handle.",
-        "Community lens: one audible object convenes many people.",
-        "Motion lens: the low clapper shows a real swing rather than an alert dot.",
-        "Silhouette lens: handle, shoulder, skirt, and clapper read in one vertical stack."
+        "Hang a place card from the handle",
+        "Reflect a table in brass",
+        "Find a ladle in the mouth",
+        "Catch one drop on the swing"
       ],
-      "source_sha256": "a1d9f8aea168b5cef100285171b2ed52ecc3bcc58fbd9e2a8472f12a767e265f",
-      "contract_sha256": "36947ce227538358418157ebf5f0221784120435b9b3d6506d838a9327091c14",
+      "source_sha256": "a7337f3e83f2279186c2c0973c99ecdcb5267e8af0c011a2e69aa389ffd0698b",
+      "contract_sha256": "f4a1128fe445e199603db0136fef78f73d690c6c7c589f675ad7cfc6e09efed7",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
-        "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "color": 5,
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/gathering-hand-bell/master.svg",
@@ -645,20 +645,20 @@
       "user_job": "carry a multi-course family meal without disposable packaging",
       "essence": "provision",
       "noun": "tiffin carrier",
-      "technique": "isometric",
+      "technique": "flat-geometric",
       "cliche": "a lunchbox with utensils",
-      "signature": "A 168-unit full-height coral latch locks all three tiers.",
+      "signature": "Lunch spills out of its neat steel frame as the banana leaf opens over both sides of a stack of enamel tins",
       "concepts": [
-        "Object lens: a three-tier cylindrical meal carrier.",
-        "System lens: one latch coordinates several food compartments.",
-        "Routine lens: the stacked form implies a prepared meal journey.",
-        "Silhouette lens: tier breaks and the side rail avoid a plain canister."
+        "Pass the handle between two hands",
+        "Stow away in the top tin",
+        "Let the tins slide apart",
+        "Unwrap a banana leaf across the rim"
       ],
-      "source_sha256": "d57e34ba58fbc19990737a3d62681d3415ba23a08e25c6a2b6a6d04c10cb1bab",
-      "contract_sha256": "765f1d23fc0df7d54c0e354f269a325661266821950a1937983b352d9534b038",
+      "source_sha256": "eecd72a717bfd379cb3fa00abd541ff1440b3b258edc3538ac73cbdc61722519",
+      "contract_sha256": "1b7b3630279377034c627267f9a21d2626fc147324edba24b6d0c0057bb10231",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
@@ -721,22 +721,22 @@
       "noun": "picnic basket",
       "technique": "woven",
       "cliche": "crossed fork and spoon",
-      "signature": "A 156-unit coral wrap interrupts one side of the arched handle.",
+      "signature": "The willow weave runs straight into the picnic checks and the first ant has already arrived",
       "concepts": [
-        "Object lens: a lidded trapezoid hamper with a tall handle.",
-        "Community lens: one carried container supports a shared table.",
-        "Material lens: two broad weave bands survive small-size rendering.",
-        "Asymmetry lens: the wrapped handle records repeated carrying."
+        "Continue the weave into gingham",
+        "Let lunch push up a lid",
+        "Open two lids like wings",
+        "Unroll a cloth into a place setting"
       ],
-      "source_sha256": "0e8040f23ba49c8cf0660c1a8820f672cd9cec1ba1fc882261589080ae43c853",
-      "contract_sha256": "5fe35e6c172ff17215f23be6365f147220e3f87358823a12383c95291d462c46",
+      "source_sha256": "4efc5b18b887492450c70ceb723f27e9882903226e4951aea1147dfbfeb1ebe7",
+      "contract_sha256": "6c1ce6698445913b7bed3415022c6ba8f2ef02990398ee211cc0cbb76dbd605c",
       "scores": {
-        "legibility": 4,
-        "distinctiveness": 4,
+        "legibility": 5,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/picnic-basket/master.svg",
@@ -793,17 +793,17 @@
       "user_job": "make a temporary clothing repair away from home",
       "essence": "rescue",
       "noun": "safety pin",
-      "technique": "line-mark",
+      "technique": "gradient-glow",
       "cliche": "a medical cross or generic wrench",
-      "signature": "A 216-unit coral coil dominates the lower turn of the pin.",
+      "signature": "An open safety pin catches a runaway button by one hole",
       "concepts": [
-        "Object lens: an open safety pin with cap, shaft, and coil.",
-        "Urgency lens: the pin is caught mid-repair rather than neatly closed.",
-        "Line lens: one broad continuous stroke remains intact at sixteen pixels.",
-        "Cliche-flip lens: repair is shown by the actual emergency tool."
+        "Patch a split hem",
+        "Pull up a zipper",
+        "Hold a snapped strap",
+        "Stop a button before it falls"
       ],
-      "source_sha256": "30f1bf7127dbd3042d6df927a1c67539a8711a1a26fdc7011a23c277744f3603",
-      "contract_sha256": "2b50906d2cab6363261b559342af741ff4c90119a5d63398d96af3073a8f810e",
+      "source_sha256": "a87b87de4cc164ed8c5154849b746e1e15421180ec6959707c70ddd044b85675",
+      "contract_sha256": "6bed81a4b32b76191d45e14fd4a89ba0ff228fba2c9744ce04d480bea33f04ab",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -867,23 +867,23 @@
       "user_job": "twist loose fiber into yarn with a portable hand tool",
       "essence": "continuity",
       "noun": "drop spindle",
-      "technique": "duotone-cut",
+      "technique": "flat-geometric",
       "cliche": "a yarn ball with crossed needles",
-      "signature": "A 172-unit coral whorl sector offsets the spindle's balance.",
+      "signature": "The loose end of a length of pink yarn circles the shaft and slips back into the winding",
       "concepts": [
-        "Object lens: a shaft passing through a broad diamond whorl.",
-        "Motion lens: the offset sector implies rotation without speed lines.",
-        "Process lens: vertical weight translates hand motion into continuous yarn.",
-        "Silhouette lens: long shaft and centered whorl name a spindle, not a top."
+        "Pull a tuft of wool taut",
+        "Cross the arms of a Turkish spindle",
+        "Let the loose strand kink in midair",
+        "Turn a dyed thread into the last stripe on the cone"
       ],
-      "source_sha256": "a519c94b9211fda0f30de9c6ff68e5542c99a23d45bf5ec6b8e2b8177649d4b8",
-      "contract_sha256": "2cf58c8c9e63f394cf680fa4dd25ae6d44bf653a63162a65cd4ea024ed7898a7",
+      "source_sha256": "7f7bc00e59019c43351cb6ad012d551d4c8b2af92d304ca536cc465d1755e3ff",
+      "contract_sha256": "d728b36e966a92896468512bb252a97b3e3974f0ba76e35b07318e4fc33bb709",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -904,23 +904,23 @@
       "user_job": "carry the weft cleanly through a loom shed",
       "essence": "passage",
       "noun": "loom shuttle",
-      "technique": "duotone-cut",
+      "technique": "flat-geometric",
       "cliche": "a decorative textile square",
-      "signature": "A 188-unit coral bobbin window interrupts the long pointed body.",
+      "signature": "A maple shuttle stops but the end of its red thread keeps moving",
       "concepts": [
-        "Object lens: a boat-shaped shuttle with a central bobbin cavity.",
-        "Motion lens: pointed ends suggest repeated passage left to right.",
-        "Process lens: stored thread sits inside the carrier instead of crossing it.",
-        "Silhouette lens: the long lens body stays unmistakable at thumbnail scale."
+        "Slide between raised warp threads",
+        "Wind a forked stick",
+        "Catch a thread in a row of cloth",
+        "Stop the shuttle in the middle of a throw"
       ],
-      "source_sha256": "a44678784cd36b4cf2384b088934a6df66d8f4a3e8c50a59cc2c014a23647ceb",
-      "contract_sha256": "edd5200b41cbf5a55563208ff3e0ac589db88afcd07b425a1401881931d93f95",
+      "source_sha256": "98111b21f603803fbe99b38e5286cda7e25d153df43ff5573e03d35225cc9168",
+      "contract_sha256": "a5863007c2f1a2fee79ea46c6b6a12ddf4362df62866e4eacab066df1e6e793e",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1015,23 +1015,23 @@
       "user_job": "trim an edge flush during a repair project",
       "essence": "true",
       "noun": "block plane",
-      "technique": "blueprint",
+      "technique": "flat-geometric",
       "cliche": "crossed hammer and screwdriver",
-      "signature": "A 180-unit coral blade wedge rises above the compact sole.",
+      "signature": "A shaving loops back on itself as the iron of a wooden block plane slices through the grain",
       "concepts": [
-        "Object lens: a low block plane with mouth, sole, and iron.",
-        "Mechanism lens: the blade angle explains the cut without showing shavings.",
-        "Repair lens: the compact hand tool stands for adjustment rather than construction.",
-        "Silhouette lens: the raised iron breaks the rectangular body decisively."
+        "Cup the cap in one hand",
+        "Reveal a clean track from above",
+        "Let the toe overhang the end grain",
+        "Carry the knot over the edge in the shaving"
       ],
-      "source_sha256": "77491192fdfdfa1e04db328a604ab96b884a778b6d54931d6c0ed9e890c32f61",
-      "contract_sha256": "c1b1060e0d9a42ce49a703f6a618cb761197aa61278be30b294a9c372d7941c7",
+      "source_sha256": "af9e549b225a40c7a145117fee2d95ea7ac8cbc9697e2d8d4049f724a8379b22",
+      "contract_sha256": "0209a0f8698f16e46dc8b52680cfe26c5cbb089d6f6b659ed92c07c035255204",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1052,20 +1052,20 @@
       "user_job": "measure an irregular home repair without a powered tool",
       "essence": "measure",
       "noun": "folding ruler",
-      "technique": "pixel-grid",
+      "technique": "flat-geometric",
       "cliche": "a generic ruler tick strip",
-      "signature": "A 192-unit coral square hinge turns the chunky zigzag.",
+      "signature": "A ginger cat interrupts a home repair to offer a new unit of length, one paw on each mark of the folding rule",
       "concepts": [
-        "Object lens: a hinged wooden rule opened into a zigzag.",
-        "Adaptation lens: the geometry bends around the measured place.",
-        "Pixel lens: thick orthogonal joints carry the style without fragile ticks.",
-        "Silhouette lens: three angled limbs identify the folding mechanism."
+        "Measure a ledge",
+        "Repair the rule with a butterfly key",
+        "Make an owl of two pivots",
+        "Measure the cat instead"
       ],
-      "source_sha256": "bae7ba3486da8a141068f2a8af2362d507bce267437aeb23143835a1915d8f46",
-      "contract_sha256": "b2b73fdc3c43d47461400f69a1db444ac92033d6d96f45c9ee93772a4caa3921",
+      "source_sha256": "ad7f47d35706607fd5b59bb02bdc2084998cd45060341c7901f15bef3af947bf",
+      "contract_sha256": "9ec8d40e03326f604c87b3a5d159e69adb80c49d2faa92d8b2f423e04d53a280",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
@@ -1089,17 +1089,17 @@
       "user_job": "bore a controlled hole without electricity",
       "essence": "leverage",
       "noun": "brace drill",
-      "technique": "isometric",
+      "technique": "gradient-glow",
       "cliche": "a power-drill silhouette",
-      "signature": "A 190-unit coral crank grip interrupts the large C frame.",
+      "signature": "As one curl of wood comes up the screw tip gives the signal to stop by just peeping through the underside",
       "concepts": [
-        "Object lens: a C-shaped hand brace with head and bit socket.",
-        "Force lens: the distant grip makes manual leverage visible.",
-        "Heritage lens: the form recalls repair before cordless tools.",
-        "Silhouette lens: the deep open crank prevents a generic drill reading."
+        "Leave a ring in sawdust",
+        "Rest the crank against a vertical post",
+        "Put the point on a penciled cross",
+        "Catch the moment the point breaks through"
       ],
-      "source_sha256": "4ca04b1943f7b14784658014a22c18b38de39da82228f36288f46e75dd2d6c2d",
-      "contract_sha256": "2af974791e094a58b142caba3732da2346f690706cba0a22e1023e06402c13ba",
+      "source_sha256": "dc6888c2378756b5c62f5107208aadbd14f32e04a3fe6da6904477b6c999a856",
+      "contract_sha256": "b0ccb7aa6924892462216363441f79179242323f6706daeb299e35524a8dbc20",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -1126,23 +1126,23 @@
       "user_job": "crush spices into a shared meal's base",
       "essence": "transform",
       "noun": "mortar and pestle",
-      "technique": "clay",
+      "technique": "flat-geometric",
       "cliche": "a chef hat or crossed utensils",
-      "signature": "A 190-unit coral grip cap terminates the broad diagonal pestle.",
+      "signature": "A stone pestle cracks a chile and three seeds slide out into the paste",
       "concepts": [
-        "Object lens: a deep mortar supporting a heavy pestle.",
-        "Process lens: the diagonal tool is already engaged with the bowl.",
-        "Sensory lens: broad rounded masses suggest weight and grinding.",
-        "Silhouette lens: bowl foot and angled pestle name the pair without loose ingredients."
+        "Pulp seen through the bowl",
+        "A pig snout carved in stone",
+        "A whole dried chile with its tip still in the air",
+        "Three seeds spill past the stone"
       ],
-      "source_sha256": "340fc8b5343056354c691c099dbfff4df5de6a01b20d1d06a8fc348df46da4c1",
-      "contract_sha256": "82ed2dc6075e0f93a91a328b5c0e5ed8afcba2b536306254ba7097d799814254",
+      "source_sha256": "44f1a36a4c832b81f2fe1c55dffccfb43713218612c70a790e7c08b3453465b1",
+      "contract_sha256": "ee70e31f7a6df85fd2d4b339fc2a60ee2e52961c8545b6ec209c8f0be7820a53",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1163,23 +1163,23 @@
       "user_job": "portion rice gently from a common bowl",
       "essence": "serve",
       "noun": "rice paddle",
-      "technique": "stencil-cut",
+      "technique": "flat-geometric",
       "cliche": "a rice bowl with steam",
-      "signature": "A 190-unit rice-grain-shaped opening sits in the broad paddle head.",
+      "signature": "A paddle lifts the toasted crust in one piece as a stray grain slides back towards the rice",
       "concepts": [
-        "Object lens: an upright shamoji with broad head and short grip.",
-        "Serving lens: the large face emphasizes portioning rather than stirring.",
-        "Negative-space lens: one grain-shaped opening names the food indirectly.",
-        "Silhouette lens: the paddle head stays wider and flatter than a spoon."
+        "A grain clings by a thread",
+        "A paddle leaves a lane in the rice",
+        "A triangle balances on the blade",
+        "The crust comes up with the scoop"
       ],
-      "source_sha256": "194484e78caaf55dc4c1d0c006ba1143a245ca69de62a99c19651b47a48c3b1f",
-      "contract_sha256": "1ba7f214756c13d84266fba29350d44d9355b0105a113381763741043e778ca8",
+      "source_sha256": "8fbd91b16f7eee2ef3bf5dbc7f1bd968a2d2667fc37eabd0f5270659e0c82cfb",
+      "contract_sha256": "05bf7b940a52baaae595eec334a7bb87895d5c9c9bfaba1bf8a11fb99b5afc81",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1200,24 +1200,24 @@
       "user_job": "roll dough to an even thickness for a shared recipe",
       "essence": "tradition",
       "noun": "rolling pin",
-      "technique": "cut-paper",
+      "technique": "gradient-glow",
       "cliche": "a cupcake or chef hat",
-      "signature": "A 176-unit coral heirloom handle intentionally differs from its mate.",
+      "signature": "A rolling pin stops halfway between the handprint of a grown baker and the much smaller handprint of a child",
       "concepts": [
-        "Object lens: a broad pastry cylinder between two handles.",
-        "Memory lens: one replaced handle records years of family use.",
-        "Action lens: the diagonal stance suggests pressure across dough.",
-        "Silhouette lens: the unequal grips keep the roller from becoming a dumbbell."
+        "Print a street of houses",
+        "Curl dough around the pin",
+        "Pass a worn tool down",
+        "Roll away two handprints"
       ],
-      "source_sha256": "0b4b788252f1802869bcb6e3aaf666b3156451222591df8e517738cbac7b4a3d",
-      "contract_sha256": "cc0fdce423447b8d4fa7d3adf16551a972a142868bf5dd1239f1afe702ffabe0",
+      "source_sha256": "0be03e89826f088263f77a55bb2a8f418ab2334337c92fc49807f577afce13d5",
+      "contract_sha256": "a9ae98a130fd2ddd3b1011fd2bdf39d980166937549fdf6f2ea01fadb18f645f",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
-        "balance": 4,
+        "distinctiveness": 5,
+        "balance": 5,
         "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/family-rolling-pin/master.svg",
@@ -1274,17 +1274,17 @@
       "user_job": "carry and reveal a practiced cultural gesture",
       "essence": "grace",
       "noun": "folding fan",
-      "technique": "stained-glass",
+      "technique": "flat-geometric",
       "cliche": "a flower rosette",
-      "signature": "A 242-unit coral leaf is visibly displaced within the fan arc.",
+      "signature": "One fold of the fan splits a rising moon into a pair of sails above a ripple of light",
       "concepts": [
-        "Object lens: an open folding fan anchored at one pivot.",
-        "Gesture lens: the broad arc implies a sweep through air.",
-        "Structure lens: three large panes replace decorative micro-patterns.",
-        "Asymmetry lens: one colored leaf makes the practiced opening memorable."
+        "Unfurl a sleeve",
+        "Carry a flock of swifts",
+        "Join two ends of a footbridge",
+        "Fold the moon across the water"
       ],
-      "source_sha256": "7c9a232b7da68fec3c3445b5bc7a4dfc0cb025127d4121bffb9acb0d30179fd1",
-      "contract_sha256": "9b6b027f6b17f2248313db9697438840f3de922585665ebcdb30132656632b10",
+      "source_sha256": "97c7b1306c43b0d5eb5d7ee05ec0d5de7bed43951a8315f8b4fcf58dd932e967",
+      "contract_sha256": "e89c64a4d9f1a8c33f967a6a5b244bb724bf4785aaa9a39050af435fa82a4e43",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -1311,24 +1311,24 @@
       "user_job": "settle a child through protected rhythmic motion",
       "essence": "shelter",
       "noun": "rocking cradle",
-      "technique": "cel-shaded",
+      "technique": "flat-geometric",
       "cliche": "a baby footprint or pacifier",
-      "signature": "A 190-unit coral blanket cove rises asymmetrically inside the cradle.",
+      "signature": "The cradle leans one way and the quilt pulls the other way, held fast by one sleeping fist",
       "concepts": [
-        "Object lens: a side-view cradle on one continuous rocker.",
-        "Care lens: the inner cove protects rather than displays the child.",
-        "Motion lens: the long curved base implies a slow repeated rock.",
-        "Silhouette lens: tall ends keep the bed from reading as a boat."
+        "Stop the rocker with a ball of yarn",
+        "Read the groove in the floor",
+        "Lift a loose corner in a breeze",
+        "Hold the swinging blanket in one hand"
       ],
-      "source_sha256": "f4f536c95e39f464eb2a87e90659107d427cf1bffa8d39a234e1acd651b4bf52",
-      "contract_sha256": "50dfcc804cbd66b7b22b7dd8eafe2d364a96168e7f52040238352ed8e59a1691",
+      "source_sha256": "d635fd83111fe52113fc0986de208365806fe82f3feb841818db2e9dd72ae2c7",
+      "contract_sha256": "936c7b0849bb5e8cbcf38e682d6e5beee03325e36c5fd6d4af02dad3b5a3346f",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
-        "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "color": 5,
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/rocking-cradle/master.svg",
@@ -1385,24 +1385,24 @@
       "user_job": "announce an arrival at a shared home without a device",
       "essence": "arrival",
       "noun": "door knocker",
-      "technique": "chrome",
+      "technique": "flat-geometric",
       "cliche": "a doorway with a notification dot",
-      "signature": "A 188-unit coral hinge jaw breaks the teardrop's symmetry.",
+      "signature": "The lion that guards the door is fast asleep while a mouse slips past in plain sight on the ring",
       "concepts": [
-        "Object lens: a hanging teardrop knocker with top mount.",
-        "Ritual lens: one physical strike precedes being welcomed inside.",
-        "Hardware lens: the hinged jaw shows a working object, not jewelry.",
-        "Silhouette lens: mount, neck, and heavy loop form a recognizable vertical tool."
+        "Polish a single spot",
+        "Lift a ring away from its shadow",
+        "Balance a raindrop under the hinge",
+        "Tiptoe past a sleeping lion"
       ],
-      "source_sha256": "c5f12d988f35defa0dd5458b0d17f74020d739f1ac0aed84026ca4628fc624b8",
-      "contract_sha256": "66e75ca3a48ce56d4dae310e17e186e9d5332a7f8c557e18750e637bd7dce2e6",
+      "source_sha256": "f48c97650168efb26d7ba897673d070c4cb920d1dc9c93c145ba573663c677ce",
+      "contract_sha256": "e77469372241de05faabeedde0ecdb185dddd647483df50c742c1b1fb82b850b",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/teardrop-door-knocker/master.svg",
@@ -1422,20 +1422,20 @@
       "user_job": "circulate shared books through a visible borrowing ritual",
       "essence": "circulation",
       "noun": "date stamp",
-      "technique": "risograph",
+      "technique": "flat-geometric",
       "cliche": "an open book or reading glasses",
-      "signature": "A 160-unit coral ink face offsets the heavy stamp foot.",
+      "signature": "A librarian stamps a book so firmly that the red impression reaches the back cover, a little fainter with each page",
       "concepts": [
-        "Object lens: a bulb-handled date stamp with a wide rubber foot.",
-        "Community lens: the tool records temporary stewardship of a shared book.",
-        "Process lens: the colored base is the surface that transfers the mark.",
-        "Silhouette lens: bulb, neck, shoulder, and foot avoid a generic pedestal."
+        "Lift a corner of a card",
+        "Run the slip through a wheel",
+        "Use the folds of a ticket as a spring",
+        "Send the ink right through the book"
       ],
-      "source_sha256": "389a087a80dab2cc288cdb37762d53db95013157d2977a846d3838b82358aadb",
-      "contract_sha256": "bcb058d6d53c9bc31543bc1407bd531c1a1b2b4c4348efb64df217bc5e0cb960",
+      "source_sha256": "f0965bfbc218de1ce6f8e3fbccd062f68e903d73284878afcb8a22bb91bf5b48",
+      "contract_sha256": "0096db4ca5bf10313a2f5f77ac77ae5ad0bd7e9f593547066cedd53e065653a1",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
@@ -1533,21 +1533,21 @@
       "user_job": "flow",
       "essence": "current",
       "noun": "koi",
-      "technique": "duotone-cut",
+      "technique": "flat-geometric",
       "cliche": "generic fish glyph",
-      "signature": "body cut-out arc",
+      "signature": "A koi glides under the reflection of a footbridge and for a moment the red saddle on its back completes the arch",
       "concepts": [
-        "Object: koi turning upward",
-        "Metaphor: water current",
-        "Verb: tail redirects the body",
-        "Negative space: belly arc suggests pond ring"
+        "Slip over a weir",
+        "Turn around a pebble",
+        "Chase one last ripple",
+        "Complete the reflection of a bridge"
       ],
-      "source_sha256": "d87cf392c2422d9fd256c52145f00d2e251517f2e8c5e1694483ce43c4b434fe",
-      "contract_sha256": "323da504050133453eed1923fd8ad0a3aaf9f30b6a2c97eda03bb07eb193ca4d",
+      "source_sha256": "fa32e4862ecc0fba5fcee6061fa3fae067d4cb9d5b3c6d77c3d16c952df6d112",
+      "contract_sha256": "19901fdc07b83ee5e79868702393493720653cf4f79e889f0f7e5525455cb5fd",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
-        "balance": 4,
+        "balance": 5,
         "color": 4,
         "scalability": 4,
         "craft": 4
@@ -1570,23 +1570,23 @@
       "user_job": "sample",
       "essence": "hover",
       "noun": "hummingbird",
-      "technique": "ink-brush",
+      "technique": "gradient-glow",
       "cliche": "generic bird silhouette",
-      "signature": "needle bill and displaced dot",
+      "signature": "A hummingbird beats its wings so fast that a drop of nectar stays perfectly still on its bill",
       "concepts": [
-        "Object: hovering hummingbird",
-        "Metaphor: precision at speed",
-        "Verb: wing folds into a hover loop",
-        "Accent: nectar target floats ahead"
+        "Slot the bill into a deep blossom",
+        "Cross the eye of a needle",
+        "Find the last sip in a thimble",
+        "Hold one drop steady in the air"
       ],
-      "source_sha256": "593cbd579c1f49d12c1fe531b82e7583daa259ae346684eb6cd00c2935655f58",
-      "contract_sha256": "7ecf2eff75236914b69c831bfd8e2220b377ace42cdcc818cdd829c03f54b57f",
+      "source_sha256": "c94101325cedd4fd2d965b22e841e74c30e29cea05230a7596296d2b12622fdf",
+      "contract_sha256": "44338777cdaeb93b65c52c9f4426769bcdaab21497ede74cece9f969ba468fd3",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1644,23 +1644,23 @@
       "user_job": "wait",
       "essence": "stillness",
       "noun": "heron",
-      "technique": "flat-geometric",
+      "technique": "ink-brush",
       "cliche": "generic bird mark",
-      "signature": "single lifted leg",
+      "signature": "A heron in a fan print steps so carefully that only the color of its standing foot gives away the waterline",
       "concepts": [
-        "Object: long-legged heron",
-        "Metaphor: patient observation",
-        "Verb: leg lifts before a step",
-        "Crop: beak becomes a forward wedge"
+        "Step out of a print",
+        "Balance a dragonfly",
+        "Disappear among reeds",
+        "Let the reflection finish the step"
       ],
-      "source_sha256": "a681c7b77d7203253f73e0d26999a57f0b67478b311352f152de01ffeddcb108",
-      "contract_sha256": "e71a385eb8744e3fd136b56dddc904b3baca087d6b5d469df7e3895c68f7cf69",
+      "source_sha256": "4ea21c00debebbe2d4c90cb79562057de3c7bcbc82dce914ddbb1ab74f851e3f",
+      "contract_sha256": "f1818c0777364ad24a8bb73f3d7ab948e7c15e266eccb66a149585513f22d641",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1683,21 +1683,21 @@
       "noun": "octopus",
       "technique": "gradient-glow",
       "cliche": "generic octopus badge",
-      "signature": "one arm curls into a hook",
+      "signature": "An octopus sticks one arm to the aquarium glass and swings from it",
       "concepts": [
-        "Object: octopus with one hooked arm",
-        "Metaphor: flexible problem solving",
-        "Verb: tentacle redirects downward",
-        "Negative space: head counter keeps arms legible"
+        "Hang from a rock ledge",
+        "Coil an arm over the mantle",
+        "Peel away one tip at a time",
+        "Press one arm to the glass"
       ],
-      "source_sha256": "172a56f3bc6bf8dc3437e7b9ffc9016fc6c97a05d84b4699d29b69a609754e23",
-      "contract_sha256": "68e36df4074661fcddee2ede2163ed62216e14526024959da932dfff97f95222",
+      "source_sha256": "14865da862a4f870476c2ab427d885002482d907884368cdb6b43c72500d4889",
+      "contract_sha256": "a73c04b961b06ddac9a543af739022122a9390281188fef1e7dfa2d161a748dd",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1718,23 +1718,23 @@
       "user_job": "navigate",
       "essence": "glide",
       "noun": "sea turtle",
-      "technique": "risograph",
+      "technique": "gradient-glow",
       "cliche": "generic turtle shell",
-      "signature": "offset flipper chevrons",
+      "signature": "A small fish slips past a turtle going the other way and casts the shadow of its tail on the shell",
       "concepts": [
-        "Object: turtle in top swim view",
-        "Metaphor: ocean migration",
-        "Verb: flippers form a heading",
-        "Pattern: shell plane is one broad cut"
+        "Cross a window of sky",
+        "Bank under a strip of sun",
+        "Disappear under a whole shoal",
+        "Swim across the shadow of one fish"
       ],
-      "source_sha256": "a56146ff422a2f6ea7ed1f47efb8d9baf3a57be38321445446a6fa3eb2a8940e",
-      "contract_sha256": "be7bc6ccb32a53b7ed92bec6694bf4c54633c04396facb36dff93845874a652d",
+      "source_sha256": "1e529dbff7aa371e1422162a2e5af341a095ae78bd791765864b821ee7a52721",
+      "contract_sha256": "0ca81ef09231161d774f3c806268f0bd32fedabcc353de3d624b67f39cc2a017",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1755,24 +1755,24 @@
       "user_job": "rest",
       "essence": "shelter",
       "noun": "fox",
-      "technique": "cut-paper",
+      "technique": "flat-geometric",
       "cliche": "generic fox head",
-      "signature": "tail wraps into body notch",
+      "signature": "Two ears stand watch while a sleeping fox breathes into the cream tip of its tail",
       "concepts": [
-        "Object: sleeping fox curled tight",
-        "Metaphor: self-made shelter",
-        "Verb: tail closes a loop",
-        "Accent: ear prism breaks the curl"
+        "Show only the sleeping back",
+        "Fold a blanket of snow",
+        "Hide the muzzle between two paws",
+        "Watch the tail move with each breath"
       ],
-      "source_sha256": "385e7fcf7dc6d68997bad4392920967b8da85265ed7fdbe06fd67abcfe8b91bc",
-      "contract_sha256": "efb944e8ad63fcde45a733b8bd7bcbb51871b0269ca84b3dd96f7fe8eadbea50",
+      "source_sha256": "3383cbf5cde8d5e0e2a910b23f449de16c0f37dd746f354e44a1a9e7e49f3496",
+      "contract_sha256": "5c7186681d0f40c6db3fb5d996b1d6a6e93f42ba1e1a2b441ba6c8415f2d8d82",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/fox-curl/master.svg",
@@ -1829,23 +1829,23 @@
       "user_job": "grow",
       "essence": "radiance",
       "noun": "sunflower",
-      "technique": "woodcut",
+      "technique": "flat-geometric",
       "cliche": "generic flower",
-      "signature": "notched radial petals",
+      "signature": "A ripe sunflower catches the first seed in the cup of its own leaf",
       "concepts": [
-        "Object: sunflower seen head-on",
-        "Metaphor: stored daylight",
-        "Verb: petals radiate from seed disc",
-        "Carving: angular petals create a sun clock"
+        "Bow the head under its own weight",
+        "Fold one petal over the seeds",
+        "Leave a crescent of empty sockets",
+        "Catch the first seed"
       ],
-      "source_sha256": "35b38fa51586581bfafc204902ddba4008bb7ec6cd89e204144fcae5a8e20e9b",
-      "contract_sha256": "3e5eb810fa5ac6adee4d4dd3b01357197c043cb27f9be3b1019c64890907f782",
+      "source_sha256": "c9781b952a87e1320decfc8760d9ee881c0d2521caed5066e5e0e736b1bd7c7d",
+      "contract_sha256": "a7e87eef3600b86566b07b3f2e4ff21d50663eafd839fbcdc6783078eeb53262",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1866,20 +1866,20 @@
       "user_job": "unfurl",
       "essence": "unfurl",
       "noun": "fiddlehead fern",
-      "technique": "line-mark",
+      "technique": "flat-geometric",
       "cliche": "generic leaf",
-      "signature": "spiral coil terminus",
+      "signature": "A snail on a fiddlehead gains an inch overnight without taking a step",
       "concepts": [
-        "Object: fern frond before opening",
-        "Metaphor: gradual discovery",
-        "Verb: stem unfurls upward",
-        "Accent: gold coil tip marks the start"
+        "Shed the husk",
+        "Unzip a row of leaflets",
+        "Follow a shadow as it opens",
+        "Carry another slow spiral"
       ],
-      "source_sha256": "fb3ebcf525fb74e69383d83171d8d24520c5b25d7545be4cbf41b6ec240d45db",
-      "contract_sha256": "62b66668cf9a152edd7b8250d04f0357777c2d29af98bef2c69f219ce96c7839",
+      "source_sha256": "e8237a65f67abada75bba74a50dad7331eedf4ff27c3f19317db997a8bdf2475",
+      "contract_sha256": "1b05f2a42f09f14c7cb10f37bc4c677810301ab1f51f080134e26c94c2f75596",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
@@ -1903,23 +1903,23 @@
       "user_job": "shelter",
       "essence": "scale",
       "noun": "pinecone",
-      "technique": "enamel-pin",
+      "technique": "gradient-glow",
       "cliche": "generic pine tree",
-      "signature": "alternating scale cuts",
+      "signature": "A drop of resin hangs straight down from one woody scale even as the pinecone tips to the side",
       "concepts": [
-        "Object: upright pinecone",
-        "Metaphor: seed protection",
-        "Verb: scales overlap upward",
-        "Highlight: top scale is a gold wedge"
+        "Find the places a squirrel has eaten",
+        "Slice through the shelves of seeds",
+        "Hold snow on the dry side",
+        "Let a drop of resin hang from one scale"
       ],
-      "source_sha256": "d7cdcbe09566f5fec8448a480ab1f53eae48445774a224f13edce599d0e07b29",
-      "contract_sha256": "9290239b2748f8cf5f6d6d7fbccf356086e29538c6988b2f7c3e8c423c31eb37",
+      "source_sha256": "dc5d47636f92022b5790456ce106be0caf2aa099688769ba67f832fdc77af18b",
+      "contract_sha256": "6a59c0da6c602b2ce614b5afa5a9fa7da86c39c53e7ec5d872b4a8485a7138cd",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1940,23 +1940,23 @@
       "user_job": "forage",
       "essence": "earth",
       "noun": "chanterelle",
-      "technique": "cel-shaded",
+      "technique": "cut-paper",
       "cliche": "generic mushroom",
-      "signature": "folded cap edge",
+      "signature": "A young chanterelle lifts the rim of a larger cap to make room for itself",
       "concepts": [
-        "Object: chanterelle with stem",
-        "Metaphor: woodland finding",
-        "Verb: cap flares like a trumpet",
-        "Plane: warm top slice identifies the species"
+        "Catch a leaf in the funnel",
+        "Look straight down into a pool of dew",
+        "Follow an ant along the ribs",
+        "Lift the wide cap with a younger one"
       ],
-      "source_sha256": "460b1f21cb49cbbb793f390c3c9b7ea82766b70ed70c42c7dfe4e0cc3cb9e44c",
-      "contract_sha256": "3d3c4ed0836ce763e8f7e608717b2695db987ab3a22e7008278aa0dd728ec987",
+      "source_sha256": "60045f4c7240f226f5a06eb27128b768cb17b1e6736fb38e5e1243c0fd9fe201",
+      "contract_sha256": "f2b3fd0bbdc116778f6cfec7289393aa847e39a7d0f07e76082fbf5b34b822d2",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -1977,23 +1977,23 @@
       "user_job": "restore",
       "essence": "branch",
       "noun": "coral",
-      "technique": "ink-brush",
+      "technique": "flat-geometric",
       "cliche": "generic coral fan",
-      "signature": "forked negative bays",
+      "signature": "A passing fish gains a second stripe for the length of a coral branch",
       "concepts": [
-        "Object: branching hard coral",
-        "Metaphor: connected habitat",
-        "Verb: branches split upward",
-        "Accent: one tip carries a reef marker"
+        "Raise shoots from a fallen limb",
+        "Reclaim a nursery plug",
+        "Grow through a chalk collar",
+        "Borrow a stripe from the reef"
       ],
-      "source_sha256": "25e936b06e6f0a45d245c58f2c770541827a82c8181af816d47d3320319d2972",
-      "contract_sha256": "f58d2e580000acaff6aa48e36f4d37d747cb7165cfb497047280bb133386ab70",
+      "source_sha256": "8df4b74bd080ff8f47c1647368d2bdc3006dd102fef8bc2d28eb0bb2d0b1abe7",
+      "contract_sha256": "8e25ca739caaa36f5a83f88b6d42d3794896bebe7ab95d8984ae1b5b8c963fb2",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2125,24 +2125,24 @@
       "user_job": "refresh",
       "essence": "zest",
       "noun": "citrus wedge",
-      "technique": "duotone-cut",
+      "technique": "flat-geometric",
       "cliche": "generic fruit circle",
-      "signature": "diagonal pith window",
+      "signature": "One segment of a lime doubles as a measuring glass, with most of its juice halfway up a drinking straw",
       "concepts": [
-        "Object: peeled citrus wedge",
-        "Metaphor: bright refreshment",
-        "Verb: wedge points to a squeeze",
-        "Plane: pith slice separates rind"
+        "Roll on the rind",
+        "Lose a pip",
+        "Launch a segment",
+        "Take a long drink"
       ],
-      "source_sha256": "7e7d97809cf03268dd7f62ae79960d49ed92e1a183b09bc55ea68a2f1378c029",
-      "contract_sha256": "a7a1f80ffbd60c7cab030473e9b9d43a6e17020b785e966acc307353d7b4b2dc",
+      "source_sha256": "b9c33473fbb60ec88f9e6bc0ceaa6978110d8d2b2fe2efed4dd034a64efb9afb",
+      "contract_sha256": "16dc2c5cee3115562a972c5d298f4ad491966bd5b3db44dfd097b82f9d830cc6",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/citrus-wedge/master.svg",
@@ -2162,17 +2162,17 @@
       "user_job": "sweeten",
       "essence": "gold",
       "noun": "honey jar",
-      "technique": "glass-stack",
+      "technique": "gradient-glow",
       "cliche": "generic jar",
-      "signature": "hexagonal honey panes",
+      "signature": "A thread of honey follows the lid and the bee printed on the jar leans out for a taste",
       "concepts": [
-        "Object: capped honey jar",
-        "Metaphor: gathered abundance",
-        "Verb: honey cells descend",
-        "Accent: two hex panes act as label-free mark"
+        "Pull back a paper bonnet",
+        "Stack coils from a honey dipper",
+        "Plunge into the jar headfirst",
+        "Let a printed bee taste its own honey"
       ],
-      "source_sha256": "186f89dc8f636e6e123860d507b44425f607b379b57432009589f1396c9d55dc",
-      "contract_sha256": "ceb47fc21ed952544cf8e9c9b6923afff8f878e67cc72c4b9b05af788b7cc404",
+      "source_sha256": "c235cd1a61ed0ef945a781b6c097f36ea92d6b61a52e15d544a124a1d622205f",
+      "contract_sha256": "866450c414e72047dac163b5a7f074263c1d1a85ccc3c4a0e5294315c4902652",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -2199,17 +2199,17 @@
       "user_job": "soothe",
       "essence": "calm",
       "noun": "herbal sachet",
-      "technique": "cut-paper",
+      "technique": "glass-stack",
       "cliche": "generic droplet",
-      "signature": "folded top notch",
+      "signature": "A lavender sprig too long for its sachet turns vivid where it slips out of the gauze",
       "concepts": [
-        "Object: stitched herbal sachet",
-        "Metaphor: quiet care",
-        "Verb: pouch hangs from a fold",
-        "Accent: centered seed cut identifies contents"
+        "Blossoms press against gauze",
+        "A sachet lifts the corner of a pillow",
+        "A moth settles on the knot",
+        "A drawstring catches a sprig halfway out"
       ],
-      "source_sha256": "4709c65dfdf174077413d3230c537020375c2f8e6b0b9f73412d487afed89fcf",
-      "contract_sha256": "69b43a38324d194355d6ea1c4e846a90b03f1035758e827ef7baa96ff755fb05",
+      "source_sha256": "2bf234cd83fa55f33771c97fb209152e2f1dc0a34142d9a5e1d66e72ddde3861",
+      "contract_sha256": "7e574bd6ed1da3b857f62d5a7e83ba7932fd86567aea0f7eb448b0705acc0377",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -2273,19 +2273,19 @@
       "user_job": "orient",
       "essence": "bearing",
       "noun": "field compass",
-      "technique": "chrome",
+      "technique": "flat-geometric",
       "cliche": "generic target",
-      "signature": "off-axis needle",
+      "signature": "The needle points to a little bridge, taking a shortcut over two bends in a river the hiker can see through the dial",
       "concepts": [
-        "Object: survey compass face",
-        "Metaphor: reliable bearing",
-        "Verb: needle points northeast",
-        "Accent: gold needle refuses radial symmetry"
+        "Rest the pivot on a mountain",
+        "Aim for a lake through the lid",
+        "Trace the journey in string",
+        "Align the pointer with the river"
       ],
-      "source_sha256": "bec5ab5e8ec29291139248454b8b3904b02cda3b0f961b2c9ffad6caed3b9dc3",
-      "contract_sha256": "0fdc3f14819a13cb70771a3a41c124ab95b57dca7e66c5069258ab3cb73835b0",
+      "source_sha256": "d2a4f373be5377357d7a3e15a2a0dd95844eaf4f7d4c1b65816278aa42121605",
+      "contract_sha256": "eae50f84882d41ee29178ccf1c237aa9f410c1d3aba76211eac5ed89977a7a03",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
@@ -2310,23 +2310,23 @@
       "user_job": "measure",
       "essence": "core",
       "noun": "soil sampler",
-      "technique": "isometric",
+      "technique": "flat-geometric",
       "cliche": "generic flask",
-      "signature": "visible stratified core",
+      "signature": "The sample rises with its tuft of turf and a stretch of root that fits the two broken ends in the soil",
       "concepts": [
-        "Object: hand soil corer",
-        "Metaphor: evidence from below",
-        "Verb: tube plunges into ground",
-        "Accent: orange soil band is the sample"
+        "Turn the probe sideways",
+        "Find a grub inside the plug",
+        "Plant one boot on the steel step",
+        "Rejoin two halves of a root"
       ],
-      "source_sha256": "2988845c872060f599c56dd53f1ffb3f747f55a4fe912a50242eb64f61eec59d",
-      "contract_sha256": "572bd575efcc8a2dcfa52b6c81b47fdfae023654265a5021637bf4c971e3cf94",
+      "source_sha256": "6a2cf8627da4282cc16090683681ad36a35a1f03180793b12e4abcd8b64e9637",
+      "contract_sha256": "fea3b9e5d198d971901f0cda176d8cc485ab16f51751f66174b83617b85ea9cd",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
-        "balance": 4,
+        "balance": 5,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2349,21 +2349,21 @@
       "noun": "bird nest",
       "technique": "woven",
       "cliche": "generic nest circle",
-      "signature": "egg breaks the rim",
+      "signature": "One last strand of grass pins a feather beside a blue egg",
       "concepts": [
-        "Object: nest holding one egg",
-        "Metaphor: protected possibility",
-        "Verb: woven rim gathers inward",
-        "Accent: egg rises above the nest"
+        "Hang a pocket between two twigs",
+        "Set three eggs in a circle",
+        "Split the shell for the first time",
+        "Tuck in a feather for a blanket"
       ],
-      "source_sha256": "dbf7cb9c8464568b3190ddeddea6e56bc89bcca590989c2c999c5c7e793a635e",
-      "contract_sha256": "a7007aa922752dc7d13c3e1efc98a04cd451b40094abe51e803c38b105a98562",
+      "source_sha256": "0296f309c6e717cfcf056b99837a2ae89c6cfc3a573328088c5ce32a1b7336bf",
+      "contract_sha256": "ab973620e25875f1a0f224329dbe112ca9442fdd1a9daa6a32b0d9810953a7c4",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2384,23 +2384,23 @@
       "user_job": "observe",
       "essence": "pulse",
       "noun": "sea anemone",
-      "technique": "stained-glass",
+      "technique": "gradient-glow",
       "cliche": "generic flower",
-      "signature": "tentacle starburst",
+      "signature": "At the first rush of the tide the long tentacles lift off together while the foot holds fast",
       "concepts": [
-        "Object: sea anemone in tidepool",
-        "Metaphor: hidden color at low tide",
-        "Verb: tentacles open outward",
-        "Accent: coral crown crosses the body"
+        "Cling to the wall of a channel",
+        "Leave a single pool at low tide",
+        "Make a room for a fish",
+        "Open up with the returning tide"
       ],
-      "source_sha256": "2e79a8bb3afcdbcb7765b6413960dd5b2178ccf02c1bb255e9acb9bb458b1c30",
-      "contract_sha256": "7e8c6f3afb7ca3fa4cdaca9d9d7b9660dcc9607125c6cfa5f3676de16652d209",
+      "source_sha256": "620a8d83b5040ef0f516c36f1839b1d032934bc1c3662cedd9d7cac881582e47",
+      "contract_sha256": "160c5531fa739ca8dbea7de1b9a7b021bef1612db83698a23fb79c47324b10dc",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2421,17 +2421,17 @@
       "user_job": "disperse",
       "essence": "release",
       "noun": "seed pod",
-      "technique": "stencil-cut",
+      "technique": "gradient-glow",
       "cliche": "generic sprout",
-      "signature": "split pod seam",
+      "signature": "The first milkweed seed to leave its husk opens a fan of silk in the wind",
       "concepts": [
-        "Object: milkweed pod before release",
-        "Metaphor: future carried by wind",
-        "Verb: pod opens along a seam",
-        "Accent: gold seed tuft floats away"
+        "Study the empty case",
+        "Catch the first seed at the seam",
+        "Tip the last one out",
+        "See the travellers and the ones that stayed"
       ],
-      "source_sha256": "2b53e484725178f6ce0b05cbc859a3483af831b547ad40b0f784f71383b17fd1",
-      "contract_sha256": "d75a8e1c28f98a1ee2901e3919c575d3b087ad875deb80e7074137b477f142c3",
+      "source_sha256": "f7d9a61854c1bb37a34f5b37411f4d637c20ff05d9f2d09637d883bd67aa1074",
+      "contract_sha256": "7318dc438c254d679b12b829adf1297e9a138892e99423d7371ca9900a854a86",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -2495,23 +2495,23 @@
       "user_job": "sample",
       "essence": "probe",
       "noun": "sandpiper",
-      "technique": "woodcut",
+      "technique": "flat-geometric",
       "cliche": "generic shorebird",
-      "signature": "long offset probing bill",
+      "signature": "One toe of a sandpiper tests a retreating wave while its bill waits just above the crest",
       "concepts": [
-        "Object: sandpiper bending to shore",
-        "Metaphor: careful search",
-        "Verb: bill angles into sediment",
-        "Accent: sun dot stays clear of the bill"
+        "Stare into a reflection",
+        "Follow the holes in the sand",
+        "Pull a worm out of a hole",
+        "Test the water with a toe"
       ],
-      "source_sha256": "095fee53b3e3006672d54285ab04b00aefdde9d36c55df546618c9796e03b61d",
-      "contract_sha256": "ddf44bf1767772183a5ae2e377ba051e7b072e6b7dc7da59295a778455016b92",
+      "source_sha256": "6b47ad00ba95aa2791ef9da0f6a665f164cea413655ebcf05ba53ea96e6e7d80",
+      "contract_sha256": "5392184362180c27f376a15af2ee6777bc7e56424069e9d45ff2e3d86ef993d5",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2534,22 +2534,22 @@
       "noun": "abacus",
       "technique": "flat-geometric",
       "cliche": "controller, crossed swords, numbered list, circular turn arrows",
-      "signature": "one escaped coral bead leaves the upper rail and docks in a side notch",
+      "signature": "Only the active bead has turned toward the player to show the three pips of a die",
       "concepts": [
-        "Object lens — a three-rail encounter abacus with deliberately unequal bead groups.",
-        "Verb lens — the active bead exits one rail and advances to the next.",
-        "System lens — staggered rails encode turn order without numbers.",
-        "Negative-space lens — the frame notch becomes the current-turn bay."
+        "Divide the sides with a die",
+        "Bend the rods around a pawn",
+        "Turn the active bead to the player",
+        "Cast the counters in two colors"
       ],
-      "source_sha256": "fefa1467263beec44632c8826928fa183e1ef4ddfb0cdf274c0d01bb3383e477",
-      "contract_sha256": "5a78998d9ab1ffc864770ef3dfd744f560ca6b53c7a9a98e5e3e8cff9f792d79",
+      "source_sha256": "bfd6d35bd6364d285d69a9287273152e3b9e2f67e1c183134c15d0301cd6e455",
+      "contract_sha256": "7ebf350db24bc8c258d7e54fcdbd4627898d2e43dbe0a5b023dc87cf99d59d36",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/initiative-abacus/master.svg",
@@ -2606,24 +2606,24 @@
       "user_job": "hand cooperative progress from one player or session to the next",
       "essence": "continue",
       "noun": "cartridge",
-      "technique": "stencil-cut",
+      "technique": "flat-geometric",
       "cliche": "controller, cloud save, floppy disk, checkmark",
-      "signature": "a forked handoff rail is punched through a tapered cartridge plate",
+      "signature": "Two players pass a gold block up a staircase made from the very circuit that saves their progress",
       "concepts": [
-        "Object lens — a full-bleed game cartridge with two unequal grip notches.",
-        "Verb lens — two source lanes converge before leaving as one save rail.",
-        "Metaphor lens — a relay baton is fused into the cartridge lock.",
-        "Negative-space lens — the complete handoff path is cut through one plate."
+        "Share a missing contact",
+        "Keep a door open",
+        "Exchange a worn game",
+        "Play on the circuit board"
       ],
-      "source_sha256": "68dd34f8ac79cdfc98a4e3da161eb36f23af428bb14d7eef8a82e6b23aebc8d4",
-      "contract_sha256": "8888f6b1a5c00f1d55db8ded1c0ab6887928f9f13714cab8924b57f6d50fba74",
+      "source_sha256": "cb8e71cf59d50155c8531fcca0e10735b8235532969abc082badf1671f00fa71",
+      "contract_sha256": "2a9745ad0f700e2dcf76495dd3e3eda85d31af424e3f5a37d7095cf6619b1439",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
         "scalability": 4,
-        "craft": 4
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/save-cartridge/master.svg",
@@ -2643,24 +2643,24 @@
       "user_job": "compare a mech's hardpoint choices before committing",
       "essence": "equip",
       "noun": "pauldron",
-      "technique": "chrome",
+      "technique": "flat-geometric",
       "cliche": "robot head, gear, crosshair, hexagonal tech tile",
-      "signature": "one oversized edge-open hardpoint bay breaks the shoulder silhouette",
+      "signature": "A mechanic rides a cable from the shoulder plate to oil the elbow of a giant machine that carries its own wrench",
       "concepts": [
-        "Object lens — an asymmetrical shoulder pauldron seen in three-quarter view.",
-        "Verb lens — the empty mounting bay opens toward the selected component.",
-        "Crop lens — only armor and mount are shown, never a whole robot.",
-        "Negative-space lens — the hardpoint is removed from the outer armor edge."
+        "Fit two different loads",
+        "Paint a shoulder in primer",
+        "Pump up the biceps",
+        "Ride a cable from the shoulder to the elbow"
       ],
-      "source_sha256": "b398002a47538a23a14843884739be86640bae009f2cca3cdb853d9d1be04eaa",
-      "contract_sha256": "79ada4ec57558856836827cd70a1c1fba619abcc54dfb461645c8e2e6dd2ca1e",
+      "source_sha256": "5567211fc2a2f57e9607cd5c5ac3bf3f036af8b3a43905e719cf9a11d4b04c90",
+      "contract_sha256": "bf4c87bd5171fec80d21de1a39f7d92e7beacc5006cc298b4742f4c00352cc7f",
       "scores": {
-        "legibility": 4,
-        "distinctiveness": 4,
+        "legibility": 5,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/mech-pauldron/master.svg",
@@ -2680,23 +2680,23 @@
       "user_job": "group unfinished side objectives by the journey they belong to",
       "essence": "carry",
       "noun": "satchel",
-      "technique": "cut-paper",
+      "technique": "flat-geometric",
       "cliche": "quest exclamation mark, scroll, sword, map pin",
-      "signature": "the flap has one deep route-shaped corner fold offset from the clasp",
+      "signature": "The mountain route stitched onto a satchel ends where the clasp opens",
       "concepts": [
-        "Object lens — a broad travel satchel with a folded route flap.",
-        "Verb lens — the flap lifts to reveal the next carried objective.",
-        "Metaphor lens — layered paper behaves like stacked journeys.",
-        "Negative-space lens — the flap fold becomes an open route notch."
+        "Separate two travelers' bundles",
+        "Pack the gussets unevenly",
+        "Collect a feather from each stop",
+        "Walk a path to the clasp"
       ],
-      "source_sha256": "1095045233fc5b32fca778d6d55af54e740aa722e891f02bb09caa33afabb605",
-      "contract_sha256": "50562c29364e41dcc04349cc0467fa5583f844cf882e733a61bbb688726820a1",
+      "source_sha256": "7f4b49e592e17780dbe4dc46f93d4453a08c0b9e68d0c8cd5e9475772fb4dbc0",
+      "contract_sha256": "6c49c6a7ab558e226744a1a676ba6d26539329cb2b057a6fead0764bef1dd539",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2754,20 +2754,20 @@
       "user_job": "see whether every expedition role is ready to leave camp",
       "essence": "ready",
       "noun": "camp stove",
-      "technique": "glass-stack",
+      "technique": "flat-geometric",
       "cliche": "party avatars, checkmarks, controller, crossed weapons",
-      "signature": "three translucent wind guards close around one opaque burner skeleton",
+      "signature": "The team can leave after breakfast but one of the four pancakes is still in the air",
       "concepts": [
-        "Object lens — a compact three-panel expedition stove.",
-        "Verb lens — wind guards close only when all roles are ready.",
-        "Metaphor lens — readiness is shared shelter around one burner.",
-        "System lens — three panels join one solid support ring without floating parts."
+        "Close the last wind guard",
+        "Light three of four jets",
+        "Listen for the kettle",
+        "Toss the last pancake"
       ],
-      "source_sha256": "222c33064ffc6edf6b9433ab9678f82f9d35bf390f6512e7a796319bad2fd8c9",
-      "contract_sha256": "e246694ceea20d9cdf44e53ee463afa6457804f63e2f430b2a34fa9e4089dea8",
+      "source_sha256": "19bf248b86e9d970c2703546505dfb0155697881c5ac987ade1a56ed9c6d5a27",
+      "contract_sha256": "b64d30e5ba0051ef038eeef121f9336b0d55947c59ea1012fc81c09ec5cf64fb",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
@@ -2791,17 +2791,17 @@
       "user_job": "resume an episodic story at the exact active thread",
       "essence": "continue",
       "noun": "lantern",
-      "technique": "cel-shaded",
+      "technique": "gradient-glow",
       "cliche": "manga eye, chibi head, open book, play button, franchise costume",
-      "signature": "a page-shaped missing corner changes the lantern's outer contour",
+      "signature": "The base of a storm lantern is the book you fell asleep reading, and its red bookmark keeps the flame going",
       "concepts": [
-        "Object lens — an original folding story lantern with a chapter tab.",
-        "Verb lens — one shutter reopens at the active thread.",
-        "Metaphor lens — carried light stands for remembered narrative context.",
-        "Negative-space lens — the vent is also a broad page-corner fold."
+        "Move one shutter",
+        "Mark a paper pleat",
+        "Light a turning page",
+        "Feed the flame with a bookmark"
       ],
-      "source_sha256": "81d03defa0c56b7023f0698dc1aaa5be7b69d7cbab8035976521598ebceaf579",
-      "contract_sha256": "b907d9d857a255934192d16ef3cbdfeb38164e36677620b2276e12a3d9c3f4e2",
+      "source_sha256": "2efc1a00bf51d52bfbf6b99ca2c4de08e8fe6a4ada1a38e32fe1889170728103",
+      "contract_sha256": "839faafa2fc435822eac96e3e8a50fdcaf28bb7264a37574f38973625e684b2d",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -2828,23 +2828,23 @@
       "user_job": "follow a spoiler-free dispatch from an original serial world",
       "essence": "anticipate",
       "noun": "satchel",
-      "technique": "ink-brush",
+      "technique": "flat-geometric",
       "cliche": "star, magic wand, play button, mascot bird, franchise mail crest",
-      "signature": "the satchel flap becomes a swept wing with one broad dry cut",
+      "signature": "The whole flap of a satchel beats upward like a wing but the red seal on the letter is still unbroken",
       "concepts": [
-        "Object lens — a courier satchel drawn as one pressure-changing mass.",
-        "Verb lens — the flap rises into a delivery wing.",
-        "Metaphor lens — a dispatch physically carries anticipation.",
-        "Negative-space lens — one edge-open dry cut separates wing from bag."
+        "Let the bag open like a fan",
+        "Latch it with a bronze wing",
+        "Hide the letter as one of the feathers",
+        "Make a wing of the whole flap"
       ],
-      "source_sha256": "776f30ef0e4b3fb0e930a80c8f45c948fcae1d2c5a0ed4ffe33c3e65bc8c3728",
-      "contract_sha256": "f9c14b12d00ce65db7d4f9e81db1436416392169a5dd5a3d1eac67d718181985",
+      "source_sha256": "1d37c1fa632d01a0572a471f44fd70869642fb0cc4ce16158114c6d4c1d78f87",
+      "contract_sha256": "1385774db6cae80363a9113a9bc51c3de38a9a2213181b65600df33d899b1004",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2865,23 +2865,23 @@
       "user_job": "track a weather-bound journey in an original fantasy serial",
       "essence": "shelter",
       "noun": "parasol",
-      "technique": "stained-glass",
+      "technique": "flat-geometric",
       "cliche": "cloud, lightning bolt, magical girl wand, character portrait",
-      "signature": "one missing canopy pane opens toward the direction of travel",
+      "signature": "A drift on one side of a parasol is just high enough for one skier to climb up and ski back down",
       "concepts": [
-        "Object lens — a broad fantasy travel parasol seen from below.",
-        "Verb lens — the canopy turns into the storm rather than away from it.",
-        "Metaphor lens — colored panes are chapters of the journey.",
-        "Negative-space lens — a missing pane becomes the forward opening."
+        "Shelter a caravan",
+        "Save a dandelion from the gale",
+        "Let one scale fall out",
+        "Carry a whole ski slope"
       ],
-      "source_sha256": "c691c472d48509211a01baf83d1b315eeba9be09e779df7f8fb71cc834a0ceb5",
-      "contract_sha256": "9c4aa1b09427867ab247a55c517556efc6bded57cfa70a5c482d820f78528fc8",
+      "source_sha256": "9bb5349a9efa82db889b5e43df2fc4c90c87bcd7f9a1d491b1cfa3658259f874",
+      "contract_sha256": "af2a8471c1101ea6d24fcf74308c925c98836477c69b631322b62cac8ade337d",
       "scores": {
-        "legibility": 4,
-        "distinctiveness": 4,
-        "balance": 4,
+        "legibility": 5,
+        "distinctiveness": 5,
+        "balance": 5,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2939,23 +2939,23 @@
       "user_job": "organize clues delivered by an unreliable object in an original story",
       "essence": "interpret",
       "noun": "apothecary cabinet",
-      "technique": "risograph",
+      "technique": "flat-geometric",
       "cliche": "crystal ball, eye, tarot card, sparkle, fortune-teller portrait",
-      "signature": "one impossible side-pulled drawer breaks an arched apothecary-cabinet silhouette",
+      "signature": "The cabinet offers a key but neither drawer has a keyhole. Even the feet have the shape of the key teeth",
       "concepts": [
-        "Object lens — an arched apothecary cabinet with one deep lower drawer.",
-        "Verb lens — an impossible side drawer whispers a clue outside the case.",
-        "Metaphor lens — misregistration belongs only to unreliable testimony.",
-        "Negative-space lens — the pulled drawer leaves one broad side gap."
+        "Pull a drawer out sideways",
+        "Keep a moon inside a sun drawer",
+        "Tell the time with a secret note",
+        "Offer the key to a missing lock"
       ],
-      "source_sha256": "9ed57aad7ad3a2a86af6a47117f4f5cc0ca8e30872bd95740e834a7b6522d57b",
-      "contract_sha256": "ea156746b623af17fc9d0214359e2a31f7039d997af9e83d293190378945a88c",
+      "source_sha256": "940dedd5d683399e9d4e33e74867f31e35f4b0db31a6914af84f66f17db7c8f3",
+      "contract_sha256": "8298b3a8b42f6c92984292e8db6e512faea6a2e5f1e948fefca309185ca6ccbd",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -2976,24 +2976,24 @@
       "user_job": "prepare a small original creature companion for the next journey",
       "essence": "depart",
       "noun": "saddle",
-      "technique": "clay",
+      "technique": "flat-geometric",
       "cliche": "cute animal head, paw, wing, magic star, franchise creature silhouette",
-      "signature": "an oversized horn and a full two-pixel girth counter make the saddle unmistakable",
+      "signature": "A loop of thread leaves the seam to fasten a shirt button big enough to be the buckle on a tiny traveling saddle",
       "concepts": [
-        "Object lens — a side-view creature saddle with horn, seat, skirt, and girth.",
-        "Verb lens — the open girth counter shows the saddle ready to mount.",
-        "Metaphor lens — the side pouch carries preparation as visible weight.",
-        "Negative-space lens — one broad under-seat counter names the girth opening."
+        "Fit a rolled blanket",
+        "Saddle an egg before it hatches",
+        "Use a leaf as a pad",
+        "Sew on a shirt button"
       ],
-      "source_sha256": "ec52c4a54d4b38c2021877c858e6362f758302f8ef78488acbe04af643a9459f",
-      "contract_sha256": "7fdcc5c2d9ad40f46ba00157e62adf0b8e3d4eaadf72a5458fec625b25962e03",
+      "source_sha256": "7b1a6e5f4bcaa8d874bf1c6f6c2527f44f07d4af122826711d9631c17f3d1eb8",
+      "contract_sha256": "b04e8e432d9474b80f8fdeac13d49055cefee2e197ddd3f641620921f81f8c6b",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
-        "craft": 4
+        "scalability": 5,
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/familiar-saddle/master.svg",
@@ -3013,23 +3013,23 @@
       "user_job": "align an ensemble's count-in and transition tempo",
       "essence": "cue",
       "noun": "metronome",
-      "technique": "ink-brush",
+      "technique": "flat-geometric",
       "cliche": "note, headphones, waveform, speaker, play triangle",
-      "signature": "one edge-open dry cut becomes the off-axis pendulum track",
+      "signature": "The metronome swings left while the shadow of its sliding weight beats time on the right",
       "concepts": [
-        "Object lens — a full-bleed mechanical metronome wedge.",
-        "Verb lens — one decisive downbeat opens toward the next phrase.",
-        "Metaphor lens — pressure-changing brush mass becomes tempo weight.",
-        "Negative-space lens — the pendulum track is a single broad gouge."
+        "Catch the other half beat in shadow",
+        "Unwind the key",
+        "Let the sheet music curl in time",
+        "Hold a weight high for the count-in"
       ],
-      "source_sha256": "941fa8bb63db9c83ce9951cf58736e8d7a5a5a6d426f7a2fb2627081ade23134",
-      "contract_sha256": "c0d0866e221f7cea82263885bfb1b68da61cd9aac9b03e93eae1479f46a7029d",
+      "source_sha256": "b351f2e37a6fc05e9ca7cbdd9c889596e7319c0aaccb213b62b6b01100dff4fd",
+      "contract_sha256": "30de0e03c3f7aaea1b3e66344f3040d5432a38a1963fe91d07be1cc3aa469de8",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -3087,23 +3087,23 @@
       "user_job": "mark where a phrase should expand and contract",
       "essence": "breathe",
       "noun": "accordion",
-      "technique": "stained-glass",
+      "technique": "flat-geometric",
       "cliche": "note, lungs, waveform, volume speaker",
-      "signature": "one off-axis bellows fold opens twice as wide as the rest",
+      "signature": "Three paper dancers take each other by the hand when the bellows of an accordion open",
       "concepts": [
-        "Object lens — an accordion cropped to both end boxes and four folds.",
-        "Verb lens — one fold expands to mark the musical breath.",
-        "Metaphor lens — stained panes act as visible air chambers.",
-        "System lens — heavy leading preserves the alternating contraction rhythm."
+        "Let one pleat escape",
+        "Slump over the straps",
+        "Open a valley",
+        "Unfold a row of dancing figures"
       ],
-      "source_sha256": "75fb8e9a84c9e43fbcb58361a1537a00e1e7a1881be2343d2a5b29192b672bd1",
-      "contract_sha256": "085e70b6ca667394071641938803cfd894d45091fbbdeff8039791270c34d543",
+      "source_sha256": "be8e02ea9f279fd984513863e6a2882cc1d705579ae4085f73432a2b3a248e7f",
+      "contract_sha256": "2dac5810c67b7fab8fa8059d4420b351ea3588ce5d93f34734ced937fd1f8c73",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -3124,24 +3124,24 @@
       "user_job": "save an unfamiliar record to revisit after one listening",
       "essence": "discover",
       "noun": "record sleeve",
-      "technique": "risograph",
+      "technique": "flat-geometric",
       "cliche": "music note, headphones, plain vinyl circle, waveform",
-      "signature": "an oversized off-center thumb notch reveals the label without drawing a loose disc",
+      "signature": "Just one more side before bed. The record eclipses the moon in the sleeve’s round window. Only one house still has a light on",
       "concepts": [
-        "Object lens — a thick paper record sleeve with one deep thumb notch.",
-        "Verb lens — the record is partly revealed, not already playing.",
-        "Metaphor lens — spot-color offset represents an unfamiliar sound arriving.",
-        "Negative-space lens — the notch is the discovery window."
+        "Dive off the label",
+        "Set a land speed record",
+        "Dig up a fresh beet",
+        "Play through the night"
       ],
-      "source_sha256": "3e13944d4b201d675e6fd0cfdc9c23f9c6d91b032e7b732117efd26c1a122aa6",
-      "contract_sha256": "ce8b3194152bcf855423cbd849b19af07b493c510c0e1aa5d9c48ab813f54cf8",
+      "source_sha256": "65492ac016efcef97c11c4a4e9377d5a9d7e737df489d5da3f0287407c9b8101",
+      "contract_sha256": "f139c628dee97a2ed460a240fedcd3e755a7de1228c6adc7e242d6e6f8408362",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
-        "craft": 4
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/record-sleeve/master.svg",
@@ -3161,24 +3161,24 @@
       "user_job": "record a stable setup for an alternate instrument tuning",
       "essence": "tune",
       "noun": "tuning peg",
-      "technique": "blueprint",
+      "technique": "flat-geometric",
       "cliche": "tuning fork, note, guitar silhouette, waveform",
-      "signature": "the peg's winding post has one broad indexed flat instead of a circular knob",
+      "signature": "Three ukulele strings run taut but a fourth goes slack as the player twists one red key",
       "concepts": [
-        "Object lens — one close-cropped string-instrument tuning machine.",
-        "Verb lens — the post rotates to a repeatable indexed flat.",
-        "Metaphor lens — sparse construction guides become calibration memory.",
-        "Negative-space lens — the string channel is punched through the post."
+        "Read a thumbprint on a pearl key",
+        "Inspect a worm gear",
+        "Watch a string wind around one post",
+        "Release the tension on one of four strings"
       ],
-      "source_sha256": "8ec0a5d98bc2088766b4558563598d7897067ce56d315358cafa18d41f4e50d3",
-      "contract_sha256": "8ae3e84b2476c3a53a2120f4a3d3ad775d8a421fb642f0c211f74d0d2e000f28",
+      "source_sha256": "88d2b67fa93bc900f1ad5af68c8f0f5c572f25bcdfb16dbf32fdbb58af9ab7ac",
+      "contract_sha256": "8cd1743f738287e939c6e921388a56b3c4b53076d5463a319f68c9a80cfcbdc9",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
-        "balance": 4,
+        "distinctiveness": 5,
+        "balance": 5,
         "color": 4,
         "scalability": 4,
-        "craft": 4
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/tuning-machine/master.svg",
@@ -3198,19 +3198,19 @@
       "user_job": "remember the next blocking direction in a movement performance",
       "essence": "turn",
       "noun": "stage signal fan",
-      "technique": "duotone-cut",
+      "technique": "flat-geometric",
       "cliche": "spotlight, theater masks, dancer silhouette, arrow",
-      "signature": "one vermilion signal leaf drops below the rim to point toward the next stage turn",
+      "signature": "A swallow rehearses a turn on the folds of a stage fan, gliding through the red panel before it doubles back",
       "concepts": [
-        "Object lens — a stage signal fan with one deliberately dropped leaf.",
-        "Verb lens — the coral leaf points toward the performer's next turn.",
-        "Metaphor lens — broad planes are beats of blocking rather than decoration.",
-        "Negative-space lens — the dropped leaf opens a cue notch in the rim."
+        "Call a turn from the wings",
+        "Snap a fan open",
+        "Leave a ribbon a beat behind",
+        "Rehearse on the pleats"
       ],
-      "source_sha256": "50a3567efd588140821191fffcca9ea5cf4508ff7190ba93fecf19347f3a6cc4",
-      "contract_sha256": "1532b6cfa4fb76ad7cf75e55f57d48f5583a7afc40b24d36b2f341c18e8a2fec",
+      "source_sha256": "8366bb2ab603404f5cc052b443f4936107d6e371666379ce2bf0dc13eb8af41b",
+      "contract_sha256": "4acbdebe5cc2a21676883285adf395030bb8117f590e6c4ce61733edfdaf02fa",
       "scores": {
-        "legibility": 4,
+        "legibility": 5,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
@@ -3235,23 +3235,23 @@
       "user_job": "rehearse which motion cue belongs to which puppet limb",
       "essence": "coordinate",
       "noun": "marionette controller",
-      "technique": "woven",
+      "technique": "flat-geometric",
       "cliche": "theater masks, puppet face, hand silhouette, tangled thin strings",
-      "signature": "two broad control tapes exchange levels once around an offset wooden crossbar",
+      "signature": "A marionette crossbar makes two empty tap shoes dance a step on their own",
       "concepts": [
-        "Object lens — a close-cropped marionette crossbar with broad rehearsal tapes.",
-        "Verb lens — control paths cross once, then separate by limb.",
-        "Metaphor lens — woven topology makes coordination inspectable.",
-        "Negative-space lens — the central grip remains one large open counter."
+        "A pair of empty boots dances",
+        "One hand wakes before the other",
+        "The strings open the wings of a wooden bird",
+        "A dancer copies the angle of a bar in midair"
       ],
-      "source_sha256": "568c5bcff51f15de308f2de11a07b9c055cdd72fc55383ea49bdbd1d8509f89e",
-      "contract_sha256": "27c425556c7e91f68df97a5c75f2977122f27651ba459e5400674c588559035e",
+      "source_sha256": "c2ba455697f5fcab33cf34a197fc340eb7e0712c5593a50bd063ca836848c0fb",
+      "contract_sha256": "94467ce22a0edff516840e74ce7f06db8f5d19b9973489140762a9e0dd17470e",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -3274,22 +3274,22 @@
       "noun": "cue light",
       "technique": "gradient-glow",
       "cliche": "spotlight cone, traffic light, play button, stage curtain",
-      "signature": "an asymmetric metal hood leaves one side of the lamp visibly open",
+      "signature": "An offstage cue lamp switches to green and a dancer steps into the light inside its hood",
       "concepts": [
-        "Object lens — a hooded backstage cue lamp seen from the side.",
-        "Verb lens — the hood opens only toward the performer.",
-        "Metaphor lens — restrained inner light carries permission to enter.",
-        "Negative-space lens — the open side defines direction without an arrow."
+        "A dancer waits between the flats",
+        "Turn the hood into a tiny stage",
+        "A slipper finds the spike mark",
+        "Hide the entire dancer inside the glow"
       ],
-      "source_sha256": "35fddab67e436491e01d70b4efd12c32da688f1f0beb80695bd13cd6d8004406",
-      "contract_sha256": "16b564bcc8ad659fca817794625db3c8dacd4ebd6bdef345d65a5f54120da6a5",
+      "source_sha256": "37a1efff0e82eb7d41d9260aec7c3dd76a5d712499696f6ed22b89be1ba6fc77",
+      "contract_sha256": "a741d494ad82a2448298a5a067a0d657559a25d8babec0b63075f76625f718f2",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
-        "craft": 4
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/cue-light-hood/master.svg",
@@ -3309,23 +3309,23 @@
       "user_job": "track which costume transformation is ready for a quick change",
       "essence": "change",
       "noun": "wardrobe trunk",
-      "technique": "enamel-pin",
+      "technique": "flat-geometric",
       "cliche": "hanger, dress silhouette, theater masks, sparkle",
-      "signature": "one corner opens into a broad quick-change wing rather than a lid line",
+      "signature": "The costume trunk is the first to dress for the show, fastening its bow tie with its own lock",
       "concepts": [
-        "Object lens — a reinforced touring wardrobe trunk with one open corner.",
-        "Verb lens — the corner wing pivots toward the next costume.",
-        "Metaphor lens — inset color compartments are prepared roles.",
-        "Negative-space lens — the opened corner changes the outer trunk contour."
+        "Kick striped stockings over the lid",
+        "Race onstage still changing",
+        "Catch a single boot in the lid",
+        "Dress the trunk for the show"
       ],
-      "source_sha256": "81d6c2ec6d676971d482deaa8a3e43b84d063444d25fccfd3305517a52aeb226",
-      "contract_sha256": "da589e5ccd8af714f0c188e1c6f53347ce385ad84df679145d301534aaec1a48",
+      "source_sha256": "ed13fdb79382a455425689712f69abb4a8e79919242b8b1de789e2388bf37f43",
+      "contract_sha256": "8f4003c81e6ffb57d8251b870edc1f007ebf1dbf32495ff294791ec8f34e2c6b",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -3346,23 +3346,23 @@
       "user_job": "see whether a remote field sensor is anchored and reporting",
       "essence": "report",
       "noun": "buoy",
-      "technique": "line-mark",
+      "technique": "flat-geometric",
       "cliche": "wifi bars, antenna tower, map pin, cloud, generic status dot",
-      "signature": "the anchor line returns into the buoy body as one broad reporting loop",
+      "signature": "The taut chain of a sensor buoy leads to the one rubber plug keeping the sea from draining away",
       "concepts": [
-        "Object lens — a moored instrument buoy with a short mast and weighted keel.",
-        "Verb lens — the tether returns upward as a report path.",
-        "Metaphor lens — one closed loop means anchored and heard.",
-        "Negative-space lens — the body opening remains the status counter."
+        "Mirror the beacon in the sea",
+        "Survey a submerged forest",
+        "Pit a small bird against a wave",
+        "Pull the plug on the ocean"
       ],
-      "source_sha256": "4c5ec683c96ce90d37455ee227b8d60e7e767d3eb94e5dd604cff41691f69596",
-      "contract_sha256": "f91b5fe392fda575a9d112b51b5175d90e06a39c7a12b290951e5b540a275a0f",
+      "source_sha256": "28e35c78a3bd15ee4c505000ac1fba1c2a0468036b3a424bbeadf8ae58868b64",
+      "contract_sha256": "21a4aa72b99b10737f3a44577d71cc7de07a97fd9dbf87001491dd0c984e29ff",
       "scores": {
-        "legibility": 4,
-        "distinctiveness": 4,
-        "balance": 4,
+        "legibility": 5,
+        "distinctiveness": 5,
+        "balance": 5,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -3383,20 +3383,20 @@
       "user_job": "compare how a portable antenna behaves in folded and deployed states",
       "essence": "deploy",
       "noun": "folding antenna",
-      "technique": "glass-stack",
+      "technique": "flat-geometric",
       "cliche": "wifi bars, satellite dish, radio waves, status dot",
-      "signature": "two translucent panels share one opaque off-axis hinge spine",
+      "signature": "A robin lands on one arm of a tabletop aerial and folds it down",
       "concepts": [
-        "Object lens — a two-panel field antenna in a half-deployed position.",
-        "Verb lens — one panel rotates while the hinge remains fixed.",
-        "Metaphor lens — transparency exposes deployment overlap.",
-        "System lens — both panels visibly connect to one solid spine."
+        "A blade springs out of its folded stack",
+        "An empty slot preserves the packed outline",
+        "A hoop nests between two telescoping rods",
+        "A bird knocks one ear out of tune"
       ],
-      "source_sha256": "3d3ac0f6d7bac5db3a8338cd7bae9c17a8daf95084dc76067405d3b15e0315f8",
-      "contract_sha256": "21dca3247ca974d74b0a9f0057c5fc0ee590e341f9bc7d71dee2ddfff3aeb7c5",
+      "source_sha256": "a2d99ca73a0c47f3653ac665d09e332ca3a3925750c0d18358fde671ca455274",
+      "contract_sha256": "84be1d1d744781dfed29fcaf1e35b4fdd2e696f46213d86cbcd66366ec2a86f7",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
@@ -3420,23 +3420,23 @@
       "user_job": "switch a camera between protected and sensing states",
       "essence": "expose",
       "noun": "camera shutter",
-      "technique": "duotone-cut",
+      "technique": "gradient-glow",
       "cliche": "camera outline, eye, aperture flower, red recording dot",
-      "signature": "one large shutter blade leaves a rectangular thermal window instead of a circular aperture",
+      "signature": "A cold shutter swings aside and a single warm paw registers in the lens",
       "concepts": [
-        "Object lens — a rugged rectangular sensor shutter seen close-up.",
-        "Verb lens — one protective blade slides away from the sensing window.",
-        "Metaphor lens — the value split is protected versus exposed state.",
-        "Negative-space lens — a broad rectangular window replaces the stock aperture flower."
+        "Run a thermal scan across a mug",
+        "Lay a flat arm over a sensor",
+        "Catch a print between two moving blades",
+        "Swing a cover below four warm toes"
       ],
-      "source_sha256": "3a674706b7c48345f7ef44838acf2249589b9281f9a5fb49a5c8ae31919e0730",
-      "contract_sha256": "fcde3298e2b01e4737db26dd7c37806f5ef62b241dcef96e6be8bad68f9f5bfc",
+      "source_sha256": "256e1be8ce143b5ff0b2a2bfe9971ace1d3dfb1cadbca85742ebdb2cf8c59d03",
+      "contract_sha256": "d262aa51ac47b1b309e124ce9e58e0f390eaeeaa353ccaf300f773cbc4afdc4b",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
         "balance": 4,
-        "color": 4,
-        "scalability": 4,
+        "color": 5,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -3457,17 +3457,17 @@
       "user_job": "identify a device state in bright field conditions without animation",
       "essence": "persist",
       "noun": "electronic shelf tag",
-      "technique": "pixel-grid",
+      "technique": "flat-geometric",
       "cliche": "battery icon, wifi bars, QR code, notification dot",
-      "signature": "a stepped clip jaw becomes part of the tag's outer bitmap silhouette",
+      "signature": "Long after its plug comes out, an electronic tag still shows the last power connection",
       "concepts": [
-        "Object lens — a clipped e-ink field label authored on a 16 px grid.",
-        "Verb lens — the clip locks the persistent state to equipment.",
-        "Metaphor lens — a black-white window is memory without motion.",
-        "Negative-space lens — the clip jaw removes a two-pixel bite from the edge."
+        "Wipe the dust off one state",
+        "Clip a black slab onto a rail",
+        "Cross the glass with a hard shadow",
+        "Show the old plug after it comes loose"
       ],
-      "source_sha256": "6e5de6519547ec08ba07fd6b54ad1f98fd57bea79c2073fd204bb81836d68add",
-      "contract_sha256": "a3daf783b9f2815e9d8ba77a6f52d64b21dcc241a9236dd1d169cb7c6bfde6d5",
+      "source_sha256": "b547d0cb1739c81705c83806b402f2a7415f651169a89b730a4405e4b3c6f84c",
+      "contract_sha256": "7f21ad04a8a34b4f4f287132c7bf69ab07886815cdd574e2e3577e898795afe9",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -3531,17 +3531,17 @@
       "user_job": "remember which solder alloy belongs to a bench setup",
       "essence": "join",
       "noun": "solder spool",
-      "technique": "clay",
+      "technique": "gradient-glow",
       "cliche": "soldering iron, circuit board, lightning bolt, gear",
-      "signature": "the loose solder end exits through one oversized keeper notch",
+      "signature": "The last turn of solder springs away and shows a dot of amber flux in the cut end",
       "concepts": [
-        "Object lens — a chunky bench spool with a wide center bore.",
-        "Verb lens — the loose end docks into its keeper notch.",
-        "Metaphor lens — the wound coil represents a repeatable joining process.",
-        "Negative-space lens — the keeper is removed from the flange edge."
+        "Catch the wire on the rim",
+        "Let a bead bridge two copper tabs",
+        "Show a short length of bare reel",
+        "Look into the cut end of the wire"
       ],
-      "source_sha256": "8aea759883ce2901ee0958eb05eaf2bb11a104e6c39b28e876b8c6749a8087d1",
-      "contract_sha256": "175ebd0604328ff3e23d075a4d2d85d97a9900ae7299ed290b4d1055327f5f46",
+      "source_sha256": "1a0e2be88dcace5b5f66473fa870142a88742b2a91fbb4559458e653216496ca",
+      "contract_sha256": "3e14cd73bda0f6e9153e82b32e252cdff34b47d1be1f680f13aa1d0610eb8754",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -3568,17 +3568,17 @@
       "user_job": "trace a release artifact from source branch to verified package",
       "essence": "prove",
       "noun": "shipping crate",
-      "technique": "stencil-cut",
+      "technique": "flat-geometric",
       "cliche": "terminal, braces, gear, cloud, rocket, checkmark, package cube",
-      "signature": "one 190-by-144-unit vermilion manifest tab locks to the lower-right brace",
+      "signature": "While a woodpecker drills into the lid of a pine crate, the worm slips out through a knot at the bottom",
       "concepts": [
-        "Object lens — a tapered timber shipping crate with a raised carrying handle.",
-        "Verb lens — two source planks brace one verified artifact compartment.",
-        "Metaphor lens — the handle is the release handoff, not an approval checkmark.",
-        "Negative-space lens — broad diagonal brace cuts and handle counter belong to one plate."
+        "Sprout a branch",
+        "Pry up the lid",
+        "Leave a fingerprint in the grain",
+        "Knock on a knot"
       ],
-      "source_sha256": "4b42e36e40aa233ed693ed4780e71bb00060469850aa24b29aabd1581d464d30",
-      "contract_sha256": "bb2fff0ff45474824926e8c96cc29488f0a614047e94964944670aa9647d4cf6",
+      "source_sha256": "e185c7121c7a11a853e071ab47ef668cc9055bc40cd6c3eb85e436c06377a669",
+      "contract_sha256": "53781d37de6b49a684ba968fc3b5622d43eeca60a6d287b4f2f821cebbf8565c",
       "scores": {
         "legibility": 4,
         "distinctiveness": 4,
@@ -3605,23 +3605,23 @@
       "user_job": "capture a physical dimension before turning it into a model",
       "essence": "measure",
       "noun": "caliper",
-      "technique": "blueprint",
+      "technique": "gradient-glow",
       "cliche": "ruler, dimension arrows, grid square, CAD cube",
-      "signature": "one sliding jaw carries a broad coral proof block instead of a display",
+      "signature": "A pair of calipers checks the width of an acorn whose cap matches the knurling on the thumb roller",
       "concepts": [
-        "Object lens — a close-cropped digital caliper with unequal jaws.",
-        "Verb lens — the sliding jaw closes around the captured dimension.",
-        "Metaphor lens — the proof block is the handoff from matter to model.",
-        "System lens — sparse guides show alignment but never carry the noun."
+        "Take the thickness of a shaving",
+        "Close on an empty space",
+        "Measure a pencil across the flats",
+        "Find the widest part of an acorn"
       ],
-      "source_sha256": "5aeda629568efc7d20882f26f43b52d6a13c50b4b17b629fc84531149c050f2c",
-      "contract_sha256": "53ed2b43e5e57ad04369fa0304017f516b497862c49ef10aca31186122f47f18",
+      "source_sha256": "02e5e72b4bb5760b49398938f83ea2282dd0cf0d5ac6ac539e5e7030954eae98",
+      "contract_sha256": "9572f04c0e307ff7298771fdc09d12913bbd9101ed8432426712af96c4c64bcf",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -3644,21 +3644,21 @@
       "noun": "patch bay",
       "technique": "flat-geometric",
       "cliche": "generic nodes, USB logo, cable crossing, hub monogram",
-      "signature": "three keyed socket mouths visibly join one continuous trunk",
+      "signature": "A cut through a patch bay shows the first jack lighting up while its twin hangs over the next socket",
       "concepts": [
-        "Object lens — a three-socket bench patch bay with keyed mouths.",
-        "Verb lens — every input joins the same output trunk.",
-        "Metaphor lens — a manifold makes tool routing physical.",
-        "Negative-space lens — socket keys are broad cuts inside one bay plate."
+        "Three leads lie side by side in a test loom",
+        "A jumper spans two rows in a deep loop",
+        "A cutaway exposes the instant of contact",
+        "The free end casts a shadow in the empty socket"
       ],
-      "source_sha256": "02ebfa45a755ae3eef881ad6d2309fa50a5caa03190beb57ac369258ab42c17c",
-      "contract_sha256": "63b2acec3450b8eb519a253efff4c8e0337f41d830908be41461920f1cffcec5",
+      "source_sha256": "0464582d9428f5918b7a30d4ac53d8f8f64e5e677358f54293dfa3ee39e8cfa5",
+      "contract_sha256": "2c5366292f69064e94907bb44f84e07576d22c815cd5fb1a6e992f017e65c94c",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
-        "scalability": 4,
+        "scalability": 5,
         "craft": 4
       },
       "assets": {
@@ -3679,24 +3679,24 @@
       "user_job": "match a cutting bit to the correct holding setup",
       "essence": "hold",
       "noun": "collet",
-      "technique": "isometric",
+      "technique": "flat-geometric",
       "cliche": "gear, wrench, drill silhouette, settings sliders",
-      "signature": "one jaw is shortened into an unmistakable release bay",
+      "signature": "A slotted steel collet holds the cutter perfectly still on its axis while chips of brass fly out in all directions",
       "concepts": [
-        "Object lens — a faceted machine collet viewed down its gripping mouth.",
-        "Verb lens — the jaws close around an absent tool shank.",
-        "Metaphor lens — explicit faces show controlled mechanical grip.",
-        "Negative-space lens — one shortened jaw becomes the release bay."
+        "Clamp a square bar",
+        "Let one thin slice fall free",
+        "Raise a long shaving",
+        "Throw chips in both directions"
       ],
-      "source_sha256": "2b412404ad77c36261ea2725a67634aefa4ea74f9bb1110d0dcd1913b86cd5e5",
-      "contract_sha256": "2de3d403671ce9d33966b4c5dac13f06a1b90908c59784cb4df60cbb59b5d3f9",
+      "source_sha256": "54191962f50dd3c8e9c95dbccb93d28a86bf083ceee5647fa76c87315eee8f26",
+      "contract_sha256": "38e94ee3291e42326967fc8998a7fe8fe0656959a9b222f60c113beb8401c324",
       "scores": {
         "legibility": 4,
-        "distinctiveness": 4,
+        "distinctiveness": 5,
         "balance": 4,
         "color": 4,
         "scalability": 4,
-        "craft": 4
+        "craft": 5
       },
       "assets": {
         "svg": "/assets/gallery/cnc-collet/master.svg",

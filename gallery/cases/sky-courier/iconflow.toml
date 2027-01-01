@@ -1,3 +1,4 @@
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
 # IconFlow project brief and deterministic build contract.
 # Relative paths are resolved from this file.
 schema_version = 1
@@ -6,32 +7,33 @@ schema_version = 1
 name = "Sky Courier"
 master = "master.svg"
 output = "build"
-casebook = "../../casebook"
+casebook = "../../../casebook"
 
 [brief]
-app_intent = "make following an original serial feel like receiving a hand-carried dispatch"
+app_intent = "provide a proofed visual reference for original-stories"
 user_job = "anticipate the next chapter without spoilers"
 essence = "anticipate"
-personality = ["swift", "literary", "assured"]
+personality = ["brisk", "expectant", "warm"]
 
 [design]
-palette = ["paper #F2E7D2", "ink #202027", "seal #D95045"]
+palette = ["#A51857", "#F6EBD6", "#299CBF"]
 cliches = ["star", "wand", "play button", "calendar"]
-signature_device = "the satchel flap becomes a swept wing with one broad edge-open dry cut"
-device_family = "object-metaphor"
-device_detail = "a courier satchel and rising wing share one tapered calligraphic silhouette"
-concept_lens = "object-metaphor"
+signature_device = "A winged satchel arrives with the next chapter, one wing still caught under its flap"
+device_family = "physical-contrast"
+device_detail = "A short handle and a buckle hang at an angle to a broad blue wing"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#202027"
-background_color = "#F2E7D2"
+theme_color = "#A51857"
+background_color = "#FFFAF1"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.75
 
 [review]
 status = "pending"

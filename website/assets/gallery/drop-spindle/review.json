@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "a519c94b9211fda0f30de9c6ff68e5542c99a23d45bf5ec6b8e2b8177649d4b8",
-  "contract_sha256": "2cf58c8c9e63f394cf680fa4dd25ae6d44bf653a63162a65cd4ea024ed7898a7",
+  "source_sha256": "7f7bc00e59019c43351cb6ad012d551d4c8b2af92d304ca536cc465d1755e3ff",
+  "contract_sha256": "d728b36e966a92896468512bb252a97b3e3974f0ba76e35b07318e4fc33bb709",
   "project": "Drop Spindle",
   "user_job": "twist loose fiber into yarn with a portable hand tool",
   "essence": "continuity",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 172-unit coral whorl sector offsets the spindle's balance.",
+  "personality": "soft, vivid, suspended",
+  "signature_device": "The loose end of a length of pink yarn circles the shaft and slips back into the winding",
   "cliches": [
     "a yarn ball with crossed needles"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#F6256A",
+    "background_color": "#FFFAF3",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.795
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "ce62d406dfc94edd0cbeaca1df9cce520e9ed8dafb0336e44269e71292c01955",
+    "artifact_digest": "03666fd330f7bdea555ae914362340ac78d3472cc1dabe5de1082ab7f07354db",
+    "provenance_digest": "f7eb8bebc0fa257b483a006749d2d2215446b4ba7ac67a054565541263a9821d",
+    "files": {
+      "favicon.svg": {
+        "content": "7f7bc00e59019c43351cb6ad012d551d4c8b2af92d304ca536cc465d1755e3ff",
+        "sha256": "e478a7e59a790efa37d03810e86ab321b2ce45a4480d095b21363588c683ba7c"
+      },
+      "favicon.ico": {
+        "content": "0011b0a2222e294615f6a6ab83b8560e24f3f297baba0a85447a91a27e6b2f07",
+        "sha256": "1bc4ed32e48d094fec65716f4134055cabdbe7c54ce89a9cec34ea7814e541ed"
+      },
+      "apple-touch-icon.png": {
+        "content": "6661996204107276ce8152548179cf689cf82621d8d6b6acd9d74ec832a8c95f",
+        "sha256": "5c79b7fc8bc724e1a46ba2ba0b54f5d1a1fdb92309f6167a5802855593e26bd1"
+      },
+      "icon-192.png": {
+        "content": "49e67f6b4436838d34a995a1e87203086837e7d6c4c7fe66a04a5bd477d67f36",
+        "sha256": "1159d62f3dadc30fb87dab3caee870145f80254892c11230c9632656d02a40e4"
+      },
+      "icon-512.png": {
+        "content": "53dc62cb5cc4d093a2b26a3d6fd5b9a73befbe72b42b0d781848926937c1f748",
+        "sha256": "84182fc589aba6d9e2d495d763ebc4c175cf68c0db1e0d8b3a11b3062145c7ea"
+      },
+      "icon-512-maskable.png": {
+        "content": "1ce985fdbc009521f1bee3a78016522c9098a34dbe9365806e56c4849a870ae2",
+        "sha256": "24744a6838f33a8537ddbcab698c5323a806438dc1a21a47e07479158f30c3d3"
+      },
+      "site.webmanifest": {
+        "content": "a319a9eb4b9ac46c54c755ac6fc856ea90404597abe622bca9b1eac8d8fee14b",
+        "sha256": "0741109ffc82c38b732aaaea305c5bf9309d8962ae8b46183d5f2ce1364d924f"
+      },
+      "favicon-head.html": {
+        "content": "0900a30927d75a75f2f8bb01fa17a05a2cb9b796d7eb94b7841dfe5e233892b2",
+        "sha256": "f285f9bf635c726977e28012c4d6e51fcc3a418776f813d957d48b3525200db8"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is legibility, since stripes blur at 16, and widening the upper shaft tip on the small drawing would help most.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At native 16 a pink yarn ball with a loose strand sits on a brown disc and peg on both grounds.",
+    "distinctiveness": "The sweeping strand, round bundle, flat disc and protruding shaft make a specific silhouette, and the wrap around the stick is the second discovery.",
+    "balance": "The left strand offsets the disc reaching right, and every part stays inside the grey ring with no round crop clipping.",
+    "color": "Hot pink and tan hold on white and near-black, though the plum ball edge recedes on dark.",
+    "scalability": "Ball, strand, disc and shaft keep the same pose from 16 through 512.",
+    "craft": "Strand curves and disc edges are clean at 256, while the tiny loop hole beside the shaft clogs at 32."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T02:18:08+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "7eeaf8723f782dca66e1da11013210fd29fa5e3ca7c4b4e6e793bdc7be073a44",
+    "ladder_sha256": "3db921cdfab3d9cc31ee35cb137bd53fab9bc1d0e6ad5acde2d1d912b931a0b7",
+    "targets_sha256": "0540b6ebc767e5bad0230e041073bb1fe3bf73ad06e0d5e1548501dceeef405b"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "f4a0b12a75632f056eae20f5dbc93a8ee16e3f6888a3254d9239bd4d8cb6731d",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

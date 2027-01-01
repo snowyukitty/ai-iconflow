@@ -1,10 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="duotone-cut">
-  <title>Thermal Shutter</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M174 246h676v532H174Z"/>
-    <path fill="#168C81" fill-rule="evenodd" d="M234 306h556v412H234V306Zm196 98v216h244V404H430Z"/>
-    <path fill="#24B6A6" d="M234 306h286l-90 98v216l90 98H234Z"/>
-    <path fill="#FF5A4F" d="M674 404h116v216H674Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>A warm trail</title>
+  <desc>A cold shutter drops away from a lens. A warm paw leaves its print in the sensor.</desc>
+  <defs>
+    <radialGradient id="trace" cx=".6" cy=".5" r=".58">
+      <stop stop-color="#F01E52"/>
+      <stop offset=".5" stop-color="#930547"/>
+      <stop offset=".91" stop-color="#36115C"/>
+    </radialGradient>
+    <radialGradient id="pad" cx=".59" cy=".36" r=".7">
+      <stop stop-color="#FFFFD9"/>
+      <stop offset=".6" stop-color="#FFCF24"/>
+      <stop offset="1" stop-color="#FFA51C"/>
+    </radialGradient>
+    <linearGradient id="slide" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#4074B0"/>
+      <stop offset="1" stop-color="#8BDCE9"/>
+    </linearGradient>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <circle cx="566" cy="403" r="366" fill="#408AD3"/>
+    <circle cx="566" cy="403" r="319" fill="#181640"/>
+    <circle cx="566" cy="403" r="307" fill="url(#trace)"/>
+    <g fill="url(#pad)" transform="translate(31 -18) scale(.945)">
+      <path d="M376 551C386 517 440 490 463 460C504 406 500 374 560 374C630 374 629 445 658 472C728 540 740 617 655 626C616 629 582 587 535 586C477 583 448 627 399 602Q366 581 376 551Z"/>
+      <ellipse cx="350" cy="378" rx="62" ry="77" transform="rotate(-24 350 378)"/>
+      <ellipse cx="471" cy="244" rx="63" ry="79" transform="rotate(-8 471 244)"/>
+      <ellipse cx="644" cy="241" rx="62" ry="80" transform="rotate(14 644 241)"/>
+      <ellipse cx="775" cy="384" rx="59" ry="74" transform="rotate(30 775 384)"/>
+    </g>
+    <path fill="#142F57" d="M62 577Q328 826 744 852L716 915L573 984L311 951L108 788Z"/>
+    <path fill="url(#slide)" d="M62 577Q328 826 744 852L556 932L325 900L118 742Z"/>
+    <path fill="#1A537B" d="M744 852L716 915L573 984L556 932Z"/>
+    <circle cx="174" cy="552" r="121" fill="#3175A1"/>
+    <circle cx="174" cy="552" r="79" fill="#95FFF5"/>
+    <circle cx="174" cy="552" r="42" fill="#173F67"/>
+  </g>
+  <g data-lod="mark plate">
+    <path d="M302 794Q389 847 513 868" fill="none" stroke="#286383" stroke-width="26" stroke-linecap="round"/>
+    <path d="M663 75Q816 129 870 253M888 305L895 343" fill="none" stroke="#94D4F2" stroke-linecap="round" stroke-width="20"/>
+    <path d="M144 572L204 532" stroke="#5485BC" stroke-width="18"/>
   </g>
 </svg>

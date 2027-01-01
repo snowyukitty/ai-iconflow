@@ -1,18 +1,115 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "f27c303aa0cd36aa36e58dc2ae5a0447437bc67aee2e116faf2a2439c0aaf305",
-  "contract_sha256": "14d5aeb45216d4affbb9933c9cc14c9adc29b1fe32e03087ea6029a56261de76",
+  "source_sha256": "d759ecb9dc54c8dd7f99000b20a905c8849cc1353a1849f997a00015993b065d",
+  "contract_sha256": "18a43dbf7105105b42624c17551078c5a8874dddb7fdbba921cd3a8fa9ab8ece",
   "project": "Keepsake Knot",
   "user_job": "keep a small shared ritual tangible over time",
   "essence": "together",
-  "personality": "warm, tactile, assured",
-  "signature_device": "two unequal bands share one offset opening",
-  "cliches": ["heart", "chat bubble", "linked circles"],
-  "targets": ["web"],
-  "build": {"theme_color": "#251D32", "background_color": "#F7EFE4", "electron_radius": 0, "tray_template_mode": "auto", "color_scheme": "light", "tray_source_sha256": null},
+  "personality": "interlocked, festive, cherished",
+  "signature_device": "Two people renew the same silk knot each year, leaving a gold thread to follow from the outer loop to the fringe",
+  "cliches": [
+    "heart",
+    "chat bubble",
+    "linked circles"
+  ],
+  "targets": [
+    "web"
+  ],
+  "build": {
+    "theme_color": "#236ABA",
+    "background_color": "#FFF4D9",
+    "electron_radius": 0.0,
+    "tray_template_mode": "auto",
+    "color_scheme": "light",
+    "tray_source_sha256": null,
+    "maskable_scale": 0.797
+  },
   "warnings": [],
-  "scores": {"legibility": 4, "distinctiveness": 4, "balance": 4, "color": 5, "scalability": 4, "craft": 4},
-  "notes": "Pass 1 rejected the power-sign reading. The promoted crossing gives two unequal bands one shared offset counter; both bands and the over-under gap remain distinct at native 16 px.",
-  "status": "ready"
+  "plan": {
+    "schema": 1,
+    "digest": "72eb623f15b8dd33d1c8afa68fc090e54421576490ce2a0f8e305e5374cc5ef1",
+    "artifact_digest": "6357de01c9c71f268cd90fe08c06aa44b504e721b1e78ef5cf84d8a3b26e0b2b",
+    "provenance_digest": "8823d5b89c2c723372cc3be8f5248f7f92242ee9cab912ab29d095c3852e58dc",
+    "files": {
+      "favicon.svg": {
+        "content": "d759ecb9dc54c8dd7f99000b20a905c8849cc1353a1849f997a00015993b065d",
+        "sha256": "b42c3eda1a51446eb39782c252a0847abb8dfd76c92fa0142f66612a433b84dc"
+      },
+      "favicon.ico": {
+        "content": "a8833d8826291c5d9f73ae7da91419325b6416dca3558499dead6ff7ceea4a65",
+        "sha256": "abb1d7efb2cab281794457c4139d4b786d6779e89fe250ba9bb42df9f57305fd"
+      },
+      "apple-touch-icon.png": {
+        "content": "4258a24d6215dfde112bff46439ce5cc53479b965777702e091e47a9bfe85fba",
+        "sha256": "05d16023429d040a966799a8848ef6f14ba965c377d7bde78eb17eedfb265bc3"
+      },
+      "icon-192.png": {
+        "content": "637b06c1e7b9e36e0ea6658af2efb2cfc2d0da4a3a1a1de639e9af3113054aa3",
+        "sha256": "46e2fc0ce2498d1ebb1455cafff28ef5e81480d36d6700adf1f2978208547f33"
+      },
+      "icon-512.png": {
+        "content": "e550f2e42db7c1c436c5ec51e6de70634121e28155a540c82d7015b66f1623d8",
+        "sha256": "47fcc922343197e1ccbda1e92dadd32f9e8075e013d2dc347afd7677a47f28c8"
+      },
+      "icon-512-maskable.png": {
+        "content": "f435215576aebd00ffdf441d79e35c67ce063a68ac8bd905758a4bfc96d28f8f",
+        "sha256": "e72a1d4e3e44d0c14f925718c590ddeb5fe935dc707793bb2ed17e15dd600d50"
+      },
+      "site.webmanifest": {
+        "content": "9b35ccc55e3d47f859ec78d1ed6b9a2aa0b51eae6665038514003d648d9bdf58",
+        "sha256": "47381b18a8c11bea41c19f75660eb0182dedb0e81fd1eba52621295fa4ffbc52"
+      },
+      "favicon-head.html": {
+        "content": "7b190a11028c750edab4568b74fe9e16931effa3b477f257c21e04fa12d20be6",
+        "sha256": "a9fc5b1c5322b3f83616f442c5559e7234492f2ba06945aaecfa518afa59971f"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
+  "scores": {
+    "legibility": 4,
+    "distinctiveness": 4,
+    "balance": 4,
+    "color": 4,
+    "scalability": 5,
+    "craft": 4
+  },
+  "notes": "Color is the weakest axis because blue recedes on charcoal. The decisive change already visible is the open knot replacing the old letterlike tile.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Three open loops and two splayed tails read as a tied ribbon at 16 on both grounds.",
+    "distinctiveness": "Two joined cords form an unusual three loop knot, and the gold thread running into the blue tassel is a second discovery.",
+    "balance": "The top loop holds the centre axis and the side loops sit close to the ring without clipping.",
+    "color": "Crimson stays vivid on both grounds and the blue loop dims slightly on charcoal.",
+    "scalability": "Loops, crossing and orange bands persist from 16 to 512, with the gold thread visible from 64.",
+    "craft": "Loop curves are smooth and crossings are clearly shaded, with slightly mechanical square overlap patches."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T08:51:10+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "25484a7b41df3f2c4df492924574c3dcd8d071bc926c3d4a0fc5b86be40546e4",
+    "ladder_sha256": "27ecd6db5702ecda35bb3cfce3fe2a90eeb4057be98a6dae519626823c1e67cb",
+    "targets_sha256": "5e396266cb0ac37721d0f4de2ec8c6c539d89c066bb4d4d2bce22b25d513d22a"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "d31f0e0841793f61af79021bd974d1918b7e5389e94e7bdb6fb2918238be7c81",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

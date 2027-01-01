@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for maker/dev tools"
 user_job = "capture a physical dimension before turning it into a model"
 essence = "measure"
-personality = ["specific", "clear", "crafted"]
+personality = ["precise", "cool", "patient"]
 
 [design]
-palette = ["#191A20", "#5177E8"]
+palette = ["#6486A8", "#B9F6D5", "#B85931"]
 cliches = ["ruler", "dimension arrows", "grid square", "CAD cube"]
-signature_device = "one sliding jaw carries a broad coral proof block instead of a display"
-device_family = "object-silhouette"
-device_detail = "one sliding jaw carries a broad coral proof block instead of a display"
-concept_lens = "specific-object"
+signature_device = "A pair of calipers checks the width of an acorn whose cap matches the knurling on the thumb roller"
+device_family = "physical-contrast"
+device_detail = "Two steel jaws grip the top of an amber nut beneath a green display"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#5177E8"
+theme_color = "#6486A8"
+background_color = "#FFFBEB"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.77
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

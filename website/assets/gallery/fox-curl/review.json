@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "385e7fcf7dc6d68997bad4392920967b8da85265ed7fdbe06fd67abcfe8b91bc",
-  "contract_sha256": "efb944e8ad63fcde45a733b8bd7bcbb51871b0269ca84b3dd96f7fe8eadbea50",
+  "source_sha256": "3383cbf5cde8d5e0e2a910b23f449de16c0f37dd746f354e44a1a9e7e49f3496",
+  "contract_sha256": "5c7186681d0f40c6db3fb5d996b1d6a6e93f42ba1e1a2b441ba6c8415f2d8d82",
   "project": "Curled sleeping fox",
   "user_job": "rest",
   "essence": "shelter",
-  "personality": "specific, clear, crafted",
-  "signature_device": "tail wraps into body notch",
+  "personality": "low, snug, still",
+  "signature_device": "Two ears stand watch while a sleeping fox breathes into the cream tip of its tail",
   "cliches": [
     "generic fox head"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#91352E",
-    "background_color": "#F1C064",
+    "theme_color": "#AC4132",
+    "background_color": "#1B3047",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "233b827316a0040c50dd1d85548fbdb4c3f521aafb18a18f8d2a840674fabaa7",
+    "artifact_digest": "1293d628db9bcd01761d8b5bd7e17330689e30abcec7467b9549c133d4faabd4",
+    "provenance_digest": "dabb8d969b0c60fa9123336ad1b70f6bf33afc787479a7d5c490816e98227c4b",
+    "files": {
+      "favicon.svg": {
+        "content": "3383cbf5cde8d5e0e2a910b23f449de16c0f37dd746f354e44a1a9e7e49f3496",
+        "sha256": "714f21fea466c6313c35efc94ce894579152dc3b5bdfe890b7065988027851f4"
+      },
+      "favicon.ico": {
+        "content": "60a08ceddccaefa59b83b20879fbb2ba2497d4e26d04d93fe7c7b432c5350185",
+        "sha256": "ad7b3c39f1beaef1a8eaea5d4b881fc8c6b043f22a09b5ba69dd939fa92469d1"
+      },
+      "apple-touch-icon.png": {
+        "content": "5c1c476cc6f40effb3065fab1582d98e582d8fba2a16570ae5e8cd3fcde428d6",
+        "sha256": "49ce00f66327d925558cf1c15bcba9f0bb73edace9675c3b760e388ef664ff01"
+      },
+      "icon-192.png": {
+        "content": "c83773d24da016f2a8fe52b11d75d351f19f058544724c6fec269a7e663b0b2b",
+        "sha256": "8e8b2bb5adbb5c23ad6e4a8848d69d2cc7fd45796b2e947f76e0223bc513a37e"
+      },
+      "icon-512.png": {
+        "content": "1fe8ea99e21d27f1f234d78c2a0f6abb93eaaaeabec00eeba0ef3d6d4219699e",
+        "sha256": "632315af2bf075c4bb07bee08f07ec347ad1877aeacf21fdab75d27345d0c696"
+      },
+      "icon-512-maskable.png": {
+        "content": "0d03d210e10c111934bfd137501453a345b229986a6413a73392b5d2e22ce69c",
+        "sha256": "32375f5658cde5b66ef99d6d819bb2dc7e108157cd6fffaa99e53af86d2c25be"
+      },
+      "site.webmanifest": {
+        "content": "d90516be7c97f209c28f4822e42262b2218237195025fcd86dfab8da2fa7a71b",
+        "sha256": "87dead1efa00d39f007bdb786b42932a1353640cbfd3fcd8bb0b78c1c14ac5ae"
+      },
+      "favicon-head.html": {
+        "content": "007a0738c687ead354085cda7e594b78dccda9fc840e2dbd34bbc0c437d85e99",
+        "sha256": "95fc62a2d7418d31bb187a67806c66913431c6383ad18654b42db2ab3cbf84a6"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is color. Replacing the tiny dark original with a warm curled fox is decisive, and brightening the back ear would polish dark tabs.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Curled orange body, pointed ears, cream cheek, and nose read as a fox at 16px on both grounds.",
+    "distinctiveness": "Curled silhouette with asymmetrical ears escapes generic masks, revealing a closed eye, tucked tail, and haunch folds.",
+    "balance": "Ink stays well inside the grey safe ring without clipping, resting slightly low with broad headroom.",
+    "color": "Warm orange and tan-rimmed cream pop on white, with the darker back ear softening on charcoal.",
+    "scalability": "The same fox stays across sizes, shedding haunch folds on small rungs and adding tail tufts on large rungs.",
+    "craft": "Smooth curves, clean ear tapers, tight snout joins, and neat haunch scallops stay crisp under magnification."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T08:00:29+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "7789333176ca334ef589bb38c08ca50d58e553fd246691f533996aace78e32d4",
+    "ladder_sha256": "7d5b3439a083eec8e15cac79215485349ca9350e1bdcfbcf50d2cf87ac0bb777",
+    "targets_sha256": "fa572f4d5061ee3a487d4c11d5975e8cc954bd96524a78789221fedb90473088"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "14844f7a7ed3860af51178949416f9c04504983d1da76ecaeac3bf73a2f03583",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,5 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Rocking cradle</title><desc>A side-view cradle whose blanket forms one large protected cove.</desc>
-  <path fill="#25243A" fill-rule="evenodd" d="M142 268h740v284c0 127-84 231-198 267 57 5 114-8 168-42l62 98c-121 78-265 81-402 13-137 68-281 65-402-13l62-98c54 34 111 47 168 42-114-36-198-140-198-267V268Zm142 132v138c0 101 78 182 174 182h108c96 0 174-81 174-182V400H284Z"/>
-  <path d="M284 400h456v190c-74-12-145-59-198-134-63 77-155 122-258 134V400Z" fill="#F05D52"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Rocking Cradle</title>
+  <desc>A wooden cradle swings on a broad runner. The quilt goes one way and the cradle the other. A sleeping child keeps one fist on the quilt.</desc>
+  <g data-lod="glyph mark plate">
+    <g transform="translate(-18 0) rotate(-11 512 512)">
+      <path fill="none" stroke="#A96031" stroke-width="105" d="M302 584L270 873M701 584L737 873"/>
+      <path fill="none" stroke="#C96F32" stroke-width="105" stroke-linecap="round" d="M124 759A503 503 0 0 0 892 759"/>
+      <path fill="#D17632" d="M225 430V330C225 180 350 90 512 90S799 180 799 330V430Z"/>
+      <path fill="#5F3538" d="M315 450V335C315 235 400 178 512 178S709 235 709 335V450Z"/>
+      <path fill="#fff3d6" d="M330 430Q315 325 400 322Q500 300 610 322Q695 325 690 430Z"/>
+      <path fill="#E39A44" d="M174 372Q482 440 831 364L751 574Q734 638 694 641Q503 674 266 632Q170 618 142 414Q141 365 174 372Z"/>
+    </g>
+    <g transform="translate(-18 0) rotate(-11 512 512)">
+      <path fill="#FFB874" d="M407 354Q391 329 399 303L418 286C426 178 565 150 618 250Q660 317 583 386Z"/>
+      <path fill="#22778A" d="M396 389Q436 327 494 306Q633 232 761 287Q844 314 825 417L863 534Q857 574 790 592Q742 568 707 608Q620 618 529 568Q526 370 411 387Z"/>
+      <path fill="#75B79D" d="M521 522Q638 553 844 476L863 534Q857 574 790 592Q742 568 707 608Q620 618 529 568Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate" fill="none" stroke-linecap="round">
+    <g transform="translate(-18 0) rotate(-11 512 512)">
+      <path d="M458 224Q481 238 501 219Q509 213 496 207" stroke-width="11" stroke="#7C3728"/>
+      <path stroke="#f0c48c" stroke-width="18" d="M213 401Q376 434 485 430"/>
+      <path stroke="#a96539" stroke-width="14" d="M245 473Q378 507 488 501M275 579Q374 594 489 586"/>
+      <path stroke="#A96031" stroke-width="12" d="M388 535Q420 515 446 540Q420 558 388 535"/>
+      <path stroke="#cf8a57" stroke-width="14" d="M270 328C268 212 370 136 500 132M190 807A472 472 0 0 0 628 918"/>
+      <path stroke="#e6c592" stroke-width="12" d="M366 357L386 357"/>
+    </g>
+    <g transform="translate(-18 0) rotate(-11 512 512)">
+      <path d="M445 264Q465 290 485 264" stroke="#7C3728" stroke-width="13"/>
+      <path fill="#F7995B" d="M414 304Q431 294 448 302Q436 329 414 304Z"/>
+      <path d="M596 321Q654 361 669 577M709 290Q762 379 761 560M541 434Q654 481 805 410" stroke="#A1DDD0" stroke-width="19"/>
+      <path fill="#FFB874" d="M499 323Q491 286 516 276Q535 263 546 273Q559 265 572 277Q594 299 576 321Q555 344 535 329Q510 347 499 323Z"/>
+      <path d="M532 292L534 311M554 295L556 311" stroke-width="8" stroke="#BA5743"/>
+      <path stroke="#FFCC72" stroke-width="15" stroke-dasharray="2 25" d="M572 362Q603 417 615 518M663 303Q712 429 712 500"/>
+    </g>
+  </g>
 </svg>

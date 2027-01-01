@@ -3,13 +3,15 @@
 """Turn a finished film master into the site's film deliverables, or restore them.
 
     python scripts/film_publish.py build --graded MASTER.mp4 --clean CLEAN.mp4 --cut docs/promo/xray-film/cut5 --release film-v5
+    python scripts/film_publish.py tracks         # refresh site captions and markup without a new release
     python scripts/film_publish.py verify
     python scripts/film_publish.py fetch          # restore website/media/film/ from the GitHub Release
 
 Video never enters git. The deliverables live in the gitignored
 ``website/media/film/`` and in a GitHub Release; ``docs/promo/film-manifest.json``
-is the small, committed record of what the page references (names, sizes,
-SHA-256), and ``website/index.html`` carries those names between ``film:*`` markers.
+records the immutable release (names, sizes, SHA-256). Additional languages
+use tracked WebVTT files in ``website/captions/``, checked against the English
+timeline in that release. The player lists only the current site languages.
 
 - ``--graded`` is the master as audiences see it, with its film grain. The AV1
   encode starts from it: SVT-AV1 removes the grain, codes the clean picture and
@@ -42,7 +44,8 @@ URL_PREFIX = "/media/film/"
 
 MiB = 1024 * 1024
 BUDGET = {"mp4": 24 * MiB, "webm": 24 * MiB, "github": 9_500_000, "poster": 600 * 1024, "vtt": 16 * 1024}
-LANG_ORDER = ["en", "es", "ja", "zh-Hant", "zh-Hans"]
+LANG_ORDER = ["en", "ja", "zh-Hant", "es", "fr"]
+SITE_CAPTIONS = ROOT / "website" / "captions"
 TYPES = {
     "webm": 'video/webm; codecs="av01.0.08M.10, opus"',
     "mp4": 'video/mp4; codecs="avc1.640028, mp4a.40.2"',
@@ -156,7 +159,8 @@ def vtt_time(x: float) -> str:
     return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02}.{ms % 1000:03}"
 
 
-def captions(cut: Path, tmpdir: Path) -> dict[str, dict]:
+def subtitles(cut: Path) -> dict[str, tuple[str, bytes]]:
+    """Render native WebVTT, including cue positions, against one cut."""
     timeline = json.loads((cut / "timeline5.json").read_text(encoding="utf-8"))
     langs = json.loads((cut / "captions.json").read_text(encoding="utf-8"))["languages"]
     cues = timeline["captions"]
@@ -172,10 +176,51 @@ def captions(cut: Path, tmpdir: Path) -> dict[str, dict]:
         lines = ["WEBVTT", "", f"{vtt_time(0.0)} --> {vtt_time(max(0.4, first - 0.05))}", spec["music"], ""]
         for cue, text in zip(cues, spec["cues"]):
             lines += [f"{vtt_time(cue['start'])} --> {vtt_time(cue['end'])} line:88%", text, ""]
-        tmp = tmpdir / f"{lang}.vtt"
-        tmp.write_text("\n".join(lines), encoding="utf-8", newline="\n")
-        out[lang] = {"file": place(tmp, "vtt", f".{lang}.vtt"), "label": spec["label"]}
+        data = "\n".join(lines).encode("utf-8")
+        if len(data) > BUDGET["vtt"]:
+            sys.exit(f"{lang} captions exceed the WebVTT budget")
+        out[lang] = ("中文" if lang == "zh-Hant" else spec["label"], data)
     return out
+
+
+def captions(cut: Path, tmpdir: Path) -> dict[str, dict]:
+    out = {}
+    for lang, (label, data) in subtitles(cut).items():
+        tmp = tmpdir / f"{lang}.vtt"
+        tmp.write_bytes(data)
+        out[lang] = {"file": place(tmp, "vtt", f".{lang}.vtt"), "label": label}
+    return out
+
+
+def site_tracks(manifest: dict) -> list[tuple[str, Path, bytes]]:
+    """Keep released files immutable. A new translation can ride with the site."""
+    result = []
+    for lang, (label, data) in subtitles(ROOT / manifest["source"]["cut"]).items():
+        digest = hashlib.sha256(data).hexdigest()
+        if lang in manifest["captions"]:
+            name = manifest["captions"][lang]["file"]
+            if digest != manifest["media"][name]["sha256"]:
+                sys.exit(f"{lang} subtitles or timing drifted from {manifest['release']}")
+            url = URL_PREFIX + name
+            path = MEDIA / name
+        else:
+            name = f"film-{digest[:8]}.{lang}.vtt"
+            url = "/captions/" + name
+            path = SITE_CAPTIONS / name
+        default = " default" if lang == "en" else ""
+        tag = f'<track kind="captions" src="{url}" srclang="{lang}" label="{label}"{default}>'
+        result.append((tag, path, data))
+    return result
+
+
+def tracks(_: argparse.Namespace) -> None:
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    for _, path, data in site_tracks(manifest):
+        if path.parent == SITE_CAPTIONS:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
+            print(f"track -> {path.relative_to(ROOT)}")
+    render_page(manifest)
 
 
 # ---------- page and manifest ----------
@@ -192,9 +237,7 @@ def render_page(m: dict) -> None:
     media = indent + indent.join(
         [f'<source src="{URL_PREFIX}{f["webm"]}" type=\'{TYPES["webm"]}\'>',
          f'<source src="{URL_PREFIX}{f["mp4"]}" type=\'{TYPES["mp4"]}\'>']
-        + [f'<track kind="captions" src="{URL_PREFIX}{c["file"]}" srclang="{lang}" label="{c["label"]}"'
-           + (" default" if lang == "en" else "") + ">"
-           for lang, c in m["captions"].items()])
+        + [tag for tag, _, _ in site_tracks(m)])
     p = f["posters"]
     poster = indent + indent.join([
         f'<source type="image/avif" srcset="{URL_PREFIX}{p["avif1280"]} 1280w, {URL_PREFIX}{p["avif1920"]} 1920w" sizes="(min-width: 1290px) 1240px, calc(100vw - 48px)">',
@@ -281,16 +324,25 @@ def verify(_: argparse.Namespace) -> None:
             problems.append(f"{name} does not match the manifest")
         if p.stat().st_size > 25 * MiB:
             problems.append(f"{name} exceeds Cloudflare Pages' 25 MiB file limit")
-    pages = [INDEX] + [ROOT / "website" / d / "index.html" for d in ("es", "ja", "zh-hant", "zh-hans")]
-    for page in pages:
+    active = site_tracks(m)
+    for _, path, data in active:
+        if not path.is_file() or path.read_bytes() != data:
+            problems.append(f"stale {path.name} (run: python scripts/film_publish.py tracks)")
+    for lang in LANG_ORDER:
+        page = INDEX if lang == "en" else INDEX.parent / lang.lower() / "index.html"
+        if not page.is_file():
+            problems.append(f"missing {page.relative_to(ROOT)} (run: python scripts/build_i18n.py)")
+            continue
         html = page.read_text(encoding="utf-8")
+        if re.findall(r'<track kind="captions" [^>]*>', html) != [tag for tag, _, _ in active]:
+            problems.append(f"{page.relative_to(ROOT)} has stale captions")
         for name in m["media"]:
-            if name.endswith((".mp4", ".webm", ".vtt", ".avif")) and name not in html:
+            if name.endswith((".mp4", ".webm", ".avif", ".jpg")) and name not in html:
                 problems.append(f"{page.relative_to(ROOT)} does not reference {name}")
     if problems:
         sys.exit("\n".join(problems))
     total = sum(r["bytes"] for r in m["media"].values())
-    print(f"film {m['release']}: {len(m['media'])} files, {total / MiB:.1f} MiB, all match; pages reference them")
+    print(f"film {m['release']}: {len(m['media'])} files, {total / MiB:.1f} MiB, all match, {len(active)} active subtitle tracks")
 
 
 def fetch(_: argparse.Namespace) -> None:
@@ -317,6 +369,7 @@ def main() -> None:
     b.add_argument("--release-master", default="iconflow-film-4k.mp4")
     b.add_argument("--poster-at", type=float, default=10.25, help="seconds into the clean master for the poster frame")
     b.set_defaults(fn=build)
+    sub.add_parser("tracks", help="regenerate player tracks for the pinned film").set_defaults(fn=tracks)
     sub.add_parser("verify").set_defaults(fn=verify)
     sub.add_parser("fetch").set_defaults(fn=fetch)
     a = ap.parse_args()

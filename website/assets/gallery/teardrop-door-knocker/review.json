@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "c5f12d988f35defa0dd5458b0d17f74020d739f1ac0aed84026ca4628fc624b8",
-  "contract_sha256": "66e75ca3a48ce56d4dae310e17e186e9d5332a7f8c557e18750e637bd7dce2e6",
+  "source_sha256": "f48c97650168efb26d7ba897673d070c4cb920d1dc9c93c145ba573663c677ce",
+  "contract_sha256": "e77469372241de05faabeedde0ecdb185dddd647483df50c742c1b1fb82b850b",
   "project": "Teardrop Door Knocker",
   "user_job": "announce an arrival at a shared home without a device",
   "essence": "arrival",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 188-unit coral hinge jaw breaks the teardrop's symmetry.",
+  "personality": "sonorous, sly, sleepy",
+  "signature_device": "The lion that guards the door is fast asleep while a mouse slips past in plain sight on the ring",
   "cliches": [
     "a doorway with a notification dot"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#A74513",
+    "background_color": "#FCF1D6",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "f66ef1f5604036ee8a970903744d3bee795ed318731a68ada945d757c418631a",
+    "artifact_digest": "d18d8820a23f2875a827415d6adb2a468037f9034b73f6d2b0ef07569c585a64",
+    "provenance_digest": "694cce5014f121ae50d96f58d77f708da69f6f2ef17b158aa1f68a6a8e359936",
+    "files": {
+      "favicon.svg": {
+        "content": "f48c97650168efb26d7ba897673d070c4cb920d1dc9c93c145ba573663c677ce",
+        "sha256": "9504b096f0a4b618b57ae82dd104ab1fdb881589ee69440ee9e605c53d80d5ed"
+      },
+      "favicon.ico": {
+        "content": "9e1689b4ff8ff753b51059cbb564c76ef6fe5fb35847fb9baeed04d7f78e6e1a",
+        "sha256": "1477d61fa1e91c9af0d214495c66a2263bffd40e8a60fc905c2d74d300cae370"
+      },
+      "apple-touch-icon.png": {
+        "content": "abade49c459345982b505fdd8e9071e27abc3db970cb76601b1d8b83724819e6",
+        "sha256": "5ae1d427533d8844d064c3328ad5bfed45640b2787422bb0e33d3a7fbac131c7"
+      },
+      "icon-192.png": {
+        "content": "23d50aca7bd66307e46c94ec8e77cc0012527446233384723c1a9e56065d5f7c",
+        "sha256": "49c0f93fb6a5ca7a46b2a1b9df799fb54aef7b8cfa0bcc3905307e470c8c9a77"
+      },
+      "icon-512.png": {
+        "content": "4cec2a67a35ce4987b0b1e85f6a4dd0e88706952877bb969fc78912473f65770",
+        "sha256": "218a547bbf7b400df9f9b7e271042da1bdfb1e14d2c3bc02a95e9cb832434458"
+      },
+      "icon-512-maskable.png": {
+        "content": "122179912766853f82daf422f3fb81c5eb7f9b2534968aa2ae980bcd6c3aea1e",
+        "sha256": "b42a85ae20da44761cdac41b0d27a13c0e723ba1d9ca79b12dab32f5be9178c7"
+      },
+      "site.webmanifest": {
+        "content": "bececa675cce454c196c8188f8e651aace8ef4dd7338dcffb66eeebed47d9430",
+        "sha256": "bbc81f82e2bbe14ef5b6ffd6e5f1210d1fb33f91b8a50850546d17b419ab826d"
+      },
+      "favicon-head.html": {
+        "content": "9a7e9564dd05f040a46210e86a706c88adfda4c7576c9a54d7817436c9932dce",
+        "sha256": "5f1187973db0a34ade714a47c1eff692887ac2d753be2956bd905930c17de56c"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Contrast is weakest. Replacing the narrow dark original rescued readability, and a warm nose rim will define the snout on charcoal.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The open gold ring, yellow head, dark eye, and russet mane read as a lion on white and charcoal.",
+    "distinctiveness": "The mane and ring void make a distinct silhouette, revealing a mouse inside the ring at larger sizes.",
+    "balance": "Snout and ring balance the wide mane in square and round crops, staying inside the safe ring without clipping.",
+    "color": "Gold, yellow, and russet contrast cleanly on white and charcoal, with the dark nose tip merging into charcoal.",
+    "scalability": "The same lion and ring span every size, adding the mouse, mouth line, and gloss on large rungs.",
+    "craft": "Mane curves, teardrop void, closed eye, and mouse stay clean under magnification with tidy jaw joins."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T10:19:36+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "a5a162abd3f9b699d3d2b175bb625c139ecb139c9645c0820d9fe45e14009efd",
+    "ladder_sha256": "3638fac9cfad24f8ab5056c17353e61a1c90a534c4564296502e79c2ade26be7",
+    "targets_sha256": "50cd4ae4c98cb94ddfbfa8af0a28312cda2afb45b86cc5bea50ca31f8d732242"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "37b08a188e404023c92bd514afee04395db0e760af54e38226a1d67f2ca518cb",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

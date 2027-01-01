@@ -37,10 +37,11 @@ TRANSLATED_ROUTES = (
     "getting-started/index.html",
     "how-icons-are-made/index.html",
     "archive/index.html",
+    "gallery/index.html",
 )
 # Deliberately spelled out rather than imported: the contract the site owes its
 # visitors must not be defined by the script that generates it.
-LANGUAGE_PREFIXES = ("es", "ja", "zh-hant", "zh-hans")
+LANGUAGE_PREFIXES = ("ja", "zh-hant", "es", "fr")
 TRANSLATED_PAGES = tuple(
     f"{prefix}/{name}" for prefix in LANGUAGE_PREFIXES for name in TRANSLATED_ROUTES
 )
@@ -204,7 +205,15 @@ class WebsiteContractTests(unittest.TestCase):
         script = (SITE / "picture-day.js").read_text(encoding="utf-8")
         self.assertIn("prefers-reduced-motion", script)
         self.assertNotRegex(script, r"fetch\(|sendBeacon|localStorage")
-        self.assertEqual((1200, 630), png_size(SITE / "assets" / "marketing" / "picture-day-1200x630.png"))
+        photo = SITE / "assets" / "marketing" / "picture-day-1200x630.png"
+        self.assertEqual((1200, 630), png_size(photo))
+        stamp = hashlib.sha256(photo.read_bytes()).hexdigest()[:12]
+        link = f"{CANONICAL_ORIGIN}/assets/marketing/{photo.name}?v={stamp}"
+        for language in ("", *LANGUAGE_PREFIXES):
+            page = (SITE / language / "index.html").read_text(encoding="utf-8")
+            self.assertIn(f'<meta property="og:image" content="{link}">', page)
+            self.assertIn(f'<meta name="twitter:image" content="{link}">', page)
+        self.assertEqual(home, build_picture_day.version_share_image(home.replace(stamp, "000000000000")))
 
     def test_paper_tear_is_scenery_and_every_sitter_keeps_its_own_pixels(self) -> None:
         photo = SITE / "assets/picture-day"
@@ -242,10 +251,47 @@ class WebsiteContractTests(unittest.TestCase):
             self.assertEqual(tuple(map(int, size.split("x"))), png_size(card))
             self.assertEqual((ROOT / "docs/assets/marketing" / name).read_bytes(), card.read_bytes())
 
+    def test_signature_mirrors_native_files_and_links_to_the_creator(self) -> None:
+        for name in (*HTML_PAGES, "xray/index.html"):
+            page = (SITE / name).read_text(encoding="utf-8")
+            with self.subTest(page=name):
+                self.assertEqual(page.count('class="site-signature"'), 1)
+                footer = re.search(r'<footer\b[^>]*>.*?class="site-signature"(.*?)</footer>', page, re.S)
+                self.assertIsNotNone(footer)
+                signature = footer.group(1)
+                self.assertEqual(signature.count("© Snowy"), 1)
+                self.assertEqual(re.findall(r'<a href="([^"]+)"', signature), ["https://github.com/snowyukitty"])
+                self.assertNotIn("mailto:", signature)
+                self.assertNotIn("@", signature)
+                samples = re.findall(
+                    r'<img src="(/assets/[^"]+)\?v=([a-f0-9]+)" width="(\d+)" height="(\d+)" alt=""',
+                    signature,
+                )
+                self.assertEqual([int(row[2]) for row in samples], [32, 16, 16, 32])
+                self.assertEqual(samples[:2], samples[2:][::-1])
+                for path, digest, width, height in samples[:2]:
+                    source = SITE / path.lstrip("/")
+                    self.assertEqual(png_size(source), (int(width), int(height)))
+                    self.assertEqual(hashlib.sha256(source.read_bytes()).hexdigest()[:12], digest)
+                slug = Path(samples[1][0]).stem.removesuffix("-16")
+                self.assertEqual(samples[0][0], f"/assets/proof/{slug}-32.png")
+                self.assertEqual(samples[1][0], f"/assets/proof/{slug}-16.png")
+                if slug != "icon":
+                    self.assertEqual((SITE / samples[1][0].lstrip("/")).read_bytes(),
+                                     (SITE / "assets/gallery" / slug / "16.png").read_bytes())
+
+    def test_shared_chrome_adds_no_functions_requests(self) -> None:
+        routes = json.loads((SITE / "_routes.json").read_text(encoding="utf-8"))
+        for path in ("/assets/proof/*", "/assets/language-globe.svg"):
+            self.assertIn(path, routes["exclude"])
+        self.assertFalse(list((SITE / "assets/proof").rglob("*.html")))
+
     def test_first_visit_language_runs_on_the_english_root_only(self) -> None:
         script = (SITE / "first-visit.js").read_text(encoding="utf-8")
         self.assertIn("if (location.pathname !== '/') return;", script)
-        self.assertIn("JP: '/ja/', TW: '/zh-hant/'", script)
+        self.assertIn("loc=JP", script)
+        self.assertNotIn("loc=TW", script)
+        self.assertIn("lookup.signal.aborted", script)
         self.assertEqual(["/cdn-cgi/trace"], re.findall(r"fetch\('([^']+)'", script))
         pages = [page for page in SITE.rglob("*.html") if "first-visit.js" in page.read_text(encoding="utf-8")]
         self.assertIn(SITE / "index.html", pages)
@@ -587,7 +633,7 @@ class WebsiteContractTests(unittest.TestCase):
         guide = guide_path.read_text(encoding="utf-8")
         parser = self.parse("getting-started/index.html")
 
-        self.assertLess(guide_path.stat().st_size, 26_000)   # includes two language menus
+        self.assertLess(guide_path.stat().st_size, 26_000)   # one language menu and the native-size footer
         self.assertLess(guide_css.stat().st_size + shared_css.stat().st_size, 60_000)
         self.assertLess(shared_script.stat().st_size, 8_000)
         self.assertEqual([], parser.images_without_dimensions)
@@ -725,8 +771,14 @@ class WebsiteContractTests(unittest.TestCase):
         css = (SITE / "gallery" / "gallery.css").read_text(encoding="utf-8")
         redirects = (SITE / "_redirects").read_text(encoding="utf-8")
         self.assertIn("100 admitted cases", html)
-        self.assertIn("item.assets.svg", script)
-        self.assertIn("Actual 16×16", script)
+        for key in ("svg", "proof", "receipt", "case", "native", "silhouette"):
+            self.assertIn(f"assetUrl(item, '{key}')", script)
+            self.assertNotIn(f"item.assets.{key}", script)
+        for asset in ("gallery.css", "gallery.js"):
+            payload = (SITE / "gallery" / asset).read_text(encoding="utf-8")
+            version = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:12]
+            self.assertIn(f"/gallery/{asset}?v={version}", html)
+        self.assertIn('data-label-proof="Actual 16×16"', html)
         self.assertIn(".gallery-native img { width: 16px; height: 16px", css)
         self.assertIn(".case-pixel-proof img { width: 16px; height: 16px", css)
         self.assertIn("/imagination/ /gallery/ 301", redirects)
@@ -739,7 +791,8 @@ class WebsiteContractTests(unittest.TestCase):
         from html import escape
         for item in catalog["cases"]:
             self.assertIn(f'id="case-{item["id"]}"', document)
-            self.assertIn(f'href="{item["assets"]["case"]}"', document)
+            version = item["source_sha256"][:12]
+            self.assertIn(f'href="{item["assets"]["case"]}?v={version}"', document)
             self.assertIn(escape(item["signature"], quote=True), document)
         graph = json.loads(re.search(
             r'<script type="application/ld\+json">(.*?)</script>', document, re.S,
@@ -1187,8 +1240,24 @@ class WebsiteContractTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertRegex(name, r"^film-[0-9a-f]{8}\.")
                 self.assertLessEqual(record["bytes"], 24 * 1024 * 1024)   # Pages rejects files over 25 MiB
-        self.assertEqual(list(manifest["captions"]), ["en", "es", "ja", "zh-Hant", "zh-Hans"])
-        for page in ("index.html", "es/index.html", "ja/index.html", "zh-hant/index.html", "zh-hans/index.html"):
+        # A translation can follow the release. Keep its bundle and English timing pinned.
+        if manifest["release"] == "film-v5":
+            self.assertEqual(list(manifest["captions"]), ["en", "es", "ja", "zh-Hant", "zh-Hans"])
+        publish = load_script("film_publish", ROOT / "scripts" / "film_publish.py")
+        active = publish.site_tracks(manifest)
+        self.assertEqual(publish.LANG_ORDER, ["en", "ja", "zh-Hant", "es", "fr"])
+        self.assertIn("/captions/*", routes["exclude"])
+        self.assertIn("/captions/*.vtt\n  Cache-Control: public, max-age=31536000, immutable\n"
+                      "  Content-Type: text/vtt; charset=utf-8", headers)
+        timing = [line for line in active[0][2].splitlines() if b" --> " in line]
+        self.assertTrue(timing)
+        for tag, path, data in active:
+            self.assertEqual(timing, [line for line in data.splitlines() if b" --> " in line])
+            self.assertIn("film-" + hashlib.sha256(data).hexdigest()[:8] + ".", tag)
+            if path.parent == publish.SITE_CAPTIONS:
+                self.assertEqual(data, path.read_bytes())
+        for prefix in ("", *LANGUAGE_PREFIXES):
+            page = f"{prefix}/index.html" if prefix else "index.html"
             with self.subTest(page=page):
                 html = (SITE / page).read_text(encoding="utf-8")
                 film = html[html.index('id="film"'):html.index('id="remix"')]
@@ -1199,8 +1268,10 @@ class WebsiteContractTests(unittest.TestCase):
                 self.assertNotIn("autoplay", film)
                 self.assertNotRegex(film, r"<(iframe|script)\b")
                 self.assertEqual(film.count(" default>"), 1)
-                for lang, caption in manifest["captions"].items():
-                    self.assertIn(f'src="/media/film/{caption["file"]}" srclang="{lang}"', film)
+                self.assertEqual(re.findall(r'<track [^>]*>', film), [tag for tag, _, _ in active])
+                self.assertNotIn("zh-Hans", film)
+                language = "zh-Hant" if prefix == "zh-hant" else prefix or "en"
+                self.assertIn(f'srclang="{language}"', film)
                 self.assertIn(f'/releases/download/{manifest["release"]}/{manifest["release_master"]}', film)
         media = SITE / "media" / "film"
         if media.is_dir():                     # present in a deploying checkout, absent in CI
@@ -1466,8 +1537,8 @@ class InternationalisationContractTests(unittest.TestCase):
                             path, routes,
                             f"{language.code}/{page.source} still links at the English {path}")
                     self.assertIn(self.i18n.language_path(language, "/"), document)
-                    # The gallery is English-only in this phase and must stay linked.
-                    self.assertNotIn(f"{language.prefix}/gallery/", document)
+                    self.assertIn(f'href="{language.prefix}/gallery/"', document)
+                    self.assertNotIn(f'href="{language.prefix}/gallery/emoji-matrix/', document)
 
     def test_language_switcher_is_on_every_page_and_marks_the_current_one(self) -> None:
         for language in self.i18n.LANGUAGES:
@@ -1478,7 +1549,11 @@ class InternationalisationContractTests(unittest.TestCase):
                     switchers = re.findall(
                         r'<nav class="lang-switch" data-lang-switch aria-label="[^"]+">(.*?)</nav>',
                         document, re.S)
-                    self.assertTrue(switchers, "no language switcher")
+                    self.assertEqual(len(switchers), 1)
+                    self.assertEqual(switchers[0].count("<summary "), 1)
+                    self.assertNotIn("<b>", switchers[0])
+                    self.assertEqual(re.findall(r"<a [^>]*>([^<]+)</a>", switchers[0]),
+                                     [current.endonym for current in self.i18n.LANGUAGES])
                     for switcher in switchers:
                         links = re.findall(r'href="([^"]+)"', switcher)
                         self.assertEqual(
@@ -1521,16 +1596,21 @@ class InternationalisationContractTests(unittest.TestCase):
     def test_cjk_reading_text_is_system_only_and_headings_are_self_hosted(self) -> None:
         css = (SITE / "styles.css").read_text(encoding="utf-8")
         for selector, face in ((":lang(ja)", "Hiragino Sans"),
-                               (":lang(zh-Hant)", "PingFang TC"),
-                               (":lang(zh-Hans)", "PingFang SC")):
+                               (":lang(zh-Hant)", "PingFang TC")):
             with self.subTest(selector=selector):
                 self.assertIn(f"{selector} {{ --sans:", css)
                 self.assertIn(face, css)
         # Only the two display faces are served, and only from this origin.
         faces = re.findall(r'@font-face \{[^}]*src: url\("([^"]+)"\)', css)
-        self.assertEqual(["/assets/fonts/display-latin-ja.woff2", "/assets/fonts/display-zh.woff2"], faces)
+        self.assertEqual(["/assets/fonts/display-latin-ja.woff2", "/assets/fonts/display-zh.woff2"],
+                         [face.partition("?")[0] for face in faces])
         for face in faces:
-            self.assertLess((SITE / face.lstrip("/")).stat().st_size, 130_000)
+            self.assertRegex(face, r"\?v=[a-z0-9]+$")
+            self.assertLess((SITE / face.partition("?")[0].lstrip("/")).stat().st_size, 130_000)
+        for language in self.i18n.LANGUAGES:
+            home = (SITE / language.directory / "index.html").read_text(encoding="utf-8")
+            expected = faces[1 if language.code == "zh-Hant" else 0]
+            self.assertIn(f'rel="preload" href="{expected}" as="font"', home)
         from scripts import build_site_fonts
         self.assertEqual([], build_site_fonts.check())   # every heading character is in its subset
         self.assertNotIn("fonts.googleapis.com", css)

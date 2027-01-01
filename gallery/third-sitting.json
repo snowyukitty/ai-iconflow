@@ -322,6 +322,2621 @@
         "The flame looks back from the snuffer"
       ],
       "reviewed_16_rgba_sha256": "6a80d36524c38b0bd8e1e24f82f75c9bd46af20722338b1cec2f778b3de28ec1"
+    },
+    {
+      "id": "rice-paddle",
+      "date": "2027-01-01",
+      "original_sha256": "194484e78caaf55dc4c1d0c006ba1143a245ca69de62a99c19651b47a48c3b1f",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "warm",
+        "crisp",
+        "familiar"
+      ],
+      "palette": [
+        "#103936",
+        "#EB693B",
+        "#FFFBEB"
+      ],
+      "iterations": 21,
+      "face": "none",
+      "signature": "A paddle lifts the toasted crust in one piece as a stray grain slides back towards the rice",
+      "cue": "A white mound sits low on a broad red blade with the handle rising clear of it",
+      "revision": "The handle pointed down and the scoop looked like a drumstick. Raising the handle opened a deep gap beside the rice. The first crust looked thick as a slice of cake. A jagged edge and individual grains now break both contours.",
+      "concepts": [
+        "A grain clings by a thread",
+        "A paddle leaves a lane in the rice",
+        "A triangle balances on the blade",
+        "The crust comes up with the scoop"
+      ],
+      "background": "#103936",
+      "maskable_scale": 0.75,
+      "reviewed_16_rgba_sha256": "128b85c61cadc9cc60a5eea9163e690782620105e6241ff7fda528c25349dd82"
+    },
+    {
+      "id": "drop-spindle",
+      "date": "2027-01-01",
+      "original_sha256": "a519c94b9211fda0f30de9c6ff68e5542c99a23d45bf5ec6b8e2b8177649d4b8",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "path-relationship",
+      "lens": "material",
+      "personality": [
+        "soft",
+        "vivid",
+        "suspended"
+      ],
+      "palette": [
+        "#F6256A",
+        "#841B58",
+        "#DC8C3D"
+      ],
+      "iterations": 56,
+      "face": "none",
+      "signature": "The loose end of a length of pink yarn circles the shaft and slips back into the winding",
+      "cue": "A curved strand and a striped bundle sit above a low wooden disc with the shaft showing below",
+      "revision": "A tuft above a high whorl looked like smoke from a top. A loop on a cross made a teapot and a full cone made a handbell. Bringing the yarn in at both ends shows the winding clear of the wooden disc. The loose end now makes one continuous turn.",
+      "concepts": [
+        "Pull a tuft of wool taut",
+        "Cross the arms of a Turkish spindle",
+        "Let the loose strand kink in midair",
+        "Turn a dyed thread into the last stripe on the cone"
+      ],
+      "background": "#FFFAF3",
+      "maskable_scale": 0.795,
+      "reviewed_16_rgba_sha256": "98d33ca7185ada4ef6ea3fb9889dd2720b9c18bb1a5c82342eefe38a3dd474e4"
+    },
+    {
+      "id": "chanterelle-cap",
+      "date": "2027-01-01",
+      "original_sha256": "460b1f21cb49cbbb793f390c3c9b7ea82766b70ed70c42c7dfe4e0cc3cb9e44c",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "cut-paper",
+      "device": "path-relationship",
+      "lens": "encounter",
+      "personality": [
+        "earthy",
+        "close",
+        "sheltered"
+      ],
+      "palette": [
+        "#CE4E1B",
+        "#FFDE85",
+        "#28755D"
+      ],
+      "iterations": 6,
+      "face": "none",
+      "signature": "A young chanterelle lifts the rim of a larger cap to make room for itself",
+      "cue": "Two fluted stems share a bed of moss with one open gap between them",
+      "revision": "The leaf on the first cap looked like a slit. A smaller mushroom gave the fold something to rest on. The lower cap now presses into the upper one. A few broad ridges reach the stems at every size, with branches opening on the larger prints.",
+      "concepts": [
+        "Catch a leaf in the funnel",
+        "Look straight down into a pool of dew",
+        "Follow an ant along the ribs",
+        "Lift the wide cap with a younger one"
+      ],
+      "maskable_scale": 0.75,
+      "reviewed_16_rgba_sha256": "3d7bf53a81b7ccf1f923b37fcec857ceeadc25b2ac4a78b3837297f59415b30e"
+    },
+    {
+      "id": "patch-bay",
+      "date": "2027-01-01",
+      "original_sha256": "02ebfa45a755ae3eef881ad6d2309fa50a5caa03190beb57ac369258ab42c17c",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "path-relationship",
+      "lens": "mechanism",
+      "personality": [
+        "brisk",
+        "bright",
+        "tactile"
+      ],
+      "palette": [
+        "#087662",
+        "#FCA21C",
+        "#496496"
+      ],
+      "iterations": 11,
+      "face": "none",
+      "signature": "A cut through a patch bay shows the first jack lighting up while its twin hangs over the next socket",
+      "cue": "One green cable makes an arch with a brass plug clear of the rack",
+      "revision": "A cable looping under one row of sockets looked like goggles. Adding a row made a checkerboard at 16 pixels. A section through the rack puts the connection in plain sight. The two sets of free contacts show where the other plug will go.",
+      "concepts": [
+        "Three leads lie side by side in a test loom",
+        "A jumper spans two rows in a deep loop",
+        "A cutaway exposes the instant of contact",
+        "The free end casts a shadow in the empty socket"
+      ],
+      "background": "#F8F5FD",
+      "maskable_scale": 0.65,
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "c2084fc352136d10d0abd79f4ef3143ceb14ab05a356c22f22a56824fc4aae34"
+    },
+    {
+      "id": "marionette-crossbar",
+      "date": "2027-01-01",
+      "original_sha256": "568c5bcff51f15de308f2de11a07b9c055cdd72fc55383ea49bdbd1d8509f89e",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "path-relationship",
+      "lens": "gesture",
+      "personality": [
+        "theatrical",
+        "agile",
+        "playful"
+      ],
+      "palette": [
+        "#F08415",
+        "#DE254B",
+        "#227CA3"
+      ],
+      "iterations": 21,
+      "face": "none",
+      "signature": "A marionette crossbar makes two empty tap shoes dance a step on their own",
+      "cue": "A pair of crossed slats lifts the toe of one red shoe as the other lands flat",
+      "revision": "Thin cords vanished beside the puppet and heavier ones looked like a trapeze. The dance could go on without the dancer. Two shoes pointed at each other in the first step. Turning them the same way and leaving air above the leading shoe gives the step a direction.",
+      "concepts": [
+        "A pair of empty boots dances",
+        "One hand wakes before the other",
+        "The strings open the wings of a wooden bird",
+        "A dancer copies the angle of a bar in midair"
+      ],
+      "maskable_scale": 0.704,
+      "background": "#FFFCF3",
+      "reviewed_16_rgba_sha256": "080752d102c4b53728c0cde28468ab6baa9c547620ae4dc4f8e8c9f0569e1fb6"
+    },
+    {
+      "id": "nest-egg",
+      "date": "2027-01-01",
+      "original_sha256": "dbf7cb9c8464568b3190ddeddea6e56bc89bcca590989c2c999c5c7e793a635e",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "woven",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "quiet",
+        "sheltered",
+        "tactile"
+      ],
+      "palette": [
+        "#41ADBB",
+        "#B26E49",
+        "#FFE5AC"
+      ],
+      "iterations": 13,
+      "face": "none",
+      "signature": "One last strand of grass pins a feather beside a blue egg",
+      "cue": "A smooth egg and a tapered feather rise above crossed brown strands",
+      "revision": "Seen from above, three eggs made a face. Lowering the back of the nest let a single egg and a feather break the outline together. A darker quill keeps the feather separate from the shell on a light tab.",
+      "concepts": [
+        "Hang a pocket between two twigs",
+        "Set three eggs in a circle",
+        "Split the shell for the first time",
+        "Tuck in a feather for a blanket"
+      ],
+      "maskable_scale": 0.77,
+      "reviewed_16_rgba_sha256": "1f8aac53e704b1ac4580be5be56e2f7356f3df19ef09544fef44616278e3628a"
+    },
+    {
+      "id": "octopus-curl",
+      "date": "2027-01-01",
+      "original_sha256": "172a56f3bc6bf8dc3437e7b9ffc9016fc6c97a05d84b4699d29b69a609754e23",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "buoyant",
+        "curious",
+        "close"
+      ],
+      "palette": [
+        "#EE3350",
+        "#101B35",
+        "#FFF1D2"
+      ],
+      "iterations": 13,
+      "face": "natural",
+      "signature": "An octopus sticks one arm to the aquarium glass and swings from it",
+      "cue": "One pale sucker comes straight at us, with a tight curl and a coral mantle behind it",
+      "revision": "A ledge hid the hanging arms. One big sucker looked like the mouth of a pipe. A tapering tip now curls beyond it. Opening the gaps between the lower arms and widening the slit pupil brought the animal back at tab size.",
+      "concepts": [
+        "Hang from a rock ledge",
+        "Coil an arm over the mantle",
+        "Peel away one tip at a time",
+        "Press one arm to the glass"
+      ],
+      "maskable_scale": 0.68,
+      "background": "#101B35",
+      "reviewed_16_rgba_sha256": "c1f005c5e658120e4c50a93acafb06b884308f0689998cc8ed87101a9006a334"
+    },
+    {
+      "id": "fold-antenna",
+      "date": "2027-01-01",
+      "original_sha256": "3d3ac0f6d7bac5db3a8338cd7bae9c17a8daf95084dc76067405d3b15e0315f8",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "wry",
+        "mechanical",
+        "light"
+      ],
+      "palette": [
+        "#1083AC",
+        "#23B699",
+        "#FF4859"
+      ],
+      "iterations": 15,
+      "face": "natural",
+      "signature": "A robin lands on one arm of a tabletop aerial and folds it down",
+      "cue": "The two rods open in a V and one red tip dips below its hinge",
+      "revision": "A hoop made a trophy. Two big pivots suggested a mechanical arm. A tuning scale under the rods tells us what is at stake. Thicker rods, a larger bird and a strip of sky between its tail and the red tip keep the gesture visible on dark tabs.",
+      "concepts": [
+        "A blade springs out of its folded stack",
+        "An empty slot preserves the packed outline",
+        "A hoop nests between two telescoping rods",
+        "A bird knocks one ear out of tune"
+      ],
+      "maskable_scale": 0.755,
+      "reviewed_16_rgba_sha256": "916eaee3bcd855d30f75ef03c705873e10c03d9a8f4257a380244965e7abbd46"
+    },
+    {
+      "id": "block-plane",
+      "date": "2027-01-01",
+      "original_sha256": "77491192fdfdfa1e04db328a604ab96b884a778b6d54931d6c0ed9e890c32f61",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "path-relationship",
+      "lens": "material",
+      "personality": [
+        "precise",
+        "warm",
+        "sturdy"
+      ],
+      "palette": [
+        "#64AACE",
+        "#8F3525",
+        "#FFC74E"
+      ],
+      "iterations": 45,
+      "face": "none",
+      "signature": "A shaving loops back on itself as the iron of a wooden block plane slices through the grain",
+      "cue": "A wide steel blade slopes to the sole opposite a single standing curl",
+      "revision": "A shaving hung over the side like a wheel. A domed rest turned the plane into a boat. Exposing the whole iron in a cutaway helped, but its cap and blade merged at tab size. One pale blade now meets a much wider curl right at the sole.",
+      "concepts": [
+        "Cup the cap in one hand",
+        "Reveal a clean track from above",
+        "Let the toe overhang the end grain",
+        "Carry the knot over the edge in the shaving"
+      ],
+      "maskable_scale": 0.74,
+      "background": "#FEFAF2",
+      "reviewed_16_rgba_sha256": "d1613c4d3d509a59f467f7cd3d8e521f6c026fa2ca48c71facbba6e887f59110"
+    },
+    {
+      "id": "medicinal-sachet",
+      "date": "2027-01-01",
+      "original_sha256": "4709c65dfdf174077413d3230c537020375c2f8e6b0b9f73412d487afed89fcf",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "glass-stack",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "delicate",
+        "fragrant",
+        "restful"
+      ],
+      "palette": [
+        "#318279",
+        "#A9E8BF",
+        "#6544AB"
+      ],
+      "iterations": 10,
+      "face": "none",
+      "signature": "A lavender sprig too long for its sachet turns vivid where it slips out of the gauze",
+      "cue": "A red ribbon pinches the green bag just below a purple flower spike",
+      "revision": "A sideways bag spilling buds looked like a bouquet. Three upright sprigs made a crowded knot. One long sprig now shows through the cloth. A few buds have shaken loose at the bottom.",
+      "concepts": [
+        "Blossoms press against gauze",
+        "A sachet lifts the corner of a pillow",
+        "A moth settles on the knot",
+        "A drawstring catches a sprig halfway out"
+      ],
+      "maskable_scale": 0.65,
+      "reviewed_16_rgba_sha256": "56b6fcb4a34016741094bfac095cbde33848e395ef21245ea6fcf38da40673c4"
+    },
+    {
+      "id": "sky-courier",
+      "date": "2027-01-01",
+      "original_sha256": "d8d13119bc8d8419f0a7d59df8d3569a1da25e9591e4ebbdb28db6e5b0789380",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "brisk",
+        "expectant",
+        "warm"
+      ],
+      "palette": [
+        "#A51857",
+        "#F6EBD6",
+        "#299CBF"
+      ],
+      "iterations": 8,
+      "face": "none",
+      "signature": "A winged satchel arrives with the next chapter, one wing still caught under its flap",
+      "cue": "A short handle and a buckle hang at an angle to a broad blue wing",
+      "revision": "The first feathers looked like fingers. An orange wing next to a high loop made a padlock on fire. Squaring the corners of the bag gives the wing a shoulder. Blue pinions poke out from under the flap and the strap ends in a bookmark.",
+      "concepts": [
+        "Land as softly as a nesting bird",
+        "Slip a chapter through the flap",
+        "Overlap two wings to make a buckle",
+        "Let a bookmark pin one wing down"
+      ],
+      "maskable_scale": 0.75,
+      "background": "#FFFAF1",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "0cf2215d4313837fcd9366dd6f77b5657fffd2da574ac60611980608026ba991"
+    },
+    {
+      "id": "hummingbird-thimble",
+      "date": "2027-01-01",
+      "original_sha256": "593cbd579c1f49d12c1fe531b82e7583daa259ae346684eb6cd00c2935655f58",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "buoyant",
+        "precise",
+        "vivid"
+      ],
+      "palette": [
+        "#128F93",
+        "#F28D10",
+        "#298CCD",
+        "#1B89B7",
+        "#B1F173",
+        "#FD2259"
+      ],
+      "iterations": 18,
+      "face": "natural",
+      "signature": "A hummingbird beats its wings so fast that a drop of nectar stays perfectly still on its bill",
+      "cue": "A long bill holds one gold bead opposite a fan of blue and green wings",
+      "revision": "An overturned thimble took up half the flight path. A single drop fits on the end of the bill. A viewer took red for blood. A smaller bead of gold leaves the ruby throat as the only flash of red. Against charcoal the end of the bill fell away from the drop and the tail vanished. Center the taper on one row of pixels. Carry the glint down the bill and widen the fork of blue.",
+      "concepts": [
+        "Slot the bill into a deep blossom",
+        "Cross the eye of a needle",
+        "Find the last sip in a thimble",
+        "Hold one drop steady in the air"
+      ],
+      "maskable_scale": 0.725,
+      "background": "#FFFAF4",
+      "reviewed_16_rgba_sha256": "3645b65196beace7087bc38e1e14766ed6bf6922a249026366acbd48168333f6"
+    },
+    {
+      "id": "sea-turtle-swim",
+      "date": "2027-01-01",
+      "original_sha256": "a56146ff422a2f6ea7ed1f47efb8d9baf3a57be38321445446a6fa3eb2a8940e",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "path-relationship",
+      "lens": "encounter",
+      "personality": [
+        "gliding",
+        "warm",
+        "green"
+      ],
+      "palette": [
+        "#149989",
+        "#5E9E3C",
+        "#FFB825"
+      ],
+      "iterations": 16,
+      "face": "natural",
+      "signature": "A small fish slips past a turtle going the other way and casts the shadow of its tail on the shell",
+      "cue": "Long flippers bank on either side of a green shell with a small flash of gold between them",
+      "revision": "Underwater glare hid the flipper tips from below. In the overhead view a band of light broke the shell into pieces. A gold fish in the middle of the shell looked painted on. Sliding it past the rim leaves just the shadow of its tail on the plates.",
+      "concepts": [
+        "Cross a window of sky",
+        "Bank under a strip of sun",
+        "Disappear under a whole shoal",
+        "Swim across the shadow of one fish"
+      ],
+      "maskable_scale": 0.79,
+      "background": "#F5FAE9",
+      "reviewed_16_rgba_sha256": "0f479f224032ea03080aee860070e3dd41fb11a2717020d3c5b1cc802e0b6c2e"
+    },
+    {
+      "id": "oracle-cabinet",
+      "date": "2027-01-01",
+      "original_sha256": "9ed57aad7ad3a2a86af6a47117f4f5cc0ca8e30872bd95740e834a7b6522d57b",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "mechanism",
+      "personality": [
+        "dry",
+        "sly",
+        "precise"
+      ],
+      "palette": [
+        "#157389",
+        "#53CEBA",
+        "#FFCC28"
+      ],
+      "iterations": 47,
+      "face": "none",
+      "signature": "The cabinet offers a key but neither drawer has a keyhole. Even the feet have the shape of the key teeth",
+      "cue": "A pair of drawers sits on short feet behind an oversized brass key",
+      "revision": "With a secret note in an open drawer the cabinet turned into a dense stack of stripes. A new drawing hangs the clue outside. Tilting the key makes room for both pulls. A longer shaft keeps the teeth clear. The red cord passes through the bow and around a peg.",
+      "concepts": [
+        "Pull a drawer out sideways",
+        "Keep a moon inside a sun drawer",
+        "Tell the time with a secret note",
+        "Offer the key to a missing lock"
+      ],
+      "maskable_scale": 0.701,
+      "background": "#FFFAED",
+      "reviewed_16_rgba_sha256": "52ffebc286d23c2b60851f80e9307a9c9a6c428484add6d9da4a146be76aa7a9"
+    },
+    {
+      "id": "seed-pod",
+      "date": "2027-01-01",
+      "original_sha256": "2b53e484725178f6ce0b05cbc859a3483af831b547ad40b0f784f71383b17fd1",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "windy",
+        "fragile",
+        "fertile"
+      ],
+      "palette": [
+        "#9AC041",
+        "#1A8394",
+        "#622F1B"
+      ],
+      "iterations": 25,
+      "face": "none",
+      "signature": "The first milkweed seed to leave its husk opens a fan of silk in the wind",
+      "cue": "Two brown seeds stand apart inside a split green pod while a third catches the air",
+      "revision": "One thick curl of silk looked like a flame. The dark tile held the silk against a white page but took room from the seeds. A tilted husk with just two large seeds fits the space. The blue edges of a single fan separate it from the sky.",
+      "concepts": [
+        "Study the empty case",
+        "Catch the first seed at the seam",
+        "Tip the last one out",
+        "See the travellers and the ones that stayed"
+      ],
+      "maskable_scale": 0.699,
+      "background": "#FFFDF3",
+      "reviewed_16_rgba_sha256": "1ab73d7a5c412eb2615513a2f99f23c820aef88ce921c57495a99e117227b1fa"
+    },
+    {
+      "id": "mortar-and-pestle",
+      "date": "2027-01-01",
+      "original_sha256": "340fc8b5343056354c691c099dbfff4df5de6a01b20d1d06a8fc348df46da4c1",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "sharp",
+        "coarse",
+        "heavy"
+      ],
+      "palette": [
+        "#516884",
+        "#ADB4BD",
+        "#D82316"
+      ],
+      "iterations": 12,
+      "face": "none",
+      "signature": "A stone pestle cracks a chile and three seeds slide out into the paste",
+      "cue": "A long pestle leans to one side of a footed bowl with a red pepper against the opposite rim",
+      "revision": "The porcelain pestle could have been a spoon. A dark tripod bowl with a pointed pepper looked like a brazier on fire. A continuous foot, a much taller pestle and a green stem above the red flesh bring the action back to the kitchen.",
+      "concepts": [
+        "Pulp seen through the bowl",
+        "A pig snout carved in stone",
+        "A whole dried chile with its tip still in the air",
+        "Three seeds spill past the stone"
+      ],
+      "maskable_scale": 0.785,
+      "background": "#FFF9EC",
+      "reviewed_16_rgba_sha256": "d640bfc83d4d344c04c5a50e0dc2d964a67c91ad94dc1b8c6d6668de9d1d9777"
+    },
+    {
+      "id": "cue-light-hood",
+      "date": "2027-01-01",
+      "original_sha256": "35fddab67e436491e01d70b4efd12c32da688f1f0beb80695bd13cd6d8004406",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "gradient-glow",
+      "device": "dual-reading",
+      "lens": "encounter",
+      "personality": [
+        "expectant",
+        "cool",
+        "quiet"
+      ],
+      "palette": [
+        "#888EFB",
+        "#1EDC78",
+        "#062445"
+      ],
+      "iterations": 20,
+      "face": "none",
+      "signature": "An offstage cue lamp switches to green and a dancer steps into the light inside its hood",
+      "cue": "A round green lens looks out from under a long purple hood on a short stand",
+      "revision": "A suspension bracket made a padlock. On a wall plate the lens looked like a green stone. A low stand leaves light beneath the hood. The dancer inside looked like a cross at the smallest size, so the lamp gives the cue alone until there is room for a leap.",
+      "concepts": [
+        "A dancer waits between the flats",
+        "Turn the hood into a tiny stage",
+        "A slipper finds the spike mark",
+        "Hide the entire dancer inside the glow"
+      ],
+      "maskable_scale": 0.765,
+      "background": "#F6F9FD",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "bd2514bf2cc636cf12494b2dfa12df31647014dde7d08d77f548beb4d5fc97b5"
+    },
+    {
+      "id": "emergency-safety-pin",
+      "date": "2027-01-01",
+      "original_sha256": "30f1bf7127dbd3042d6df927a1c67539a8711a1a26fdc7011a23c277744f3603",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "path-relationship",
+      "lens": "gesture",
+      "personality": [
+        "quick",
+        "bright",
+        "curved"
+      ],
+      "palette": [
+        "#355D7C",
+        "#F9472A",
+        "#8AB0C5"
+      ],
+      "iterations": 10,
+      "face": "none",
+      "signature": "An open safety pin catches a runaway button by one hole",
+      "cue": "A steel coil springs open and a red disc rides on the pointed wire",
+      "revision": "As a replacement zipper pull the pin turned into a telescope on a stand. An open pin caught a bright ball. A heavier point and a raised rim around four holes show how a button could hang there.",
+      "concepts": [
+        "Patch a split hem",
+        "Pull up a zipper",
+        "Hold a snapped strap",
+        "Stop a button before it falls"
+      ],
+      "maskable_scale": 0.769,
+      "background": "#FFFAEB",
+      "reviewed_16_rgba_sha256": "0401ce231340a7a30db4a9e9d4e4fa6767b48dec7837753b888e0f5ce0d7f6cb"
+    },
+    {
+      "id": "digital-caliper",
+      "date": "2027-01-01",
+      "original_sha256": "5aeda629568efc7d20882f26f43b52d6a13c50b4b17b629fc84531149c050f2c",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "precise",
+        "cool",
+        "patient"
+      ],
+      "palette": [
+        "#6486A8",
+        "#B9F6D5",
+        "#B85931"
+      ],
+      "iterations": 10,
+      "face": "none",
+      "signature": "A pair of calipers checks the width of an acorn whose cap matches the knurling on the thumb roller",
+      "cue": "Two steel jaws grip the top of an amber nut beneath a green display",
+      "revision": "The cut end of a yellow pencil became a brass nut. An acorn is round, soft and unlikely to need measuring. Lowering it below the beam makes room for a stalk. Broad steel blades keep a grip even against dark glass.",
+      "concepts": [
+        "Take the thickness of a shaving",
+        "Close on an empty space",
+        "Measure a pencil across the flats",
+        "Find the widest part of an acorn"
+      ],
+      "maskable_scale": 0.77,
+      "background": "#FFFBEB",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "8d0dbf98dc333ffd3562db1d0c8e05a53e049545429b727f072c2778b9676f3d"
+    },
+    {
+      "id": "loom-shuttle",
+      "date": "2027-01-01",
+      "original_sha256": "a44678784cd36b4cf2384b088934a6df66d8f4a3e8c50a59cc2c014a23647ceb",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "path-relationship",
+      "lens": "material",
+      "personality": [
+        "polished",
+        "taut",
+        "loose"
+      ],
+      "palette": [
+        "#EF2149",
+        "#FFDE92",
+        "#9A3A18"
+      ],
+      "iterations": 49,
+      "face": "none",
+      "signature": "A maple shuttle stops but the end of its red thread keeps moving",
+      "cue": "A coil of red yarn sits between pale flanges in a pointed hull with a dark triangle at either end",
+      "revision": "Four bars made a cage. The first loose thread made an eye or a yo-yo. A forked stick lost its winding at small sizes and the loom hid the shuttle. Showing the pause between two passes leaves room for a whole red spool and one last curl of yarn.",
+      "concepts": [
+        "Slide between raised warp threads",
+        "Wind a forked stick",
+        "Catch a thread in a row of cloth",
+        "Stop the shuttle in the middle of a throw"
+      ],
+      "maskable_scale": 0.78,
+      "background": "#FFF9EC",
+      "reviewed_16_rgba_sha256": "74a5bbb4a2b3f4852af52f76c2cef192baae4f859d53b6b314f5aa9b48d75d2e"
+    },
+    {
+      "id": "forest-familiar",
+      "date": "2027-01-01",
+      "original_sha256": "60f53a61da7b662e3c20e5c517b6ca50f164df94f572eb97098771389d6faeb5",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "protective",
+        "alert",
+        "tender"
+      ],
+      "palette": [
+        "#765BB7",
+        "#FFD237",
+        "#F28E38"
+      ],
+      "iterations": 20,
+      "face": "expressive",
+      "signature": "Two owls are learning the same way home and the chick under the wing is copying the tilt of the larger head",
+      "cue": "Sharp tufts and two yellow eyes tilt to one side above a second pair peering out of the feathers",
+      "revision": "A mouse sleeping under an owl's wing could just as easily be prey. A smaller owl in the same place can imitate the big one instead. Softening the brow and turning both heads the same way gives the two a family likeness.",
+      "concepts": [
+        "Ask for a lift",
+        "Point out the way with one wing",
+        "Let a dormouse sleep on the journey",
+        "Follow by copying every move"
+      ],
+      "maskable_scale": 0.795,
+      "background": "#FFF6DE",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "55e42e78541c680838540c5907ee172d46cc8e52ab855fe6c0a4dd1709abbd70"
+    },
+    {
+      "id": "sandpiper-probe",
+      "date": "2027-01-01",
+      "original_sha256": "095fee53b3e3006672d54285ab04b00aefdde9d36c55df546618c9796e03b61d",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "intent",
+        "brisk",
+        "briny"
+      ],
+      "palette": [
+        "#AC542F",
+        "#386781",
+        "#50BECB",
+        "#DB7834"
+      ],
+      "iterations": 45,
+      "face": "natural",
+      "signature": "One toe of a sandpiper tests a retreating wave while its bill waits just above the crest",
+      "cue": "A long pointed bill and two bent legs converge on the foam at the edge of the sea",
+      "revision": "A lowered head and a worm made a hoop, even after the water receded. Raising the head put the whole bill back into the silhouette. A single toe now reaches the wave first.",
+      "concepts": [
+        "Stare into a reflection",
+        "Follow the holes in the sand",
+        "Pull a worm out of a hole",
+        "Test the water with a toe"
+      ],
+      "maskable_scale": 0.782,
+      "background": "#FDF8E5",
+      "reviewed_16_rgba_sha256": "78067055f932bd1eb47a69a727428f20179a95c69da3ddfc64139ce86bd0cbad"
+    },
+    {
+      "id": "pinecone-cut",
+      "date": "2027-01-01",
+      "original_sha256": "d7cdcbe09566f5fec8448a480ab1f53eae48445774a224f13edce599d0e07b29",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "resinous",
+        "crisp",
+        "warm"
+      ],
+      "palette": [
+        "#783C33",
+        "#CD7638",
+        "#FFDC42"
+      ],
+      "iterations": 13,
+      "face": "none",
+      "signature": "A drop of resin hangs straight down from one woody scale even as the pinecone tips to the side",
+      "cue": "A hooked stem, three stepped rows of diamond scales and one amber drop",
+      "revision": "Leaves made a pineapple. Snow made a blue flower. The bent stalk and narrower base leave the scales to name the cone. Their lower edges overlap in the half light. A drop runs from one of these seams into the gap beside the tip.",
+      "concepts": [
+        "Find the places a squirrel has eaten",
+        "Slice through the shelves of seeds",
+        "Hold snow on the dry side",
+        "Let a drop of resin hang from one scale"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FFF8E6",
+      "reviewed_16_rgba_sha256": "a1ee7cd5766f08ea18e168cd47f980b242f5a42e6eae2b8c0e73e4e531ba42cf"
+    },
+    {
+      "id": "coop-camp-stove",
+      "date": "2027-01-01",
+      "original_sha256": "222c33064ffc6edf6b9433ab9678f82f9d35bf390f6512e7a796319bad2fd8c9",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "playful",
+        "toasty",
+        "compact"
+      ],
+      "palette": [
+        "#C72834",
+        "#048CCA",
+        "#00786D",
+        "#FCB63F"
+      ],
+      "iterations": 22,
+      "face": "none",
+      "signature": "The team can leave after breakfast but one of the four pancakes is still in the air",
+      "cue": "A blue gas flame between two pot supports lifts a pan above a red fuel can as one hotcake flies",
+      "revision": "The kettle hid the flame. The fourth pancake looked like a lid until a stripe of air opened under it. Lifting the pan clear of the supports separates the metal from the handle. The hotcake bends as it turns in the air.",
+      "concepts": [
+        "Close the last wind guard",
+        "Light three of four jets",
+        "Listen for the kettle",
+        "Toss the last pancake"
+      ],
+      "maskable_scale": 0.705,
+      "background": "#FCF4E2",
+      "reviewed_16_rgba_sha256": "c147a8aac8c102149957ae258536fe9ee0334b6d19ac93a45aff6c9623b8710c"
+    },
+    {
+      "id": "courier-satchel",
+      "date": "2027-01-01",
+      "original_sha256": "776f30ef0e4b3fb0e930a80c8f45c948fcae1d2c5a0ed4ffe33c3e65bc8c3728",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "discreet",
+        "sealed",
+        "restless"
+      ],
+      "palette": [
+        "#32689A",
+        "#C86529",
+        "#AC1948"
+      ],
+      "iterations": 22,
+      "face": "none",
+      "signature": "The whole flap of a satchel beats upward like a wing but the red seal on the letter is still unbroken",
+      "cue": "A courier bag with a stout handle and a blue flap lifting clear of a sealed letter",
+      "revision": "A wing and a letter under a big buckle looked like patches on a suitcase. The flap itself became the wing and a diagonal envelope filled the space below. Opening a two pixel gap beneath the handle kept the bag legible on both backgrounds.",
+      "concepts": [
+        "Let the bag open like a fan",
+        "Latch it with a bronze wing",
+        "Hide the letter as one of the feathers",
+        "Make a wing of the whole flap"
+      ],
+      "maskable_scale": 0.746,
+      "background": "#FEF2DF",
+      "reviewed_16_rgba_sha256": "55fd6d107bc71c446581b72b976aa940e8fea873553d909d68307430e1589fea"
+    },
+    {
+      "id": "rocking-cradle",
+      "date": "2027-01-01",
+      "original_sha256": "f4f536c95e39f464eb2a87e90659107d427cf1bffa8d39a234e1acd651b4bf52",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "steady",
+        "warm",
+        "hushed"
+      ],
+      "palette": [
+        "#C96F32",
+        "#22778A",
+        "#FFB874"
+      ],
+      "iterations": 13,
+      "face": "natural",
+      "signature": "The cradle leans one way and the quilt pulls the other way, held fast by one sleeping fist",
+      "cue": "A curved runner spans both feet beneath a hooded cradle with a quilt hanging over one end",
+      "revision": "A loose corner of blanket looked like a beak. The quilt now drapes over the side and a small fist holds it still. Rounding the front board kept it from turning into a boat. A brighter runner makes the tilt visible in the dark.",
+      "concepts": [
+        "Stop the rocker with a ball of yarn",
+        "Read the groove in the floor",
+        "Lift a loose corner in a breeze",
+        "Hold the swinging blanket in one hand"
+      ],
+      "maskable_scale": 0.767,
+      "background": "#FFF3DB",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "bbca23e0ae48aa49ebfb8a5a3bf8617302db2d0abb6d32f761a4a4ca15f464a0"
+    },
+    {
+      "id": "brace-drill",
+      "date": "2027-01-01",
+      "original_sha256": "4ca04b1943f7b14784658014a22c18b38de39da82228f36288f46e75dd2d6c2d",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "path-relationship",
+      "lens": "mechanism",
+      "personality": [
+        "patient",
+        "sharp",
+        "purposeful"
+      ],
+      "palette": [
+        "#527D99",
+        "#FF6D27",
+        "#F5C04F"
+      ],
+      "iterations": 16,
+      "face": "none",
+      "signature": "As one curl of wood comes up the screw tip gives the signal to stop by just peeping through the underside",
+      "cue": "A round palm pad and a twist bit line up at either end of a deep side crank",
+      "revision": "Turning the drill sideways made it a pipe. Aiming at a cross hid the point. Now the wood splits at the top and the tip shows underneath. A narrower grip exposes the step in the crank and cuts in the sides of the bit show the twist.",
+      "concepts": [
+        "Leave a ring in sawdust",
+        "Rest the crank against a vertical post",
+        "Put the point on a penciled cross",
+        "Catch the moment the point breaks through"
+      ],
+      "maskable_scale": 0.75,
+      "background": "#FFF5E3",
+      "reviewed_16_rgba_sha256": "5a4671486e110ef26818704d4c62e1e7415b734d32eb38c36b14f35bc7b5925f"
+    },
+    {
+      "id": "tiffin-carrier",
+      "date": "2027-01-01",
+      "original_sha256": "d57e34ba58fbc19990737a3d62681d3415ba23a08e25c6a2b6a6d04c10cb1bab",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "generous",
+        "packed",
+        "bright"
+      ],
+      "palette": [
+        "#3F607F",
+        "#0BA68A",
+        "#FFB827",
+        "#58A336"
+      ],
+      "iterations": 18,
+      "face": "none",
+      "signature": "Lunch spills out of its neat steel frame as the banana leaf opens over both sides of a stack of enamel tins",
+      "cue": "A rigid handle holds two bands of enamel together as a green leaf sticks out on each side",
+      "revision": "In the first version the hands looked like sleeves. A dog stole the show in the next. The open banana leaf gives lunch a generous spread. At 16 pixels a heavier handle and two deeper tins survive the crush of garnish.",
+      "concepts": [
+        "Pass the handle between two hands",
+        "Stow away in the top tin",
+        "Let the tins slide apart",
+        "Unwrap a banana leaf across the rim"
+      ],
+      "maskable_scale": 0.78,
+      "background": "#FFF7DE",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "dcb2464d0a6dad327fc8f7195e8665d986c485acaceac70a36812990f7347cda"
+    },
+    {
+      "id": "soil-sampler",
+      "date": "2027-01-01",
+      "original_sha256": "2988845c872060f599c56dd53f1ffb3f747f55a4fe912a50242eb64f61eec59d",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "path-relationship",
+      "lens": "material",
+      "personality": [
+        "patient",
+        "exact",
+        "earthy"
+      ],
+      "palette": [
+        "#167796",
+        "#4A94AF",
+        "#C4572A",
+        "#FEC563"
+      ],
+      "iterations": 16,
+      "face": "none",
+      "signature": "The sample rises with its tuft of turf and a stretch of root that fits the two broken ends in the soil",
+      "cue": "A T handle lifts a column of earth just clear of the hole it fits",
+      "revision": "Without ground the tube became a bottle. A closed chamber made it a syringe. From the front, with an open side and an angled cutting edge, the corer leaves a gap the exact width of its blade. The root inside joins the two ends on the banks.",
+      "concepts": [
+        "Turn the probe sideways",
+        "Find a grub inside the plug",
+        "Plant one boot on the steel step",
+        "Rejoin two halves of a root"
+      ],
+      "maskable_scale": 0.723,
+      "background": "#DAF3F5",
+      "reviewed_16_rgba_sha256": "d91b3cbff8895201ad012771acfbca60b3ec06bd73a96df1b756f084f84f173a"
+    },
+    {
+      "id": "tuning-machine",
+      "date": "2027-01-01",
+      "original_sha256": "8ec0a5d98bc2088766b4558563598d7897067ce56d315358cafa18d41f4e50d3",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "path-relationship",
+      "lens": "mechanism",
+      "personality": [
+        "playful",
+        "precise",
+        "bright"
+      ],
+      "palette": [
+        "#3566C7",
+        "#EB471D",
+        "#FFBD32"
+      ],
+      "iterations": 27,
+      "face": "none",
+      "signature": "Three ukulele strings run taut but a fourth goes slack as the player twists one red key",
+      "cue": "Four tuning pegs stick out from the sides of a blue headstock with a single one turned edge on",
+      "revision": "A worm gear made a camera. On a single post a coil of bronze string looked like a bollard on a boat. A step back to the headstock let four separated red keys tell the story. The blue went up a shade so the keys still meet in the dark.",
+      "concepts": [
+        "Read a thumbprint on a pearl key",
+        "Inspect a worm gear",
+        "Watch a string wind around one post",
+        "Release the tension on one of four strings"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FFF4DB",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "ab277dbb8c98e69a40273f64e670c57f65f01b0579d75b08d1b161b2d95cf563"
+    },
+    {
+      "id": "trail-tail",
+      "date": "2027-01-01",
+      "original_sha256": "8f828f22ad794bec3402d88d1c7492d077c58d9346e7a7d98a795c545fdfb25d",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "path-relationship",
+      "lens": "gesture",
+      "personality": [
+        "confident",
+        "brisk",
+        "familiar"
+      ],
+      "palette": [
+        "#DF7733",
+        "#893B54",
+        "#526DE3",
+        "#FFD13B"
+      ],
+      "iterations": 24,
+      "face": "natural",
+      "signature": "A hound takes itself for a walk with both ends of its own leash",
+      "cue": "A floppy ear swings back and the loop from the collar hangs clear of the lifted paw",
+      "revision": "A dog disappearing round a corner hid the walk. In profile the red leash looked like a tongue. A strip of lower jaw under the blue lead shows where the hound has taken charge.",
+      "concepts": [
+        "Disappear round a corner",
+        "Carry both ends of the leash",
+        "Turn around mid-stride",
+        "Trip on an ear"
+      ],
+      "maskable_scale": 0.78,
+      "background": "#F5EBDA",
+      "reviewed_16_rgba_sha256": "6a89a6e286f751daf11267cdfd0462c77b0128b28a1e5d34c6080db2573c505a"
+    },
+    {
+      "id": "heron-step",
+      "date": "2027-01-01",
+      "original_sha256": "a681c7b77d7203253f73e0d26999a57f0b67478b311352f152de01ffeddcb108",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "ink-brush",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "patient",
+        "still",
+        "poised"
+      ],
+      "palette": [
+        "#0A426A",
+        "#DFDDCF",
+        "#2B6DAA",
+        "#A0B8BF"
+      ],
+      "iterations": 32,
+      "face": "natural",
+      "signature": "A heron in a fan print steps so carefully that only the color of its standing foot gives away the waterline",
+      "cue": "A long folded neck, a level bill and a lifted foot stand out in indigo against the paper",
+      "revision": "The bill disappeared off the edge of a torn scrap on dark tabs. A fan of unprinted paper holds the entire bird. Underwater, the ink trades places with the paper. Across the whole collection the round print and a costume trunk occupied almost the same space. Cut the sides straight toward the foot of the fan and deepen the arc at its base. A short handle looked like a stick protruding from an ice pop. The beak softened and the raised foot barely cleared the water in a tab. Give the step more air, widen the beak and supporting leg, and save the submerged white toes for larger prints.",
+      "concepts": [
+        "Step out of a print",
+        "Balance a dragonfly",
+        "Disappear among reeds",
+        "Let the reflection finish the step"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FCF8EB",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "7dc62ffd66f5a0d9f5d126a8f78e4309ba67fb5afeadd1b4237e178502199f55"
+    },
+    {
+      "id": "anemone-tidepool",
+      "date": "2027-01-01",
+      "original_sha256": "2e79a8bb3afcdbcb7765b6413960dd5b2178ccf02c1bb255e9acb9bb458b1c30",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "tidal",
+        "glowing",
+        "alert"
+      ],
+      "palette": [
+        "#791851",
+        "#E02559",
+        "#FFAD7C",
+        "#26578C",
+        "#1ACBDE"
+      ],
+      "iterations": 45,
+      "face": "none",
+      "signature": "At the first rush of the tide the long tentacles lift off together while the foot holds fast",
+      "cue": "A ring of red tentacles sweeps up around a single dark opening on a blue rock",
+      "revision": "A green fringe shrank to foliage. A side view turned into a trumpet and the fish stole the scene. Letting just five long tentacles rise into clear space and pulling the front ones aside opened the mouth at last.",
+      "concepts": [
+        "Cling to the wall of a channel",
+        "Leave a single pool at low tide",
+        "Make a room for a fish",
+        "Open up with the returning tide"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#F2F5EF",
+      "reviewed_16_rgba_sha256": "ef1f74cb50aa62824e2c013f1a820f027eb5a8e3e1a601ae1ac69dd8a902c114"
+    },
+    {
+      "id": "costume-trunk",
+      "date": "2027-01-01",
+      "original_sha256": "81d6c2ec6d676971d482deaa8a3e43b84d063444d25fccfd3305517a52aeb226",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "dapper",
+        "theatrical",
+        "composed"
+      ],
+      "palette": [
+        "#157B68",
+        "#FFDD56",
+        "#F32D4A",
+        "#7344A4",
+        "#CB9650"
+      ],
+      "iterations": 54,
+      "face": "none",
+      "signature": "The costume trunk is the first to dress for the show, fastening its bow tie with its own lock",
+      "cue": "A tilted silk hat rests on a domed green trunk with brass corners and an enormous red bow",
+      "revision": "A trunk ran on stage in mismatched boots. The splayed legs and flying lid took so much room that the box was hard to find at sixteen pixels. Dress the trunk itself. The lock becomes the knot of the bow. Give the brass plate the space of a white shirtfront and open the wings into triangles.",
+      "concepts": [
+        "Kick striped stockings over the lid",
+        "Race onstage still changing",
+        "Catch a single boot in the lid",
+        "Dress the trunk for the show"
+      ],
+      "maskable_scale": 0.774,
+      "background": "#FFF1E0",
+      "reviewed_16_rgba_sha256": "362ffb9549a63be260d48b53c0e4a42e265b044bd93fc4acc929f52b3a0f01fe"
+    },
+    {
+      "id": "picnic-basket",
+      "date": "2027-01-01",
+      "original_sha256": "0e8040f23ba49c8cf0660c1a8820f672cd9cec1ba1fc882261589080ae43c853",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "woven",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "open",
+        "inviting",
+        "generous"
+      ],
+      "palette": [
+        "#92562C",
+        "#D79745",
+        "#C52D3B",
+        "#FBEBD3"
+      ],
+      "iterations": 7,
+      "face": "none",
+      "signature": "The willow weave runs straight into the picnic checks and the first ant has already arrived",
+      "cue": "An open hoop rises above a basket that turns from brown weave to red cloth at the rim",
+      "revision": "The first cloth fell as flat as an arrow. Narrowing the fold gave the willow more room. The visitor looked like a spider until two fine antennae reached out in front.",
+      "concepts": [
+        "Continue the weave into gingham",
+        "Let lunch push up a lid",
+        "Open two lids like wings",
+        "Unroll a cloth into a place setting"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FFF3E1",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "6e3b839429467250aa60d17770e6889b863b087ae1ca3c36f9f86d56c162a1ff"
+    },
+    {
+      "id": "braided-key-fob",
+      "date": "2027-01-01",
+      "original_sha256": "ada8f780bd75dbc3d142b5195edef26fa60d971461d52fcebfc64437b9b7726b",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "woven",
+      "device": "path-relationship",
+      "lens": "material",
+      "personality": [
+        "tactile",
+        "tangled",
+        "familiar"
+      ],
+      "palette": [
+        "#FFB321",
+        "#863577",
+        "#D63651",
+        "#FFA676"
+      ],
+      "iterations": 21,
+      "face": "none",
+      "signature": "The three cords of a house key fob are trimmed in steps that echo the cuts of the key",
+      "cue": "Two big teeth point clear of the braid hanging from the same steel ring",
+      "revision": "A loose strand caught on a tooth hid the key. Putting the teeth on the outside and giving the key a bigger bow gave both room. The stepped cuts now repeat in the three cord ends.",
+      "concepts": [
+        "Use three household colors",
+        "End the braid in the profile of a key",
+        "Let the split ring twist the keys apart",
+        "Catch a loose strand on a tooth"
+      ],
+      "maskable_scale": 0.796,
+      "background": "#FCF3DD",
+      "reviewed_16_rgba_sha256": "816946b2a4895f7ac1683ca2efaf642b28e1550a3b9c03428f957f56e554cea7"
+    },
+    {
+      "id": "darning-mushroom",
+      "date": "2027-01-01",
+      "original_sha256": "8c155f879cb10419f77140749e7f1ea755c038378528d261318893f2ea96411b",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "mechanism",
+      "personality": [
+        "inventive",
+        "nimble",
+        "warm"
+      ],
+      "palette": [
+        "#D72A31",
+        "#E29D5A",
+        "#009784",
+        "#415B7C"
+      ],
+      "iterations": 19,
+      "face": "none",
+      "signature": "The cap of a darning mushroom lifts to let a needle out of its hollow handle",
+      "cue": "A spotted red dome and a turned handle are still tied together by the thread",
+      "revision": "Draping a sock over the cap made a nightcap. Lifting the threaded cap revealed where the needle lives. Moving the handle down and left made room for a longer eye and a short loose end on the far side.",
+      "concepts": [
+        "Pull a sock tight over the dome",
+        "Shine through a hole",
+        "Weave a patch over exposed wood",
+        "Open the needle case inside the handle"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FFF6DD",
+      "reviewed_16_rgba_sha256": "e10103dab57e98af6de14e8aa9e7d3918b95e12d422ea126d7181d01d0178b7f"
+    },
+    {
+      "id": "initiative-abacus",
+      "date": "2027-01-01",
+      "original_sha256": "fefa1467263beec44632c8826928fa183e1ef4ddfb0cdf274c0d01bb3383e477",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "part-substitution",
+      "lens": "mechanism",
+      "personality": [
+        "orderly",
+        "playful",
+        "competitive"
+      ],
+      "palette": [
+        "#445F83",
+        "#E5A422",
+        "#E94727",
+        "#0DA89F"
+      ],
+      "iterations": 16,
+      "face": "none",
+      "signature": "Only the active bead has turned toward the player to show the three pips of a die",
+      "cue": "The beads on three rods bunch at opposite ends with one round counter in the open",
+      "revision": "A giant die blocked the rods. Two rows suggested dumbbells. Three rows of three let the second and third groups trade places while a single turned bead takes the lead.",
+      "concepts": [
+        "Divide the sides with a die",
+        "Bend the rods around a pawn",
+        "Turn the active bead to the player",
+        "Cast the counters in two colors"
+      ],
+      "maskable_scale": 0.784,
+      "background": "#FCF2DD",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "bc8dc1a1fd7b2a570a2188af847d6a3c2d7c33c73147a6de84f38a5849072ad8"
+    },
+    {
+      "id": "tempo-wedge",
+      "date": "2027-01-01",
+      "original_sha256": "941fa8bb63db9c83ce9951cf58736e8d7a5a5a6d426f7a2fb2627081ade23134",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "reflection",
+      "personality": [
+        "precise",
+        "measured",
+        "brisk"
+      ],
+      "palette": [
+        "#295A5E",
+        "#69C2AF",
+        "#DA3346",
+        "#F29928"
+      ],
+      "iterations": 10,
+      "face": "none",
+      "signature": "The metronome swings left while the shadow of its sliding weight beats time on the right",
+      "cue": "A red arm and broad brass rider break away from a green pyramid",
+      "revision": "The rider touched the edge of the case, and the scale crossed the arm. A wider swing opens a triangle of air. Turning the shadow inwards keeps it on the front of the case.",
+      "concepts": [
+        "Catch the other half beat in shadow",
+        "Unwind the key",
+        "Let the sheet music curl in time",
+        "Hold a weight high for the count-in"
+      ],
+      "maskable_scale": 0.788,
+      "background": "#FDF1D9",
+      "reviewed_16_rgba_sha256": "3837a710db8a72622c0c98f83278421ae073460cbd4f8f84b07ddb3f9276d5b5"
+    },
+    {
+      "id": "solder-spool",
+      "date": "2027-01-01",
+      "original_sha256": "8aea759883ce2901ee0958eb05eaf2bb11a104e6c39b28e876b8c6749a8087d1",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "stiff",
+        "bright",
+        "precise"
+      ],
+      "palette": [
+        "#7367EC",
+        "#BFD0DA",
+        "#EEAA21",
+        "#394F6F"
+      ],
+      "iterations": 20,
+      "face": "none",
+      "signature": "The last turn of solder springs away and shows a dot of amber flux in the cut end",
+      "cue": "Two deep violet flanges hold silver coils with one stiff end rising clear of the reel",
+      "revision": "A wide drum with a bent tail looked like a bucket with a handle. Laying the reel on its side opened up the ends. The glint on the last turn now continues right to the cut.",
+      "concepts": [
+        "Catch the wire on the rim",
+        "Let a bead bridge two copper tabs",
+        "Show a short length of bare reel",
+        "Look into the cut end of the wire"
+      ],
+      "maskable_scale": 0.782,
+      "background": "#F1F7FA",
+      "reviewed_16_rgba_sha256": "b8fdbd6a3c976bc44d73f30a3344ea4111238ab5d0dd48687014b2bf36f894a2"
+    },
+    {
+      "id": "koi-arc",
+      "date": "2027-01-01",
+      "original_sha256": "d87cf392c2422d9fd256c52145f00d2e251517f2e8c5e1694483ce43c4b434fe",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "encounter",
+      "personality": [
+        "supple",
+        "fluid",
+        "still"
+      ],
+      "palette": [
+        "#0C5775",
+        "#FFFBDF",
+        "#EF492A",
+        "#BFF0E3"
+      ],
+      "iterations": 27,
+      "face": "natural",
+      "signature": "A koi glides under the reflection of a footbridge and for a moment the red saddle on its back completes the arch",
+      "cue": "A pale body bends between two paddle fins, with a split tail above and two barbels below",
+      "revision": "Circling a stone made a familiar loop. The reflection gives the bend a job. At sixteen pixels the red band cut the fish in half. Save the bridge and its railings for the larger sizes and give the forked tail space to move.",
+      "concepts": [
+        "Slip over a weir",
+        "Turn around a pebble",
+        "Chase one last ripple",
+        "Complete the reflection of a bridge"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#E3F6EA",
+      "reviewed_16_rgba_sha256": "547bdba6c290f657eaf943c1cf795dcc6b846b97377172cb858945b191263046"
+    },
+    {
+      "id": "fox-curl",
+      "date": "2027-01-01",
+      "original_sha256": "385e7fcf7dc6d68997bad4392920967b8da85265ed7fdbe06fd67abcfe8b91bc",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "low",
+        "snug",
+        "still"
+      ],
+      "palette": [
+        "#AC4132",
+        "#EF641F",
+        "#FFD382",
+        "#DF8B45",
+        "#2A1A1C"
+      ],
+      "iterations": 10,
+      "face": "natural",
+      "signature": "Two ears stand watch while a sleeping fox breathes into the cream tip of its tail",
+      "cue": "The long pointed muzzle tucks into the one soft part of a low rust curl",
+      "revision": "The old curl had remarkable quiet. A frontal mask added a cat and a view from behind made a hedgehog. A long profile keeps the low pose. Warm shadow around the cream tip holds it together on white, just where three hairs move with each breath.",
+      "concepts": [
+        "Show only the sleeping back",
+        "Fold a blanket of snow",
+        "Hide the muzzle between two paws",
+        "Watch the tail move with each breath"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#1B3047",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "44d6b20ae02eb59fb9ba32faf5cfe71b98734cbe21fb370fb4d18f368b708c0b"
+    },
+    {
+      "id": "coral-branch",
+      "date": "2027-01-01",
+      "original_sha256": "25e936b06e6f0a45d245c58f2c770541827a82c8181af816d47d3320319d2972",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "lively",
+        "tidal",
+        "resilient"
+      ],
+      "palette": [
+        "#E2383C",
+        "#C51E4D",
+        "#008C9C",
+        "#F2DBA3"
+      ],
+      "iterations": 18,
+      "face": "natural",
+      "signature": "A passing fish gains a second stripe for the length of a coral branch",
+      "cue": "Three branching arms of red coral stand in front of a blue fish with a forked tail",
+      "revision": "A lone fork made antlers. A row of upright cups resembled a cactus. A little new bud used the last gap between two branches. Bring a fish in behind the highest branch and let the water show through on either side.",
+      "concepts": [
+        "Raise shoots from a fallen limb",
+        "Reclaim a nursery plug",
+        "Grow through a chalk collar",
+        "Borrow a stripe from the reef"
+      ],
+      "maskable_scale": 0.789,
+      "background": "#EFF5E8",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "be49b4fa67b2f9ca1ec59532bfe5ce51059012dbd2710b5912e1e5ddd71401d2"
+    },
+    {
+      "id": "quest-satchel",
+      "date": "2027-01-01",
+      "original_sha256": "1095045233fc5b32fca778d6d55af54e740aa722e891f02bb09caa33afabb605",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "roaming",
+        "worn",
+        "soft"
+      ],
+      "palette": [
+        "#8F426C",
+        "#DA7733",
+        "#FFA86F",
+        "#C14D59",
+        "#FFF3C9"
+      ],
+      "iterations": 9,
+      "face": "none",
+      "signature": "The mountain route stitched onto a satchel ends where the clasp opens",
+      "cue": "A long shoulder strap arches above a soft plum flap, with a winding trail down to the buckle",
+      "revision": "Two full pockets and their feathers hid the bag. The gap under the strap lets the bag read first. Embroider the path in the colors of sunset to lift it away from the side panel and carry the light down to the buckle.",
+      "concepts": [
+        "Separate two travelers' bundles",
+        "Pack the gussets unevenly",
+        "Collect a feather from each stop",
+        "Walk a path to the clasp"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FEF0D9",
+      "reviewed_16_rgba_sha256": "f2e3265ca6febc68fa81413677e4a811410c3584d2179c772f1181b3974e16d2"
+    },
+    {
+      "id": "folding-ruler",
+      "date": "2027-01-01",
+      "original_sha256": "bae7ba3486da8a141068f2a8af2362d507bce267437aeb23143835a1915d8f46",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "precise",
+        "interrupted",
+        "playful"
+      ],
+      "palette": [
+        "#FFE680",
+        "#127A74",
+        "#B9322B",
+        "#1F1B2C",
+        "#EB6A2C"
+      ],
+      "iterations": 49,
+      "face": "expressive",
+      "signature": "A ginger cat interrupts a home repair to offer a new unit of length, one paw on each mark of the folding rule",
+      "cue": "Two graduated lengths open on a red pivot around a pair of pointed ears",
+      "revision": "Five links lost the measuring marks. A split in a two-part rule was too fine to give the tool any character on its own. Set the rule beside the unexpected thing it measures. Move the marks inside the painted edge and line the cat's paws up with two of them.",
+      "concepts": [
+        "Measure a ledge",
+        "Repair the rule with a butterfly key",
+        "Make an owl of two pivots",
+        "Measure the cat instead"
+      ],
+      "maskable_scale": 0.764,
+      "background": "#FFF6DF",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "800e89f75bd2c351e7647d484c16cf2b46acf7493666aaf956a47f31d9548fff"
+    },
+    {
+      "id": "incense-censer",
+      "date": "2027-01-01",
+      "original_sha256": "debb409b72f66ab726b7b190ad7bb744128eea74432dad8828090e8ecc9aca50",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "ceremonial",
+        "quiet",
+        "burnished"
+      ],
+      "palette": [
+        "#296369",
+        "#60A17C",
+        "#FAB85A",
+        "#B96E2B",
+        "#73599D"
+      ],
+      "iterations": 17,
+      "face": "none",
+      "signature": "The mountain on the lid of a bronze censer makes a cloud of its own",
+      "cue": "A ribbon of incense rises above a covered bowl with two curled handles and a flared foot",
+      "revision": "A peak like a scoop of ice cream and a low dish of soup were both plausible readings. Cut a vent in the highest peak so that the smoke has a way out. Lift the foot out of shadow and match the shape of the firelit vents.",
+      "concepts": [
+        "Rest a smoking coal in a bowl",
+        "Hang a perforated globe",
+        "Find a dragon in the vapor",
+        "Make a cloud from a bronze mountain"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#F2F1E7",
+      "reviewed_16_rgba_sha256": "989be91e073d5c8d8b4d86b56f9544c7b1afe935c0390683e34d54245686174e"
+    },
+    {
+      "id": "library-date-stamp",
+      "date": "2027-01-01",
+      "original_sha256": "389a087a80dab2cc288cdb37762d53db95013157d2977a846d3838b82358aadb",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "forceful",
+        "familiar",
+        "resonant"
+      ],
+      "palette": [
+        "#5954AC",
+        "#DB2038",
+        "#FFD49C",
+        "#EB751F",
+        "#231748"
+      ],
+      "iterations": 39,
+      "face": "none",
+      "signature": "A librarian stamps a book so firmly that the red impression reaches the back cover, a little fainter with each page",
+      "cue": "A broad red grip and a single bright window press straight down onto the cream stripe of the pages",
+      "revision": "Three tilted date wheels scattered over the edge of a borrowing card at sixteen pixels. Bring the stamp down squarely on a closed book. Let the wheels share one window. Keep the force in the flick of a ribbon and the ink seeping through the pages.",
+      "concepts": [
+        "Lift a corner of a card",
+        "Run the slip through a wheel",
+        "Use the folds of a ticket as a spring",
+        "Send the ink right through the book"
+      ],
+      "maskable_scale": 0.757,
+      "background": "#FFF8DE",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "d41c36032e68a3eadfe6787d320ba5121158239dfbce4c75aa869dbc726d8c7b"
+    },
+    {
+      "id": "stage-cue-fan",
+      "date": "2027-01-01",
+      "original_sha256": "50a3567efd588140821191fffcca9ea5cf4508ff7190ba93fecf19347f3a6cc4",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "commanding",
+        "vivid",
+        "quick"
+      ],
+      "palette": [
+        "#BF6651",
+        "#6A38B1",
+        "#B293FF",
+        "#E92344",
+        "#FFFBCE"
+      ],
+      "iterations": 36,
+      "face": "none",
+      "signature": "A swallow rehearses a turn on the folds of a stage fan, gliding through the red panel before it doubles back",
+      "cue": "Three sticks meet at a bright brass pin under the pleated arc, with one red blade in the middle",
+      "revision": "The ribbon at the pin turned into a flower at tab size. Move the entire gesture onto the fan. Two open spans either side of a red stick make a clear turn signal. Add the three positions of the wings when the pleats are wide enough.",
+      "concepts": [
+        "Call a turn from the wings",
+        "Snap a fan open",
+        "Leave a ribbon a beat behind",
+        "Rehearse on the pleats"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FBF0DC",
+      "reviewed_16_rgba_sha256": "a2601879775c4f9273eb48821b4c9933cf39f251f7501a1314e018643ebadb48"
+    },
+    {
+      "id": "eink-tag",
+      "date": "2027-01-01",
+      "original_sha256": "6e5de6519547ec08ba07fd6b54ad1f98fd57bea79c2073fd204bb81836d68add",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "direct",
+        "persistent",
+        "spare"
+      ],
+      "palette": [
+        "#0B68B5",
+        "#F3571D",
+        "#FFF9E5",
+        "#0F171A",
+        "#597C95"
+      ],
+      "iterations": 33,
+      "face": "none",
+      "signature": "Long after its plug comes out, an electronic tag still shows the last power connection",
+      "cue": "The two dark prongs on the screen echo a real orange plug hanging loose beneath it",
+      "revision": "A clean check in the middle of dirt told us little about the display. Two identical plugs seemed redundant. Let the real one sag under its own weight. Keep the dark prongs apart on screen and show the last connection in the larger picture.",
+      "concepts": [
+        "Wipe the dust off one state",
+        "Clip a black slab onto a rail",
+        "Cross the glass with a hard shadow",
+        "Show the old plug after it comes loose"
+      ],
+      "maskable_scale": 0.754,
+      "background": "#F3F3D8",
+      "reviewed_16_rgba_sha256": "1bd14f4237a095af4ccba30fe62247a1afda28fcd3ad9dbf74d26586b9c2bb2c"
+    },
+    {
+      "id": "thermal-shutter",
+      "date": "2027-01-01",
+      "original_sha256": "3a674706b7c48345f7ef44838acf2249589b9281f9a5fb49a5c8ae31919e0730",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "cold",
+        "watchful",
+        "abrupt"
+      ],
+      "palette": [
+        "#408AD3",
+        "#95FFF5",
+        "#36115C",
+        "#F01E52",
+        "#FFC81A"
+      ],
+      "iterations": 34,
+      "face": "none",
+      "signature": "A cold shutter swings aside and a single warm paw registers in the lens",
+      "cue": "An open blue blade pivots on a screw below the yellow toes and pad of a single paw",
+      "revision": "Two plates inside a round frame made a ball. Move the pivot outside the lens and let the blade swing clear. Show the shape of the whole pad to separate the warm paw from a rising sun. Lift the rim on charcoal.",
+      "concepts": [
+        "Run a thermal scan across a mug",
+        "Lay a flat arm over a sensor",
+        "Catch a print between two moving blades",
+        "Swing a cover below four warm toes"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FBF3E9",
+      "reviewed_16_rgba_sha256": "602db2df724322566ece03f06e1da20fbc7fc77e27555d3d751460f78e7c1a7e"
+    },
+    {
+      "id": "keepsake-knot",
+      "date": "2027-01-01",
+      "original_sha256": "f27c303aa0cd36aa36e58dc2ae5a0447437bc67aee2e116faf2a2439c0aaf305",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "interlocked",
+        "festive",
+        "cherished"
+      ],
+      "palette": [
+        "#236ABA",
+        "#3281CB",
+        "#DD2148",
+        "#F33E51",
+        "#FFD060"
+      ],
+      "iterations": 29,
+      "face": "none",
+      "signature": "Two people renew the same silk knot each year, leaving a gold thread to follow from the outer loop to the fringe",
+      "cue": "Three open loops weave over and under one another and fall into two bound tassels",
+      "revision": "The folded envelope read as a letter. A square weave looked like a belt buckle. Tie three loops instead and alternate which cord goes over at every crossing. Make the new thread visible only where the blue cord comes to the surface. Split the fringe into strands and widen the gap between the tails.",
+      "concepts": [
+        "Bind an envelope",
+        "Tie a square weave",
+        "Make two frayed ends meet",
+        "Follow one new thread through the knot"
+      ],
+      "maskable_scale": 0.797,
+      "background": "#FFF4D9",
+      "reviewed_16_rgba_sha256": "9bd88e9323abd9e1ed6cb460d3ca2a862cc19fcba1f00a52909a0cb0c2700d7e"
+    },
+    {
+      "id": "familiar-saddle",
+      "date": "2027-01-01",
+      "original_sha256": "ec52c4a54d4b38c2021877c858e6362f758302f8ef78488acbe04af643a9459f",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "handmade",
+        "eager",
+        "nimble"
+      ],
+      "palette": [
+        "#F2472A",
+        "#BD263B",
+        "#2583AE",
+        "#187ED3",
+        "#FFEDB8"
+      ],
+      "iterations": 93,
+      "face": "none",
+      "signature": "A loop of thread leaves the seam to fasten a shirt button big enough to be the buckle on a tiny traveling saddle",
+      "cue": "The seat dips between a raised cantle and a short horn above a blue stirrup with an open tread",
+      "revision": "Even with a beak poking through a crack, the egg left no air around the stirrup. Remove the mount and use a shirt button to show the scale of the traveler. The first metal loop all but touched the button and echoed a gold knocker. Give it a leather strap, tip the blue steel into the light and run a loop of thread from the buckle into the last stitch. At a larger size two crossed threads looked like a close button and a perfectly straight stirrup became a pedestal. Sew the thread in two parallel passes, let the stirrup swing back and thicken the tread from edge to edge.",
+      "concepts": [
+        "Fit a rolled blanket",
+        "Saddle an egg before it hatches",
+        "Use a leaf as a pad",
+        "Sew on a shirt button"
+      ],
+      "maskable_scale": 0.704,
+      "background": "#FFF1D9",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "e8355f43e9871ac604fd14909dc3de36273ec963bc9a81f68007d7a0a87bac5c"
+    },
+    {
+      "id": "sunflower-disc",
+      "date": "2027-01-01",
+      "original_sha256": "35b38fa51586581bfafc204902ddba4008bb7ec6cd89e204144fcae5a8e20e9b",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "heavy",
+        "ripe",
+        "protective"
+      ],
+      "palette": [
+        "#FCAF09",
+        "#80301C",
+        "#582337",
+        "#14815B",
+        "#6CAD3A"
+      ],
+      "iterations": 19,
+      "face": "none",
+      "signature": "A ripe sunflower catches the first seed in the cup of its own leaf",
+      "cue": "A dark seed head carries a short ragged fringe of yellow rays above a single green leaf",
+      "revision": "Two empty sockets and a seed hanging from the head made an accidental face. Grow a real spiral of seeds from the center. Move the loose one out into the light on the end of the leaf. Lift the plum center away from charcoal so that it stays solid on a dark tab.",
+      "concepts": [
+        "Bow the head under its own weight",
+        "Fold one petal over the seeds",
+        "Leave a crescent of empty sockets",
+        "Catch the first seed"
+      ],
+      "maskable_scale": 0.793,
+      "background": "#FFF1D4",
+      "reviewed_16_rgba_sha256": "1aea270c1889b19e43eca3f6437b847c29f207bb0646020cc39feace6f1634a3"
+    },
+    {
+      "id": "fiddlehead-fern",
+      "date": "2027-01-01",
+      "original_sha256": "fb3ebcf525fb74e69383d83171d8d24520c5b25d7545be4cbf41b6ec240d45db",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "slow",
+        "springy",
+        "bright"
+      ],
+      "palette": [
+        "#008465",
+        "#73BB23",
+        "#F79B14",
+        "#AE4831"
+      ],
+      "iterations": 16,
+      "face": "natural",
+      "signature": "A snail on a fiddlehead gains an inch overnight without taking a step",
+      "cue": "Two leaflets have opened on a sturdy green stem while the tip still curls in on itself",
+      "revision": "A shell in the crook of a leaf filled the opening and brought the head to a stop. Give the passenger a ride on top. Widen the opening at the beginning of the spiral. Round the spikes into three leaflets and brighten the coil on charcoal.",
+      "concepts": [
+        "Shed the husk",
+        "Unzip a row of leaflets",
+        "Follow a shadow as it opens",
+        "Carry another slow spiral"
+      ],
+      "maskable_scale": 0.793,
+      "background": "#FFF4DC",
+      "reviewed_16_rgba_sha256": "282906907d6fd6021c62c5e4e2741c19e1588c9a24206fdfef0a9f6ca48dc8ea"
+    },
+    {
+      "id": "gathering-hand-bell",
+      "date": "2027-01-01",
+      "original_sha256": "a1d9f8aea168b5cef100285171b2ed52ecc3bcc58fbd9e2a8472f12a767e265f",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "gesture",
+      "personality": [
+        "clear",
+        "eager",
+        "delicious"
+      ],
+      "palette": [
+        "#237DDD",
+        "#77D1F8",
+        "#14265E",
+        "#DC3F30",
+        "#FFC83D"
+      ],
+      "iterations": 12,
+      "face": "none",
+      "signature": "A hand bell calls everyone to supper with a ladle for a clapper and spills one drop of soup",
+      "cue": "A red grip tips a blue bell so far that the clapper swings out of the flared mouth",
+      "revision": "The first view looked straight into the bell and hid most of the handle. Three diners in the reflection made a fine pattern but lost the motion. Turn the bell sideways. Let the ladle lag behind the swing and keep the soup level.",
+      "concepts": [
+        "Hang a place card from the handle",
+        "Reflect a table in brass",
+        "Find a ladle in the mouth",
+        "Catch one drop on the swing"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FFFAE9",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "36af0a28dd32289ed2bcbfa821bc2a7d219e353a2f360f08ddb8af4d7728f337"
+    },
+    {
+      "id": "family-rolling-pin",
+      "date": "2027-01-01",
+      "original_sha256": "0b4b788252f1802869bcb6e3aaf666b3156451222591df8e517738cbac7b4a3d",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "warm",
+        "familiar",
+        "handmade"
+      ],
+      "palette": [
+        "#DC3140",
+        "#BF8055",
+        "#643019",
+        "#FFD78B",
+        "#B96233"
+      ],
+      "iterations": 42,
+      "face": "none",
+      "signature": "A rolling pin stops halfway between the handprint of a grown baker and the much smaller handprint of a child",
+      "cue": "Two bright handles turn a walnut barrel across the narrow waist of the dough",
+      "revision": "A wooden pin printing a row of houses made a delightful street and a convincing hot dog at sixteen. Painting the handles blue changed nothing. Turn the dough across the pin and catch the moment before it rolls out the evidence of a second pair of hands. Give the smaller hand enough room to spread its fingers.",
+      "concepts": [
+        "Print a street of houses",
+        "Curl dough around the pin",
+        "Pass a worn tool down",
+        "Roll away two handprints"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FFF6E9",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "4206981ab61f30fe92c272c31371715cdd9bb01c1a114ec573e39c14048578d9"
+    },
+    {
+      "id": "teardrop-door-knocker",
+      "date": "2027-01-01",
+      "original_sha256": "c5f12d988f35defa0dd5458b0d17f74020d739f1ac0aed84026ca4628fc624b8",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "sonorous",
+        "sly",
+        "sleepy"
+      ],
+      "palette": [
+        "#A74513",
+        "#EFA318",
+        "#FFBF3D",
+        "#672915",
+        "#4A1B08"
+      ],
+      "iterations": 29,
+      "face": "expressive",
+      "signature": "The lion that guards the door is fast asleep while a mouse slips past in plain sight on the ring",
+      "cue": "A heavy brass loop with a teardrop opening hangs from the jaw of a lion in profile",
+      "revision": "A green door hid the ring in its own shadow. A lion looking straight at us was still a dim cap over a loop after two rounds of work on its face. Turn the head sideways. Cast one large closed eye, a long muzzle and a heavy base wide enough to support the mouse. Trim the highlight back from the hole.",
+      "concepts": [
+        "Polish a single spot",
+        "Lift a ring away from its shadow",
+        "Balance a raindrop under the hinge",
+        "Tiptoe past a sleeping lion"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FCF1D6",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "40f4336d1d2f7e02d72ac83c9ed5fcc073f882732303009783c42a29b1a1c9f1"
+    },
+    {
+      "id": "save-cartridge",
+      "date": "2027-01-01",
+      "original_sha256": "68dd34f8ac79cdfc98a4e3da161eb36f23af428bb14d7eef8a82e6b23aebc8d4",
+      "author": "Codex",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "encounter",
+      "personality": [
+        "cooperative",
+        "tactile",
+        "spirited"
+      ],
+      "palette": [
+        "#715CE4",
+        "#392782",
+        "#FFCE46",
+        "#00665F",
+        "#2EDABD"
+      ],
+      "iterations": 73,
+      "face": "none",
+      "signature": "Two players pass a gold block up a staircase made from the very circuit that saves their progress",
+      "cue": "Four gold contacts sit below a staircase in a translucent cartridge with one clipped corner",
+      "revision": "Two figures over a row of pins became the eyes of a robot. A curved notch suggested a piano and a square notch made a stage. Turn the cartridge over and use the circuit board as the level. Set four contacts one pixel apart. Remove the flag and show the players only when the staircase can hold them.",
+      "concepts": [
+        "Share a missing contact",
+        "Keep a door open",
+        "Exchange a worn game",
+        "Play on the circuit board"
+      ],
+      "maskable_scale": 0.748,
+      "background": "#F9F4FF",
+      "drawing_contributor": "Claude Code (Opus)",
+      "reviewed_16_rgba_sha256": "354bc91bd6fa99943590a43fc3e81839ddda3eb35f33d45f8969a6c2e0f3939c"
+    },
+    {
+      "id": "chapter-lantern",
+      "date": "2027-01-01",
+      "original_sha256": "81d03defa0c56b7023f0698dc1aaa5be7b69d7cbab8035976521598ebceaf579",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "luminous",
+        "steady",
+        "intimate"
+      ],
+      "palette": [
+        "#126070",
+        "#078982",
+        "#FF962D",
+        "#C78B2D",
+        "#D61934"
+      ],
+      "iterations": 36,
+      "face": "none",
+      "signature": "The base of a storm lantern is the book you fell asleep reading, and its red bookmark keeps the flame going",
+      "cue": "A brass handle arches above two green rails framing a single flame with a red wick",
+      "revision": "A loose page on fire looked like a letter. A loose ribbon on the lamp might have been a scarf. Replace the fuel tank with a closed book and draw the bookmark as a single length of fabric running from the page block through a brass collar to the flame.",
+      "concepts": [
+        "Move one shutter",
+        "Mark a paper pleat",
+        "Light a turning page",
+        "Feed the flame with a bookmark"
+      ],
+      "maskable_scale": 0.795,
+      "background": "#F4F5DE",
+      "reviewed_16_rgba_sha256": "548985fa501c31c62e9f6d7f7577094f8d80b8c1d63a4d0ee32651105cb3dbc6"
+    },
+    {
+      "id": "sensor-buoy",
+      "date": "2027-01-01",
+      "original_sha256": "4c5ec683c96ce90d37455ee227b8d60e7e767d3eb94e5dd604cff41691f69596",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "encounter",
+      "personality": [
+        "tense",
+        "stubborn",
+        "buoyant"
+      ],
+      "palette": [
+        "#008996",
+        "#077488",
+        "#FFD123",
+        "#EE3A12",
+        "#FF5A2E"
+      ],
+      "iterations": 39,
+      "face": "none",
+      "signature": "The taut chain of a sensor buoy leads to the one rubber plug keeping the sea from draining away",
+      "cue": "A bright yellow ball holds a tilted red and white beacon steady as a wave breaks overhead",
+      "revision": "A tall striped tower turned into a lighthouse. Enlarge the float, tip the mast and add a solar panel. A seabird riding out the storm stole a joke from the radio next door. Give the job of keeping the water in place to a bath plug. Let the chain and the plug appear below the waterline at larger sizes.",
+      "concepts": [
+        "Mirror the beacon in the sea",
+        "Survey a submerged forest",
+        "Pit a small bird against a wave",
+        "Pull the plug on the ocean"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FCF8E0",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "6b21bd174bf3a4358e1efa62d3f4406a2e7179efcd0aec0ec3079e61ccffb54d"
+    },
+    {
+      "id": "cnc-collet",
+      "date": "2027-01-01",
+      "original_sha256": "2b412404ad77c36261ea2725a67634aefa4ea74f9bb1110d0dcd1913b86cd5e5",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "material",
+      "personality": [
+        "precise",
+        "steady",
+        "forceful"
+      ],
+      "palette": [
+        "#8FB6D8",
+        "#1E548B",
+        "#103E76",
+        "#67BDFF",
+        "#FFA41D"
+      ],
+      "iterations": 72,
+      "face": "none",
+      "signature": "A slotted steel collet holds the cutter perfectly still on its axis while chips of brass fly out in all directions",
+      "cue": "Two opposing slots split a tapered sleeve above the blue spiral of a cutting bit digging into brass",
+      "revision": "An upright sleeve made a wastebasket. Tip it down and the shaft turned into the handle of a mallet. A long shaving of brass tied the tool to the work but looked like the prow of a boat. Point the cutter into a fresh hole and leave a flash of space between the work and the flying chips.",
+      "concepts": [
+        "Clamp a square bar",
+        "Let one thin slice fall free",
+        "Raise a long shaving",
+        "Throw chips in both directions"
+      ],
+      "maskable_scale": 0.787,
+      "background": "#FFF6E2",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "b3d348a539cef254a092bcb719399ab663f764d199f6ab2094795b22c9b7396b"
+    },
+    {
+      "id": "co-op-lock",
+      "date": "2027-01-01",
+      "original_sha256": "6c79ab7bf61df58fede089b32c9e59cfec12eab3389fe08aabb9aec1b5713c0a",
+      "author": "Codex",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "gesture",
+      "personality": [
+        "cooperative",
+        "tactile",
+        "playful"
+      ],
+      "palette": [
+        "#E43C58",
+        "#197FB8",
+        "#FFD442",
+        "#F4464B",
+        "#B6FFF7"
+      ],
+      "iterations": 108,
+      "face": "none",
+      "signature": "One player presses a key before the other and their handshake closes the arch of the padlock",
+      "cue": "Two differently colored keycaps meet under the arch of a padlock",
+      "revision": "Half a hole on either key looked like a handbag. A scooped upper edge turned them into boots. Cutting a keyhole through the middle of two big keys erased the edges that make them feel good to press. Give each its own half of a lock. A second catch at the bottom was hard to understand. Let the keyhole close there when the two players are ready. Brighten both halves of the arch and keep its reflection at the smallest size. Line up the base beneath the two uneven keys. In silhouette it was still a plain lock. Cut a real notch on the outside of the shackle. Open the space between the two keys and cut the shared keyhole all the way through the base. A fresh reader could not tell whether the shackle was broken. Let the two players reach up from their number keys and close it with a handshake. Only the far fingers need their own ink at the larger size. Widen the gold collar around the keyhole. On dark the empty gap in the foot made two separate bags. Join the two keys with one brass plate and a dark keyhole. Put the center of the keyhole on a pixel in the small drawing so it can have a round opening three pixels wide and a one-pixel stem.",
+      "concepts": [
+        "Share a thumb groove",
+        "Interlock two unequal keys",
+        "Make a keyhole from two keys",
+        "Press the second key to close the lock"
+      ],
+      "maskable_scale": 0.689,
+      "background": "#FFF3E3",
+      "drawing_contributor": "Claude Code (Opus)",
+      "reviewed_16_rgba_sha256": "36ee980ad34c7a434270786b47b89ae06758d8485df85da5bb7c409173b6bace"
+    },
+    {
+      "id": "kintsugi-bowl",
+      "date": "2027-01-01",
+      "original_sha256": "98c9c4c267a22401afeb2044442a0d05b7a492d6f7794f99e5758eacc21ef9f9",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "mended",
+        "tender",
+        "flowering"
+      ],
+      "palette": [
+        "#834875",
+        "#B55D75",
+        "#E8A290",
+        "#FFC921",
+        "#93B43E"
+      ],
+      "iterations": 28,
+      "face": "none",
+      "signature": "A seam of gold climbs the side of a repaired tea bowl and joins the branches of a flowering plum, with one petal afloat in the tea",
+      "cue": "Two uneven pieces of glaze meet along a branching stroke of gold between the rim and the foot",
+      "revision": "A real flower growing out of the bowl looked like a dessert. Paint the blossom on the vessel itself. A pair of light blooms became eyes at small sizes. Leave them for the larger view, level the foot against the table and carry the seam into the glaze on both sides of the lip. Give a fallen petal some room to drift. One notch in a single pink petal separates it from the foam. Lighten the plum glaze in shadow and carry one thin fork of gold all the way down the foot.",
+      "concepts": [
+        "Borrow a piece from a second bowl",
+        "Find a river in the crack",
+        "Follow the wake of a gold fish",
+        "Repair a flowering branch"
+      ],
+      "maskable_scale": 0.76,
+      "background": "#FFF6E2",
+      "reviewed_16_rgba_sha256": "572f06d1dd2c1f0f2e7ffa2ce0b6e3d9c2a80b10748c4ac98f1a6adbe021f121"
+    },
+    {
+      "id": "folding-fan",
+      "date": "2027-01-01",
+      "original_sha256": "7c9a232b7da68fec3c3445b5bc7a4dfc0cb025127d4121bffb9acb0d30179fd1",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "elegant",
+        "hushed",
+        "fluid"
+      ],
+      "palette": [
+        "#2990C9",
+        "#2954AA",
+        "#D49040",
+        "#FEE091",
+        "#D82256"
+      ],
+      "iterations": 48,
+      "face": "none",
+      "signature": "One fold of the fan splits a rising moon into a pair of sails above a ripple of light",
+      "cue": "Two bamboo guards spread wide beneath a pleated blue arc with a red tassel swinging from the pin",
+      "revision": "Two walkers on a bridge became eyes. Let one half of the moon come up before the other. Give its reflection a sharp bend on the same fold. Shorten the spokes to meet the paper, reverse the pose of the other fan on the wall and let the tips of the tassel fly free. Brighten the blue and keep the broken moon even at sixteen. The split looked accidental. Give the sails the same outer arc and put a sliver of sea between them. Shorten the ends of the tassel to stop it reading as a flame. The sticks blurred into the shadow at sixteen. Take out three ribs and brighten both outside guards. Bend the reflection along the two folds under the moon.",
+      "concepts": [
+        "Unfurl a sleeve",
+        "Carry a flock of swifts",
+        "Join two ends of a footbridge",
+        "Fold the moon across the water"
+      ],
+      "maskable_scale": 0.758,
+      "background": "#FEF5E0",
+      "reviewed_16_rgba_sha256": "fd5110b1739220ded48b6352844f77e545b4fb7c025c4a9b72d61abb98f383d4"
+    },
+    {
+      "id": "citrus-wedge",
+      "date": "2027-01-01",
+      "original_sha256": "7e7d97809cf03268dd7f62ae79960d49ed92e1a183b09bc55ea68a2f1378c029",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "gesture",
+      "personality": [
+        "sharp",
+        "juicy",
+        "vivid"
+      ],
+      "palette": [
+        "#008948",
+        "#82BD06",
+        "#F8F19B",
+        "#BD153F",
+        "#E5FF82"
+      ],
+      "iterations": 45,
+      "face": "none",
+      "signature": "One segment of a lime doubles as a measuring glass, with most of its juice halfway up a drinking straw",
+      "cue": "A bent red straw rises above a thick green rind with three distinct segments",
+      "revision": "A section flying out looked like a leaf. A curled rind made a question mark. Putting the straw in the middle of the wedge gave it a mouth. Move it to one side. Keep the level of the last sip horizontal even when the fruit tips. Green dots on a red straw looked decorative. Open a clear window, add a few measuring marks and put the bubbles in the juice.",
+      "concepts": [
+        "Roll on the rind",
+        "Lose a pip",
+        "Launch a segment",
+        "Take a long drink"
+      ],
+      "maskable_scale": 0.799,
+      "background": "#FFFAE1",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "bac4e4823143fc9acbd407bdc870ba614e0f4b5b7666d3f233baef581b8a8499"
+    },
+    {
+      "id": "honeycomb-jar",
+      "date": "2027-01-01",
+      "original_sha256": "186f89dc8f636e6e123860d507b44425f607b379b57432009589f1396c9d55dc",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "gradient-glow",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "slow",
+        "sticky",
+        "sunlit"
+      ],
+      "palette": [
+        "#FF9A06",
+        "#2587A1",
+        "#E83242",
+        "#6C2821",
+        "#FFAD06",
+        "#136B88"
+      ],
+      "iterations": 154,
+      "face": "none",
+      "signature": "A thread of honey follows the lid and the bee printed on the jar leans out for a taste",
+      "cue": "A lifted red lid still trails a thick ribbon of gold over the lip of a squat glass jar",
+      "revision": "A paper bonnet could hide any jam. The first thick pour coiled like fingers on a dipper. A bee diving headfirst into the honey was funny at full size. The glass magnified its face and a raised foot wore a drop. At sixteen, even the strongest blue lip could not keep the yellow spill and the stripes apart. Put the bee on the label. Let it lean out to drink what runs down the glass. Give the lid a real gap and the glass a cool base so the jar cannot turn into a stack of pancakes. Pull the honey into a teardrop and let it cast a shadow across the paper. At sixteen the gold melted back into the jar. Give the drop one darker edge and let the glass look a shade less full.",
+      "concepts": [
+        "Pull back a paper bonnet",
+        "Stack coils from a honey dipper",
+        "Plunge into the jar headfirst",
+        "Let a printed bee taste its own honey"
+      ],
+      "maskable_scale": 0.745,
+      "background": "#FFFAE7",
+      "reviewed_16_rgba_sha256": "79f956b445aa771204f9e90588f68e877fdcd27121cd1bf8cf3ce66e276fc843"
+    },
+    {
+      "id": "field-compass",
+      "date": "2027-01-01",
+      "original_sha256": "bec5ab5e8ec29291139248454b8b3904b02cda3b0f961b2c9ffad6caed3b9dc3",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "material",
+      "personality": [
+        "intrepid",
+        "exact",
+        "outdoorsy"
+      ],
+      "palette": [
+        "#639C51",
+        "#CFD988",
+        "#2D83B7",
+        "#EC2B24",
+        "#3A565B"
+      ],
+      "iterations": 36,
+      "face": "none",
+      "signature": "The needle points to a little bridge, taking a shortcut over two bends in a river the hiker can see through the dial",
+      "cue": "The two colors of a long pointer divide a pale dial inside a darker ring with a thumb loop",
+      "revision": "An upright sighting lid left a thin ellipse for the needle. Open a map. The long pointer escaped the case so pull both ends back inside the dial. Show the river through the glass. Tilt the edges of the paper until the loop clears the corner and give the little footbridge a path on each bank. Let the footbridge cast a shadow on the water. Shift the knurled crown to the loop so the crossing keeps its own shape. A straight line under the needle could be a shadow. Let the river wind twice beneath it. Bring the dark loop into the light. The green paper disappeared on green. Set the whole map against a field of dark blue.",
+      "concepts": [
+        "Rest the pivot on a mountain",
+        "Aim for a lake through the lid",
+        "Trace the journey in string",
+        "Align the pointer with the river"
+      ],
+      "maskable_scale": 0.664,
+      "background": "#123548",
+      "reviewed_16_rgba_sha256": "cd03af91c1c33ef7150bbef923d84687e4f6039d87c4532694385d571364fb9d"
+    },
+    {
+      "id": "mech-pauldron",
+      "date": "2027-01-01",
+      "original_sha256": "b398002a47538a23a14843884739be86640bae009f2cca3cdb853d9d1be04eaa",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "colossal",
+        "forged",
+        "busy"
+      ],
+      "palette": [
+        "#FF5F00",
+        "#186AB5",
+        "#10264D",
+        "#EE9200",
+        "#8ABDF6"
+      ],
+      "iterations": 44,
+      "face": "none",
+      "signature": "A mechanic rides a cable from the shoulder plate to oil the elbow of a giant machine that carries its own wrench",
+      "cue": "An orange shoulder with overlapping plates leads into a blue mechanical arm bent around a big wrench",
+      "revision": "An isolated dome became a helmet. A little window was enough to suggest a visor. Try a fist planted on the ground and then a flexed arm. The first reader saw a microphone. One mechanic even pumped up the biceps. Finally bend the arm at a right angle and put the enormous hand to work. Line up the drop of oil with the port on the joint.",
+      "concepts": [
+        "Fit two different loads",
+        "Paint a shoulder in primer",
+        "Pump up the biceps",
+        "Ride a cable from the shoulder to the elbow"
+      ],
+      "maskable_scale": 0.725,
+      "background": "#ECF7FF",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "185ef4ac7a516622bf57d3ab6f479acb2c97f084668856679124ff23a06dcd09"
+    },
+    {
+      "id": "storm-parasol",
+      "date": "2027-01-01",
+      "original_sha256": "c691c472d48509211a01baf83d1b315eeba9be09e779df7f8fb71cc834a0ceb5",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "encounter",
+      "personality": [
+        "tilted",
+        "breathless",
+        "wintry"
+      ],
+      "palette": [
+        "#6251FE",
+        "#4744C8",
+        "#4D96DB",
+        "#FFA51F",
+        "#E51036"
+      ],
+      "iterations": 31,
+      "face": "none",
+      "signature": "A drift on one side of a parasol is just high enough for one skier to climb up and ski back down",
+      "cue": "A crooked peak tips the scalloped canopy over a deep orange hook",
+      "revision": "A horizontal parasol sheltering a dandelion looked like a flying fish. Let snow collect at the low end of the canopy. Pull the ribs down to show the weight. Turn up the ski tips at the edge and darken the track so it reads even on blue ice. Lengthen the footprints, lift a scarf in the wind and move the skier in from the edge. The two rows of dashes looked like a seam. Cut a heel and a toe for each print. Shorten the overhang to expose the curve of the canopy and lift the indigo on the shadow side. The summit faded on a white page. Thicken the blue ridge and let the snow reflect the sky. A dark overhang weighed the slope down. Tuck the snow back onto the canopy. A tiny hat on a snowball looked like a lollipop. Enlarge the skier and give the track a real end at the ski.",
+      "concepts": [
+        "Shelter a caravan",
+        "Save a dandelion from the gale",
+        "Let one scale fall out",
+        "Carry a whole ski slope"
+      ],
+      "maskable_scale": 0.797,
+      "background": "#FFF5DE",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "7756b71ce6c958fafcc2bfd437bb54c65aa7ee069cc858c565c1e56a19595329"
+    },
+    {
+      "id": "accordion-bellows",
+      "date": "2027-01-01",
+      "original_sha256": "75fb8e9a84c9e43fbcb58361a1537a00e1e7a1881be2343d2a5b29192b672bd1",
+      "author": "Claude Code (Opus)",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "gesture",
+      "personality": [
+        "festive",
+        "rhythmic",
+        "expansive"
+      ],
+      "palette": [
+        "#D91832",
+        "#42DED0",
+        "#042542",
+        "#FFF0CF",
+        "#161436"
+      ],
+      "iterations": 15,
+      "face": "none",
+      "signature": "Three paper dancers take each other by the hand when the bellows of an accordion open",
+      "cue": "A bank of buttons and a short keyboard pull apart to reveal three deep pleats",
+      "revision": "A valley in the folds was a lovely first breath but repeated a snowy mountain. A chain of paper dancers needs exactly the same folds as the instrument. One short key stands apart from the other two so the keyboard reads at the edge. At sixteen the paper chain blurred the pleats into a pale stripe. Pull up the bellows, cut three deep valleys and save the dancers for a larger size.",
+      "concepts": [
+        "Let one pleat escape",
+        "Slump over the straps",
+        "Open a valley",
+        "Unfold a row of dancing figures"
+      ],
+      "maskable_scale": 0.782,
+      "background": "#FFF5DB",
+      "drawing_contributor": "Codex",
+      "reviewed_16_rgba_sha256": "e5d91f28262c401e4708861b7c9bbf6143892949c83afc1c98cacbb4eb8be989"
+    },
+    {
+      "id": "record-sleeve",
+      "date": "2027-01-01",
+      "original_sha256": "3e13944d4b201d675e6fd0cfdc9c23f9c6d91b032e7b732117efd26c1a122aa6",
+      "author": "Codex",
+      "judge": "Antigravity (Neon)",
+      "technique": "flat-geometric",
+      "device": "dual-reading",
+      "lens": "encounter",
+      "personality": [
+        "nocturnal",
+        "bright",
+        "curious"
+      ],
+      "palette": [
+        "#4B78EC",
+        "#FFF4D9",
+        "#281B41",
+        "#9BA4FA",
+        "#6860A7",
+        "#FFC931",
+        "#544AA6",
+        "#FFEFCC",
+        "#C9C9FF"
+      ],
+      "iterations": 274,
+      "face": "none",
+      "signature": "Just one more side before bed. The record eclipses the moon in the sleeve’s round window. Only one house still has a light on",
+      "cue": "A folded corner of the square blue sleeve reveals the gold label and spindle hole",
+      "revision": "A fingerprint on the label looked like a lock. A diver left a flag over water at sixteen pixels. A bent keyboard repeated the accordion. A snail racing for a record lost its feelers in the checks, and we already had one in a shoe. A beet with grooves made a good root and a poor disc. Pulling a record through the sleeve left a crescent in its paper window. The first horizontal pull suggested eyes. A rounded notch seemed to bring the label in front of the paper. A slanted jacket read as a price tag. Fold a corner down to mark a favorite instead. Center the spindle hole on a single pixel and raise the roofline out of the dark. At sixteen double the width of the lavender rim and land the edges of the paper on whole pixels. Save the last light in the village for the larger sizes.",
+      "concepts": [
+        "Dive off the label",
+        "Set a land speed record",
+        "Dig up a fresh beet",
+        "Play through the night"
+      ],
+      "maskable_scale": 0.662,
+      "background": "#FFF3DB",
+      "reviewed_16_rgba_sha256": "23f7bc40ec2b30a4e1976090faf8ecd15946a5574b69908a0bfd270766c11198"
+    },
+    {
+      "id": "build-crate",
+      "date": "2027-01-01",
+      "original_sha256": "4b42e36e40aa233ed693ed4780e71bb00060469850aa24b29aabd1581d464d30",
+      "author": "Codex",
+      "judge": "Claude Code (Opus)",
+      "technique": "flat-geometric",
+      "device": "physical-contrast",
+      "lens": "encounter",
+      "personality": [
+        "brisk",
+        "watchful",
+        "sturdy"
+      ],
+      "palette": [
+        "#DC802F",
+        "#EE932B",
+        "#FFE9A7",
+        "#316EAB",
+        "#F2152B",
+        "#52A3D8",
+        "#16786E",
+        "#41D8A0"
+      ],
+      "iterations": 37,
+      "face": "natural",
+      "signature": "While a woodpecker drills into the lid of a pine crate, the worm slips out through a knot at the bottom",
+      "cue": "Two crossed battens stand out over the boards of a wooden crate under a slatted lid",
+      "revision": "Several independent sketches grew leaves from the same brace. A flat plank became a letter Z. Turn a corner toward the viewer, cross two battens and ask a woodpecker to inspect the timber. A second reader saw a sandwich. Add corner posts, open the shadows between the battens and line the bill up with the knot. Give the bird claws that grip the corner post and lift its white wing bar clear of the tail. An orange box with a crest gave away too little of the bird. Tip the beak deeper into the knot and keep the cream cheek at the smallest size. On the whole wall the blue of the back went dark. Lighten the outer feathers, keep the white stripe at sixteen and let a worm escape unnoticed at the other end.",
+      "concepts": [
+        "Sprout a branch",
+        "Pry up the lid",
+        "Leave a fingerprint in the grain",
+        "Knock on a knot"
+      ],
+      "maskable_scale": 0.722,
+      "background": "#FFF7E3",
+      "reviewed_16_rgba_sha256": "6c81084486453bc8ec180d6d640ad65a161f8fb8d3b65a679a7923c51808db49"
+    }
+  ],
+  "kept": [
+    {
+      "id": "catnap-focus",
+      "author": "snowyukitty",
+      "judge": "Claude Code (Opus)",
+      "face": "expressive",
+      "source_sha256": "5b4e009dbae66d2cf10972ada0f5010adda39d16820d98917e4d4094a45e17e8",
+      "reason": "A single shut eye and the dark curve of the tail settle low on mint. The tiny view keeps the same quiet curl even when the paw disappears.",
+      "contract_sha256": "dde10723fb7a417e5fe09bb52901337e172b579f54d8dde1a199d37f58ca7369"
+    },
+    {
+      "id": "koi-return",
+      "author": "snowyukitty",
+      "judge": "Claude Code (Opus)",
+      "face": "natural",
+      "source_sha256": "2fa927b17192453149ef19a650600fb4e423791d76561694e1e9c23ec4407b2e",
+      "reason": "The forked tail, round eye and broken bands make the upstream fish readable in one glance. The ivory field keeps that rhythm on both grounds.",
+      "contract_sha256": "62b0e0e8332a20eb3dc90c5f1562f00d7873289a405f0ec75c98814e585e4068"
+    },
+    {
+      "id": "quiet-hero",
+      "author": "snowyukitty",
+      "judge": "Claude Code (Opus)",
+      "face": "expressive",
+      "source_sha256": "113e0ec887dca49db7a99daf1a18b596851eaacdf1dcc299b8d1db0d9c56d0d0",
+      "reason": "One dark stroke inside the gold opening suggests a watchful face. The high collar and sharp crest hold that guarded posture on both grounds.",
+      "contract_sha256": "1b9f81c311d4984ada14eac8835e60d84add08921d5283c61ee119ecaddd90c8"
+    },
+    {
+      "id": "boss-helm",
+      "author": "snowyukitty",
+      "judge": "Claude Code (Opus)",
+      "face": "expressive",
+      "source_sha256": "b3381c6470e44eb16fdb3e7ed78ef17ddc71c5a3fa566d144f9358c33d2b4f86",
+      "reason": "The ridges of the steel brow turn a pair of red slits into a stare. Even when the rim sinks into the dark tile, the uneven horns and the hot fracture remain.",
+      "contract_sha256": "86fa8dcfed90b7205038437c80ab0c7d35386a753e2389a9928cb8965753f95d"
+    },
+    {
+      "id": "folded-map-folio",
+      "author": "snowyukitty",
+      "judge": "Claude Code (Opus)",
+      "face": "none",
+      "source_sha256": "f1015edb6259c0c5f4732c52085d91a5d7a5b447f13667a4818d966332ea1aec",
+      "reason": "Light and shade on two mint panels do the work of a whole landscape. The fold holds at 16 pixels and the coral strip reads as one place to resume.",
+      "contract_sha256": "f35bdd97fdf567b57979164b4d26f9223caea6c4a553482fcba438805ce41ac5"
+    },
+    {
+      "id": "kalimba-bridge",
+      "author": "snowyukitty",
+      "judge": "Claude Code (Opus)",
+      "face": "none",
+      "source_sha256": "258889b34e3df1221b0d0039ff051a57ce74b4a708ceaf56d6328a957e6ef56a",
+      "reason": "Tines of unequal length put a rhythm into a small patch of ochre. When the dark edge disappears, the alternating gaps still read as the keys of an instrument.",
+      "contract_sha256": "a0649eb163efdd2988493dece6b97ee52726c96a8d041847fba3ff882065b717"
     }
   ]
 }

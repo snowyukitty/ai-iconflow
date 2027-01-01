@@ -1,3 +1,4 @@
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
 # IconFlow project brief and deterministic build contract.
 # Relative paths are resolved from this file.
 schema_version = 1
@@ -6,32 +7,33 @@ schema_version = 1
 name = "Co-op Lock"
 master = "master.svg"
 output = "build"
-casebook = "../../casebook"
+casebook = "../../../casebook"
 
 [brief]
-app_intent = "show when an uneven team is ready to enter one shared lobby"
+app_intent = "provide a proofed visual reference for collaboration"
 user_job = "coordinate lobby readiness without scanning avatars or check marks"
 essence = "sync"
-personality = ["cooperative", "crisp", "electric"]
+personality = ["cooperative", "tactile", "playful"]
 
 [design]
-palette = ["midnight #151927", "aqua #86EFE4", "coral #F35D7A"]
+palette = ["#E43C58", "#197FB8", "#FFD442", "#F4464B", "#B6FFF7"]
 cliches = ["controller", "check mark", "two avatars", "chain links"]
-signature_device = "two unequal translucent keycaps lock around one shared opaque counter"
-device_family = "relationship-counter"
-device_detail = "landscape keycaps of different offsets share one square opening and one white skeleton"
-concept_lens = "system-object"
+signature_device = "One player presses a key before the other and their handshake closes the arch of the padlock"
+device_family = "dual-reading"
+device_detail = "Two differently colored keycaps meet under the arch of a padlock"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#151927"
-background_color = "#151927"
+theme_color = "#E43C58"
+background_color = "#FFF3E3"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.689
 
 [review]
 status = "pending"

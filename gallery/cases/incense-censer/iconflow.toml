@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for home reflection ritual"
 user_job = "begin a quiet reflection period with a physical cue"
 essence = "stillness"
-personality = ["specific", "clear", "crafted"]
+personality = ["ceremonial", "quiet", "burnished"]
 
 [design]
-palette = ["#34335B", "#25243A"]
+palette = ["#296369", "#60A17C", "#FAB85A", "#B96E2B", "#73599D"]
 cliches = ["floating smoke curls detached from a bowl"]
-signature_device = "A 202-unit crescent vent is cut directly into the lid."
-device_family = "negative-space-cut"
-device_detail = "A 202-unit crescent vent is cut directly into the lid."
-concept_lens = "specific-object"
+signature_device = "The mountain on the lid of a bronze censer makes a cloud of its own"
+device_family = "dual-reading"
+device_detail = "A ribbon of incense rises above a covered bowl with two curled handles and a flared foot"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#34335B"
-background_color = "#25243A"
+theme_color = "#296369"
+background_color = "#F2F1E7"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.799
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

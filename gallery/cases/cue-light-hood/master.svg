@@ -1,10 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="gradient-glow">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
   <title>Cue Light Hood</title>
-  <defs><radialGradient id="cue" cx="42%" cy="42%"><stop offset="0" stop-color="#FFF4E8"/><stop offset=".55" stop-color="#FF5A4F"/><stop offset="1" stop-color="#E96391"/></radialGradient><filter id="soft"><feGaussianBlur stdDeviation="30"/></filter></defs>
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <circle cx="528" cy="520" r="254" fill="#FF5A4F" opacity=".28" filter="url(#soft)"/>
-    <path fill="#191A20" fill-rule="evenodd" d="M176 250h462q222 0 222 270T638 790H176l122-164V414L176 250Zm228 160v220h220q92 0 92-110t-92-110H404Z"/>
-    <path fill="url(#cue)" d="M404 410h220q92 0 92 110t-92 110H404Z"/>
-    <path fill="#FF5A4F" d="M176 250h178l-58 164Z"/>
+  <desc>A hooded cue light goes green for a dancer. The silhouette of a tiny figure caught mid-kick hangs in the glow, just above a spot of light on the base.</desc>
+  <defs>
+    <radialGradient id="lamp">
+      <stop stop-color="#FCFFD2"/>
+      <stop offset=".5" stop-color="#B0FD7C"/>
+      <stop offset="1" stop-color="#1EDC78"/>
+    </radialGradient>
+    <radialGradient id="spill" gradientUnits="userSpaceOnUse" cx="558" cy="572" r="470">
+      <stop offset=".58" stop-color="#229569"/>
+      <stop offset="1" stop-color="#0B2442"/>
+    </radialGradient>
+    <linearGradient id="cowl" x1=".3" x2=".6" y2="1">
+      <stop stop-color="#98A5F0"/>
+      <stop offset=".45" stop-color="#4D54A6"/>
+      <stop offset="1" stop-color="#30356F"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0 8) scale(1 .977)">
+    <g data-lod="glyph mark plate">
+      <path fill="#393D85" d="M173 468L430 512L386 825H222Z"/>
+      <path fill="#757ECB" d="M210 822H638L806 897Q805 919 761 922H229Q182 919 184 902Z"/>
+      <path fill="#393D85" d="M184 892H806V929Q805 949 767 954H223Q184 952 184 924Z"/>
+      <path fill="url(#cowl)" d="M83 244L265 198L584 101L655 705L181 653Q114 640 92 571Q63 480 83 244Z"/>
+      <path fill="#393D85" d="M95 572Q321 574 578 428L585 707L202 656Q122 649 95 572Z"/>
+      <path fill="#747ACF" d="M245 184L660 116L835 208L698 674H437L218 653C155 550 137 313 245 184Z"/>
+      <path fill="url(#cowl)" d="M253 222L668 124L835 208L714 689H437L238 656C182 532 168 362 253 222Z"/>
+      <path fill="#252859" d="M855 180C655 44 400 152 373 406C352 569 459 749 644 749C819 749 936 618 916 454Z"/>
+      <circle cx="646" cy="474" r="274" fill="#0B3040"/>
+      <circle cx="646" cy="474" r="223" fill="url(#lamp)"/>
+      <path d="M297 337C339 159 486 70 734 82L812 103L955 246C978 285 949 299 917 279C792 190 533 196 389 421Z" fill="#888EFB"/>
+    </g>
+    <g data-lod="mark plate">
+      <path d="M263 343Q226 435 263 554M313 381Q293 449 320 536" stroke="#2C316A" fill="none" stroke-width="24" stroke-linecap="round"/>
+      <path d="M370 268Q499 96 715 117" stroke="#CDD5FF" fill="none" stroke-width="17" stroke-linecap="round"/>
+      <path d="M460 400Q470 367 499 345" stroke="#B5FFCB" fill="none" stroke-width="12" stroke-linecap="round"/>
+      <ellipse cx="532" cy="857" rx="145" ry="22" fill="#1EDC78"/>
+    </g>
+    <g data-lod="mark plate" transform="translate(86 -86)">
+      <g fill="#062445">
+        <path d="M485 580Q536 497 586 508Q638 533 700 601Q636 628 583 592Q545 616 485 580Z"/>
+        <path d="M580 545L491 518L424 475Q399 450 393 487Q440 554 488 572L563 600Z"/>
+        <path d="M557 550H610Q623 611 584 681L576 722Q558 743 550 720L560 645Z"/>
+        <path d="M527 557Q565 529 542 497Q514 469 565 461L580 436H606L601 471Q630 470 594 505L593 526L615 557Z"/>
+        <circle cx="597" cy="424" r="35"/>
+        <circle cx="623" cy="397" r="15"/>
+      </g>
+      <path d="M562 486Q504 493 465 427M595 483Q652 493 689 450" fill="none" stroke="#062445" stroke-width="32" stroke-linecap="round"/>
+    </g>
   </g>
 </svg>

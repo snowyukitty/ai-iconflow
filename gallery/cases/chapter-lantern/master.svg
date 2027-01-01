@@ -1,10 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="cel-shaded">
-  <title>Chapter Lantern</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M338 150h348l50 104-46 80 92 112-64 378-206 76-206-76-64-378 92-112-46-80Zm88 132-42 68 54 66-60 344 134 50 134-50-60-344 54-66-42-68Z"/>
-    <path fill="#F2B84B" d="m438 416 148 0 60 344-134 50-134-50Z"/>
-    <path fill="#D99034" d="M512 416h74l60 344-134 50Z"/>
-    <path fill="#FF5A4F" d="M586 416h120l-68 136-52-38Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>The place you left</title>
+  <desc>The base of a hurricane lantern is a book. A ribbon from between its pages becomes the wick of a small flame.</desc>
+  <defs>
+    <radialGradient id="glass" cx=".43" cy=".6" r=".61">
+      <stop stop-color="#FFFEEF"/>
+      <stop offset=".42" stop-color="#FFE389"/>
+      <stop offset=".72" stop-color="#FF962D"/>
+      <stop offset="1" stop-color="#E63722"/>
+    </radialGradient>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <path fill="none" stroke="#C78B2D" stroke-width="64" stroke-linecap="round" d="M254 349C188 162 357 60 512 60S836 162 770 349"/>
+    <path fill="none" stroke="#078982" stroke-width="89" d="M445 318C137 318 122 386 122 545Q122 783 367 786H657Q902 783 902 545C902 386 887 318 579 318"/>
+    <path fill="url(#glass)" d="M335 360H689C689 510 730 568 730 648C730 762 641 826 512 826C383 826 294 762 294 648C294 568 335 510 335 360Z"/>
+    <path fill="#126070" d="M293 433Q283 369 320 333L394 294V240Q394 218 421 218H603Q630 218 630 240V294L704 333Q741 369 731 433Z"/>
+    <path fill="#FC572C" d="M480 687C343 628 514 577 449 464C583 531 665 673 528 687Z"/>
+    <path fill="#115165" d="M350 738H786V938H350Q224 938 224 838Q224 738 350 738Z"/>
+    <path fill="#FFD894" d="M354 784H769Q749 840 769 892H354Q279 892 279 838Q279 784 354 784Z"/>
+    <path fill="#D61934" d="M455 679H569V819Q585 913 628 966L557 945L497 992Q455 897 455 817Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <path fill="#19A89E" d="M324 343H700L633 304H391Z"/>
+    <path fill="#43C7AE" d="M319 365H640V382H319ZM133 476Q146 354 307 341Q160 399 137 542Z"/>
+    <path stroke="#F5B33E" stroke-width="21" d="M429 261H467M489 261H527M549 261H587"/>
+    <path fill="#FFF7A3" d="M511 675C475 644 500 626 517 577Q575 644 511 675Z"/>
+    <path fill="#FFEEBC" d="M371 472L398 472Q348 567 364 658Q332 609 371 472Z"/>
+    <path fill="none" stroke="#CE803C" stroke-width="15" d="M365 820H429M326 856H411M600 827H754M623 866H710"/>
+    <path fill="#EC2431" d="M455 817Q492 798 569 819Q585 913 628 966L557 945L497 992Q455 897 455 817Z"/>
+    <path fill="#AB571E" d="M401 697H623V738H401Z"/>
   </g>
 </svg>

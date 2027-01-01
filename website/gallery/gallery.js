@@ -19,19 +19,23 @@ const cards = [...grid.querySelectorAll('[data-case-id]')];
 const empty = document.querySelector('[data-gallery-empty]');
 const views = document.querySelector('[data-gallery-views]');
 
+const fold = (text) => text.toLocaleLowerCase(document.documentElement.lang)
+  .normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC');
+
 const render = () => {
-  const query = search.value.trim().toLocaleLowerCase();
+  const query = fold(search.value.trim());
   let count = 0;
   cards.forEach((element) => {
     const matchesWorld = !worldFilter.value || element.dataset.world === worldFilter.value;
     const matchesTechnique = !techniqueFilter.value || element.dataset.technique === techniqueFilter.value;
-    const haystack = `${element.textContent} ${element.querySelector('.gallery-art img[data-color]').alt}`.toLocaleLowerCase();
-    const matchesQuery = !query || haystack.includes(query);
+    const matchesQuery = !query || element.dataset.search.includes(query);
     element.hidden = !(matchesWorld && matchesTechnique && matchesQuery) || (comparing() && !element.dataset.original);
     if (!element.hidden) count += 1;
   });
   empty.hidden = count !== 0;
-  status.textContent = comparing() ? `Showing ${count} ${count === 1 ? 'redraw' : 'redraws'} · August on the left` : `Showing ${count} of ${cases.length} proofed cases`;
+  const labels = status.dataset;
+  const format = comparing() ? (count === 1 ? labels.labelSingle : labels.labelRedraws) : labels.labelCount;
+  status.textContent = format.replace('{count}', count).replace('{total}', cases.length);
 };
 
 // Keep the first drawing in sight when a new grid density changes the page height.
@@ -58,11 +62,16 @@ views.addEventListener('click', (event) => {
     if (comparing() && element.dataset.original && !element.querySelector('.gallery-original')) {
       const original = document.createElement('img');
       original.className = 'gallery-original';
-      original.alt = 'August drawing of ' + image.alt;
+      original.alt = detail.dataset.labelOriginal + ' · ' + image.alt;
       original.loading = 'lazy';
       original.src = element.dataset.thumb;
       original.width = original.height = 96;
       image.closest('.gallery-art').prepend(original);
+      // The August tab icon is its own approved raster, not the vector at CSS size.
+      const pair = element.querySelector('.gallery-today').cloneNode(true);
+      pair.className = 'gallery-august';
+      for (const icon of pair.querySelectorAll('img')) icon.src = element.dataset.august;
+      element.querySelector('.gallery-native').prepend(pair);
     }
     const size = mode === 'native' ? 16 : mode === 'silhouette' ? 128 : 112;
     image.width = size;
@@ -91,38 +100,63 @@ document.querySelector('[data-compare]').addEventListener('click', () => startVi
 
 const renderFilters = () => {
   for (const [field, select] of [['world', worldFilter], ['technique', techniqueFilter]]) {
-    const values = [...new Set(cases.map((item) => item[field]))].sort();
-    for (const value of values) {
-      const count = cases.filter((item) => item[field] === value).length;
-      select.add(new Option(`${value} (${count})`, value));
+    const options = new Map();
+    for (const item of cases) {
+      const id = item[field];
+      if (!options.has(id)) {
+        const selector = field === 'world' ? '.gallery-coordinate span' : '.gallery-style';
+        const label = cardFor(item.id).querySelector(selector).textContent;
+        options.set(id, { label, count: 0 });
+      }
+      options.get(id).count += 1;
+    }
+    const collator = new Intl.Collator(document.documentElement.lang);
+    const sorted = [...options].sort(([, a], [, b]) => collator.compare(a.label, b.label));
+    for (const [value, { label, count }] of sorted) {
+      select.add(new Option(`${label} (${count})`, value));
     }
   }
 };
 
+// The cards are the source of localized readings. Keep the linked evidence,
+// case titles, preset names and hashes identical across languages.
 const openCase = (item) => {
-  const original = cardFor(item.id).dataset.original;
+  const card = cardFor(item.id);
+  const original = card.dataset.original;
+  const noun = escapeHtml(card.querySelector('.gallery-art img[data-color]').alt);
+  const reading = (selector) => escapeHtml(card.querySelector(selector).textContent);
+  const ui = (key) => escapeHtml(detail.dataset[key]
+    .replace('{title}', () => item.title)
+    .replace('{number}', String(item.number).padStart(3, '0')));
   const first = original ? `<a class="case-first" href="${escapeHtml(original)}">
-    <img src="${escapeHtml(cardFor(item.id).dataset.thumb)}" width="88" height="88" alt="">
-    <span>August original ↗</span></a>` : '';
+    <img src="${escapeHtml(card.dataset.thumb)}" width="88" height="88" alt="">
+    <span>${ui('labelOriginal')} ↗</span></a>` : '';
+  dialog.querySelector('.case-pixel-proof').innerHTML = `
+    <span>${ui('labelProof')}</span>
+    <img src="${assetUrl(item, 'native')}" width="16" height="16" alt="${ui('labelRender')}">
+    <img class="on-dark" src="${assetUrl(item, 'native')}" width="16" height="16" alt="">`;
   detail.innerHTML = `
     <article class="case-detail">
       <div class="case-detail-art">
-        <p>Editable SVG · displayed as vector</p>
-        <img class="case-vector" src="${assetUrl(item, 'svg')}" width="256" height="256" alt="${escapeHtml(item.noun)}">
-        <div class="case-pixel-proof"><span>Actual 16×16</span><img src="${assetUrl(item, 'native')}" width="16" height="16" alt="Exact native render of ${escapeHtml(item.title)}"><img class="on-dark" src="${assetUrl(item, 'native')}" width="16" height="16" alt=""></div>
-        <figure><img src="${assetUrl(item, 'silhouette')}" width="128" height="128" alt="${escapeHtml(item.title)} silhouette"><figcaption>128px silhouette · shown at 1:1</figcaption></figure>
+        <p>${ui('labelVector')}</p>
+        <img class="case-vector" src="${assetUrl(item, 'svg')}" width="256" height="256" alt="${noun}">
+        ${first}
+        <figure><img src="${assetUrl(item, 'silhouette')}" width="128" height="128" alt="${ui('labelShape')}"><figcaption>${ui('labelScale')}</figcaption></figure>
       </div>
       <div class="case-detail-copy">
-        <p class="section-kicker">Case ${String(item.number).padStart(3, '0')} · ${escapeHtml(item.world)} / ${escapeHtml(item.technique)}</p>
-        <h2 id="case-dialog-title">${escapeHtml(item.title)}</h2>
-        <p class="case-detail-job">${escapeHtml(item.user_job)}</p>
-        <dl><div><dt>Noun</dt><dd>${escapeHtml(item.noun)}</dd></div><div><dt>Essence</dt><dd>${escapeHtml(item.essence)}</dd></div><div><dt>Avoided</dt><dd>${escapeHtml(item.cliche)}</dd></div><div><dt>Signature</dt><dd>${escapeHtml(item.signature)}</dd></div></dl>
-        ${first}
-        <div class="case-links"><a href="${escapeHtml(item.assets.svg)}">SVG source</a><a href="${escapeHtml(item.assets.proof)}">128px proof</a><a href="${escapeHtml(item.assets.receipt)}">Receipt</a><a href="${escapeHtml(item.assets.case)}">Case record</a></div>
+        <p class="section-kicker">${ui('labelCase')} · ${reading('.gallery-coordinate span')}</p>
+        <h2 id="case-dialog-title" lang="en" translate="no">${escapeHtml(item.title)}</h2>
+        <p class="case-detail-job">${reading('.gallery-job')}</p>
+        <dl><div><dt>${ui('labelSubject')}</dt><dd>${noun}</dd></div><div><dt>${ui('labelEssence')}</dt><dd>${escapeHtml(card.dataset.labelEssence)}</dd></div><div><dt>${ui('labelAvoided')}</dt><dd>${escapeHtml(card.dataset.labelAvoided)}</dd></div><div><dt>${ui('labelDevice')}</dt><dd>${reading('.gallery-device')}</dd></div></dl>
+        <a class="case-starter" href="../how-icons-are-made/#starter-${encodeURIComponent(item.technique)}">
+          <span>${reading('.gallery-style')} →</span>
+          <code translate="no">iconflow new ${escapeHtml(item.technique)}</code>
+        </a>
+        <div class="case-links"><a href="${assetUrl(item, 'svg')}">${ui('labelSvg')}</a><a href="${assetUrl(item, 'proof')}">${ui('labelPng')}</a><a href="${assetUrl(item, 'receipt')}">${ui('labelReceipt')}</a><a href="${assetUrl(item, 'case')}">${ui('labelRecord')}</a></div>
       </div>
     </article>`;
   dialog.showModal();
-  dialog.scrollTop = 0;
+  detail.scrollTop = 0;
 };
 
 worldFilter.addEventListener('change', render);
@@ -167,6 +201,13 @@ fetch('/assets/gallery/catalog.json?v=' + grid.dataset.edition)
     if (catalog.case_count !== 100 || catalog.cases.length !== 100) throw new Error('catalog is not the 100-case edition');
     if (!catalog.cases.every((entry) => cardFor(entry.id))) throw new Error('catalog IDs differ from page');
     cases = catalog.cases;
+    for (const item of cases) {
+      const card = cardFor(item.id);
+      card.dataset.search = fold([
+        card.textContent, card.querySelector('.gallery-art img[data-color]').alt,
+        card.dataset.labelEssence, item.world, item.technique, item.noun, item.user_job, item.essence, item.signature,
+      ].join(' '));
+    }
     document.querySelector('[data-gallery-controls]').hidden = false;
     views.hidden = false;
     document.querySelector('[data-compare]').hidden = false;
@@ -175,6 +216,6 @@ fetch('/assets/gallery/catalog.json?v=' + grid.dataset.edition)
   })
   .catch((error) => {
     grid.setAttribute('aria-busy', 'false');
-    status.textContent = 'Showing 100 cases. You can still open the case records while previews are unavailable.';
+    status.textContent = status.dataset.labelFallback;
     console.warn('Gallery enhancement unavailable:', error.message);
   });

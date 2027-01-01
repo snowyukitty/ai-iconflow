@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for repair ritual"
 user_job = "mark repair as a valued continuation rather than damage"
 essence = "renewal"
-personality = ["specific", "clear", "crafted"]
+personality = ["mended", "tender", "flowering"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#834875", "#B55D75", "#E8A290", "#FFC921", "#93B43E"]
 cliches = ["a sparkle over a perfect bowl"]
-signature_device = "A 142-unit coral repair plane crosses the rim and body as one broad shard."
-device_family = "object-silhouette"
-device_detail = "A 142-unit coral repair plane crosses the rim and body as one broad shard."
-concept_lens = "specific-object"
+signature_device = "A seam of gold climbs the side of a repaired tea bowl and joins the branches of a flowering plum, with one petal afloat in the tea"
+device_family = "dual-reading"
+device_detail = "Two uneven pieces of glaze meet along a branching stroke of gold between the rim and the foot"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#834875"
+background_color = "#FFF6E2"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.76
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

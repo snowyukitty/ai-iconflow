@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "389a087a80dab2cc288cdb37762d53db95013157d2977a846d3838b82358aadb",
-  "contract_sha256": "bcb058d6d53c9bc31543bc1407bd531c1a1b2b4c4348efb64df217bc5e0cb960",
+  "source_sha256": "f0965bfbc218de1ce6f8e3fbccd062f68e903d73284878afcb8a22bb91bf5b48",
+  "contract_sha256": "0096db4ca5bf10313a2f5f77ac77ae5ad0bd7e9f593547066cedd53e065653a1",
   "project": "Library Date Stamp",
   "user_job": "circulate shared books through a visible borrowing ritual",
   "essence": "circulation",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 160-unit coral ink face offsets the heavy stamp foot.",
+  "personality": "forceful, familiar, resonant",
+  "signature_device": "A librarian stamps a book so firmly that the red impression reaches the back cover, a little fainter with each page",
   "cliches": [
     "an open book or reading glasses"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#5954AC",
+    "background_color": "#FFF8DE",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.757
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "e01f987abe1cbc61ae4cb2452457f225d9f7e428cd56e5c615cfb2460963f727",
+    "artifact_digest": "52d2197427844684727b8734fe233c3cca403b3242e09aaedec2ac7ee3a5a8d7",
+    "provenance_digest": "62e683664395ceb445a1a0901ca55453db0d0cb5af5d1827cc0409e5c3e65b39",
+    "files": {
+      "favicon.svg": {
+        "content": "f0965bfbc218de1ce6f8e3fbccd062f68e903d73284878afcb8a22bb91bf5b48",
+        "sha256": "28dbcdd6c054827df4111b14a1557dfb98e85c0765ee8e803b8e89d7fa58d1bf"
+      },
+      "favicon.ico": {
+        "content": "d5181fb2f1fe723578b9e155345fdbc2c2e77c5c5bfbc6a87e1dae9ae7c8b455",
+        "sha256": "27b5a901b65553c1f6f6f686951fb5977e9b552813d85eb2dbdb6097ea06d371"
+      },
+      "apple-touch-icon.png": {
+        "content": "4dd50d56376e7b496ac5f4ab5179b938fc56ca47bf483e642648baf07a79226f",
+        "sha256": "fcd2b5f98c1daad8ee01f10e5ba4ece3e012b358eb9982bbd6fe2e3cf90e344b"
+      },
+      "icon-192.png": {
+        "content": "c59063bb048669d16bc32e5a9a2de1fe27175e79e30e29339baa8173baf6b0b8",
+        "sha256": "ae572119ae260e993ae0c74d204c88fbe3068288061c5e808ba5e7d40393bfe8"
+      },
+      "icon-512.png": {
+        "content": "20374b6311b8664ffc7ef29bcc6e347a8978238bb1e94b9638dcb6c37ca25850",
+        "sha256": "e05be9f16c08cf0a0fa50ed135483d7f38957d0feec595c5ce88ef37981958f1"
+      },
+      "icon-512-maskable.png": {
+        "content": "71b9e1d1404dda251718b384d1a80f0f0c0e349b1ad58cec7e42325df96c0771",
+        "sha256": "68f7cea310df3f51e4a4bd739fbab2db94ec9e5ad0101afeb56c4abfaf09a3e4"
+      },
+      "site.webmanifest": {
+        "content": "48949ff7643d71c936cbe67fe515d6ff151bc89be4eeaac4d9f7c55195bf7fc9",
+        "sha256": "fa520f32c336157763d4377d37ff62c32cd6d0b5b20013785833ae167a9b2d5e"
+      },
+      "favicon-head.html": {
+        "content": "42e2708075f38e37c11c8175258666328a68f122886740c235b4186d1e471589",
+        "sha256": "1b86635d183bafbba6c0cd4b7aeabab6243d6edc4074477369ec91af7f74405a"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Craft is the weakest axis, and removing the bottom pink semicircle keeps red ink inside the pages.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Actual 16px shows the red stamp, blue book and orange ribbon clearly on white and charcoal.",
+    "distinctiveness": "The knobbed stamp, curved spine and forked ribbon escape generic shapes, revealing three date wheels and bleeding page ink.",
+    "balance": "The mark clears square and round crops inside the safe ring, leaving tighter margin under the lower ribbon tip.",
+    "color": "Crimson, indigo, tan and orange separate well on white and near-black, softening slightly at the dark neck.",
+    "scalability": "The same stamp and book hold across rungs as date wheels, sheen and scallops enter larger sizes.",
+    "craft": "Curves and joins stay crisp, with pinched page voids under red scallops and an abrupt pink semicircle on the blue cover."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T08:35:06+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "93460772af7300aaaebe61a6d3a76e01a7410e39cf138454efc49cfaf779bed9",
+    "ladder_sha256": "23bd890c81413242a5d40ef523257666a0f294fa946181a219b8b25d6675808c",
+    "targets_sha256": "626c461dabc5eef8380e5a89470fe44fb9ec1f78a3eb09d5aec0080ba4af4fa3"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "b2e9824610999e189f191d4f01ff20926760188ea0229428bb8517688613414d",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "4709c65dfdf174077413d3230c537020375c2f8e6b0b9f73412d487afed89fcf",
-  "contract_sha256": "69b43a38324d194355d6ea1c4e846a90b03f1035758e827ef7baa96ff755fb05",
+  "source_sha256": "2bf234cd83fa55f33771c97fb209152e2f1dc0a34142d9a5e1d66e72ddde3861",
+  "contract_sha256": "7e574bd6ed1da3b857f62d5a7e83ba7932fd86567aea0f7eb448b0705acc0377",
   "project": "Herbal sachet",
   "user_job": "soothe",
   "essence": "calm",
-  "personality": "specific, clear, crafted",
-  "signature_device": "folded top notch",
+  "personality": "delicate, fragrant, restful",
+  "signature_device": "A lavender sprig too long for its sachet turns vivid where it slips out of the gauze",
   "cliches": [
     "generic droplet"
   ],
@@ -15,14 +15,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#3C5A45",
-    "background_color": "#E4B550",
+    "theme_color": "#318279",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.65
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "d63d1de010789c6197a830513ab49732eaff3725b3186d48618060ac1a4950e8",
+    "artifact_digest": "5e6f91ab365395bde088b0fa55a96f8cc0dd4e8a941ef80cf97c377c040724a8",
+    "provenance_digest": "c50cb478707acada1b587fe2c5a8ef5b716c5aa0a5eeb2f9c3afa735fd3d5f13",
+    "files": {
+      "favicon.svg": {
+        "content": "2bf234cd83fa55f33771c97fb209152e2f1dc0a34142d9a5e1d66e72ddde3861",
+        "sha256": "40b4f88d1acec1727331ef2e03743a39ee9de29d50cb5a46372c444c6af06a32"
+      },
+      "favicon.ico": {
+        "content": "d40316e40dfa6a890e9b66332f0a02b523f2c611b5b217235c4b37e3404a0db7",
+        "sha256": "5d042d3f8e363b2ffe21071236c42a448f69f157b920c49b478410bcae87dec6"
+      },
+      "apple-touch-icon.png": {
+        "content": "5cdbdc330c677778fcf152c11b304852d9e3e07829983160fbc4ff12771484f0",
+        "sha256": "471067b5072455dbb926bec6be8e312087312145288f394681918a2d4808359e"
+      },
+      "icon-192.png": {
+        "content": "63e9d4687202f666fbc0921240e9dc7a3e4d73f5b7a6c0cd19d0f3a2fadac2ac",
+        "sha256": "8ca3e4a6db38db1e0304367cee0fdc2bd6878a3dda125ecca0e6ef99e592d827"
+      },
+      "icon-512.png": {
+        "content": "5a8ee2067887c7b3d3e3609fe63822315bda1e2da713ff93b265fe3b425f894f",
+        "sha256": "88f83a17dc87b9c8120db1b0260a5054c0ab2f18ef7c53cc9a229749c529a5f0"
+      },
+      "icon-512-maskable.png": {
+        "content": "54ecfd10d2be3ec79bf75048213ebe455022c2b64f13df6ad37461913b1cbbbc",
+        "sha256": "a6b2d45b55be6e941993899e85f6718651e048babee4925c618d43e4cee8b781"
+      },
+      "site.webmanifest": {
+        "content": "a957e1c250df9c0b032cd2b6923e288c00dd37ad1e5b84ec5e29f3e5df11707a",
+        "sha256": "95354dcff964fa7d08b6e8c1cdeb2054fc66744cef34df449bc0ab65d3c024c8"
+      },
+      "favicon-head.html": {
+        "content": "72b39cf77103ec1068983686a25d64b3777129692a3c5b47afb5827e0deae729",
+        "sha256": "2e8cad3a34bff5a4c8c7a445d6017c789488b2c8915915d92c10a30d339d7f55"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +78,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is the softest 4 because the leaf shadow becomes mottling at 16. The decisive change is the tied neck and purple sprig replacing the old flat green jar shape.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At native 16 the pinched neck, red tie and round belly read as a pouch on both grounds.",
+    "distinctiveness": "The purple lavender spray breaks the bag outline, and a leaf shadow inside the cloth appears second.",
+    "balance": "The heavy belly steadies the right-leaning sprig, and both stay inside the safe circle.",
+    "color": "Mint cloth and crimson tie hold on both grounds, while the purple sprig darkens on charcoal.",
+    "scalability": "Pouch, tie and sprig remain at every rung as stitches and separate buds drop away.",
+    "craft": "Cloth folds and the knot are clean, though small mauve flecks on the belly resemble stains."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T01:38:02+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "80b575b5781d8ea3e5a20a5352e158e89fd5b438c912b2379fdcc58738cb0bb6",
+    "ladder_sha256": "efaebc73581afd4d44a20f5fb9da54ed22ea2635bbb6dd3d92ce0adb09c5bba0",
+    "targets_sha256": "5ff0996da3a3beef7ce2439ce1fb2de1f9e91ec36ae3efaeb09365f8881b2477"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "45f4c0a3e2f30f2018946bd97808f30407f1c2df51368ca0cea40996d25166d6",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

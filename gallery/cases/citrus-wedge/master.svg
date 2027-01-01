@@ -1,1 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Citrus wedge</title><path fill="#E19A2D" d="M176 744A410 410 0 0 1 820 260L176 744Z"/><path fill="#F4D36A" d="M224 688A344 344 0 0 1 744 298L224 688Zm171-38 50 16 56-48-40-32-66 64Zm130-101 42 31 64-52-36-35-70 56Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>One Sip</title>
+  <desc>The juice from one segment in a lime wedge is halfway up a red straw and the empty space behind it is marked off like a measuring glass.</desc>
+  <g transform="rotate(12 512 512)">
+    <g data-lod="glyph mark plate">
+      <path fill="#008948" d="M64 512A448 448 0 0 0 960 512Z"/>
+      <path fill="#F8F19B" d="M148 512A364 364 0 0 0 876 512Z"/>
+      <path fill="#EFFFA6" stroke="#EFFFA6" stroke-width="24" stroke-linejoin="round" d="M474.6 524L200.2 524A312 312 0 0 0 321 758.8Z"/>
+      <path fill="#82BD06" stroke="#82BD06" stroke-width="24" stroke-linejoin="round" d="M512 596L630.2 800.8A312 312 0 0 1 393.8 800.8Z"/>
+      <path fill="#82BD06" stroke="#82BD06" stroke-width="24" stroke-linejoin="round" d="M567.4 524L823.8 524A312 312 0 0 1 703 758.8Z"/>
+      <path fill="none" stroke="#BD153F" stroke-width="108" stroke-linejoin="round" d="M330 664L492 226L744 132"/>
+      <g data-lod="mark plate">
+        <path fill="none" stroke="#FEE5CD" stroke-width="66" stroke-linecap="round" d="M330 664L462 311"/>
+        <path fill="none" stroke="#80BA00" stroke-width="66" stroke-linecap="round" d="M330 664L428 407"/>
+        <circle fill="#F4FB92" cx="423" cy="454" r="11"/>
+        <circle fill="#F8FCC2" cx="380" cy="520" r="16"/>
+      </g>
+      <path fill="#82BD06" stroke="#82BD06" stroke-width="24" stroke-linejoin="round" d="M408.9 625.97L238.53 662.19A312 312 0 0 0 321 758.8Z"/>
+    </g>
+    <g data-lod="mark plate">
+      <path fill="none" stroke="#59B303" stroke-width="20" stroke-linecap="round" d="M114 618.6A412 412 0 0 0 476.1 922.4"/>
+      <ellipse fill="#930530" transform="rotate(-20.5 744 132)" cx="744" cy="132" rx="18" ry="54"/>
+      <path stroke="#FFB28D" stroke-width="12" fill="none" d="M443 267L481 201M465 267L506 193M490 264L530 186"/>
+      <path fill="#E5FF82" d="M512 647Q552 707 509 792Q477 718 512 647ZM475 717Q492 777 445 791Q437 758 475 717ZM551 710Q581 728 587 789Q548 785 551 710ZM633 551Q736 528 796 591Q685 586 633 551ZM680 590Q742 593 760 654Q715 655 680 590ZM627 590Q703 638 704 702Q660 684 627 590Z"/>
+      <path fill="none" stroke="#6DAB00" stroke-width="14" stroke-linecap="round" d="M213 553L270 541M223 588L253 582M237 621L274 613"/>
+    </g>
+  </g>
+</svg>

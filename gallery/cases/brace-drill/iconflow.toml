@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for manual woodworking"
 user_job = "bore a controlled hole without electricity"
 essence = "leverage"
-personality = ["specific", "clear", "crafted"]
+personality = ["patient", "sharp", "purposeful"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#527D99", "#FF6D27", "#F5C04F"]
 cliches = ["a power-drill silhouette"]
-signature_device = "A 190-unit coral crank grip interrupts the large C frame."
-device_family = "object-silhouette"
-device_detail = "A 190-unit coral crank grip interrupts the large C frame."
-concept_lens = "specific-object"
+signature_device = "As one curl of wood comes up the screw tip gives the signal to stop by just peeping through the underside"
+device_family = "path-relationship"
+device_detail = "A round palm pad and a twist bit line up at either end of a deep side crank"
+concept_lens = "mechanism"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#527D99"
+background_color = "#FFF5E3"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.75
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

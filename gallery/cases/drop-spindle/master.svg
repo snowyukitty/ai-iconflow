@@ -1,5 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Drop spindle</title><desc>A vertical drop spindle with one asymmetrical whorl sector.</desc>
-  <path d="M468 96h88v264l190 172-190 172v224h-88V704L278 532l190-172V96Z" fill="#25243A"/>
-  <path d="M512 360 746 532 512 578Z" fill="#F05D52"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Changing hands</title>
+  <desc>A length of yarn unwinds from a bottom-whorl spindle. It takes one last turn around the shaft before it slips away.</desc>
+  <g data-lod="glyph mark plate">
+    <g transform="translate(88 23) rotate(-5 540 510) scale(.903 .877)">
+      <path d="M505 64Q553 19 626 64L625 1077Q579 1100 502 1077Z" fill="#B46528"/>
+      <path d="M505 64Q531 40 553 46V1085L502 1077Z" fill="#EC9244"/>
+      <path fill="#935227" d="M188 757H906V849C905 944 188 944 188 849Z"/>
+      <ellipse fill="#DC8C3D" cx="547" cy="757" rx="359" ry="79"/>
+      <g>
+        <path fill="#841B58" d="M555 292C705 292 872 404 864 556Q857 722 600 788C439 797 281 686 269 567C259 458 391 292 555 292Z"/>
+        <path fill="#D1447A" d="M397 345Q479 431 840 492L840 601Q528 588 316 426Q346 381 397 345Z M287 602Q547 688 733 703L615 779Q380 758 287 602Z"/>
+        <path fill="#F97FA9" d="M353 680Q482 415 716 341Q763 361 804 411Q586 490 413 726Z"/>
+        <path fill="#FFC1CA" d="M287 603Q586 491 818 429Q848 458 855 537Q687 579 381 705Q325 673 287 603Z"/>
+        <path fill="#D52464" d="M438 734Q704 682 863 554Q849 610 785 675Q656 778 559 772Z"/>
+        <path data-lod="mark plate" d="M578 414Q625 365 683 355 M528 565Q701 496 796 467 M661 703Q737 676 802 608" fill="none" stroke="#B63468" stroke-width="16" stroke-linecap="round"/>
+      </g>
+      <path fill="#F6256A" d="M54 684Q1 525 57 388Q119 216 357 157C450 141 684 93 698 190C723 355 414 298 414 442C405 529 549 584 590 675Q707 666 838 583Q710 721 539 755Q505 648 406 557C260 434 362 321 500 281Q686 224 623 196C569 168 351 235 296 252C33 335 137 582 131 684C127 726 69 723 54 684Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate" transform="translate(88 23) rotate(-5 540 510) scale(.903 .877)" fill="none" stroke-linecap="round">
+    <path d="M102 385Q140 278 278 224M529 161Q631 139 661 174M621 269Q588 300 505 314M392 482Q403 514 482 580" stroke="#FA7795" stroke-width="16"/>
+  </g>
+  <g data-lod="mark plate" transform="translate(88 23) rotate(-5 540 510) scale(.903 .877)" fill="none" stroke-linecap="round">
+    <path d="M218 836Q338 896 662 884M768 873L830 860" stroke="#CD722C" stroke-width="17"/>
+    <path d="M215 753Q236 737 269 736" stroke="#FFE096" stroke-width="15"/>
+  </g>
 </svg>

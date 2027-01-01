@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "2b412404ad77c36261ea2725a67634aefa4ea74f9bb1110d0dcd1913b86cd5e5",
-  "contract_sha256": "2de3d403671ce9d33966b4c5dac13f06a1b90908c59784cb4df60cbb59b5d3f9",
+  "source_sha256": "54191962f50dd3c8e9c95dbccb93d28a86bf083ceee5647fa76c87315eee8f26",
+  "contract_sha256": "38e94ee3291e42326967fc8998a7fe8fe0656959a9b222f60c113beb8401c324",
   "project": "CNC Collet",
   "user_job": "match a cutting bit to the correct holding setup",
   "essence": "hold",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one jaw is shortened into an unmistakable release bay",
+  "personality": "precise, steady, forceful",
+  "signature_device": "A slotted steel collet holds the cutter perfectly still on its axis while chips of brass fly out in all directions",
   "cliches": [
     "gear",
     "wrench",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#5177E8",
+    "theme_color": "#8FB6D8",
+    "background_color": "#FFF6E2",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.787
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "4e2c6ce24956a1cfc1f7cc2cfd4780a34a3f45b0ab1a63890e42b3f529640381",
+    "artifact_digest": "0753f2838c253c5e02d392365a4263a321bd01adcce4ed33b1fdbe206f88d44a",
+    "provenance_digest": "754878eb99217d9fe0d0cc33da196c4cba242500bf068847667399831ca8cab6",
+    "files": {
+      "favicon.svg": {
+        "content": "54191962f50dd3c8e9c95dbccb93d28a86bf083ceee5647fa76c87315eee8f26",
+        "sha256": "d1ae3693cb3a4f2bb3ad0c6f9e384496db860288ed71e7d946101883ae0ade1b"
+      },
+      "favicon.ico": {
+        "content": "800325a1999fe201a27294b77b524c67e12a6ff841c4809c5f3de44a906db470",
+        "sha256": "2c8eb4be9b04ee50ffe424f41e38ed1f87bcd5a83bc8300b652bb5a6949c0341"
+      },
+      "apple-touch-icon.png": {
+        "content": "2560f229af27f9055576675730eb6a5055b277a7cf279f55104f168e81ab9653",
+        "sha256": "de5b1b696fb3c8f691d018739e761922ea71864a79d91e0dbe670fe4f7da2c78"
+      },
+      "icon-192.png": {
+        "content": "05ce49598399fec9904f0ec72e076612f91e0c7360f8bfbfecb26daf1d382d01",
+        "sha256": "0af24f9f02f14e6cb858e8694f47b281eafe9efbe40fd6b210e90f15345a9828"
+      },
+      "icon-512.png": {
+        "content": "7bdc0c8ac2aa4c8f70796fe9001aecf84a5510ba6ff40223b31bb9a7934f26c3",
+        "sha256": "e9a54eeecc34738506d2dea73fb5d5009589fd46c5c8565b524e78c9c59c72c6"
+      },
+      "icon-512-maskable.png": {
+        "content": "c9ee44b955fbc4aedc580f83e4f490f6410bc99533d81ebef91cceed45facf93",
+        "sha256": "4441ae814dfb2224df85079914b579177ac88a526a4df1f6141cc77e954c40a8"
+      },
+      "site.webmanifest": {
+        "content": "1a7da24094c7c54d6b1945552c389c31c0d3b9b3e771bff462d00d37c6fd738e",
+        "sha256": "0afc1805bc13bd617376cc9a97027b03b8e8d17756468ef9daab9890aed85e8b"
+      },
+      "favicon-head.html": {
+        "content": "9ee638c11ec108833aef5ed0083b8686596d680b0842278f436d37e4af562c11",
+        "sha256": "52ac1ac08d3c51ac24069331ae89bd140136b5e0ea2ab12d785059575a5d42bd"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
-    "craft": 4
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is balance. Replacing the generic hex nut with an active cutting collet already drove originality, and trimming scale eases tight corners.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the blue drill bit, orange slab, and flying chips read clearly on both grounds.",
+    "distinctiveness": "The silhouette of a slotted chuck with flying chips avoids generic hex nuts, revealing alternating collet kerfs and curled swarf.",
+    "balance": "Weight centers along the spindle inside the grey safe ring with zero clipping and tight outer corners.",
+    "color": "Steel blue and golden orange contrast strongly, softening slightly at the icy left bevel and dark flutes.",
+    "scalability": "The same cutter holds across rungs.",
+    "craft": "Magnification shows sharp steel facets, clean alternating collet slots, crisp chip edges, and a precise V-cut join."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T09:45:33+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "b5f28868fe45ad40ae0831dd4e526acca97a9e5e04edfab64d7812157bbf85d6",
+    "ladder_sha256": "ecaca9708d71aa4809376a6ae2b91fdd3cc9470d84965ca283dda96caa4a54d1",
+    "targets_sha256": "33f28930b60455c00659016d44c8918e01d6796b4c9c686bc912dc26c4c7e8d1"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "2e6d9ffb8668678cb534bf55a3a7940d8fab962fdc9b0d96b8bad1dab11d427b",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

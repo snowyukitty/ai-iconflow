@@ -1,8 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="stencil-cut">
-  <title>Build Crate</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#F2B84B" stroke="#191A20" stroke-width="52" fill-rule="evenodd" d="M304 146h416l76 126h74l-48 580H202l-48-580h74l76-126Zm86 94-38 64h320l-38-64H390Zm-96 186 92 0 332 246-12 120h-96L278 546l16-120Zm430 0h92l-14 154-278 212H380l344-266V426Z"/>
-    <path fill="#FF5A4F" d="M620 648h190l-18 144H620Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>The inspector</title>
+  <desc>A woodpecker sends splinters flying from the lid of a pine crate. A green worm slips out through a knot in the bottom board.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#873514" d="M76 289L211 184L757 253V779L616 889L76 820Z"/>
+    <path fill="#A94A29" d="M616 358L757 253V779L616 889Z"/>
+    <path fill="#693117" d="M76 289L616 358V889L76 820Z"/>
+    <path fill="#37192C" d="M220 384L255 392V780L220 765ZM406 415L447 419V805L406 797Z"/>
+    <path fill="#FFD890" d="M76 289L211 184L757 253L616 358Z"/>
+    <path fill="#F09647" d="M616 358L757 253V345L616 447ZM616 804L757 696V779L616 889Z"/>
+    <path fill="#DC802F" d="M76 289L616 358V447L76 378ZM76 740L616 804V889L76 820Z"/>
+    <path fill="#FFD472" d="M76 740L465 428L616 447L230 759Z"/>
+    <path fill="#783222" d="M76 378L616 447V475L76 406ZM76 378L158 390L521 795L432 781L76 422Z"/>
+    <path fill="#FFE9A7" d="M76 378L229 397L616 804L458 785Z"/>
+    <path fill="#EE932B" d="M76 289L151 299V829L76 820ZM545 349L616 358V889L545 880Z"/>
+    <path fill="#78BCE2" d="M738 228C734 420 686 493 711 622Q766 702 718 868L808 764L806 689C977 576 969 428 922 353C904 311 886 269 902 156Z"/>
+    <path fill="#316EAB" d="M739 403L903 289C966 494 807 755 685 791L718 641L693 573Z"/>
+    <path fill="#FFF7DC" d="M703 253L841 202Q789 292 855 359Q769 358 785 669Q659 594 699 458Q736 352 703 253Z"/>
+    <path fill="#F2152B" d="M665 240C687 111 770 89 926 136L869 234L756 284Z"/>
+    <path data-lod="glyph" fill="#FFF4C9" d="M655 226L744 151L884 178L774 337Z"/>
+    <circle data-lod="glyph" fill="#182D52" cx="779" cy="209" r="37"/>
+    <path data-lod="glyph" fill="#0E2545" d="M397 374L658 169L764 267Z"/>
+    <path fill="#182D52" d="M910 358C977 464 925 655 808 735C818 697 790 640 775 539Q743 376 910 358Z"/>
+    <path fill="#52A3D8" d="M902 326C984 446 941 591 808 735Q918 553 800 426Q828 357 902 326Z"/>
+    <path data-lod="glyph" fill="#FFF7DD" d="M780 449L938 403Q936 513 806 563Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <path fill="none" stroke="#F6B343" stroke-width="16" d="M186 218L677 278M135 262L612 322"/>
+    <path fill="#E57118" d="M378 290L259 258L230 228L320 245L367 260Z"/>
+    <path fill="#BE521B" d="M416 192L320 130L338 97L390 123Z"/>
+    <path fill="#F99C2F" d="M464 142L506 84L559 109L511 142L506 191Z"/>
+    <path fill="#FFF2CE" d="M667 219L752 137L854 176L772 285Z"/>
+    <circle cx="746" cy="199" r="19" fill="#17213D"/>
+    <path fill="#182745" d="M854 176Q794 284 875 335L810 399Q753 288 772 285Z"/>
+    <path d="M790 496L657 462Q602 445 587 488M797 607L656 551Q608 525 586 579M657 462Q626 464 631 505M655 551Q626 551 629 594" stroke="#181E33" fill="none" stroke-width="24" stroke-linecap="round"/>
+    <path d="M806 475C851 513 898 455 926 440Q930 476 905 499C881 522 842 541 824 538Z" fill="#FFF7DD"/>
+    <g fill="#782D15">
+      <circle cx="113" cy="342" r="17"/>
+      <circle cx="113" cy="785" r="17"/>
+      <circle cx="578" cy="843" r="17"/>
+    </g>
+    <path d="M176 428Q269 507 303 569T457 731M225 441Q271 517 363 583T516 737" stroke="#E39037" fill="none" stroke-width="10"/>
+    <path fill="#883615" d="M449 353L503 349L545 373L535 406L503 413L459 395L355 346L433 363Z"/>
+    <path fill="#421220" d="M446 370L483 356L518 373L505 400L472 390Z"/>
+    <path fill="#406D89" d="M667 219L497 376L726 251Z"/>
+    <path fill="#0A152C" d="M497 376L726 251L780 284Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <ellipse cx="369" cy="815" rx="35" ry="28" fill="#4E2518"/>
+    <path fill="none" stroke="#16786E" stroke-width="36" stroke-linecap="round" d="M356 810Q340 820 296 812"/>
+    <path fill="none" stroke="#16786E" stroke-width="40" stroke-linecap="round" d="M317 814C263 814 304 707 247 704C198 701 225 758 177 752"/>
+    <circle cx="184" cy="748" r="32" fill="#41D8A0"/>
+    <circle cx="170" cy="739" r="9" fill="#31202B"/>
   </g>
 </svg>

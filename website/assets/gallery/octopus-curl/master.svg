@@ -1,1 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Octopus with curled arm</title><path fill="#714C82" d="M238 506c0-160 116-277 274-277s274 117 274 277c0 89-40 162-111 202l75 73c42 42 27 105-28 105h-76l-87-99-47 114h-72l-34-111-103 96h-88c-40 0-58-46-30-75l94-101c-29-47-41-108-41-204Zm274-145c-67 0-121 51-121 116s54 116 121 116 121-51 121-116-54-116-121-116Z"/><circle cx="653" cy="383" r="48" fill="#E3A34B"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Against the glass</title>
+  <desc>One arm sticks to the aquarium glass and the octopus swings freely from it.</desc>
+  <defs>
+    <linearGradient id="current" x1=".6" x2=".23" y1="0" y2=".87">
+      <stop stop-color="#ff8c58"/>
+      <stop offset="1" stop-color="#ee3350"/>
+    </linearGradient>
+    <clipPath id="suction">
+      <circle cx="766" cy="774" r="107"/>
+    </clipPath>
+  </defs>
+  <rect id="iconflow-background" width="1024" height="1024" rx="130" fill="#101b35"/>
+  <path fill="#203456" d="M0 502L502 0H619L0 619Z M405 1024L1024 405V518L518 1024Z"/>
+  <g id="trailing" fill="#C42062">
+    <path d="M549 482Q729 534 899 406Q962 338 954 429Q940 514 858 549Q925 560 950 524Q1018 472 970 623Q950 721 594 691Z"/>
+    <path d="M422 520C403 720 333 797 179 857Q99 899 224 931Q382 975 441 732Q439 927 540 961Q640 993 592 899Q538 792 576 678L564 508Z"/>
+  </g>
+  <path id="mantle" data-lod="glyph mark plate" fill="#ee3350" d="M306 387Q333 303 391 303C468 58 758 -50 881 156C973 319 829 478 649 405Q543 465 568 601Q498 718 377 666Q313 603 295 557Q171 595 85 518C-48 369 88 142 228 223C337 290 246 418 209 337C201 275 128 284 143 376Q165 478 306 387Z"/>
+  <path fill="url(#current)" d="M391 303C468 58 758 -50 881 156C973 319 829 478 649 405Q537 396 391 303Z"/>
+  <path fill="#ad204f" d="M516 344Q644 440 810 403Q666 490 516 344Z"/>
+  <path fill="#ef405d" d="M331 513Q238 674 86 659C24 649 49 731 119 750Q273 786 428 590Z"/>
+  <g id="eye" transform="translate(409 425) scale(1.23) translate(-400 -414)">
+    <ellipse cx="400" cy="414" rx="109" ry="104" fill="#b41545"/>
+    <ellipse cx="397" cy="413" rx="95" ry="91" fill="#FFC750"/>
+    <ellipse cx="401" cy="403" rx="89" ry="76" fill="#FFF785"/>
+    <path fill="#321535" d="M310 373Q400 350 486 395Q462 447 411 447Q330 448 310 373Z"/>
+  </g>
+  <path fill="#ffbf91" data-lod="mark plate" d="M536 203Q669 52 798 127Q684 111 536 203Z"/>
+  <g data-lod="mark plate" fill="#ffbc9f">
+    <ellipse cx="167" cy="450" rx="23" ry="16" transform="rotate(32 177 444)"/>
+    <ellipse cx="127" cy="395" rx="14" ry="19" transform="rotate(-20 134 395)"/>
+    <ellipse cx="125" cy="344" rx="11" ry="15"/>
+  </g>
+  <path id="grip" fill="#ff4965" d="M427 572C632 368 988 505 935 793C898 965 657 925 601 766Q564 643 427 572Z"/>
+  <path id="palm" fill="#ff9477" d="M465 566Q813 396 932 734Q971 982 644 822Q567 628 465 566Z"/>
+  <path id="tip" fill="#F13D5A" d="M589 722C658 1034 907 990 975 881C994 851 974 830 944 849Q874 900 862 806Z"/>
+  <path fill="#FF977B" d="M647 808C734 986 902 937 968 862Q911 899 892 822Z"/>
+  <g id="suckers">
+    <ellipse cx="914" cy="897" rx="33" ry="18" transform="rotate(-18 914 897)" fill="#FFF4D5"/>
+    <ellipse cx="914" cy="897" rx="18" ry="9" transform="rotate(-18 914 897)" fill="#b32856"/>
+    <ellipse cx="519" cy="553" rx="36" ry="23" transform="rotate(13 519 553)" fill="#FFF4D5"/>
+    <ellipse cx="519" cy="553" rx="21" ry="10" transform="rotate(13 519 553)" fill="#b32856"/>
+    <ellipse cx="640" cy="598" rx="71" ry="48" transform="rotate(29 640 598)" fill="#FFF4D5"/>
+    <ellipse cx="640" cy="598" rx="42" ry="22" transform="rotate(29 640 598)" fill="#b32856"/>
+    <circle cx="766" cy="774" r="107" fill="#FFF4D5"/>
+    <circle cx="766" cy="774" r="64" fill="#b32856"/>
+    <g data-lod="mark plate" fill="white" clip-path="url(#suction)">
+      <path opacity=".53" d="M524 905L984 445V558L524 1018Z"/>
+      <path opacity=".26" d="M539 1038L990 587V616L539 1067Z"/>
+    </g>
+  </g>
+</svg>

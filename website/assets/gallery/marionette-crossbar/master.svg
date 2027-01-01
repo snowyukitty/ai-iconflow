@@ -1,9 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="woven">
-  <title>Marionette Crossbar</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" fill-rule="evenodd" d="M206 224h612v154H590v154h178v154H590v164H434V686H256V532h178V378H206V224Zm304 188a96 96 0 1 0 0 192 96 96 0 0 0 0-192Z"/>
-    <path fill="#F2B84B" d="M228 246h278v110H228Zm290 462h278v110H518Z"/>
-    <path fill="#FF5A4F" d="M518 246h278v110H650v462H540V356h-22Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Tap shoes</title>
+  <desc>A tilt of the wooden cross lifts one tap shoe just as the other lands.</desc>
+  <g transform="translate(37 20) scale(.935 .938)">
+    <g data-lod="glyph mark plate">
+      <path d="M176 330V717M634 198V641" fill="none" stroke="#B05282" stroke-width="78"/>
+      <path d="M234 38L792 273L735 409L178 172Z" fill="#227CA3"/>
+      <path d="M234 38L792 273L763 341L209 104Z" fill="#4EAFCE"/>
+      <path d="M52 284L864 67L921 238L96 459Z" fill="#CB4F20"/>
+      <path d="M52 284L864 67L905 189L85 408Z" fill="#F08415"/>
+      <circle cx="482" cy="244" r="54" fill="#FFDF80"/>
+      <g id="step">
+        <path fill="#60437C" d="M88 669H290Q318 782 433 796Q554 819 527 954H84Q56 763 88 669Z"/>
+        <path fill="#DE254B" d="M89 669H290L330 761L449 792C512 807 539 831 531 900H74Q57 751 89 669Z"/>
+        <path fill="#FF8860" d="M66 673H292L308 733H71Z"/>
+      </g>
+      <g transform="translate(637 601) rotate(-23) scale(.826 .826) translate(-171 -669)">
+        <path fill="#60437C" d="M88 669H290Q318 782 433 796Q554 819 527 954H84Q56 763 88 669Z"/>
+        <path fill="#DE254B" d="M89 669H290L330 761L449 792C512 807 539 831 531 900H74Q57 751 89 669Z"/>
+        <path fill="#FF8860" d="M66 673H292L308 733H71Z"/>
+      </g>
+    </g>
+    <g data-lod="mark plate">
+      <path fill="none" stroke="#FFE67E" stroke-linecap="round" stroke-width="24" d="M134 322L344 266M609 195L794 145M270 796L310 759M326 825L355 775"/>
+    </g>
+    <g data-lod="mark plate">
+      <path d="M145 387L321 339 M612 268L842 205" fill="none" stroke="#B73421" stroke-width="14" stroke-linecap="round"/>
+      <path d="M463 222L501 266" fill="none" stroke="#B73421" stroke-width="20" stroke-linecap="round"/>
+      <path d="M135 789V857M152 597L198 560M152 532L198 495M612 456L655 423M612 526L655 493" stroke="#FFA684" stroke-width="18" stroke-linecap="round"/>
+      <path d="M124 922H221M387 922H489" stroke="#B7D8D2" stroke-width="18" stroke-linecap="round"/>
+      <g transform="translate(637 601) rotate(-23) scale(.826 .826) translate(-171 -669)">
+        <path fill="none" stroke="#FFE67E" stroke-linecap="round" stroke-width="24" d="M270 796L310 759M326 825L355 775"/>
+        <path d="M124 922H221M387 922H489" stroke="#B7D8D2" stroke-width="18" stroke-linecap="round"/>
+        <path d="M135 789V857" stroke="#FFA684" stroke-width="18" stroke-linecap="round"/>
+      </g>
+    </g>
   </g>
 </svg>

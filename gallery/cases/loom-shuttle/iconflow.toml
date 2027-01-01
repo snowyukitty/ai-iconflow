@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for weaving"
 user_job = "carry the weft cleanly through a loom shed"
 essence = "passage"
-personality = ["specific", "clear", "crafted"]
+personality = ["polished", "taut", "loose"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#EF2149", "#FFDE92", "#9A3A18"]
 cliches = ["a decorative textile square"]
-signature_device = "A 188-unit coral bobbin window interrupts the long pointed body."
-device_family = "negative-space-cut"
-device_detail = "A 188-unit coral bobbin window interrupts the long pointed body."
-concept_lens = "specific-object"
+signature_device = "A maple shuttle stops but the end of its red thread keeps moving"
+device_family = "path-relationship"
+device_detail = "A coil of red yarn sits between pale flanges in a pointed hull with a dark triangle at either end"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#EF2149"
+background_color = "#FFF9EC"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.78
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

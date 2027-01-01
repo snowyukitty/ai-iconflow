@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "3d3ac0f6d7bac5db3a8338cd7bae9c17a8daf95084dc76067405d3b15e0315f8",
-  "contract_sha256": "21dca3247ca974d74b0a9f0057c5fc0ee590e341f9bc7d71dee2ddfff3aeb7c5",
+  "source_sha256": "a2d99ca73a0c47f3653ac665d09e332ca3a3925750c0d18358fde671ca455274",
+  "contract_sha256": "84be1d1d744781dfed29fcaf1e35b4fdd2e696f46213d86cbcd66366ec2a86f7",
   "project": "Fold Antenna",
   "user_job": "compare how a portable antenna behaves in folded and deployed states",
   "essence": "deploy",
-  "personality": "specific, clear, crafted",
-  "signature_device": "two translucent panels share one opaque off-axis hinge spine",
+  "personality": "wry, mechanical, light",
+  "signature_device": "A robin lands on one arm of a tabletop aerial and folds it down",
   "cliches": [
     "wifi bars",
     "satellite dish",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#72D7CC",
+    "theme_color": "#1083AC",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.755
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "a2b263533dbbd16643020114df4a8d610be54421d339cfe9f6d54af47ce492e0",
+    "artifact_digest": "4e78197e1500d5e575441414e8b684f5472802fc727c5ce16932d664c94c6b4b",
+    "provenance_digest": "7143da6e184edf445d7a317236145271e11775a21f54850955cb6c9c6ea6f1c6",
+    "files": {
+      "favicon.svg": {
+        "content": "a2d99ca73a0c47f3653ac665d09e332ca3a3925750c0d18358fde671ca455274",
+        "sha256": "da205be050a126f5104c18cddc8e3fb8213ff7bdba15a55e29610f79e12cb7ef"
+      },
+      "favicon.ico": {
+        "content": "412bf9ca2d4d5d717c57f86827591c89ad0736b91209822a61e3b81d683d8a8f",
+        "sha256": "dbb3b887bdb4043abe3639bb952c31708e0b2a5658b678f4a46ef1023e875687"
+      },
+      "apple-touch-icon.png": {
+        "content": "22ad66eb8372a4facc2a51c803848aa69c07c66b46a5db14953eea0450fa9b56",
+        "sha256": "8267f67dad7b8c770658b788b590bfd43b90f9c8ba91995f33a37d31e6cc0a4e"
+      },
+      "icon-192.png": {
+        "content": "5e7838d5fd1103ea00254aa4e219dfba44a99c2bc34d230691aee0fd61db39ef",
+        "sha256": "9b9e2c12c03ab7576346a92e1191614b94ca68a131a961a6c78e1ccfb049a803"
+      },
+      "icon-512.png": {
+        "content": "0e3e0f903b7e96a22fe3bce9b0da52e979ca658c25256df0cd49bc48cd67255a",
+        "sha256": "ee4514ac544d7e92ad926d99b057203b5cdad6c6d57224bce92a49e0e0150f48"
+      },
+      "icon-512-maskable.png": {
+        "content": "c135e7299db3e667665e7fb6da01c6569a3dbe96c690e695377f8326869517b2",
+        "sha256": "f4c1f52dfdbc6922c0d98d5288606eb295ffe2da6d8ac99922ef15682aeee223"
+      },
+      "site.webmanifest": {
+        "content": "a30b92dc3ce45a5ba6190c7d4f0ab57434fa6dde98f807ac5e6576e7a629ecfe",
+        "sha256": "3e36b2501642ffd8ff4ec7ea2a12becaa7609eaf9e0d644895431105b49febde"
+      },
+      "favicon-head.html": {
+        "content": "a0ef3634ab0b7164fe0aa553dc3ad08caa39855c53d337c7dd036434a1f27589",
+        "sha256": "9ef5e5c68ebde1e4c0f19a275bb7e598a62b1f3c9dea5f1b652c719bb91cca3c"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is legibility because the bird becomes an eyeless blue and orange patch at 16. Widening the gap between beak and left rod would help. The bird and tuning scale are the second discoveries.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The V of rods, two red tips and green base read as a rabbit-ear antenna at 16 on both grounds.",
+    "distinctiveness": "A bird perched on the folded right rod gives the aerial a specific story and an unusual outline.",
+    "balance": "The wide base steadies the V, while the left tip and bird tail just reach the safe ring and stay unclipped in the circle.",
+    "color": "Red tips and orange breast hold on both grounds, though the darker blue rods soften on charcoal.",
+    "scalability": "Rods, bird, base and yellow dial persist on every rung, while the tuning ticks wait for larger sizes.",
+    "craft": "Rod collars, round tips and the bird contour stay clean, with slight crowding where the feet meet the joint."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T01:44:42+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "0810a2dd530d416ea2838ec3403db230265ad3df9eae61bbca1726de9687a033",
+    "ladder_sha256": "b43790557073a28d0003f2902d805dd0d34f36316d25a1371ef0c26c1dd91687",
+    "targets_sha256": "3dcfb48dce9f659f735cfa94aff1474093796230aebd45eda8fabd837b4b3d41"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "91975b909de3d123816ffc4bf9c51be782b1c952768947c74a0fcf4adc28e094",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

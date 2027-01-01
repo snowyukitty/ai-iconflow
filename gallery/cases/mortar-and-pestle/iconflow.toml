@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for household cooking"
 user_job = "crush spices into a shared meal's base"
 essence = "transform"
-personality = ["specific", "clear", "crafted"]
+personality = ["sharp", "coarse", "heavy"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#516884", "#ADB4BD", "#D82316"]
 cliches = ["a chef hat or crossed utensils"]
-signature_device = "A 190-unit coral grip cap terminates the broad diagonal pestle."
-device_family = "object-silhouette"
-device_detail = "A 190-unit coral grip cap terminates the broad diagonal pestle."
-concept_lens = "specific-object"
+signature_device = "A stone pestle cracks a chile and three seeds slide out into the paste"
+device_family = "physical-contrast"
+device_detail = "A long pestle leans to one side of a footed bowl with a red pepper against the opposite rim"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#516884"
+background_color = "#FFF9EC"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.785
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

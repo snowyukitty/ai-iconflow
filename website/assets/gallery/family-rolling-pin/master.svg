@@ -1,4 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Family rolling pin</title><desc>A broad pastry roller with one deliberately different heirloom handle.</desc>
-  <g transform="rotate(-12 512 512)"><path d="M206 330h612c58 0 104 46 104 104v156c0 58-46 104-104 104H206c-58 0-104-46-104-104V434c0-58 46-104 104-104Z" fill="#25243A"/><path d="M34 426h180v172H34Z" fill="#25243A"/><path d="M810 404h180v216H810Z" fill="#F05D52"/><path d="M858 456h84v112h-84Z" fill="#25243A"/></g>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Two Pairs of Hands</title>
+  <desc>A worn walnut rolling pin crosses a long oval of dough. A grown baker and a child have each left a handprint, one on either side of the pin.</desc>
+  <defs>
+    <linearGradient id="walnut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9C5C38"/>
+      <stop offset=".28" stop-color="#BF8055"/>
+      <stop offset=".62" stop-color="#8C4C2B"/>
+      <stop offset="1" stop-color="#643019"/>
+    </linearGradient>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <g transform="rotate(36 512 512)">
+      <g transform="translate(512 0) scale(0.76 1) translate(-512 0)">
+        <path fill="#D99144" d="M506 106C561 107 634 63 701 143C763 217 718 272 762 340C793 389 735 502 776 624C803 733 825 854 722 908C638 953 591 938 520 966C405 1010 293 941 261 857C232 786 190 779 223 654C249 554 250 493 236 395C222 255 269 177 364 122Q408 97 506 106Z"/>
+        <path fill="#FFD78B" transform="translate(9 2) scale(.969)" d="M506 106C561 107 634 63 701 143C763 217 718 272 762 340C793 389 735 502 776 624C803 733 825 854 722 908C638 953 591 938 520 966C405 1010 293 941 261 857C232 786 190 779 223 654C249 554 250 493 236 395C222 255 269 177 364 122Q408 97 506 106Z"/>
+        <path fill="#A3673A" d="M226 602H755V652Q497 691 226 652Z"/>
+      </g>
+      <path fill="#DC3140" d="M224 464Q172 466 132 441C65 404 24 462 24 512S65 622 132 583Q172 558 224 560ZM800 464Q852 466 892 441C959 404 1000 462 1000 512S959 622 892 583Q852 558 800 560Z"/>
+      <rect x="212" y="392" width="600" height="240" rx="44" fill="url(#walnut)"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <g transform="rotate(36 512 512)" stroke-linecap="round">
+      <g fill="#FFFAE4" stroke="#FFFAE4" stroke-width="38" transform="translate(7 10)">
+        <ellipse cx="506" cy="824" rx="45" ry="26"/>
+        <path d="M462 806L417 751M490 796L468 714M522 796L529 715M550 806L585 748M458 825Q437 821 426 814L385 790"/>
+      </g>
+      <g fill="#B96233" stroke="#B96233" stroke-width="38">
+        <ellipse cx="506" cy="824" rx="45" ry="26"/>
+        <path d="M462 806L417 751M490 796L468 714M522 796L529 715M550 806L585 748M458 825Q437 821 426 814L385 790"/>
+      </g>
+      <g fill="#FFFAE4" stroke="#FFFAE4" stroke-width="38" transform="matrix(-.789 0 0 -.789 940 912)">
+        <ellipse cx="506" cy="824" rx="45" ry="26"/>
+        <path d="M462 806L417 751M490 796L468 714M522 796L529 715M550 806L585 748M458 825Q437 821 426 814L385 790"/>
+      </g>
+      <g fill="#B96233" stroke="#B96233" stroke-width="38" transform="matrix(-.789 0 0 -.789 930 902)">
+        <ellipse cx="506" cy="824" rx="45" ry="26"/>
+        <path d="M462 806L417 751M490 796L468 714M522 796L529 715M550 806L585 748M458 825Q437 821 426 814L385 790"/>
+      </g>
+      <path fill="none" stroke="#63351B" stroke-width="12" d="M250 406V618M774 406V618M313 456Q512 489 588 454M652 512L720 503M323 567Q388 524 469 559Q527 582 621 568"/>
+      <path fill="#FFB57C" d="M68 488Q85 439 155 484Q80 472 68 510ZM866 481Q920 440 952 486Q919 467 866 497Z"/>
+    </g>
+  </g>
 </svg>

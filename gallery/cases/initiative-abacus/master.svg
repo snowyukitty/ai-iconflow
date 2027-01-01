@@ -1,11 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="flat-geometric">
-  <title>Initiative Abacus</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M214 222h596a58 58 0 0 1 58 58v464a58 58 0 0 1-58 58H214a58 58 0 0 1-58-58V280a58 58 0 0 1 58-58Zm58 122v92h480v-92H272Zm0 148v92h480v-92H272Zm0 148v46h312v-46H272Z"/>
-    <rect x="318" y="358" width="148" height="64" rx="32" fill="#24B6A6"/>
-    <rect x="512" y="506" width="194" height="64" rx="32" fill="#24B6A6"/>
-    <rect x="332" y="654" width="182" height="64" rx="32" fill="#24B6A6"/>
-    <path fill="#FF5A4F" d="M650 628h156v132H650a66 66 0 0 1 0-132Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>The Bead That Faces You</title>
+  <desc>A game abacus holds three parties on steel rods. Edge-on beads wait at the ends. One red bead slides to the middle and shows three pips.</desc>
+  <g transform="translate(36 -17) scale(.93)">
+    <g data-lod="glyph mark plate">
+      <path fill="none" stroke="#8CA2AC" stroke-width="62" d="M150 350H874M150 578H874M150 790H874"/>
+      <path fill="#445F83" fill-rule="evenodd" d="M160 196V883H864V196Q952 196 952 271V825L857 966H167L72 825V271Q72 196 160 196Z"/>
+      <path fill="#098382" d="M744 732L804 702L864 732V842L804 872L744 842Z"/>
+      <path fill="#0DA89F" d="M624 732L684 702L744 732V842L684 872L624 842Z"/>
+      <path fill="#00A09E" d="M160 732L216 702L272 732V842L216 872L160 842Z"/>
+      <path fill="#E5A422" d="M160 534l52-32h16l52 32v96l-52 32h-16l-52-32Z"/>
+      <path fill="#BD7A25" d="M280 534l52-32h16l52 32v96l-52 32h-16l-52-32Z"/>
+      <path fill="#E94727" d="M160 296l52-32h16l52 32v112l-52 32h-16l-52-32ZM744 296l52-32h16l52 32v112l-52 32h-16l-52-32Z"/>
+      <path fill="#E5A422" d="M744 534l52-32h16l52 32v96l-52 32h-16l-52-32Z"/>
+      <path fill="#C99A3F" d="M380 312H404V392H380ZM620 312H644V392H620Z"/>
+      <circle cx="512" cy="352" r="116" fill="#E94727"/>
+      <circle cx="512" cy="352" r="64" fill="#f5e3bd"/>
+    </g>
+    <g data-lod="mark plate">
+      <g fill="none">
+        <path stroke="#A6661F" stroke-width="12" d="M804 516V644M220 516V644M340 516V644"/>
+        <path stroke="#f0cd86" stroke-width="10" d="M764 542V624M182 542V624M302 542V624"/>
+        <path stroke="#9E2618" stroke-width="12" d="M220 278V426M804 278V426"/>
+        <path stroke="#ee8463" stroke-width="10" d="M768 310V394M184 310V394"/>
+        <circle cx="512" cy="352" r="96" stroke="#A52D20" stroke-width="12" stroke-dasharray="18 19.7"/>
+        <path stroke="#B52A1A" stroke-width="26" stroke-linecap="round" d="M479 323h1M544 378h1M512 351h1"/>
+        <path stroke="#1B5F72" stroke-width="12" d="M216 724V850M804 724V850M684 724V850"/>
+        <path stroke="#6F8DB1" stroke-width="10" d="M108 420V524M916 420V524M173 920H414M625 920H850"/>
+      </g>
+      <path fill="#f5e3bd" d="M466 900H558V936H466Z"/>
+      <path stroke="#99EBCE" stroke-width="12" d="M180 752V823M645 752V823"/>
+      <g fill="#9FBCD2">
+        <circle cx="118" cy="790" r="18"/>
+        <circle cx="906" cy="790" r="18"/>
+        <circle cx="118" cy="352" r="18"/>
+        <circle cx="118" cy="592" r="18"/>
+        <circle cx="906" cy="352" r="18"/>
+        <circle cx="906" cy="592" r="18"/>
+      </g>
+    </g>
   </g>
 </svg>

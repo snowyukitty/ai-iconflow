@@ -1,3 +1,4 @@
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
 # IconFlow project brief and deterministic build contract.
 # Relative paths are resolved from this file.
 schema_version = 1
@@ -6,32 +7,33 @@ schema_version = 1
 name = "Keepsake Knot"
 master = "master.svg"
 output = "build"
-casebook = "../../casebook"
+casebook = "../../../casebook"
 
 [brief]
-app_intent = "help two people maintain a shared ritual"
+app_intent = "provide a proofed visual reference for relationships"
 user_job = "keep a small shared ritual tangible over time"
 essence = "together"
-personality = ["warm", "tactile", "assured"]
+personality = ["interlocked", "festive", "cherished"]
 
 [design]
-palette = ["midnight plum #251D32", "sea-glass teal #77D7CD", "signal coral #FF6B5D"]
+palette = ["#236ABA", "#3281CB", "#DD2148", "#F33E51", "#FFD060"]
 cliches = ["heart", "chat bubble", "linked circles"]
-signature_device = "two unequal bands share one offset opening"
-device_family = "ownable-geometry"
-device_detail = "coral and teal bands alternate across a 128-unit square counter"
-concept_lens = "ritual-object"
+signature_device = "Two people renew the same silk knot each year, leaving a gold thread to follow from the outer loop to the fringe"
+device_family = "physical-contrast"
+device_detail = "Three open loops weave over and under one another and fall into two bound tassels"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#251D32"
-background_color = "#F7EFE4"
+theme_color = "#236ABA"
+background_color = "#FFF4D9"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.797
 
 [review]
 status = "pending"

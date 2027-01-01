@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for music"
 user_job = "record a stable setup for an alternate instrument tuning"
 essence = "tune"
-personality = ["specific", "clear", "crafted"]
+personality = ["playful", "precise", "bright"]
 
 [design]
-palette = ["#191A20", "#5177E8"]
+palette = ["#3566C7", "#EB471D", "#FFBD32"]
 cliches = ["tuning fork", "note", "guitar silhouette", "waveform"]
-signature_device = "the peg's winding post has one broad indexed flat instead of a circular knob"
-device_family = "object-silhouette"
-device_detail = "the peg's winding post has one broad indexed flat instead of a circular knob"
-concept_lens = "specific-object"
+signature_device = "Three ukulele strings run taut but a fourth goes slack as the player twists one red key"
+device_family = "path-relationship"
+device_detail = "Four tuning pegs stick out from the sides of a blue headstock with a single one turned edge on"
+concept_lens = "mechanism"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#5177E8"
+theme_color = "#3566C7"
+background_color = "#FFF4DB"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.799
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

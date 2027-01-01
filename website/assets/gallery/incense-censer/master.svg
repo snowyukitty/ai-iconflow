@@ -1,6 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Incense censer</title><desc>A footed lidded censer with one crescent-shaped breathing vent.</desc>
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34335B"/><stop offset="1" stop-color="#25243A"/></linearGradient></defs>
-  <path fill="url(#g)" fill-rule="evenodd" d="M447 126h130l36 104c103 35 178 121 197 226H214c19-105 94-191 197-226l36-104ZM194 500h636c-6 196-117 322-254 348l48 92H400l48-92c-137-26-248-152-254-348Zm246-157c0 56 45 101 101 101 33 0 63-16 81-40-14 8-31 13-48 13-52 0-94-42-94-94 0-18 5-34 13-49-31 17-53 49-53 69Z"/>
-  <path d="M198 500h628v144H198Z" fill="#F05D52"/><path d="M278 540h468v64H278Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Cloud on a peak</title>
+  <desc>A small mountain is the lid of an incense burner. The smoke comes up through the bronze to crown it with its own cloud.</desc>
+  <defs>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#265B57"/>
+      <stop offset=".39" stop-color="#60A17C"/>
+      <stop offset=".67" stop-color="#387860"/>
+      <stop offset=".97" stop-color="#2F7767"/>
+    </linearGradient>
+    <linearGradient id="smoke" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8FBACC"/>
+      <stop offset="1" stop-color="#73599D"/>
+    </linearGradient>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <path fill="url(#smoke)" d="M460 304C460 227 173 381 175 193C184 52 605 194 513 33C829 181 340 154 346 203C382 236 542 153 521 306Z"/>
+    <path fill="#378080" d="M433 722H595Q557 831 716 879L746 930Q506 983 278 930L308 879Q466 831 433 722Z"/>
+    <path fill="url(#bronze)" d="M180 537Q176 748 447 813H579Q819 762 844 537Z"/>
+    <path fill="#296369" d="M155 542Q214 467 298 405L353 431L460 293H522C564 431 640 329 670 315Q782 425 850 541L516 593Z"/>
+    <path fill="#4DAB9F" d="M208 489L298 405L353 431L460 293L381 503ZM611 416L666 320L691 382L664 440Z"/>
+    <path fill="#123942" d="M456 290H523L538 316H434Z"/>
+    <path fill="#FAB85A" d="M141 504Q523 541 883 504V576Q510 644 141 576Z"/>
+    <path fill="#EFA253" d="M535 473Q550 436 567 411Q622 472 535 473ZM265 482Q283 448 301 430Q343 483 265 482Z"/>
+    <path fill="#FFC353" d="M412 480Q423 438 467 398Q511 492 412 480ZM698 480Q712 433 729 418Q789 485 698 480Z"/>
+    <path d="M200 567Q89 602 81 438L158 411M824 567Q935 602 943 438L866 411" stroke="#B96E2B" stroke-width="83" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+  </g>
+  <g data-lod="mark plate" fill="none" stroke-linecap="round">
+    <path stroke="#B2C9CB" stroke-width="19" d="M225 231Q188 156 385 135"/>
+    <path stroke="#D7B875" stroke-width="16" d="M301 681Q373 754 505 749M345 892Q500 921 678 894"/>
+    <path stroke="#824D30" stroke-width="14" d="M230 547Q485 597 794 553"/>
+    <path stroke-width="17" stroke="#FFCC7C" d="M91 439L149 419M933 439L875 419"/>
+  </g>
 </svg>

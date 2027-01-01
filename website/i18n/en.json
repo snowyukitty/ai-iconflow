@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 654,
+  "count": 1280,
   "strings": {
     "iconflow-free-app-icon-and-favicon-toolkit-o.2f4787a6": {
       "text": "IconFlow: free app icon and favicon toolkit, one SVG to every size",
@@ -68,6 +68,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html"
       ]
     },
@@ -79,6 +80,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -91,6 +93,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -103,6 +106,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -115,6 +119,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -127,6 +132,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -139,6 +145,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -151,6 +158,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -163,6 +171,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -175,6 +184,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -187,6 +197,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -199,6 +210,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -211,6 +223,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -223,6 +236,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -235,30 +249,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
-        "archive/index.html",
-        "404.html"
-      ]
-    },
-    "en-english-language.2ac9f15b": {
-      "text": "en English, Language",
-      "kind": "attr:aria-label",
-      "where": "header.site-header nav.lang-switch details.lang-menu",
-      "pages": [
-        "index.html",
-        "getting-started/index.html",
-        "how-icons-are-made/index.html",
-        "archive/index.html",
-        "404.html"
-      ]
-    },
-    "en.094b0fe0": {
-      "text": "en",
-      "kind": "text",
-      "where": "header.site-header nav.lang-switch details.lang-menu",
-      "pages": [
-        "index.html",
-        "getting-started/index.html",
-        "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html",
         "404.html"
       ]
@@ -1685,6 +1676,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html"
       ]
     },
@@ -1706,6 +1698,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html"
       ]
     },
@@ -1715,7 +1708,8 @@
       "where": "body footer.site-footer nav",
       "pages": [
         "index.html",
-        "how-icons-are-made/index.html"
+        "how-icons-are-made/index.html",
+        "gallery/index.html"
       ]
     },
     "icon-sizes.4ab024eb": {
@@ -1726,6 +1720,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html"
       ]
     },
@@ -1736,6 +1731,7 @@
       "pages": [
         "index.html",
         "getting-started/index.html",
+        "gallery/index.html",
         "archive/index.html"
       ]
     },
@@ -1832,6 +1828,7 @@
       "pages": [
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html"
       ]
     },
@@ -2394,7 +2391,8 @@
       "where": "article.brief-builder dl div",
       "pages": [
         "getting-started/index.html",
-        "how-icons-are-made/index.html"
+        "how-icons-are-made/index.html",
+        "gallery/index.html"
       ]
     },
     "one-word-that-guides-every-choice.059b6047": {
@@ -2999,6 +2997,7 @@
       "pages": [
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "gallery/index.html",
         "archive/index.html"
       ]
     },
@@ -3314,8 +3313,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "0-review-0-1-six-axes-scored-by-the-designer.1b264c56": {
-      "text": "<0>Review</0><1>Six axes, scored by the designer — human or agent</1>",
+    "0-review-0-1-six-visual-checks-by-a-person-o.b2e90445": {
+      "text": "<0>Review</0><1>Six visual checks by a person or agent</1>",
       "kind": "text",
       "where": "main#main section#pipeline ol.pipeline",
       "pages": [
@@ -3626,8 +3625,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "0-keepsake-knot-the-device-that-survived-0-t.a53e08dd": {
-      "text": "<0>Keepsake Knot — the device that survived.</0> “Two unequal bands share one offset opening.” Pass one was rejected because the crossing read as a power symbol.",
+    "0-keepsake-knot-in-august-0-two-unequal-band.df4973ae": {
+      "text": "<0>Keepsake Knot in August.</0> “Two unequal bands share one offset opening.” Pass one was rejected because the crossing read as a power symbol. <1>See the redrawn knot.</1>",
       "kind": "text",
       "where": "div.reveal div.figure-strip figure",
       "pages": [
@@ -4010,8 +4009,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "a-person-scores-it-0-1-a-hash-remembers-it-1.13b85d7d": {
-      "text": "A person scores it.<0/><1>A hash remembers it.</1>",
+    "judge-the-pixels-0-1-keep-the-receipt-1.3a2694cc": {
+      "text": "Judge the pixels.<0/><1>Keep the receipt.</1>",
       "kind": "text",
       "where": "main#main section#review div.method-heading",
       "pages": [
@@ -4026,16 +4025,16 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "human-visual-review.76415bb8": {
-      "text": "Human visual review",
+    "visual-review.982ab369": {
+      "text": "Visual review",
       "kind": "text",
       "where": "section#review div.method-columns div.method-prose",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "the-reviewer-opens-the-contact-sheet-and-rev.0de556e0": {
-      "text": "The reviewer opens the contact sheet and Review Lab: rows on white, dark and mid-gray; columns from 16px to 256px at actual size; a pixel-zoom strip; alpha footprint; visual silhouette; adaptive-crop previews; every selected target transform. Six axes are scored 1–5: legibility at 16px, distinctiveness, balance and grid, color and contrast, scalability, craft. Nothing ships below 4 on any axis, and distinctiveness is an explicit gate — a generic silhouette scores at most 3 no matter how nice the color is.",
+    "a-person-or-a-design-agent-looks-at-the-actu.30800972": {
+      "text": "A person or a design agent looks at the actual files and scores what they see. Start at 16px on light and dark. Check the silhouette, the pixel grid, the masks and every target on the contact sheet and in Review Lab or the exported evidence. Score legibility, distinctiveness, balance, contrast, scalability and craft from 1 to 5. Every score needs a reason. A generic shape can earn at most 3 for distinctiveness. Shipping requires at least 4 on every axis.",
       "kind": "text",
       "where": "section#review div.method-columns div.method-prose",
       "pages": [
@@ -4050,8 +4049,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "if-an-axis-is-under-4-the-reviewer-names-the.742df90f": {
-      "text": "If an axis is under 4, the reviewer names the weakest axis, makes the single highest-impact change, and re-renders. The docs expect two or three passes. The 100-case gallery edition admitted 100 of 111 candidates and explicitly rejected eleven weaker, less legible or repetitive directions; Keepsake Knot’s receipt records that its first pass was rejected for reading as a power symbol.",
+    "show-a-fresh-reviewer-the-tiny-icons-without.afa4a159": {
+      "text": "Show a fresh reviewer the tiny icons without names. Ask what each one is and which ones look alike. Then show the large drawings, followed by the names and the first attempts. If a score falls below 4, address the biggest problem and render again. When two revisions leave the same problem, try a different idea. The first gallery admitted 100 of 111 candidates.",
       "kind": "text",
       "where": "section#review div.method-columns div.method-prose",
       "pages": [
@@ -4082,8 +4081,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "every-shipped-icon-ends-with-0-first-pass-an.684c08b7": {
-      "text": "Every shipped icon ends with <0/>: first-pass and final scores, the cliché avoided, the signature device, one reusable lesson. <1/> surfaces the weakest recurring axis and house clichés; the lessons are distilled into numbered rules in <2/> (54 at the time of writing) that the next brief must read first. An unrecorded icon teaches the system nothing.",
+    "use-0-to-save-the-first-and-final-scores-the.d9cf0742": {
+      "text": "Use <0/> to save the first and final scores, the cliché you escaped, the detail that made it yours and a lesson for the next project. <1/> reveals recurring problems. Read the lessons in <2/> before the next brief.",
       "kind": "text",
       "where": "section#review div.method-columns div.method-prose",
       "pages": [
@@ -4106,8 +4105,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "0-keepsake-knot-review-json-0-1-excerpt-1.d23ec290": {
-      "text": "<0>keepsake-knot-review.json</0><1>excerpt</1>",
+    "0-keepsake-knot-review-json-0-1-august-excer.634f3e99": {
+      "text": "<0>keepsake-knot-review.json</0><1>August excerpt</1>",
       "kind": "text",
       "where": "div.method-columns div.reveal div.panel",
       "pages": [
@@ -4762,8 +4761,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "more-review-surfaces-not-more-compute-each-t.a56d41c1": {
-      "text": "More review surfaces, not more compute; each target adds human inspection.",
+    "each-target-needs-its-own-visual-review.62399a58": {
+      "text": "Each target needs its own visual review.",
       "kind": "text",
       "where": "ol.tier-list li.tier div.tier-cost",
       "pages": [
@@ -4937,6 +4936,5039 @@
       "where": "section.method-cta div div.start-actions",
       "pages": [
         "how-icons-are-made/index.html"
+      ]
+    },
+    "app-icon-design-gallery-100-svg-16px-example.3e4fd0fd": {
+      "text": "App Icon Design Gallery — 100 SVG & 16px Examples | IconFlow",
+      "kind": "text",
+      "where": "html head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "compare-100-original-app-icons-at-full-size.2ecd7c88": {
+      "text": "Compare 100 original app icons at full size and at 16px. Open the SVG source, see the August drawings and read the review behind each design.",
+      "kind": "meta:description",
+      "where": "html head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "iconflow-gallery-100-ideas-that-survive-the.5178360c": {
+      "text": "IconFlow Gallery — 100 ideas that survive the shrink",
+      "kind": "meta:og:title",
+      "where": "html head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "see-100-original-icons-in-svg-beside-the-exa.9ddb842d": {
+      "text": "See 100 original icons in SVG beside the exact 16px files. Compare the first drawings with 94 new versions.",
+      "kind": "meta:og:description",
+      "where": "html head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "six-iconflow-designs-with-the-16px-files-fro.583d572b": {
+      "text": "Six IconFlow designs with the 16px files from their reviews.",
+      "kind": "meta:og:image:alt",
+      "where": "html head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "iconflow-gallery.61f37e5d": {
+      "text": "IconFlow Gallery",
+      "kind": "ld:name",
+      "where": "html head script",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "100-original-icons-with-editable-svg-source.9c4166c8": {
+      "text": "100 original icons with editable SVG source, 16px proofs and review records.",
+      "kind": "ld:description",
+      "where": "html head script",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "icon-cases.54d698c0": {
+      "text": "Icon cases",
+      "kind": "ld:name",
+      "where": "html head script",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "100-cases.422274b4": {
+      "text": "100 cases",
+      "kind": "text",
+      "where": "html body.gallery-body nav.page-nav",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "how-to-read-a-case.b16b3bdd": {
+      "text": "How to read a case",
+      "kind": "text",
+      "where": "html body.gallery-body nav.page-nav",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "studies.bea34ffd": {
+      "text": "Studies",
+      "kind": "text",
+      "where": "html body.gallery-body nav.page-nav",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "iconflow-gallery-100-admitted-cases.d5e5a672": {
+      "text": "IconFlow Gallery · 100 admitted cases",
+      "kind": "text",
+      "where": "main#main section.gallery-hero div.gallery-hero-copy",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "who-printed-0-the-sunset.b0d496f4": {
+      "text": "Who printed<0/>the sunset?",
+      "kind": "text",
+      "where": "main#main section.gallery-hero div.gallery-hero-copy",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-roller-kept-the-reflection-see-100-icons.8c3e0af5": {
+      "text": "The roller kept the reflection. See 100 icons up close, then see how much of the picture fits in a browser tab.",
+      "kind": "text",
+      "where": "main#main section.gallery-hero div.gallery-hero-copy",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "browse-all-100-0-0.a7460338": {
+      "text": "Browse all 100 <0>↓</0>",
+      "kind": "text",
+      "where": "section.gallery-hero div.gallery-hero-copy div.press-links",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "compare-94-redraws.65367b85": {
+      "text": "Compare 94 redraws",
+      "kind": "text",
+      "where": "section.gallery-hero div.gallery-hero-copy div.press-links",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "open-printmaking-brayer.e4dab467": {
+      "text": "Open Printmaking Brayer",
+      "kind": "attr:aria-label",
+      "where": "section.gallery-hero figure.press-proof div.press-papers",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-brayer-lays-down-a-sun-its-reflection-stay.c0aada66": {
+      "text": "A brayer lays down a sun. Its reflection stays on the rubber.",
+      "kind": "attr:alt",
+      "where": "figure.press-proof div.press-papers a.press-current",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-first-print-roller-design.20d11dc5": {
+      "text": "The first print roller design",
+      "kind": "attr:alt",
+      "where": "figure.press-proof div.press-papers a.press-first",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "first-pull.64a401de": {
+      "text": "First pull",
+      "kind": "text",
+      "where": "section.gallery-hero figure.press-proof div.press-papers",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-printmaking-brayer-0-1-2-16-16-1.a452dbdd": {
+      "text": "<0>Printmaking brayer</0><1><2/>16 × 16</1>",
+      "kind": "text",
+      "where": "main#main section.gallery-hero figure.press-proof",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-collection.3e91c233": {
+      "text": "The collection",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-browser-head div",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "look-closer.3270a6f5": {
+      "text": "Look closer.",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-browser-head div",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "showing-count-of-total-reviewed-cases.d492aab2": {
+      "text": "Showing {count} of {total} reviewed cases",
+      "kind": "attr:data-label-count",
+      "where": "main#main section.gallery-browser div.gallery-browser-head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "showing-count-redraws-august-on-the-left.f8fb536a": {
+      "text": "Showing {count} redraws · August on the left",
+      "kind": "attr:data-label-redraws",
+      "where": "main#main section.gallery-browser div.gallery-browser-head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "showing-one-redraw-august-on-the-left.11dea067": {
+      "text": "Showing one redraw · August on the left",
+      "kind": "attr:data-label-single",
+      "where": "main#main section.gallery-browser div.gallery-browser-head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "showing-100-cases-you-can-still-open-the-cas.e1356970": {
+      "text": "Showing 100 cases. You can still open the case records while previews are unavailable.",
+      "kind": "attr:data-label-fallback",
+      "where": "main#main section.gallery-browser div.gallery-browser-head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "showing-100-of-100-reviewed-cases.ccb10f05": {
+      "text": "Showing 100 of 100 reviewed cases",
+      "kind": "text",
+      "where": "main#main section.gallery-browser div.gallery-browser-head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "find-a-drawing.da8522ac": {
+      "text": "Find a drawing",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-controls label",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cat-woodcut.132d449e": {
+      "text": "cat, woodcut…",
+      "kind": "attr:placeholder",
+      "where": "section.gallery-browser div.gallery-controls label",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "subject-area.5ad7fb5f": {
+      "text": "Subject area",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-controls label",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "all-subjects.18d2ddf1": {
+      "text": "All subjects",
+      "kind": "text",
+      "where": "div.gallery-controls label select",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "technique.9233a9af": {
+      "text": "Technique",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-controls label",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "all-techniques.57ec5df3": {
+      "text": "All techniques",
+      "kind": "text",
+      "where": "div.gallery-controls label select",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "order.1d75774c": {
+      "text": "Order",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-controls label",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "curated.0c0ccff5": {
+      "text": "Curated",
+      "kind": "text",
+      "where": "div.gallery-controls label select",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "case-number.d27f3298": {
+      "text": "Case number",
+      "kind": "text",
+      "where": "div.gallery-controls label select",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "preview-mode.5eadd20c": {
+      "text": "Preview mode",
+      "kind": "attr:aria-label",
+      "where": "main#main section.gallery-browser div.gallery-view-bar",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "color.1d0c8304": {
+      "text": "Color",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-view-bar div",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "silhouette.f62a8ebf": {
+      "text": "Silhouette",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-view-bar div",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "actual-16px.5a56df50": {
+      "text": "Actual 16px",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-view-bar div",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "before-after-94.cbc714ac": {
+      "text": "Before & after (94)",
+      "kind": "text",
+      "where": "section.gallery-browser div.gallery-view-bar div",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "open-case.99308dbd": {
+      "text": "Open case",
+      "kind": "text",
+      "where": "body.gallery-body main#main section.gallery-browser",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "breach.a8f316c4": {
+      "text": "breach",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-whale-tail.ea94d501": {
+      "text": "generic whale tail",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "august.69d97c57": {
+      "text": "August",
+      "kind": "attr:data-label-first",
+      "where": "div#gallery-grid article#case-whale-breach a.gallery-open",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "now.e3b82040": {
+      "text": "Now",
+      "kind": "attr:data-label-current",
+      "where": "div#gallery-grid article#case-whale-breach a.gallery-open",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "humpback-whale.112125fd": {
+      "text": "humpback whale",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "actual-16-16.867011ea": {
+      "text": "Actual 16×16",
+      "kind": "text",
+      "where": "article#case-whale-breach a.gallery-open div.gallery-native",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-animals-0.7d7a156d": {
+      "text": "<0>animals</0> ·",
+      "kind": "text",
+      "where": "article#case-whale-breach a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cut-paper.e55eaf97": {
+      "text": "Cut paper",
+      "kind": "text",
+      "where": "article#case-whale-breach a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "surface.c6359a79": {
+      "text": "surface",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-whale-breach",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "signature.2f32be1d": {
+      "text": "Signature",
+      "kind": "attr:data-label-device",
+      "where": "div#gallery-grid article#case-whale-breach footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-sea-just-manages-to-high-five-a-breachin.fa947046": {
+      "text": "The sea just manages to high-five a breaching whale",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-whale-breach footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "link-to-this-case-0-0.8ebc68fb": {
+      "text": "Link to this case <0>#</0>",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-whale-breach footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "care.ec1deb95": {
+      "text": "care",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-chibi-face-animal-ears-robot-head-fr.f9044798": {
+      "text": "generic chibi face, animal ears, robot head, franchise food mascot",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "compartment-bento-box.a0db2b72": {
+      "text": "compartment bento box",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-original-anime-story-0.126df74d": {
+      "text": "<0>original anime/story</0> ·",
+      "kind": "text",
+      "where": "article#case-clockwork-bento a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "flat-geometric.a3b3a2f5": {
+      "text": "Flat geometric",
+      "kind": "text",
+      "where": "article#case-clockwork-bento a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "remember-which-small-promise-powers-an-origi.5edd29dc": {
+      "text": "remember which small promise powers an original companion character",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-clockwork-bento",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-key-winds-up-lunch-and-the-rice-ball-spr.27fb2ba6": {
+      "text": "The key winds up lunch and the rice ball springs out first",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-clockwork-bento footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "settle.d424af29": {
+      "text": "settle",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cat-head-paw-clock.ccde4fa1": {
+      "text": "cat head, paw, clock",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "curled-sleeping-cat.743a75a3": {
+      "text": "curled sleeping cat",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.specimen-tile",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-companions-0.1eff5d24": {
+      "text": "<0>companions</0> ·",
+      "kind": "text",
+      "where": "article#case-catnap-focus a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "clay.e00d5664": {
+      "text": "Clay",
+      "kind": "text",
+      "where": "article#case-catnap-focus a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "enter-a-calm-focus-or-rest-interval-without.c360c39d": {
+      "text": "enter a calm focus or rest interval without visual pressure",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-catnap-focus",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-curled-tail-leaves-one-broad-time-wedge.c22bc3dc": {
+      "text": "the curled tail leaves one broad time wedge beside the sleeping face",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-catnap-focus footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "gathering.db79236c": {
+      "text": "gathering",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-notification-bell-with-a-red-dot.77fdb064": {
+      "text": "a notification bell with a red dot",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "hand-bell.f5cd76e9": {
+      "text": "hand bell",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-neighborhood-gathering-0.9d58c937": {
+      "text": "<0>neighborhood gathering</0> ·",
+      "kind": "text",
+      "where": "article#case-gathering-hand-bell a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "call-a-shared-table-to-attention-without-a-s.38608f19": {
+      "text": "call a shared table to attention without a screen",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-gathering-hand-bell",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-hand-bell-calls-everyone-to-supper-with-a.69d19ddc": {
+      "text": "A hand bell calls everyone to supper with a ladle for a clapper and spills one drop of soup",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-gathering-hand-bell footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "welcome.c0b137fe": {
+      "text": "welcome",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "crossed-fork-and-spoon.50463f09": {
+      "text": "crossed fork and spoon",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "picnic-basket.6644ed0c": {
+      "text": "picnic basket",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-community-meals-0.380dae29": {
+      "text": "<0>community meals</0> ·",
+      "kind": "text",
+      "where": "article#case-picnic-basket a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "woven.0b3ae2c0": {
+      "text": "Woven",
+      "kind": "text",
+      "where": "article#case-picnic-basket a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "organize-food-and-cloth-for-a-shared-outdoor.89bfd6fe": {
+      "text": "organize food and cloth for a shared outdoor meal",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-picnic-basket",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-willow-weave-runs-straight-into-the-picn.b90b07c0": {
+      "text": "The willow weave runs straight into the picnic checks and the first ant has already arrived",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-picnic-basket footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "measure.0e43727e": {
+      "text": "measure",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "ruler-dimension-arrows-grid-square-cad-cube.7f33bfff": {
+      "text": "ruler, dimension arrows, grid square, CAD cube",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "caliper.8e445084": {
+      "text": "caliper",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-maker-dev-tools-0.ba6a1c9f": {
+      "text": "<0>maker/dev tools</0> ·",
+      "kind": "text",
+      "where": "article#case-digital-caliper a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "gradient-glow.94cb7182": {
+      "text": "Gradient glow",
+      "kind": "text",
+      "where": "article#case-digital-caliper a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "capture-a-physical-dimension-before-turning.5d706c50": {
+      "text": "capture a physical dimension before turning it into a model",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-digital-caliper",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-pair-of-calipers-checks-the-width-of-an-ac.451b1401": {
+      "text": "A pair of calipers checks the width of an acorn whose cap matches the knurling on the thumb roller",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-digital-caliper footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "archive.ebfb55f4": {
+      "text": "archive",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cloud-database-cylinder-folder-floppy-disk-l.c3bde34d": {
+      "text": "cloud, database cylinder, folder, floppy disk, lock",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cassette.f8cb5baf": {
+      "text": "cassette",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-technology-0.4998e18f": {
+      "text": "<0>technology</0> ·",
+      "kind": "text",
+      "where": "article#case-data-cassette a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "soft-mascot.f0478bcd": {
+      "text": "Soft mascot",
+      "kind": "text",
+      "where": "article#case-data-cassette a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "archive-a-field-capture-as-a-physically-acco.795892e7": {
+      "text": "archive a field capture as a physically accountable unit",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-data-cassette",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-two-reels-are-eyes-watching-the-tape-sli.079d7609": {
+      "text": "The two reels are eyes watching the tape slip out as a tongue",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-data-cassette footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "zest.485da9df": {
+      "text": "zest",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-fruit-circle.5bead01c": {
+      "text": "generic fruit circle",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "citrus-wedge.942dad92": {
+      "text": "citrus wedge",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-food-0.912c3e9b": {
+      "text": "<0>food</0> ·",
+      "kind": "text",
+      "where": "article#case-citrus-wedge a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "refresh.26b56c1b": {
+      "text": "refresh",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-citrus-wedge",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "one-segment-of-a-lime-doubles-as-a-measuring.0d9d5418": {
+      "text": "One segment of a lime doubles as a measuring glass, with most of its juice halfway up a drinking straw",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-citrus-wedge footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "curl.5300d17a": {
+      "text": "curl",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-octopus-badge.65221e35": {
+      "text": "generic octopus badge",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "octopus.460b8dde": {
+      "text": "octopus",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "adapt.40fe84e6": {
+      "text": "adapt",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-octopus-curl",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "an-octopus-sticks-one-arm-to-the-aquarium-gl.373d7364": {
+      "text": "An octopus sticks one arm to the aquarium glass and swings from it",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-octopus-curl footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tradition.56d99310": {
+      "text": "tradition",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-cupcake-or-chef-hat.31cd08ff": {
+      "text": "a cupcake or chef hat",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "rolling-pin.a92f457c": {
+      "text": "rolling pin",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-family-baking-0.46b78aed": {
+      "text": "<0>family baking</0> ·",
+      "kind": "text",
+      "where": "article#case-family-rolling-pin a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "roll-dough-to-an-even-thickness-for-a-shared.83318b03": {
+      "text": "roll dough to an even thickness for a shared recipe",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-family-rolling-pin",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-rolling-pin-stops-halfway-between-the-hand.947d7db1": {
+      "text": "A rolling pin stops halfway between the handprint of a grown baker and the much smaller handprint of a child",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-family-rolling-pin footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "continue.eee0bbba": {
+      "text": "continue",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "manga-eye-chibi-head-open-book-play-button-f.2ebb6ce2": {
+      "text": "manga eye, chibi head, open book, play button, franchise costume",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "lantern.57154386": {
+      "text": "lantern",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "resume-an-episodic-story-at-the-exact-active.0d1bd99f": {
+      "text": "resume an episodic story at the exact active thread",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-chapter-lantern",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-base-of-a-storm-lantern-is-the-book-you.362ea1fc": {
+      "text": "The base of a storm lantern is the book you fell asleep reading, and its red bookmark keeps the flame going",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-chapter-lantern footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "stride.0dc89f85": {
+      "text": "stride",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-sneaker-outline.3a18afa3": {
+      "text": "generic sneaker outline",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "running-shoe.8efb59b5": {
+      "text": "running shoe",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-wellness-0.593a2975": {
+      "text": "<0>wellness</0> ·",
+      "kind": "text",
+      "where": "article#case-running-shoe a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "move.379d6ce9": {
+      "text": "move",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-running-shoe",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-snail-s-body-is-the-sole-of-the-shoe.884b1501": {
+      "text": "The snail's body is the sole of the shoe",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-running-shoe footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "discover.1eb0b8dc": {
+      "text": "discover",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "music-note-headphones-plain-vinyl-circle-wav.d430d990": {
+      "text": "music note, headphones, plain vinyl circle, waveform",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "record-sleeve.8f248b14": {
+      "text": "record sleeve",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-music-0.158f85ca": {
+      "text": "<0>music</0> ·",
+      "kind": "text",
+      "where": "article#case-record-sleeve a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "save-an-unfamiliar-record-to-revisit-after-o.06894bd5": {
+      "text": "save an unfamiliar record to revisit after one listening",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-record-sleeve",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "just-one-more-side-before-bed-the-record-ecl.40baed97": {
+      "text": "Just one more side before bed. The record eclipses the moon in the sleeve’s round window. Only one house still has a light on",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-record-sleeve footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "shelter.e93ca6d9": {
+      "text": "shelter",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-fox-head.aef0c6e1": {
+      "text": "generic fox head",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "fox.ff0f0a8b": {
+      "text": "fox",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "rest.27ad1672": {
+      "text": "rest",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-fox-curl",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "two-ears-stand-watch-while-a-sleeping-fox-br.3199c384": {
+      "text": "Two ears stand watch while a sleeping fox breathes into the cream tip of its tail",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-fox-curl footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "bearing.9eccf910": {
+      "text": "bearing",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-target.8d653094": {
+      "text": "generic target",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "field-compass.12724709": {
+      "text": "field compass",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-field-science-0.01e70603": {
+      "text": "<0>field-science</0> ·",
+      "kind": "text",
+      "where": "article#case-field-compass a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "orient.d94358eb": {
+      "text": "orient",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-field-compass",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-needle-points-to-a-little-bridge-taking.b76afee4": {
+      "text": "The needle points to a little bridge, taking a shortcut over two bends in a river the hiker can see through the dial",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-field-compass footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "presence.f65997ec": {
+      "text": "presence",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-steaming-cup.b52aba49": {
+      "text": "a steaming cup",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tea-whisk.67ee69bd": {
+      "text": "tea whisk",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-tea-ceremony-0.e62e4cd5": {
+      "text": "<0>tea ceremony</0> ·",
+      "kind": "text",
+      "where": "article#case-tea-whisk a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "ink-brush.f261204e": {
+      "text": "Ink brush",
+      "kind": "text",
+      "where": "article#case-tea-whisk a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "prepare-a-bowl-of-tea-with-a-calm-repeatable.49837dbc": {
+      "text": "prepare a bowl of tea with a calm repeatable gesture",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-tea-whisk",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-painted-hare-on-the-bowl-races-the-wave-fr.873c17f7": {
+      "text": "A painted hare on the bowl races the wave from a bamboo whisk",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-tea-whisk footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "together.9034ff9e": {
+      "text": "together",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "heart-chat-bubble-linked-circles.6afdb068": {
+      "text": "heart, chat bubble, linked circles",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "interlaced-ritual-knot.d4282b12": {
+      "text": "interlaced ritual knot",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-relationships-0.ff2b0e55": {
+      "text": "<0>relationships</0> ·",
+      "kind": "text",
+      "where": "article#case-keepsake-knot a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "keep-a-small-shared-ritual-tangible-over-tim.578fb697": {
+      "text": "keep a small shared ritual tangible over time",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-keepsake-knot",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "two-people-renew-the-same-silk-knot-each-yea.baba0127": {
+      "text": "Two people renew the same silk knot each year, leaving a gold thread to follow from the outer loop to the fringe",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-keepsake-knot footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "roam.ae97ff5e": {
+      "text": "roam",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "paw-map-pin-dog-head.0e90cbbf": {
+      "text": "paw, map pin, dog head",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "walking-dog.5379e04c": {
+      "text": "walking dog",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "recognize-and-return-to-a-favorite-walking-r.08dbdd2e": {
+      "text": "recognize and return to a favorite walking route",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-trail-tail",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-hound-takes-itself-for-a-walk-with-both-en.c2a9be08": {
+      "text": "A hound takes itself for a walk with both ends of its own leash",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-trail-tail footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "return.63143b6f": {
+      "text": "return",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "yin-yang-fish-waves-aquarium-bowl.2847b2a6": {
+      "text": "yin-yang fish, waves, aquarium bowl",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "upstream-koi.b7bf062c": {
+      "text": "upstream koi",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.specimen-tile",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-habits-0.4a63955a": {
+      "text": "<0>habits</0> ·",
+      "kind": "text",
+      "where": "article#case-koi-return a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "stained-glass.de3c0a1d": {
+      "text": "Stained glass",
+      "kind": "text",
+      "where": "article#case-koi-return a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "recognize-the-next-small-return-in-a-repeati.1c66998e": {
+      "text": "recognize the next small return in a repeating practice",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-koi-return",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-side-view-koi-swims-into-one-edge-open-ups.f35750c8": {
+      "text": "a side-view koi swims into one edge-open upstream cut",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-koi-return footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "poise.d455018c": {
+      "text": "poise",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-chibi-animal-ears-franchise-imitatio.2089a09e": {
+      "text": "generic chibi, animal ears, franchise imitation",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "profile-hero.9ad44229": {
+      "text": "profile hero",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.specimen-tile",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-original-stories-0.a4da66e6": {
+      "text": "<0>original-stories</0> ·",
+      "kind": "text",
+      "where": "article#case-quiet-hero a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cel-shaded.ad83a13e": {
+      "text": "Cel shaded",
+      "kind": "text",
+      "where": "article#case-quiet-hero a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "recognize-a-poised-original-persona-at-a-gla.b11e520f": {
+      "text": "recognize a poised original persona at a glance",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-quiet-hero",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "an-asymmetric-profile-crest-meets-one-high-c.c44e8ccd": {
+      "text": "an asymmetric profile crest meets one high collar notch",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-quiet-hero footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "anticipate.4dc2fddc": {
+      "text": "anticipate",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "star-wand-play-button-calendar.afaa9b57": {
+      "text": "star, wand, play button, calendar",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "winged-courier-satchel.99239b6e": {
+      "text": "winged courier satchel",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "anticipate-the-next-chapter-without-spoilers.cfd06173": {
+      "text": "anticipate the next chapter without spoilers",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-sky-courier",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-winged-satchel-arrives-with-the-next-chapt.678ca529": {
+      "text": "A winged satchel arrives with the next chapter, one wing still caught under its flap",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-sky-courier footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "sync.6b387ced": {
+      "text": "sync",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "controller-check-mark-two-avatars-chain-link.e7c7220d": {
+      "text": "controller, check mark, two avatars, chain links",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "docked-keycaps.19fd1cf8": {
+      "text": "docked keycaps",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-collaboration-0.2b6bcb43": {
+      "text": "<0>collaboration</0> ·",
+      "kind": "text",
+      "where": "article#case-co-op-lock a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "coordinate-lobby-readiness-without-scanning.6d5c0c19": {
+      "text": "coordinate lobby readiness without scanning avatars or check marks",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-co-op-lock",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "one-player-presses-a-key-before-the-other-an.b8280ffb": {
+      "text": "One player presses a key before the other and their handshake closes the arch of the padlock",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-co-op-lock footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-animal-head-fox-repeat-tree-badge-ma.e743061a": {
+      "text": "generic animal head, fox repeat, tree badge, map pin",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "horned-owl.593a1fe1": {
+      "text": "horned owl",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-animal-folklore-0.b1100d2d": {
+      "text": "<0>animal-folklore</0> ·",
+      "kind": "text",
+      "where": "article#case-forest-familiar a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "guide-a-small-companion-home-along-a-remembe.f087ddcf": {
+      "text": "guide a small companion home along a remembered trail",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-forest-familiar",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "two-owls-are-learning-the-same-way-home-and.ed317443": {
+      "text": "Two owls are learning the same way home and the chick under the wing is copying the tilt of the larger head",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-forest-familiar footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "conquer.d9fe2033": {
+      "text": "conquer",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "trophy-crown-skull-sword-gamepad.048ab1cd": {
+      "text": "trophy, crown, skull, sword, gamepad",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "broken-horn-helmet.7546e02c": {
+      "text": "broken-horn helmet",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.specimen-tile",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-games-0.c3985aa9": {
+      "text": "<0>games</0> ·",
+      "kind": "text",
+      "where": "article#case-boss-helm a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "chrome.218e75c7": {
+      "text": "Chrome",
+      "kind": "text",
+      "where": "article#case-boss-helm a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "recognize-and-remember-a-conquered-encounter.e12c3179": {
+      "text": "recognize and remember a conquered encounter",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-boss-helm",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "one-horn-is-structurally-broken-and-exposes.681a3992": {
+      "text": "one horn is structurally broken and exposes an ember fracture",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-boss-helm footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "belonging.298857fc": {
+      "text": "belonging",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-house-outline-or-generic-keyhole.0096b10b": {
+      "text": "a house outline or generic keyhole",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "key-fob.244b1a9c": {
+      "text": "key fob",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-shared-home-0.2ec310af": {
+      "text": "<0>shared home</0> ·",
+      "kind": "text",
+      "where": "article#case-braided-key-fob a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "recognize-the-housemates-shared-key-by-touch.0b2c5cf0": {
+      "text": "recognize the housemates' shared key by touch and silhouette",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-braided-key-fob",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-three-cords-of-a-house-key-fob-are-trimm.5415083e": {
+      "text": "The three cords of a house key fob are trimmed in steps that echo the cuts of the key",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-braided-key-fob footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "renewal.65666332": {
+      "text": "renewal",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-sparkle-over-a-perfect-bowl.4485c41c": {
+      "text": "a sparkle over a perfect bowl",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tea-bowl.6b5db175": {
+      "text": "tea bowl",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-repair-ritual-0.c880bdc1": {
+      "text": "<0>repair ritual</0> ·",
+      "kind": "text",
+      "where": "article#case-kintsugi-bowl a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "mark-repair-as-a-valued-continuation-rather.274db135": {
+      "text": "mark repair as a valued continuation rather than damage",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-kintsugi-bowl",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-seam-of-gold-climbs-the-side-of-a-repaired.fc12af0f": {
+      "text": "A seam of gold climbs the side of a repaired tea bowl and joins the branches of a flowering plum, with one petal afloat in the tea",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-kintsugi-bowl footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "crossed-needles-or-a-sewing-machine-outline.535e2668": {
+      "text": "crossed needles or a sewing-machine outline",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "darning-mushroom.2cb26c08": {
+      "text": "darning mushroom",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-intergenerational-mending-0.bf7b155d": {
+      "text": "<0>intergenerational mending</0> ·",
+      "kind": "text",
+      "where": "article#case-darning-mushroom a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "support-a-garment-while-repairing-it-by-hand.63bf11ad": {
+      "text": "support a garment while repairing it by hand",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-darning-mushroom",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-cap-of-a-darning-mushroom-lifts-to-let-a.072702d6": {
+      "text": "The cap of a darning mushroom lifts to let a needle out of its hollow handle",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-darning-mushroom footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "stillness.63d17aab": {
+      "text": "stillness",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "floating-smoke-curls-detached-from-a-bowl.5666d6bb": {
+      "text": "floating smoke curls detached from a bowl",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "censer.e097cff5": {
+      "text": "censer",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-home-reflection-ritual-0.740f1c2f": {
+      "text": "<0>home reflection ritual</0> ·",
+      "kind": "text",
+      "where": "article#case-incense-censer a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "begin-a-quiet-reflection-period-with-a-physi.0862b6a9": {
+      "text": "begin a quiet reflection period with a physical cue",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-incense-censer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-mountain-on-the-lid-of-a-bronze-censer-m.b5612c62": {
+      "text": "The mountain on the lid of a bronze censer makes a cloud of its own",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-incense-censer footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "closure.d091cefc": {
+      "text": "closure",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-flame-or-crescent-moon.1e1bb45d": {
+      "text": "a flame or crescent moon",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "candle-snuffer.fe8777b3": {
+      "text": "candle snuffer",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-evening-closing-ritual-0.1f1826ae": {
+      "text": "<0>evening closing ritual</0> ·",
+      "kind": "text",
+      "where": "article#case-candle-snuffer a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "close-the-evening-safely-without-blowing-wax.fe4586c0": {
+      "text": "close the evening safely without blowing wax",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-candle-snuffer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-candle-goes-out-twice-once-at-the-wick-and.9621970d": {
+      "text": "A candle goes out twice, once at the wick and once in the copper",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-candle-snuffer footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "warmth.cf345a5b": {
+      "text": "warmth",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-generic-takeaway-cup.54d60244": {
+      "text": "a generic takeaway cup",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "moka-pot.11aab8c3": {
+      "text": "moka pot",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-shared-morning-0.add96089": {
+      "text": "<0>shared morning</0> ·",
+      "kind": "text",
+      "where": "article#case-moka-pot a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "brew-a-small-pot-of-coffee-for-the-household.a91104b6": {
+      "text": "brew a small pot of coffee for the household",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-moka-pot",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-spout-lid-and-steam-act-out-a-pot-holdin.c7f30692": {
+      "text": "The spout, lid and steam act out a pot holding its breath",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-moka-pot footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "provision.868b357f": {
+      "text": "provision",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-lunchbox-with-utensils.649e26f0": {
+      "text": "a lunchbox with utensils",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tiffin-carrier.c21f0dcb": {
+      "text": "tiffin carrier",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-family-meals-0.b8368d25": {
+      "text": "<0>family meals</0> ·",
+      "kind": "text",
+      "where": "article#case-tiffin-carrier a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "carry-a-multi-course-family-meal-without-dis.7a3263ba": {
+      "text": "carry a multi-course family meal without disposable packaging",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-tiffin-carrier",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "lunch-spills-out-of-its-neat-steel-frame-as.c55d8fd9": {
+      "text": "Lunch spills out of its neat steel frame as the banana leaf opens over both sides of a stack of enamel tins",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-tiffin-carrier footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "nurture.09ed71af": {
+      "text": "nurture",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-sprout-in-a-circle.2caf27f9": {
+      "text": "a sprout in a circle",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "watering-can.936cc0a2": {
+      "text": "watering can",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-shared-balcony-garden-0.d7ec8272": {
+      "text": "<0>shared balcony garden</0> ·",
+      "kind": "text",
+      "where": "article#case-balcony-watering-can a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tend-a-small-shared-garden-with-a-controlled.20cc4e9a": {
+      "text": "tend a small shared garden with a controlled pour",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-balcony-watering-can",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-elephant-s-trunk-is-the-spout.08c0021f": {
+      "text": "The elephant's trunk is the spout",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-balcony-watering-can footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "hold.43c88f6f": {
+      "text": "hold",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-washing-machine-drum.0c4dcc56": {
+      "text": "a washing machine drum",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "clothespin.bb415d5d": {
+      "text": "clothespin",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-household-laundry-0.6e7064cf": {
+      "text": "<0>household laundry</0> ·",
+      "kind": "text",
+      "where": "article#case-wooden-clothespin a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "secure-family-laundry-on-a-line-in-changing.15bbcf8a": {
+      "text": "secure family laundry on a line in changing weather",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-wooden-clothespin",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-peg-holds-the-last-corner-of-a-towel-aga.d1536aa1": {
+      "text": "The peg holds the last corner of a towel against a gust of wind",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-wooden-clothespin footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "rescue.252c6c77": {
+      "text": "rescue",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-medical-cross-or-generic-wrench.3f19f33e": {
+      "text": "a medical cross or generic wrench",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "safety-pin.5054620e": {
+      "text": "safety pin",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-on-the-go-clothing-repair-0.0891255b": {
+      "text": "<0>on-the-go clothing repair</0> ·",
+      "kind": "text",
+      "where": "article#case-emergency-safety-pin a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "make-a-temporary-clothing-repair-away-from-h.b3963f73": {
+      "text": "make a temporary clothing repair away from home",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-emergency-safety-pin",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "an-open-safety-pin-catches-a-runaway-button.712d8391": {
+      "text": "An open safety pin catches a runaway button by one hole",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-emergency-safety-pin footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "readiness.eb830bc0": {
+      "text": "readiness",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "crossed-needle-and-thread.8b23097d": {
+      "text": "crossed needle and thread",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tomato-pincushion.1401b827": {
+      "text": "tomato pincushion",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-sewing-table-0.ac92a5b6": {
+      "text": "<0>sewing table</0> ·",
+      "kind": "text",
+      "where": "article#case-tomato-pincushion a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "keep-hand-sewing-tools-located-and-ready.300aacf9": {
+      "text": "keep hand-sewing tools located and ready",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-tomato-pincushion",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-pins-are-a-hedgehog-s-spines.e1a157f3": {
+      "text": "The pins are a hedgehog's spines",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-tomato-pincushion footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "continuity.1d074dec": {
+      "text": "continuity",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-yarn-ball-with-crossed-needles.47bac803": {
+      "text": "a yarn ball with crossed needles",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "drop-spindle.9dafaff1": {
+      "text": "drop spindle",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-fiber-craft-0.f03e9c70": {
+      "text": "<0>fiber craft</0> ·",
+      "kind": "text",
+      "where": "article#case-drop-spindle a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "twist-loose-fiber-into-yarn-with-a-portable.bf6fa3f5": {
+      "text": "twist loose fiber into yarn with a portable hand tool",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-drop-spindle",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-loose-end-of-a-length-of-pink-yarn-circl.541bff4b": {
+      "text": "The loose end of a length of pink yarn circles the shaft and slips back into the winding",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-drop-spindle footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "passage.a62731f6": {
+      "text": "passage",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-decorative-textile-square.1f1e4479": {
+      "text": "a decorative textile square",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "loom-shuttle.9bc4bb3c": {
+      "text": "loom shuttle",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-weaving-0.49c878fd": {
+      "text": "<0>weaving</0> ·",
+      "kind": "text",
+      "where": "article#case-loom-shuttle a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "carry-the-weft-cleanly-through-a-loom-shed.d43ae6bb": {
+      "text": "carry the weft cleanly through a loom shed",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-loom-shuttle",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-maple-shuttle-stops-but-the-end-of-its-red.9937cc3e": {
+      "text": "A maple shuttle stops but the end of its red thread keeps moving",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-loom-shuttle footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "finesse.c49ce132": {
+      "text": "finesse",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-crossed-shears-or-a-needle-and-threa.fe7c0dcc": {
+      "text": "generic crossed shears or a needle-and-thread glyph",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "embroidery-scissors.c257628c": {
+      "text": "embroidery scissors",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-needlework-0.c46dd084": {
+      "text": "<0>needlework</0> ·",
+      "kind": "text",
+      "where": "article#case-stork-embroidery-scissors a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "clip-fine-thread-precisely-with-a-treasured.0ccbe725": {
+      "text": "clip fine thread precisely with a treasured craft tool",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-stork-embroidery-scissors",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-stork-s-eye-is-the-scissors-pivot.21972c4a": {
+      "text": "The stork's eye is the scissors' pivot",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-stork-embroidery-scissors footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "imprint.db25ed62": {
+      "text": "imprint",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-paint-palette-or-pencil.a8dec408": {
+      "text": "a paint palette or pencil",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "brayer.81b07686": {
+      "text": "brayer",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-community-print-workshop-0.7a6e67a7": {
+      "text": "<0>community print workshop</0> ·",
+      "kind": "text",
+      "where": "article#case-printmaking-brayer a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "risograph.9dcc5948": {
+      "text": "Risograph",
+      "kind": "text",
+      "where": "article#case-printmaking-brayer a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "ink-a-block-evenly-for-a-shared-poster-run.6cf6ddea": {
+      "text": "ink a block evenly for a shared poster run",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-printmaking-brayer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-roller-prints-a-sunset-and-keeps-the-ref.5eb33e6a": {
+      "text": "The roller prints a sunset and keeps the reflection on its rubber",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-printmaking-brayer footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "true.5ffe533b": {
+      "text": "true",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "crossed-hammer-and-screwdriver.9f360231": {
+      "text": "crossed hammer and screwdriver",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "block-plane.7ca45298": {
+      "text": "block plane",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-home-joinery-0.fd56b2aa": {
+      "text": "<0>home joinery</0> ·",
+      "kind": "text",
+      "where": "article#case-block-plane a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "trim-an-edge-flush-during-a-repair-project.67377f95": {
+      "text": "trim an edge flush during a repair project",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-block-plane",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-shaving-loops-back-on-itself-as-the-iron-o.c7ebdb19": {
+      "text": "A shaving loops back on itself as the iron of a wooden block plane slices through the grain",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-block-plane footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-generic-ruler-tick-strip.a429cf15": {
+      "text": "a generic ruler tick strip",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "folding-ruler.12df43f7": {
+      "text": "folding ruler",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-repair-planning-0.9ef64483": {
+      "text": "<0>repair planning</0> ·",
+      "kind": "text",
+      "where": "article#case-folding-ruler a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "measure-an-irregular-home-repair-without-a-p.5d66e8c4": {
+      "text": "measure an irregular home repair without a powered tool",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-folding-ruler",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-ginger-cat-interrupts-a-home-repair-to-off.226a8e03": {
+      "text": "A ginger cat interrupts a home repair to offer a new unit of length, one paw on each mark of the folding rule",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-folding-ruler footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "leverage.481725cf": {
+      "text": "leverage",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-power-drill-silhouette.797bd291": {
+      "text": "a power-drill silhouette",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "brace-drill.6191ed7b": {
+      "text": "brace drill",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-manual-woodworking-0.83561cab": {
+      "text": "<0>manual woodworking</0> ·",
+      "kind": "text",
+      "where": "article#case-brace-drill a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "bore-a-controlled-hole-without-electricity.90c7a4cb": {
+      "text": "bore a controlled hole without electricity",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-brace-drill",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "as-one-curl-of-wood-comes-up-the-screw-tip-g.e2caac77": {
+      "text": "As one curl of wood comes up the screw tip gives the signal to stop by just peeping through the underside",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-brace-drill footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "transform.dd8ce13a": {
+      "text": "transform",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-chef-hat-or-crossed-utensils.b654c5e8": {
+      "text": "a chef hat or crossed utensils",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "mortar-and-pestle.98dcb0a5": {
+      "text": "mortar and pestle",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-household-cooking-0.176fc83a": {
+      "text": "<0>household cooking</0> ·",
+      "kind": "text",
+      "where": "article#case-mortar-and-pestle a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "crush-spices-into-a-shared-meal-s-base.318a04b2": {
+      "text": "crush spices into a shared meal's base",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-mortar-and-pestle",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-stone-pestle-cracks-a-chile-and-three-seed.08998ced": {
+      "text": "A stone pestle cracks a chile and three seeds slide out into the paste",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-mortar-and-pestle footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "serve.b88fb872": {
+      "text": "serve",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-rice-bowl-with-steam.61db3a76": {
+      "text": "a rice bowl with steam",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "rice-paddle.5fe405f8": {
+      "text": "rice paddle",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-shared-table-0.834e6cd1": {
+      "text": "<0>shared table</0> ·",
+      "kind": "text",
+      "where": "article#case-rice-paddle a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "portion-rice-gently-from-a-common-bowl.ee43935b": {
+      "text": "portion rice gently from a common bowl",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-rice-paddle",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-paddle-lifts-the-toasted-crust-in-one-piec.2793b7ce": {
+      "text": "A paddle lifts the toasted crust in one piece as a stray grain slides back towards the rice",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-rice-paddle footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "beacon.c31f77b1": {
+      "text": "beacon",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-generic-map-pin-or-starburst.45784f42": {
+      "text": "a generic map pin or starburst",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "paper-lantern.65fd7d76": {
+      "text": "paper lantern",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-neighborhood-festival-0.0d8cd9f3": {
+      "text": "<0>neighborhood festival</0> ·",
+      "kind": "text",
+      "where": "article#case-festival-lantern a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "mark-a-gathering-place-after-dusk.0ea38ed3": {
+      "text": "mark a gathering place after dusk",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-festival-lantern",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "two-people-sail-across-the-folds-of-a-paper.892488cb": {
+      "text": "Two people sail across the folds of a paper lantern with the same lantern on the bow",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-festival-lantern footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "grace.fd1cf5e2": {
+      "text": "grace",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-flower-rosette.ba8e4d0b": {
+      "text": "a flower rosette",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "folding-fan.60d3c9da": {
+      "text": "folding fan",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-dance-and-ceremony-0.03e996f9": {
+      "text": "<0>dance and ceremony</0> ·",
+      "kind": "text",
+      "where": "article#case-folding-fan a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "carry-and-reveal-a-practiced-cultural-gestur.27dc291f": {
+      "text": "carry and reveal a practiced cultural gesture",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-folding-fan",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "one-fold-of-the-fan-splits-a-rising-moon-int.f088f950": {
+      "text": "One fold of the fan splits a rising moon into a pair of sails above a ripple of light",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-folding-fan footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-baby-footprint-or-pacifier.60366cdc": {
+      "text": "a baby footprint or pacifier",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "rocking-cradle.b625f60a": {
+      "text": "rocking cradle",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-new-family-0.7f2fe50c": {
+      "text": "<0>new family</0> ·",
+      "kind": "text",
+      "where": "article#case-rocking-cradle a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "settle-a-child-through-protected-rhythmic-mo.8ecc78f7": {
+      "text": "settle a child through protected rhythmic motion",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-rocking-cradle",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-cradle-leans-one-way-and-the-quilt-pulls.25dc4c43": {
+      "text": "The cradle leans one way and the quilt pulls the other way, held fast by one sleeping fist",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-rocking-cradle footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "two-people-under-a-heart-shaped-canopy.d824a807": {
+      "text": "two people under a heart-shaped canopy",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "umbrella.3ff95ac9": {
+      "text": "umbrella",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-meeting-in-bad-weather-0.a54ef8c2": {
+      "text": "<0>meeting in bad weather</0> ·",
+      "kind": "text",
+      "where": "article#case-shared-umbrella a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "shelter-a-companion-while-walking-to-a-meetu.3241d4ae": {
+      "text": "shelter a companion while walking to a meetup",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-shared-umbrella",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-umbrella-leans-so-the-big-one-gets-wet.2c633a35": {
+      "text": "The umbrella leans, so the big one gets wet",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-shared-umbrella footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "arrival.7933e585": {
+      "text": "arrival",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-doorway-with-a-notification-dot.4e7565c4": {
+      "text": "a doorway with a notification dot",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "door-knocker.c3b741ae": {
+      "text": "door knocker",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-arrival-ritual-0.370138a0": {
+      "text": "<0>arrival ritual</0> ·",
+      "kind": "text",
+      "where": "article#case-teardrop-door-knocker a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "announce-an-arrival-at-a-shared-home-without.2de4ab67": {
+      "text": "announce an arrival at a shared home without a device",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-teardrop-door-knocker",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-lion-that-guards-the-door-is-fast-asleep.3c5ed40a": {
+      "text": "The lion that guards the door is fast asleep while a mouse slips past in plain sight on the ring",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-teardrop-door-knocker footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "circulation.4ab97fba": {
+      "text": "circulation",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "an-open-book-or-reading-glasses.9202b4cf": {
+      "text": "an open book or reading glasses",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "date-stamp.cca0c14c": {
+      "text": "date stamp",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-neighborhood-library-0.a8d1b516": {
+      "text": "<0>neighborhood library</0> ·",
+      "kind": "text",
+      "where": "article#case-library-date-stamp a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "circulate-shared-books-through-a-visible-bor.cfa4babd": {
+      "text": "circulate shared books through a visible borrowing ritual",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-library-date-stamp",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-librarian-stamps-a-book-so-firmly-that-the.a840ef57": {
+      "text": "A librarian stamps a book so firmly that the red impression reaches the back cover, a little fainter with each page",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-library-date-stamp footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-cat-head.1e11c41d": {
+      "text": "generic cat head",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cat.9d989e8d": {
+      "text": "cat",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "notice.a81b09d9": {
+      "text": "notice",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-cat-bell",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-clapper-is-the-cat-s-tongue.abf3abe9": {
+      "text": "The clapper is the cat's tongue",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-cat-bell footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "leap.c2eea009": {
+      "text": "leap",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-puppy-face.77bda9c5": {
+      "text": "generic puppy face",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "corgi.b0c99602": {
+      "text": "corgi",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "play.516626bf": {
+      "text": "play",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-corgi-bound",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-corgi-catches-a-tennis-ball-and-the-rest-o.2f716496": {
+      "text": "A corgi catches a tennis ball and the rest of the dog has yet to catch up",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-corgi-bound footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "current.405ab5d2": {
+      "text": "current",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-fish-glyph.fb26174b": {
+      "text": "generic fish glyph",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "koi.7812945f": {
+      "text": "koi",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "flow.d8f7e9c7": {
+      "text": "flow",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-koi-arc",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-koi-glides-under-the-reflection-of-a-footb.e7e41f57": {
+      "text": "A koi glides under the reflection of a footbridge and for a moment the red saddle on its back completes the arch",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-koi-arc footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "hover.fbc58814": {
+      "text": "hover",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-bird-silhouette.8f73fa97": {
+      "text": "generic bird silhouette",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "hummingbird.5ec44261": {
+      "text": "hummingbird",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "sample.8151325d": {
+      "text": "sample",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-hummingbird-thimble",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-hummingbird-beats-its-wings-so-fast-that-a.cb5e90a7": {
+      "text": "A hummingbird beats its wings so fast that a drop of nectar stays perfectly still on its bill",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-hummingbird-thimble footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "armor.e3aa3ff7": {
+      "text": "armor",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-bug-icon.8f298d70": {
+      "text": "generic bug icon",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "beetle.23668cd2": {
+      "text": "beetle",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-insects-0.02578fe0": {
+      "text": "<0>insects</0> ·",
+      "kind": "text",
+      "where": "article#case-beetle-elytra a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "inspect.a1a2ae18": {
+      "text": "inspect",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-beetle-elytra",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-stag-beetle-carries-the-sun-between-its-ja.bdf4c2e4": {
+      "text": "A stag beetle carries the sun between its jaws",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-beetle-elytra footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-bird-mark.53b8bb03": {
+      "text": "generic bird mark",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "heron.58c71771": {
+      "text": "heron",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-birds-0.9f993a6f": {
+      "text": "<0>birds</0> ·",
+      "kind": "text",
+      "where": "article#case-heron-step a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "wait.daaad336": {
+      "text": "wait",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-heron-step",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-heron-in-a-fan-print-steps-so-carefully-th.5f915ca3": {
+      "text": "A heron in a fan print steps so carefully that only the color of its standing foot gives away the waterline",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-heron-step footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "glide.1be69693": {
+      "text": "glide",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-turtle-shell.affbfa7f": {
+      "text": "generic turtle shell",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "sea-turtle.b48f7fca": {
+      "text": "sea turtle",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "navigate.fb6aa5c2": {
+      "text": "navigate",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-sea-turtle-swim",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-small-fish-slips-past-a-turtle-going-the-o.c850afed": {
+      "text": "A small fish slips past a turtle going the other way and casts the shadow of its tail on the shell",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-sea-turtle-swim footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "radiance.cea4933d": {
+      "text": "radiance",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-flower.01a0b5c1": {
+      "text": "generic flower",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "sunflower.a678a63d": {
+      "text": "sunflower",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-nature-0.ff263aa2": {
+      "text": "<0>nature</0> ·",
+      "kind": "text",
+      "where": "article#case-sunflower-disc a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "grow.c7c5d759": {
+      "text": "grow",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-sunflower-disc",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-ripe-sunflower-catches-the-first-seed-in-t.31c95860": {
+      "text": "A ripe sunflower catches the first seed in the cup of its own leaf",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-sunflower-disc footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "unfurl.f85c40b7": {
+      "text": "unfurl",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-leaf.9c4dcf38": {
+      "text": "generic leaf",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "fiddlehead-fern.9d15e366": {
+      "text": "fiddlehead fern",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-snail-on-a-fiddlehead-gains-an-inch-overni.891dd6d7": {
+      "text": "A snail on a fiddlehead gains an inch overnight without taking a step",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-fiddlehead-fern footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "scale.60020d1b": {
+      "text": "scale",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-pine-tree.f3aae82b": {
+      "text": "generic pine tree",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "pinecone.79458ad4": {
+      "text": "pinecone",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-drop-of-resin-hangs-straight-down-from-one.8b148cc1": {
+      "text": "A drop of resin hangs straight down from one woody scale even as the pinecone tips to the side",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-pinecone-cut footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "earth.44d47627": {
+      "text": "earth",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-mushroom.d8c996e1": {
+      "text": "generic mushroom",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "chanterelle.39c0f73c": {
+      "text": "chanterelle",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "forage.ec50dd0d": {
+      "text": "forage",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-chanterelle-cap",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-young-chanterelle-lifts-the-rim-of-a-large.6a442b7e": {
+      "text": "A young chanterelle lifts the rim of a larger cap to make room for itself",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-chanterelle-cap footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "branch.10d735e5": {
+      "text": "branch",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-coral-fan.b77fcc14": {
+      "text": "generic coral fan",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "coral.9c7d7727": {
+      "text": "coral",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-ecology-0.fbf00646": {
+      "text": "<0>ecology</0> ·",
+      "kind": "text",
+      "where": "article#case-coral-branch a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "restore.e08e8491": {
+      "text": "restore",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-coral-branch",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-passing-fish-gains-a-second-stripe-for-the.223beffc": {
+      "text": "A passing fish gains a second stripe for the length of a coral branch",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-coral-branch footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "ridge.be5eb56a": {
+      "text": "ridge",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-mountain-badge.a23114ee": {
+      "text": "generic mountain badge",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "volcanic-ridge.08103996": {
+      "text": "volcanic ridge",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "survey.62380fcb": {
+      "text": "survey",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-volcanic-ridge",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "puffed-cheeks-hold-back-an-eruption.178c1d10": {
+      "text": "Puffed cheeks hold back an eruption",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-volcanic-ridge footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "comfort.4ea61f94": {
+      "text": "comfort",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-bowl-icon.47babb41": {
+      "text": "generic bowl icon",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "ramen.830869f3": {
+      "text": "ramen",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "nourish.de08e3ae": {
+      "text": "nourish",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-ramen-bowl",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "chopsticks-comb-the-noodles-like-hair.3049f788": {
+      "text": "Chopsticks comb the noodles like hair",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-ramen-bowl footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "rise.e5edb94e": {
+      "text": "rise",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-bread-slice.ffe9036c": {
+      "text": "generic bread slice",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "sourdough-loaf.490f11b8": {
+      "text": "sourdough loaf",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "bake.74521faf": {
+      "text": "bake",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-sourdough-score",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-baker-s-scores-are-tabby-stripes.3093653b": {
+      "text": "The baker's scores are tabby stripes",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-sourdough-score footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "gold.09feb137": {
+      "text": "gold",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-jar.557165b9": {
+      "text": "generic jar",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "honey-jar.80a85571": {
+      "text": "honey jar",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "sweeten.819dbc43": {
+      "text": "sweeten",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-honeycomb-jar",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-thread-of-honey-follows-the-lid-and-the-be.ca1dbe03": {
+      "text": "A thread of honey follows the lid and the bee printed on the jar leans out for a taste",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-honeycomb-jar footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "calm.2ec3d0c7": {
+      "text": "calm",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-droplet.b0b67969": {
+      "text": "generic droplet",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "herbal-sachet.0c9316ad": {
+      "text": "herbal sachet",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "glass-stack.8ceca500": {
+      "text": "Glass stack",
+      "kind": "text",
+      "where": "article#case-medicinal-sachet a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "soothe.04cd7909": {
+      "text": "soothe",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-medicinal-sachet",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-lavender-sprig-too-long-for-its-sachet-tur.2344f673": {
+      "text": "A lavender sprig too long for its sachet turns vivid where it slips out of the gauze",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-medicinal-sachet footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "core.94a0426e": {
+      "text": "core",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-flask.507ea9ff": {
+      "text": "generic flask",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "soil-sampler.9f590415": {
+      "text": "soil sampler",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-sample-rises-with-its-tuft-of-turf-and-a.f7b246e8": {
+      "text": "The sample rises with its tuft of turf and a stretch of root that fits the two broken ends in the soil",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-soil-sampler footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "hatch.cbb4919b": {
+      "text": "hatch",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-nest-circle.d881d149": {
+      "text": "generic nest circle",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "bird-nest.f23d906c": {
+      "text": "bird nest",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "protect.145969f1": {
+      "text": "protect",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-nest-egg",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "one-last-strand-of-grass-pins-a-feather-besi.3111a693": {
+      "text": "One last strand of grass pins a feather beside a blue egg",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-nest-egg footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "pulse.8439fc48": {
+      "text": "pulse",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "sea-anemone.c0ae7853": {
+      "text": "sea anemone",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "observe.4f4224f4": {
+      "text": "observe",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-anemone-tidepool",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "at-the-first-rush-of-the-tide-the-long-tenta.2f1346f7": {
+      "text": "At the first rush of the tide the long tentacles lift off together while the foot holds fast",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-anemone-tidepool footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "release.01f561ac": {
+      "text": "release",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-sprout.a70adff8": {
+      "text": "generic sprout",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "seed-pod.2b42588a": {
+      "text": "seed pod",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "disperse.44963712": {
+      "text": "disperse",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-seed-pod",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-first-milkweed-seed-to-leave-its-husk-op.1e64349a": {
+      "text": "The first milkweed seed to leave its husk opens a fan of silk in the wind",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-seed-pod footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "precision.13800272": {
+      "text": "precision",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-butterfly.fd1e758c": {
+      "text": "generic butterfly",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "dragonfly.4a3db748": {
+      "text": "dragonfly",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "track.42aef171": {
+      "text": "track",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-dragonfly-side",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "two-wings-flash-as-the-dragonfly-banks-over.aabcc1b4": {
+      "text": "Two wings flash as the dragonfly banks over a water lily",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-dragonfly-side footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "probe.a949c530": {
+      "text": "probe",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-shorebird.e096f977": {
+      "text": "generic shorebird",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "sandpiper.1a804c61": {
+      "text": "sandpiper",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "one-toe-of-a-sandpiper-tests-a-retreating-wa.3f34ee4a": {
+      "text": "One toe of a sandpiper tests a retreating wave while its bill waits just above the crest",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-sandpiper-probe footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "sequence.92504616": {
+      "text": "sequence",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "controller-crossed-swords-numbered-list-circ.fccb8222": {
+      "text": "controller, crossed swords, numbered list, circular turn arrows",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "abacus.c0a20267": {
+      "text": "abacus",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "reorder-a-tabletop-encounter-without-losing.deb5b723": {
+      "text": "reorder a tabletop encounter without losing the active turn",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-initiative-abacus",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "only-the-active-bead-has-turned-toward-the-p.2dee8146": {
+      "text": "Only the active bead has turned toward the player to show the three pips of a die",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-initiative-abacus footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "resume.a2b41bba": {
+      "text": "resume",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "map-pin-compass-sword-quest-marker.a4f67550": {
+      "text": "map pin, compass, sword, quest marker",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "map-folio.0df28d93": {
+      "text": "map folio",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "isometric.1373a3c2": {
+      "text": "Isometric",
+      "kind": "text",
+      "where": "article#case-folded-map-folio a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "resume-an-explored-route-while-keeping-unope.5ba5df40": {
+      "text": "resume an explored route while keeping unopened regions hidden",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-folded-map-folio",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "one-accordion-leaf-rises-above-an-asymmetric.7f391e73": {
+      "text": "one accordion leaf rises above an asymmetrical three-page map silhouette",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-folded-map-folio footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "controller-cloud-save-floppy-disk-checkmark.a3120c50": {
+      "text": "controller, cloud save, floppy disk, checkmark",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cartridge.ba9546f2": {
+      "text": "cartridge",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "hand-cooperative-progress-from-one-player-or.d0192447": {
+      "text": "hand cooperative progress from one player or session to the next",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-save-cartridge",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "two-players-pass-a-gold-block-up-a-staircase.86370b72": {
+      "text": "Two players pass a gold block up a staircase made from the very circuit that saves their progress",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-save-cartridge footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "equip.b827d9a7": {
+      "text": "equip",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "robot-head-gear-crosshair-hexagonal-tech-til.9310c8f4": {
+      "text": "robot head, gear, crosshair, hexagonal tech tile",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "pauldron.a9b4ec38": {
+      "text": "pauldron",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "compare-a-mech-s-hardpoint-choices-before-co.deb12764": {
+      "text": "compare a mech's hardpoint choices before committing",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-mech-pauldron",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-mechanic-rides-a-cable-from-the-shoulder-p.fde27039": {
+      "text": "A mechanic rides a cable from the shoulder plate to oil the elbow of a giant machine that carries its own wrench",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-mech-pauldron footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "carry.bc439987": {
+      "text": "carry",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "quest-exclamation-mark-scroll-sword-map-pin.fe7a3a6f": {
+      "text": "quest exclamation mark, scroll, sword, map pin",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "satchel.4bc68af2": {
+      "text": "satchel",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "group-unfinished-side-objectives-by-the-jour.db11770a": {
+      "text": "group unfinished side objectives by the journey they belong to",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-quest-satchel",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-mountain-route-stitched-onto-a-satchel-e.b9353d1e": {
+      "text": "The mountain route stitched onto a satchel ends where the clasp opens",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-quest-satchel footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "unlock.8ec49811": {
+      "text": "unlock",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "key-padlock-castle-tower-quest-marker.ed0498ca": {
+      "text": "key, padlock, castle tower, quest marker",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "portcullis.2e1def04": {
+      "text": "portcullis",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "mark-which-route-has-been-opened-without-exp.5f1e3630": {
+      "text": "mark which route has been opened without exposing the whole map",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-dungeon-portcullis",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-portcullis-is-a-grin-and-the-red-carpet.67953b76": {
+      "text": "The portcullis is a grin and the red carpet is a tongue",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-dungeon-portcullis footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "ready.75c05337": {
+      "text": "ready",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "party-avatars-checkmarks-controller-crossed.f560c22d": {
+      "text": "party avatars, checkmarks, controller, crossed weapons",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "camp-stove.64c32c61": {
+      "text": "camp stove",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "see-whether-every-expedition-role-is-ready-t.51720e8d": {
+      "text": "see whether every expedition role is ready to leave camp",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-coop-camp-stove",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-team-can-leave-after-breakfast-but-one-o.16e548dd": {
+      "text": "The team can leave after breakfast but one of the four pancakes is still in the air",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-coop-camp-stove footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "star-magic-wand-play-button-mascot-bird-fran.cb1cb1a0": {
+      "text": "star, magic wand, play button, mascot bird, franchise mail crest",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "follow-a-spoiler-free-dispatch-from-an-origi.3046748b": {
+      "text": "follow a spoiler-free dispatch from an original serial world",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-courier-satchel",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-whole-flap-of-a-satchel-beats-upward-lik.8317638c": {
+      "text": "The whole flap of a satchel beats upward like a wing but the red seal on the letter is still unbroken",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-courier-satchel footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cloud-lightning-bolt-magical-girl-wand-chara.24ef9c34": {
+      "text": "cloud, lightning bolt, magical girl wand, character portrait",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "parasol.e317ef3c": {
+      "text": "parasol",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "track-a-weather-bound-journey-in-an-original.44362aa5": {
+      "text": "track a weather-bound journey in an original fantasy serial",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-storm-parasol",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-drift-on-one-side-of-a-parasol-is-just-hig.e5ab9cfc": {
+      "text": "A drift on one side of a parasol is just high enough for one skier to climb up and ski back down",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-storm-parasol footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "interpret.14889e12": {
+      "text": "interpret",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "crystal-ball-eye-tarot-card-sparkle-fortune.7f7c2845": {
+      "text": "crystal ball, eye, tarot card, sparkle, fortune-teller portrait",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "apothecary-cabinet.4ed0f59e": {
+      "text": "apothecary cabinet",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "organize-clues-delivered-by-an-unreliable-ob.773673cd": {
+      "text": "organize clues delivered by an unreliable object in an original story",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-oracle-cabinet",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-cabinet-offers-a-key-but-neither-drawer.2ee9fffa": {
+      "text": "The cabinet offers a key but neither drawer has a keyhole. Even the feet have the shape of the key teeth",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-oracle-cabinet footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "depart.147bc781": {
+      "text": "depart",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cute-animal-head-paw-wing-magic-star-franchi.a73cbb98": {
+      "text": "cute animal head, paw, wing, magic star, franchise creature silhouette",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "saddle.25eb89bf": {
+      "text": "saddle",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "prepare-a-small-original-creature-companion.2dd32e58": {
+      "text": "prepare a small original creature companion for the next journey",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-familiar-saddle",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-loop-of-thread-leaves-the-seam-to-fasten-a.720787b0": {
+      "text": "A loop of thread leaves the seam to fasten a shirt button big enough to be the buckle on a tiny traveling saddle",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-familiar-saddle footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cue.9f8d4e15": {
+      "text": "cue",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "note-headphones-waveform-speaker-play-triang.75e99385": {
+      "text": "note, headphones, waveform, speaker, play triangle",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "metronome.fde5d871": {
+      "text": "metronome",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "align-an-ensemble-s-count-in-and-transition.0f72d7e6": {
+      "text": "align an ensemble's count-in and transition tempo",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-tempo-wedge",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-metronome-swings-left-while-the-shadow-o.00e97af0": {
+      "text": "The metronome swings left while the shadow of its sliding weight beats time on the right",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-tempo-wedge footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "repeat.c0ac4842": {
+      "text": "repeat",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "music-note-waveform-equalizer-bars-headphone.90af454c": {
+      "text": "music note, waveform, equalizer bars, headphones",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "kalimba.4e0720dc": {
+      "text": "kalimba",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "woodcut.9db1ebea": {
+      "text": "Woodcut",
+      "kind": "text",
+      "where": "article#case-kalimba-bridge a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "practice-a-repeating-thumb-pattern-without-r.0dbaeef8": {
+      "text": "practice a repeating thumb pattern without reading notation",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-kalimba-bridge",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "one-center-tine-is-shortened-into-a-thumb-wi.9b26c709": {
+      "text": "one center tine is shortened into a thumb-width entry bay",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-kalimba-bridge footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "breathe.5224feaa": {
+      "text": "breathe",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "note-lungs-waveform-volume-speaker.5bf6da3a": {
+      "text": "note, lungs, waveform, volume speaker",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "accordion.d1391a0e": {
+      "text": "accordion",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "mark-where-a-phrase-should-expand-and-contra.70fc02c7": {
+      "text": "mark where a phrase should expand and contract",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-accordion-bellows",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "three-paper-dancers-take-each-other-by-the-h.af9d3b24": {
+      "text": "Three paper dancers take each other by the hand when the bellows of an accordion open",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-accordion-bellows footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tune.920ae2fa": {
+      "text": "tune",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tuning-fork-note-guitar-silhouette-waveform.e4e08fa1": {
+      "text": "tuning fork, note, guitar silhouette, waveform",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tuning-peg.c504b06a": {
+      "text": "tuning peg",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "record-a-stable-setup-for-an-alternate-instr.759f33df": {
+      "text": "record a stable setup for an alternate instrument tuning",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-tuning-machine",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "three-ukulele-strings-run-taut-but-a-fourth.9c363d02": {
+      "text": "Three ukulele strings run taut but a fourth goes slack as the player twists one red key",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-tuning-machine footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "turn.b09c738b": {
+      "text": "turn",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "spotlight-theater-masks-dancer-silhouette-ar.b6169038": {
+      "text": "spotlight, theater masks, dancer silhouette, arrow",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "stage-signal-fan.d2f22b9b": {
+      "text": "stage signal fan",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-performance-0.660d182c": {
+      "text": "<0>performance</0> ·",
+      "kind": "text",
+      "where": "article#case-stage-cue-fan a.gallery-open div.gallery-coordinate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "remember-the-next-blocking-direction-in-a-mo.51954515": {
+      "text": "remember the next blocking direction in a movement performance",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-stage-cue-fan",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-swallow-rehearses-a-turn-on-the-folds-of-a.1127fb9c": {
+      "text": "A swallow rehearses a turn on the folds of a stage fan, gliding through the red panel before it doubles back",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-stage-cue-fan footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "coordinate.df43804b": {
+      "text": "coordinate",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "theater-masks-puppet-face-hand-silhouette-ta.d2becdca": {
+      "text": "theater masks, puppet face, hand silhouette, tangled thin strings",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "marionette-controller.8f058a3e": {
+      "text": "marionette controller",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "rehearse-which-motion-cue-belongs-to-which-p.79808069": {
+      "text": "rehearse which motion cue belongs to which puppet limb",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-marionette-crossbar",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-marionette-crossbar-makes-two-empty-tap-sh.1a864e2e": {
+      "text": "A marionette crossbar makes two empty tap shoes dance a step on their own",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-marionette-crossbar footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "enter.3674951e": {
+      "text": "enter",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "spotlight-cone-traffic-light-play-button-sta.d48f4b24": {
+      "text": "spotlight cone, traffic light, play button, stage curtain",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "cue-light.456941f0": {
+      "text": "cue light",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "give-a-performer-one-unambiguous-offstage-en.a7b14fff": {
+      "text": "give a performer one unambiguous offstage entrance cue",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-cue-light-hood",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "an-offstage-cue-lamp-switches-to-green-and-a.440216dc": {
+      "text": "An offstage cue lamp switches to green and a dancer steps into the light inside its hood",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-cue-light-hood footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "change.7550b672": {
+      "text": "change",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "hanger-dress-silhouette-theater-masks-sparkl.77f92ff8": {
+      "text": "hanger, dress silhouette, theater masks, sparkle",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "wardrobe-trunk.35a09da0": {
+      "text": "wardrobe trunk",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "track-which-costume-transformation-is-ready.39c8fb76": {
+      "text": "track which costume transformation is ready for a quick change",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-costume-trunk",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-costume-trunk-is-the-first-to-dress-for.55a87a47": {
+      "text": "The costume trunk is the first to dress for the show, fastening its bow tie with its own lock",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-costume-trunk footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "report.a27297bd": {
+      "text": "report",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "wifi-bars-antenna-tower-map-pin-cloud-generi.7a1d9f65": {
+      "text": "wifi bars, antenna tower, map pin, cloud, generic status dot",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "buoy.19974a28": {
+      "text": "buoy",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "see-whether-a-remote-field-sensor-is-anchore.c9070e40": {
+      "text": "see whether a remote field sensor is anchored and reporting",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-sensor-buoy",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-taut-chain-of-a-sensor-buoy-leads-to-the.2633d236": {
+      "text": "The taut chain of a sensor buoy leads to the one rubber plug keeping the sea from draining away",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-sensor-buoy footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "deploy.b0d51b9f": {
+      "text": "deploy",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "wifi-bars-satellite-dish-radio-waves-status.227f3423": {
+      "text": "wifi bars, satellite dish, radio waves, status dot",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "folding-antenna.b1dcf21e": {
+      "text": "folding antenna",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "compare-how-a-portable-antenna-behaves-in-fo.0e49061e": {
+      "text": "compare how a portable antenna behaves in folded and deployed states",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-fold-antenna",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-robin-lands-on-one-arm-of-a-tabletop-aeria.8057a3af": {
+      "text": "A robin lands on one arm of a tabletop aerial and folds it down",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-fold-antenna footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "expose.0d23a9d9": {
+      "text": "expose",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "camera-outline-eye-aperture-flower-red-recor.f84e856c": {
+      "text": "camera outline, eye, aperture flower, red recording dot",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "camera-shutter.36c8003c": {
+      "text": "camera shutter",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "switch-a-camera-between-protected-and-sensin.dec6c472": {
+      "text": "switch a camera between protected and sensing states",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-thermal-shutter",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-cold-shutter-swings-aside-and-a-single-war.b62d7a45": {
+      "text": "A cold shutter swings aside and a single warm paw registers in the lens",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-thermal-shutter footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "persist.f11f3d18": {
+      "text": "persist",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "battery-icon-wifi-bars-qr-code-notification.eee1a2c7": {
+      "text": "battery icon, wifi bars, QR code, notification dot",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "electronic-shelf-tag.290b4457": {
+      "text": "electronic shelf tag",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "identify-a-device-state-in-bright-field-cond.1d217a31": {
+      "text": "identify a device state in bright field conditions without animation",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-eink-tag",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "long-after-its-plug-comes-out-an-electronic.e82f15f5": {
+      "text": "Long after its plug comes out, an electronic tag still shows the last power connection",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-eink-tag footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "join.c455b38e": {
+      "text": "join",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "soldering-iron-circuit-board-lightning-bolt.d2741cfa": {
+      "text": "soldering iron, circuit board, lightning bolt, gear",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "solder-spool.58fbdb7d": {
+      "text": "solder spool",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "remember-which-solder-alloy-belongs-to-a-ben.988b8f35": {
+      "text": "remember which solder alloy belongs to a bench setup",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-solder-spool",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "the-last-turn-of-solder-springs-away-and-sho.4de2441d": {
+      "text": "The last turn of solder springs away and shows a dot of amber flux in the cut end",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-solder-spool footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "prove.82ffc943": {
+      "text": "prove",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "terminal-braces-gear-cloud-rocket-checkmark.9d1975bc": {
+      "text": "terminal, braces, gear, cloud, rocket, checkmark, package cube",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "shipping-crate.626fe352": {
+      "text": "shipping crate",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "trace-a-release-artifact-from-source-branch.a6c2ba4a": {
+      "text": "trace a release artifact from source branch to verified package",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-build-crate",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "while-a-woodpecker-drills-into-the-lid-of-a.d4e8215a": {
+      "text": "While a woodpecker drills into the lid of a pine crate, the worm slips out through a knot at the bottom",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-build-crate footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "route.fc166eb8": {
+      "text": "route",
+      "kind": "attr:data-label-essence",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "generic-nodes-usb-logo-cable-crossing-hub-mo.9c0d6e8d": {
+      "text": "generic nodes, USB logo, cable crossing, hub monogram",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "patch-bay.3d24b31f": {
+      "text": "patch bay",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "route-several-hardware-tools-into-one-tested.158c3428": {
+      "text": "route several hardware tools into one tested bench workflow",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-patch-bay",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-cut-through-a-patch-bay-shows-the-first-ja.87f281e4": {
+      "text": "A cut through a patch bay shows the first jack lighting up while its twin hangs over the next socket",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-patch-bay footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "gear-wrench-drill-silhouette-settings-slider.61b8bb68": {
+      "text": "gear, wrench, drill silhouette, settings sliders",
+      "kind": "attr:data-label-avoided",
+      "where": "main#main section.gallery-browser div#gallery-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "collet.bb615795": {
+      "text": "collet",
+      "kind": "attr:alt",
+      "where": "a.gallery-open div.gallery-art span.gallery-glyph",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "match-a-cutting-bit-to-the-correct-holding-s.c5a199d0": {
+      "text": "match a cutting bit to the correct holding setup",
+      "kind": "text",
+      "where": "section.gallery-browser div#gallery-grid article#case-cnc-collet",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "a-slotted-steel-collet-holds-the-cutter-perf.935766b1": {
+      "text": "A slotted steel collet holds the cutter perfectly still on its axis while chips of brass fly out in all directions",
+      "kind": "text",
+      "where": "div#gallery-grid article#case-cnc-collet footer.gallery-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "no-matching-cases.97934ee8": {
+      "text": "No matching cases.",
+      "kind": "text",
+      "where": "main#main section.gallery-browser p.gallery-error",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "clear-the-filters.8831ed7e": {
+      "text": "Clear the filters",
+      "kind": "text",
+      "where": "main#main section.gallery-browser p.gallery-error",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "all-100-cases-are-listed-above-open-any-desi.60d8d16c": {
+      "text": "All 100 cases are listed above. Open any design to read its case record. JavaScript adds filters and alternate views.",
+      "kind": "text",
+      "where": "main#main section.gallery-browser noscript",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "what-counts-as-a-case.f9290d74": {
+      "text": "What counts as a case",
+      "kind": "text",
+      "where": "main#main section#method div.section-shell",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "follow-the-ink.19b6a100": {
+      "text": "Follow the ink.",
+      "kind": "text",
+      "where": "main#main section#method div.section-shell",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "open-a-drawing-to-see-the-job-it-had-to-do-a.7ad313ae": {
+      "text": "Open a drawing to see the job it had to do and the detail that makes it memorable. Each of the 100 cases selected from 111 candidates includes the source, a native 16px render and a review receipt. Each had to score at least 4 out of 5 on all six checks.",
+      "kind": "text",
+      "where": "main#main section#method div.section-shell",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "separate-collections.0077dbf9": {
+      "text": "Separate collections",
+      "kind": "text",
+      "where": "section#studies div.gallery-browser-head div",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "two-more-ways-to-look.93cd5543": {
+      "text": "Two more ways to look.",
+      "kind": "text",
+      "where": "section#studies div.gallery-browser-head div",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "see-the-same-idea-drawn-twenty-ways-or-see-t.23caf78b": {
+      "text": "See the same idea drawn twenty ways, or see twenty objects do different jobs. Both studies have their own catalogs and reviews.",
+      "kind": "text",
+      "where": "main#main section#studies div.gallery-browser-head",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-1-2-3-4-5-0-6-20-user-jobs-20-techniques-6.02c6c480": {
+      "text": "<0><1/><2/><3/><4/><5/></0><6>20 user jobs · 20 techniques</6><7>Social Signals</7>",
+      "kind": "text",
+      "where": "section#studies div.study-grid a.study-card",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "independent-clean-room-studies-of-everyday-s.4eddf55a": {
+      "text": "Independent clean-room studies of everyday social actions. Each has its own object, silhouette and signature device.",
+      "kind": "text",
+      "where": "section#studies div.study-grid a.study-card",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "explore-20-studies.11dc91f4": {
+      "text": "Explore 20 studies →",
+      "kind": "text",
+      "where": "main#main section#studies div.study-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "0-1-2-3-4-5-0-6-20-meanings-20-techniques-6.dfc39c31": {
+      "text": "<0><1/><2/><3/><4/><5/></0><6>20 meanings × 20 techniques</6><7>Emoji Matrix</7>",
+      "kind": "text",
+      "where": "section#studies div.study-grid a.study-card",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "scan-all-400-original-studies-at-once-then-p.84f358ca": {
+      "text": "Scan all 400 original studies at once, then pick one meaning or drawing technique.",
+      "kind": "text",
+      "where": "section#studies div.study-grid a.study-card",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "compare-all-400.b7d22e02": {
+      "text": "Compare all 400 →",
+      "kind": "text",
+      "where": "main#main section#studies div.study-grid",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "close-0-0.466063a3": {
+      "text": "Close <0>×</0>",
+      "kind": "text",
+      "where": "body.gallery-body dialog.case-dialog form",
+      "pages": [
+        "gallery/index.html",
+        "archive/index.html"
+      ]
+    },
+    "august-original.e818b224": {
+      "text": "August original",
+      "kind": "attr:data-label-original",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "editable-svg-displayed-as-vector.9329c233": {
+      "text": "Editable SVG · displayed as vector",
+      "kind": "attr:data-label-vector",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "case-number.8abd5c5d": {
+      "text": "Case {number}",
+      "kind": "attr:data-label-case",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "exact-native-render-of-title.1d84a70a": {
+      "text": "Exact native render of {title}",
+      "kind": "attr:data-label-render",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "title-silhouette.26a07728": {
+      "text": "{title} silhouette",
+      "kind": "attr:data-label-shape",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "128px-silhouette-shown-at-1-1.515d5a0f": {
+      "text": "128px silhouette · shown at 1:1",
+      "kind": "attr:data-label-scale",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "subject.8d183dbd": {
+      "text": "Subject",
+      "kind": "attr:data-label-subject",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "avoided.615ccb12": {
+      "text": "Avoided",
+      "kind": "attr:data-label-avoided",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "svg-source.bd866ad1": {
+      "text": "SVG source",
+      "kind": "attr:data-label-svg",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "128px-proof.96746812": {
+      "text": "128px proof",
+      "kind": "attr:data-label-png",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "receipt.f6ce3b6f": {
+      "text": "Receipt",
+      "kind": "attr:data-label-receipt",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "case-record.3375972c": {
+      "text": "Case record",
+      "kind": "attr:data-label-record",
+      "where": "html body.gallery-body dialog.case-dialog",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "100-admitted-cases-studies-remain-separately.40266911": {
+      "text": "100 admitted cases. Studies remain separately labeled.",
+      "kind": "text",
+      "where": "html body.gallery-body footer.site-footer",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "tray-icons.3fb92d5a": {
+      "text": "Tray icons",
+      "kind": "text",
+      "where": "body.gallery-body footer.site-footer nav",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "social-signals.caf519c8": {
+      "text": "Social Signals",
+      "kind": "text",
+      "where": "body.gallery-body footer.site-footer nav",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "emoji-matrix.ce8f18c5": {
+      "text": "Emoji Matrix",
+      "kind": "text",
+      "where": "body.gallery-body footer.site-footer nav",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "emoji-explorer.c50bffbe": {
+      "text": "Emoji Explorer",
+      "kind": "text",
+      "where": "body.gallery-body footer.site-footer nav",
+      "pages": [
+        "gallery/index.html"
+      ]
+    },
+    "catalog-json.c58403ee": {
+      "text": "Catalog JSON",
+      "kind": "text",
+      "where": "body.gallery-body footer.site-footer nav",
+      "pages": [
+        "gallery/index.html"
       ]
     },
     "iconflow-living-archive-137-identity-directi.fc0917fa": {
@@ -5270,14 +10302,6 @@
     "close.bbfa773e": {
       "text": "Close",
       "kind": "attr:aria-label",
-      "where": "body.archive-body dialog.archive-dialog form",
-      "pages": [
-        "archive/index.html"
-      ]
-    },
-    "close-0-0.466063a3": {
-      "text": "Close <0>×</0>",
-      "kind": "text",
       "where": "body.archive-body dialog.archive-dialog form",
       "pages": [
         "archive/index.html"

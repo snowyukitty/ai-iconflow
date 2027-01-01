@@ -1,1 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Pinecone</title><path fill="#76553E" d="M512 151c124 103 202 223 202 373 0 177-87 300-202 350-115-50-202-173-202-350 0-150 78-270 202-373Zm-143 208 81 40-75 57 85 38-68 68 80 33-52 79 92 16-17 97m226-428-81 40 75 57-85 38 68 68-80 33 52 79-92 16 17 97"/><path fill="#D09A3B" d="m512 184 61 96-61 75-61-75 61-96Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>The last drop</title>
+  <desc>Amber resin is almost ready to fall from the scale of a ripe pinecone.</desc>
+  <defs>
+    <linearGradient id="resin" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#F5861C"/>
+      <stop stop-color="#FFB51A" offset=".55"/>
+      <stop stop-color="#FFDC42" offset="1"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#91422F"/>
+      <stop stop-color="#783C33" offset=".66"/>
+      <stop stop-color="#7A413C" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(6 0) rotate(13 505 492)">
+    <g data-lod="glyph mark plate">
+      <path fill="url(#core)" d="M444 164Q417 92 375 107L386 33Q511 10 573 132L636 167Q766 139 837 318L744 392Q854 379 901 544L704 619L731 709L624 774L651 855Q591 946 497 981Q389 949 323 842L366 778L177 745L251 644Q136 625 95 524Q147 458 252 445L144 351Q205 225 306 216L347 155Z"/>
+      <path fill="#994728" d="M169 347L421 328L395 426L335 478ZM599 335L810 316L651 463L540 417ZM330 475L565 447L581 566L484 663ZM118 530L309 545L310 685L251 631ZM213 716L421 655L488 782L377 794ZM535 663L711 693L583 808L509 749ZM692 509L875 534L677 618L629 561Z"/>
+      <path fill="#CD7638" d="M422 195L553 125L642 204L536 290ZM169 347Q245 253 343 237L440 333L305 414ZM599 335L718 237Q783 261 810 316L713 383ZM329 474Q438 393 511 360Q612 403 674 483L513 563ZM116 530L241 475L345 566L267 628ZM692 509L819 438Q874 486 875 534L764 584ZM210 716L351 598L470 681L354 760ZM535 663L662 575L712 693L613 741ZM386 829L506 741L623 824Q526 1000 386 829Z"/>
+      <path fill="#FFCE8B" d="M169 347Q245 253 343 237L440 333L316 286ZM599 335L718 237Q783 261 810 316L716 277ZM329 474Q438 393 511 360Q612 403 674 483L513 420ZM116 530L241 475L345 566L246 531ZM210 716L351 598L470 681L361 659ZM535 663L662 575L700 666L651 620ZM386 829L506 741L623 824L518 791Z"/>
+      <path transform="rotate(-13 793 490)" fill="url(#resin)" d="M723 475Q830 457 835 542C830 654 919 670 884 770Q830 850 770 802C691 747 748 691 766 650Q804 568 757 551Q712 537 669 553Q679 507 723 475Z"/>
+    </g>
+    <g data-lod="mark plate">
+      <path fill="#612D23" d="M261 335Q306 346 366 320L311 364ZM462 474L515 452L559 479L512 501ZM320 698Q359 663 390 682L348 722ZM475 848L511 821L544 834L509 870ZM611 682L650 657L686 696L640 687Z"/>
+      <path transform="rotate(-13 793 490)" fill="#FFF4B6" d="M752 727Q773 674 801 696C820 715 781 731 787 762Q739 772 752 727Z"/>
+      <path fill="#C27942" d="M424 43Q503 50 536 122L512 131Q485 80 422 67Z"/>
+    </g>
+  </g>
+</svg>

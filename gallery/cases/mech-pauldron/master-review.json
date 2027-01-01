@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "b398002a47538a23a14843884739be86640bae009f2cca3cdb853d9d1be04eaa",
-  "contract_sha256": "79ada4ec57558856836827cd70a1c1fba619abcc54dfb461645c8e2e6dd2ca1e",
+  "source_sha256": "5567211fc2a2f57e9607cd5c5ac3bf3f036af8b3a43905e719cf9a11d4b04c90",
+  "contract_sha256": "bf4c87bd5171fec80d21de1a39f7d92e7beacc5006cc298b4742f4c00352cc7f",
   "project": "Loadout Pauldron",
   "user_job": "compare a mech's hardpoint choices before committing",
   "essence": "equip",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one oversized edge-open hardpoint bay breaks the shoulder silhouette",
+  "personality": "colossal, forged, busy",
+  "signature_device": "A mechanic rides a cable from the shoulder plate to oil the elbow of a giant machine that carries its own wrench",
   "cliches": [
     "robot head",
     "gear",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#C9D1D9",
-    "background_color": "#191A20",
+    "theme_color": "#FF5F00",
+    "background_color": "#ECF7FF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.725
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "da90c8bad0cc2591ee86722a26f2ed1c1adaf1221612ab9b14d006e3e8f08b74",
+    "artifact_digest": "a4fafa4cd2f1d6e28c6ff86945de190741797aed0740f802ed80a69dc9372a27",
+    "provenance_digest": "4a6e75dae3a4d5bb844aebaec4c1ffad56a319fb50a5017098fc9888596c7938",
+    "files": {
+      "favicon.svg": {
+        "content": "5567211fc2a2f57e9607cd5c5ac3bf3f036af8b3a43905e719cf9a11d4b04c90",
+        "sha256": "1732e961310c41c4501ecad297b88c2edbf89b9980acb713b9dd23d77e56b7a7"
+      },
+      "favicon.ico": {
+        "content": "21937c07ee2314ab9dbacd7072b3269e70c34c02c0663ef32101c9d122e62c56",
+        "sha256": "846b37b3410fe1a13731c53da73c5ff1cdecb7d37005643b67874c74b3ac8243"
+      },
+      "apple-touch-icon.png": {
+        "content": "dabcff8fb61abc8da8e55d1c344226e35d88c70689941286c11444380e7df5ab",
+        "sha256": "408f789035f3f532c9f196b8e2ef5f38fe48a1dbe080131ffb7c312190315ee1"
+      },
+      "icon-192.png": {
+        "content": "e6d9a14c953b90f8c5e9501d7a6e6403d8c7d2153ad9202a1e2b3063f2781a24",
+        "sha256": "f46916393c6f6920004462e322e1c7ad1d69f67b858bab99d3c02879b105f1fa"
+      },
+      "icon-512.png": {
+        "content": "2942288b16cc6a5ba139d889a043b79c80ae1d4e78135c1745a0e22b608ae0c7",
+        "sha256": "dabd248ec3c24c729b35d39de241c79fe3d143e02a837de65c238366717f90fe"
+      },
+      "icon-512-maskable.png": {
+        "content": "1044c892cd9586ee5214c99bc899b49f6c634c947a0fc58d8c56c8cd4bb673e5",
+        "sha256": "ec20e28e81cb3fe497d7f5cdc72493e76a8068b42f676af254690529f35aaaab"
+      },
+      "site.webmanifest": {
+        "content": "9e9f93912df6a7ec8bc4ff8a96594c66c3c8cf394b95501d5843412941366772",
+        "sha256": "cb4c1b2d87bdcdf6c1d1bf76ad19da322cd236154288a4fb073cded5addfddf3"
+      },
+      "favicon-head.html": {
+        "content": "d84048062e290bd6e8724fee8c9875f4ef4543fa4c5e01f9fd3f2f9a9a8fa825",
+        "sha256": "0a71c709b1643bdb93aac72f2733ec56e93db03bd47847792befafd437506b93"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
-    "distinctiveness": 4,
+    "legibility": 5,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Balance is weakest near the upper-left dome. Shift the mark slightly right and scale down modestly for even safe-ring clearance.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The orange dome, blue bent arm, and forked golden wrench read immediately at 16px on white and charcoal.",
+    "distinctiveness": "The wrench-gripping arm builds a distinctive silhouette, revealing a winched worker oiling the elbow at large sizes.",
+    "balance": "Ink clears the grey safe ring without clipping, with the upper-left dome pressing close to the ring.",
+    "color": "Orange, cobalt, and gold contrast on white and charcoal, with the pale-blue fist softening on white at 16px.",
+    "scalability": "The arm and wrench hold from 16px to 512px, adding the hatch, worker, rivets, and vents from 64px.",
+    "craft": "Dome curves, aligned wrench shaft, gripping fingers, forearm vents, and miniature worker stay crisp under magnification."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T12:18:06+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "bc31b5a200fc07d98aaf330e62a4e7b8d1376559f21d7d7766a3861c3a0b6f8a",
+    "ladder_sha256": "768c64bda0b11a1199532566a90f513343abcace3d87b0b859f3b128694c1399",
+    "targets_sha256": "90374d02a651affcafd23ef98473cc04f51596e352b87551df4938010823f22c"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "be6f53a80492fc30fb36c5cffb07c85386ace4f4e1294f2d5319eafb939c35d3",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

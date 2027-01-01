@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for dance and ceremony"
 user_job = "carry and reveal a practiced cultural gesture"
 essence = "grace"
-personality = ["specific", "clear", "crafted"]
+personality = ["elegant", "hushed", "fluid"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#2990C9", "#2954AA", "#D49040", "#FEE091", "#D82256"]
 cliches = ["a flower rosette"]
-signature_device = "A 242-unit coral leaf is visibly displaced within the fan arc."
-device_family = "object-silhouette"
-device_detail = "A 242-unit coral leaf is visibly displaced within the fan arc."
-concept_lens = "specific-object"
+signature_device = "One fold of the fan splits a rising moon into a pair of sails above a ripple of light"
+device_family = "physical-contrast"
+device_detail = "Two bamboo guards spread wide beneath a pleated blue arc with a red tassel swinging from the pin"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#2990C9"
+background_color = "#FEF5E0"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.758
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

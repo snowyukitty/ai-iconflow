@@ -33,7 +33,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.site_chrome import primary_nav, write_text  # noqa: E402
+from scripts.site_chrome import primary_nav, signature, write_text  # noqa: E402
 
 import iconflow  # noqa: E402
 from iconflow import htmlhead  # noqa: E402
@@ -46,7 +46,7 @@ SITE = ROOT / "website"
 PAGE = SITE / "reference" / "icon-sizes" / "index.html"
 ORIGIN = "https://ai-iconflow.com"
 ROUTE = "/reference/icon-sizes/"
-ASSET_VERSION = "20261231a"
+ASSET_VERSION = "20270101g"
 
 TITLE = "App icon and favicon sizes — every file each platform needs (2026)"
 DESCRIPTION = (
@@ -696,6 +696,7 @@ def render() -> str:
     <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>Still itself at 16 pixels.</span></div></div>
     <p>Generated from <code>iconflow/build.py</code>. If the tool changes, this page changes or CI fails.</p>
     <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/getting-started/">Guide</a><a href="/reference/tray-icons/">Tray icons</a><a href="/how-icons-are-made/">How it's made</a><a href="/gallery/">Gallery</a><a href="/archive/">Archive</a><a href="https://github.com/snowyukitty/ai-iconflow">Source</a></nav>
+    {signature("/reference/icon-sizes/")}
   </footer>
 </body>
 </html>

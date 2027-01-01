@@ -1,10 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="blueprint">
-  <title>Digital Caliper</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M172 260h680v128H566v146h214v128H566v178H386V662H172V534h214V388H172Z"/>
-    <path fill="#5177E8" d="M236 300h552v48H502v250h214v48H502v130h-52V646H236v-48h214V348H236Z"/>
-    <path fill="#FF5A4F" d="M538 494h242v208H538Z"/>
-    <path d="M208 214h608M208 886h608" fill="none" stroke="#7894F2" stroke-width="32" stroke-dasharray="72 48"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Caliper Holding an Acorn</title>
+  <desc>A plump ripe acorn holds the steel jaws of a digital caliper apart at the rim of its cap. Blade tips rise above the beam, and the knurled thumb roller echoes the cross-hatched cupule.</desc>
+  <defs>
+    <linearGradient id="slide" x1=".16" y1=".1" x2=".83" y2=".73">
+      <stop stop-color="#6486A8"/>
+      <stop offset=".68" stop-color="#BCD5DC"/>
+      <stop offset=".68" stop-color="#8FA5B5"/>
+      <stop offset="1" stop-color="#7488AF"/>
+    </linearGradient>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <path fill="url(#slide)" d="M256 104H304L400 256H900Q944 256 944 300V384H256V884H144C144 690 76 610 76 500V296Q76 256 116 256H256Z"/>
+    <path fill="url(#slide)" d="M640 104H592L522 240V400H640V884H748C748 700 792 620 792 400V240H640Z"/>
+    <rect x="800" y="380" width="112" height="100" rx="22" fill="#708692"/>
+    <rect x="544" y="224" width="336" height="184" rx="28" fill="#274768"/>
+    <rect x="640" y="256" width="192" height="120" rx="14" fill="#B9F6D5"/>
+    <path fill="none" stroke="#CFE8ED" stroke-width="44" stroke-linecap="round" d="M130 318V480"/>
+    <g transform="translate(0 42)">
+      <path fill="none" stroke="#B85931" stroke-width="60" stroke-linecap="round" d="M443 540Q432 526 469 488"/>
+      <path fill="#DC750E" d="M296 690H600C600 800 540 866 472 886L448 918L424 886C356 866 296 800 296 690Z"/>
+      <path fill="#FFC355" d="M340 704H408C412 766 424 810 440 846C380 826 344 780 340 704Z"/>
+      <path fill="#B85931" d="M256 660C256 570 330 516 448 516S640 570 640 660C640 690 618 704 592 704H304C278 704 256 690 256 660Z"/>
+    </g>
+  </g>
+  <g data-lod="glyph mark plate">
+    <path fill="#446385" d="M256 620V884H216ZM640 620V884H680Z"/>
+    <path transform="translate(0 42)" fill="#a8631f" d="M520 704H600C600 800 540 866 472 886L448 918C500 850 520 780 520 704Z"/>
+    <path fill="#1E5551" d="M664 296H758V338H664ZM784 296H810V338H784Z"/>
+    <circle cx="592" cy="316" r="20" fill="#a9b8b2"/>
+  </g>
+  <g data-lod="mark plate">
+    <g fill="none" stroke-linecap="round">
+      <path transform="translate(0 42)" stroke="#F59C5A" stroke-width="11" d="M285 643L321 679M310 590Q351 627 397 678M362 558Q427 605 473 678M426 538Q492 575 549 678M511 548Q568 587 611 662M611 643L575 679M586 590Q545 627 499 678M534 558Q469 605 423 678M470 538Q404 575 347 678M385 548Q328 587 285 662"/>
+      <path stroke="#7a4715" stroke-width="14" d="M310 754H586"/>
+      <path stroke="#354B64" stroke-width="8" d="M812 418L864 470M840 418L892 470M868 418L892 442M892 418L840 470M864 418L812 470M836 418L812 442"/>
+      <path stroke="#8a9a9d" stroke-width="10" d="M578 242H846"/>
+      <path stroke="#e6ecee" stroke-width="12" d="M384 276H528M748 436C748 560 724 660 710 790M282 158V238M612 158V208"/>
+    </g>
+    <path fill="none" stroke="#465156" stroke-width="30" stroke-dasharray="8 20" d="M284 346H538"/>
   </g>
 </svg>

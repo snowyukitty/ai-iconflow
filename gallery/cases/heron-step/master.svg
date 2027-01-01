@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Stepping heron</title><path fill="#344B68" d="M410 804c-33-114-16-251 42-351l-93-102 89-170 77 145 98 23 126 125-83 61-103-75-50 151 48 193h-92l-65-169-1 169h-93Z"/><path fill="#E6B447" d="m606 326 146 23 82 69-101 22-123-57-4-57Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Heron at the Waterline</title>
+  <desc>An indigo heron steps across a block print cut to the shape of a flat paper fan. Its standing leg changes from ink to bare paper where it passes below the water, and one lowered toe is about to touch the surface.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#DFDDCF" d="M512 44C744 44 918 166 980 370L839 739H185L44 370C106 166 280 44 512 44Z"/>
+    <path fill="#A0B8BF" d="M724 740C736 560 780 400 860 262C812 430 790 570 784 740ZM790 740C800 640 824 610 862 530C847 590 842 630 828 740Z"/>
+    <path fill="#2B6DAA" d="M181 730C311 709 390 746 512 728C653 707 762 744 843 730L762 940Q512 810 262 940Z"/>
+    <g data-lod="glyph" fill="#0A426A">
+      <path transform="translate(30 -26) scale(.94)" d="M110 326L315 158C363 108 431 100 501 149C551 151 603 184 671 243C620 226 566 215 525 224C541 286 501 347 479 375C463 397 479 431 542 432C677 448 773 510 873 641C783 627 613 640 540 630C426 617 340 560 344 450C346 399 432 303 410 281C396 252 366 254 331 260Z"/>
+      <path d="M510 540H628C607 612 595 656 590 734H523Z"/>
+      <path d="M362 434L462 481Q440 510 443 560C448 594 413 610 375 610L275 614L213 654Q174 586 232 558L355 534Z"/>
+    </g>
+    <g data-lod="mark plate" fill="#0A426A">
+      <path transform="translate(30 -26) scale(.94)" d="M135 318L341 168C372 122 440 112 486 150C540 150 600 176 640 224C590 206 540 204 500 214C520 270 500 330 470 374C452 410 470 436 520 436C640 440 760 520 850 640C740 626 650 640 560 628C440 620 360 550 366 450C370 390 430 340 434 286C436 250 410 236 367 245Z"/>
+      <path d="M526 540H610C596 600 586 634 582 656Q594 676 582 700L580 734H534C534 700 536 670 538 650Z"/>
+      <path transform="translate(10 -31)" d="M398 455L465 467C451 520 449 544 454 569C467 596 441 618 424 611L301 628C304 650 324 663 347 668C310 674 288 663 266 648C269 669 264 690 245 700L231 652Q203 669 190 691Q187 608 275 594L393 571Q398 529 391 455Z"/>
+    </g>
+    <path data-lod="mark plate" fill="#DFDDCF" transform="translate(20 0)" d="M514 726H560V784C584 800 616 808 656 810C616 826 572 822 546 814C520 834 470 850 414 852C456 832 486 812 496 800C450 808 400 808 352 796C420 790 490 784 514 766Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <g transform="translate(30 -26) scale(.94)">
+      <circle cx="406" cy="172" r="18" fill="#DFDDCF"/>
+      <circle cx="402" cy="172" r="8" fill="#0A426A"/>
+      <path fill="#DFDDCF" d="M520 480C620 490 710 550 780 612C680 580 590 540 520 480ZM450 500C510 560 600 600 690 606C590 622 490 590 450 500Z"/>
+      <path fill="none" stroke="#DFDDCF" stroke-width="10" d="M232 266L352 206M470 250C470 320 420 370 410 430M462 156C510 164 548 172 582 190"/>
+    </g>
+    <g fill="none" stroke-width="11">
+      <path stroke="#A0B8BF" d="M545 96C634 101 726 136 801 223M149 313Q112 385 162 535"/>
+      <path stroke="#DFDDCF" d="M225 769Q275 791 341 771M256 815Q295 830 343 813M634 764Q705 747 800 764M694 842Q735 831 770 836"/>
+    </g>
+  </g>
+</svg>

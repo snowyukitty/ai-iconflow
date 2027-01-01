@@ -1,11 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="clay">
-  <title>Solder Spool</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" fill-rule="evenodd" d="M198 264h628v496H198V264Zm210 112v272h208V376H408Z"/>
-    <path fill="#24B6A6" d="M266 322h154v380H266Zm338 0h154v380H604Z"/>
-    <path fill="#168C81" d="M420 386h184v252H420Z"/>
-    <path fill="#FFF4E8" d="M454 430h116v164H454Z"/>
-    <path fill="#FF5A4F" d="M676 604h178v156H676Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Last turn</title>
+  <desc>The last turn on a spool of solder gives way and springs upright, showing its cut core.</desc>
+  <defs>
+    <linearGradient id="alloy" gradientUnits="userSpaceOnUse" x1="240" y1="390" x2="663" y2="390">
+      <stop stop-color="#48566C"/>
+      <stop offset=".12" stop-color="#6F889D"/>
+      <stop offset=".32" stop-color="#EEF8FF"/>
+      <stop offset=".42" stop-color="#BDCBD9"/>
+      <stop offset=".47" stop-color="#708CA7"/>
+      <stop offset=".81" stop-color="#3B495E"/>
+      <stop offset=".96" stop-color="#ACC4D1"/>
+      <stop offset="1" stop-color="#728599"/>
+    </linearGradient>
+    <linearGradient id="flange">
+      <stop stop-color="#453494"/>
+      <stop offset=".3" stop-color="#7469E6"/>
+      <stop offset=".77" stop-color="#5144AA"/>
+      <stop offset="1" stop-color="#6761E5"/>
+    </linearGradient>
+    <linearGradient id="cut" x1=".4" x2=".6" y1="0" y2="1">
+      <stop stop-color="#FEFEFE"/>
+      <stop offset=".48" stop-color="#879CB7"/>
+      <stop offset=".5" stop-color="#3C5171"/>
+      <stop offset="1" stop-color="#C5D5DD"/>
+    </linearGradient>
+    <linearGradient id="end" gradientUnits="userSpaceOnUse" x1="240" y1="390" x2="664" y2="390">
+      <stop stop-color="#48566C"/>
+      <stop offset=".12" stop-color="#6F889D"/>
+      <stop offset=".32" stop-color="#EEF8FF"/>
+      <stop offset=".42" stop-color="#BDCBD9"/>
+      <stop offset=".47" stop-color="#708CA7"/>
+      <stop offset=".78" stop-color="#768A98"/>
+      <stop offset="1" stop-color="#BFD0DA"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-76 512 512) translate(16 27) scale(.943)">
+    <g data-lod="glyph mark plate">
+      <path fill="url(#flange)" d="M132 808H772V869C772 1000 132 1000 132 869Z"/>
+      <ellipse fill="#5248AF" cx="452" cy="807" rx="320" ry="95"/>
+      <path fill="#35405A" d="M244 221H658V719C658 837 244 837 244 719Z"/>
+      <g fill="none" stroke-width="65" stroke-linecap="round" stroke="url(#alloy)">
+        <path d="M274 280C277 350 631 348 630 280"/>
+        <path d="M274 353C277 423 631 421 630 353"/>
+        <path d="M274 426C277 496 631 494 630 426"/>
+        <path d="M274 499C277 569 631 567 630 499"/>
+        <path d="M274 572C277 642 631 640 630 572"/>
+        <path d="M274 645C277 715 631 713 630 645"/>
+      </g>
+      <path fill="url(#flange)" d="M132 165H772V237C772 369 132 369 132 237Z"/>
+      <ellipse cx="452" cy="165" rx="320" ry="97" fill="#7367EC"/>
+      <ellipse cx="452" cy="165" rx="128" ry="58" fill="#171248"/>
+      <path fill="#394F6F" d="M405 795C713 799 752 337 888 229L958 299C806 437 788 867 405 795Z"/>
+      <circle cx="275" cy="722" r="32" fill="url(#end)"/>
+      <path fill="none" stroke="url(#end)" stroke-width="72" d="M275 721C277 753 333 770 418 768C757 775 779 405 923 264"/>
+      <ellipse fill="url(#cut)" cx="923" cy="264" rx="50" ry="34" transform="rotate(45 923 264)"/>
+      <ellipse fill="#EEAA21" cx="923" cy="264" rx="24" ry="18" transform="rotate(45 923 264)"/>
+    </g>
+    <g data-lod="mark plate">
+      <path fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" d="M286 707Q309 752 433 754C752 752 768 426 888 281"/>
+      <path fill="none" stroke="#E7F4FF" stroke-width="10" stroke-linecap="round" d="M286 340Q306 375 454 383M286 413Q306 448 454 456M286 486Q306 521 454 529M286 559Q306 594 454 602M286 632Q306 667 454 675"/>
+      <path fill="none" stroke="#A19AFD" stroke-width="15" d="M182 144Q267 67 530 96M201 885C292 931 630 933 700 884"/>
+      <path fill="none" stroke="#F2F9FB" stroke-width="13" stroke-linecap="round" d="M174 246Q270 306 552 300"/>
+    </g>
   </g>
 </svg>

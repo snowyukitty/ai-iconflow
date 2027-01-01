@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for maker/dev tools"
 user_job = "trace a release artifact from source branch to verified package"
 essence = "prove"
-personality = ["specific", "clear", "crafted"]
+personality = ["brisk", "watchful", "sturdy"]
 
 [design]
-palette = ["#F2B84B", "#191A20"]
+palette = ["#DC802F", "#EE932B", "#FFE9A7", "#316EAB", "#F2152B", "#52A3D8", "#16786E", "#41D8A0"]
 cliches = ["terminal", "braces", "gear", "cloud", "rocket", "checkmark", "package cube"]
-signature_device = "one 190-by-144-unit vermilion manifest tab locks to the lower-right brace"
-device_family = "negative-space-cut"
-device_detail = "one 190-by-144-unit vermilion manifest tab locks to the lower-right brace"
-concept_lens = "specific-object"
+signature_device = "While a woodpecker drills into the lid of a pine crate, the worm slips out through a knot at the bottom"
+device_family = "physical-contrast"
+device_detail = "Two crossed battens stand out over the boards of a wooden crate under a slatted lid"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#F2B84B"
-background_color = "#191A20"
+theme_color = "#DC802F"
+background_color = "#FFF7E3"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.722
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for games"
 user_job = "compare a mech's hardpoint choices before committing"
 essence = "equip"
-personality = ["specific", "clear", "crafted"]
+personality = ["colossal", "forged", "busy"]
 
 [design]
-palette = ["#C9D1D9", "#191A20"]
+palette = ["#FF5F00", "#186AB5", "#10264D", "#EE9200", "#8ABDF6"]
 cliches = ["robot head", "gear", "crosshair", "hexagonal tech tile"]
-signature_device = "one oversized edge-open hardpoint bay breaks the shoulder silhouette"
-device_family = "object-silhouette"
-device_detail = "one oversized edge-open hardpoint bay breaks the shoulder silhouette"
-concept_lens = "specific-object"
+signature_device = "A mechanic rides a cable from the shoulder plate to oil the elbow of a giant machine that carries its own wrench"
+device_family = "physical-contrast"
+device_detail = "An orange shoulder with overlapping plates leads into a blue mechanical arm bent around a big wrench"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#C9D1D9"
-background_color = "#191A20"
+theme_color = "#FF5F00"
+background_color = "#ECF7FF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.725
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

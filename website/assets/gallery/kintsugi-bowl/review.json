@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "98c9c4c267a22401afeb2044442a0d05b7a492d6f7794f99e5758eacc21ef9f9",
-  "contract_sha256": "3459c865f2523730a725663adb80a27e1db9493790979c93733a8f9243451226",
+  "source_sha256": "3d839bea977b11fec3eeb27a067f7bc1690153b54c902c81e0c3db6adb1243fb",
+  "contract_sha256": "288b67757715e34ce54ec21eb1cfaea3d2b6cf3a95cb281a03857a056912ed6d",
   "project": "Kintsugi Bowl",
   "user_job": "mark repair as a valued continuation rather than damage",
   "essence": "renewal",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 142-unit coral repair plane crosses the rim and body as one broad shard.",
+  "personality": "mended, tender, flowering",
+  "signature_device": "A seam of gold climbs the side of a repaired tea bowl and joins the branches of a flowering plum, with one petal afloat in the tea",
   "cliches": [
     "a sparkle over a perfect bowl"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#834875",
+    "background_color": "#FFF6E2",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.76
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "8f6c696222cd764d175409ea2cc606d0e8b97206d3700dd509deb3a837ee3482",
+    "artifact_digest": "8c61087c26f922d02fa432a9137684a4cc98aa5d84806ee3db822f72cd6be10b",
+    "provenance_digest": "2d43c55b5a3a0ed103333135883d28ac9bc30106385d02e6485a143bfaf40c59",
+    "files": {
+      "favicon.svg": {
+        "content": "3d839bea977b11fec3eeb27a067f7bc1690153b54c902c81e0c3db6adb1243fb",
+        "sha256": "81ce4201af8be4abd0004234ab052bb0b7c5daaf380d3cc2c0f68bcb178b6056"
+      },
+      "favicon.ico": {
+        "content": "b4e960ca090b06ce07f67550c3ec7f4d6b37970b5bbbd53ce38b4b548960fea6",
+        "sha256": "09d14b1e5a7098faf98dbffd6fb9c017f55aedce2d8e3d220610d234319c63c5"
+      },
+      "apple-touch-icon.png": {
+        "content": "fb6467fb3d7dfeaaeeddea3dc572f8ddff027d1ce6353cfb1f92c6f43874fa0b",
+        "sha256": "c2b9461a4a5008ecdbe78b1f3c4a4a96e1629ffc84e407a5663cfe6479c20f41"
+      },
+      "icon-192.png": {
+        "content": "d30ab269961c02cff1610d74d2146e058c65cebcfbe8a0a2b703cc1bad1cf881",
+        "sha256": "6a263b2ad4722996cadef6d3fcf9e7d3940dcf153f9047643147f53460529a8c"
+      },
+      "icon-512.png": {
+        "content": "d91e949e347925c25968e7eedbc59367f1d141376a09f634ea2245bb64920d9b",
+        "sha256": "eb61d4cac4bd2481c71a862b3abcc746dd0ac935a900f67eb42c509d333cfcb3"
+      },
+      "icon-512-maskable.png": {
+        "content": "b31c3f4acc586fe05cb84b5746f0b97c4c7b917f83ff3bb7343dd4e5b7b2c8f2",
+        "sha256": "959483e97b9703d6a17406b9bccf021f01287957fd9143675532c6a9995d5cb9"
+      },
+      "site.webmanifest": {
+        "content": "1524a54e97f636f19d3022128f6539bb15a24cd889eb0a8a8701cd120b6d0f1c",
+        "sha256": "888d51d77591c102a6e1090376628a1bd133c17d5f31140a058caa076189fc07"
+      },
+      "favicon-head.html": {
+        "content": "cb3c756ac110c402d08387624d104911c98c0d51eaadfbc10a6e7d22d477d142",
+        "sha256": "af358b56ef5ee5bc1ad0e4e7ff289d61ddf9fc9de82f333ed054ac8735d6cb44"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
-    "balance": 4,
+    "balance": 5,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Distinctiveness is the weakest axis because the solid silhouette is a plain bowl. The gold branch is the decisive gain over the old red crack. A slightly wider foot at 16px would firm up the base.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the pale rim, green tea and tapering body read as a bowl, with a yellow crack down the front.",
+    "distinctiveness": "The outline is an ordinary footed bowl, and the gold repair growing into a blossom branch gives it a specific second reading.",
+    "balance": "The symmetrical bowl sits centered, with even space beside the rim and a clear foot in the round crop.",
+    "color": "Green and gold glow on both grounds, while the plum side and foot turn dim on near-black.",
+    "scalability": "Bowl, tea and forked crack persist throughout, and blossoms join from 64px.",
+    "craft": "The rim ellipse is smooth and the angular gold seam tapers cleanly through the foot."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T12:17:42+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "6e39851955d2065e80a8e33ebd26d2b7ef7a77772799d703358327aa5a7fd238",
+    "ladder_sha256": "97278d857cfb5e265db3a777404136125bde0432e0666761e5536fd34a052a67",
+    "targets_sha256": "8f50622e96593b5520e14652ab766f33287373fc13d69d34fd9fb432b70356f0"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "e9a2e151453c126bf0e31a4ab66defbcd5094304b361bdfeac0bcb8567d027ea",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

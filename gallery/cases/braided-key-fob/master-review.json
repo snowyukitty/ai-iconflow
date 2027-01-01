@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "ada8f780bd75dbc3d142b5195edef26fa60d971461d52fcebfc64437b9b7726b",
-  "contract_sha256": "60c7ae3c1f90e8ec7c4a6eaf23054a687a51f59941e42a5326a57304f05042be",
+  "source_sha256": "17a49eab175f002780a2c661b620fbf1a732594e9804cbbf5564d4c86eca93d4",
+  "contract_sha256": "36cc98313936f99b899c33d51264a0b2b3d78910642f7d663cffcd851678d069",
   "project": "Braided Key Fob",
   "user_job": "recognize the housemates' shared key by touch and silhouette",
   "essence": "belonging",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 256-unit coral clasp closes an irregular broad loop.",
+  "personality": "tactile, tangled, familiar",
+  "signature_device": "The three cords of a house key fob are trimmed in steps that echo the cuts of the key",
   "cliches": [
     "a house outline or generic keyhole"
   ],
@@ -15,14 +15,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#FFB321",
+    "background_color": "#FCF3DD",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.796
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "805a60ec41db087181b2cb5df92c9f081b3ec0cb76519fb2d43abb1bcc7ba4fd",
+    "artifact_digest": "375fdbf20b7a8c87bb8c1e3ad2bbd2b93927b26472b760e07d602ce53f45a63b",
+    "provenance_digest": "cfe6f8323ce20ed4f96484c903a7af06b8d73bcc58b57c6212ecb2cfcf9dce65",
+    "files": {
+      "favicon.svg": {
+        "content": "17a49eab175f002780a2c661b620fbf1a732594e9804cbbf5564d4c86eca93d4",
+        "sha256": "228fa7a668971db0337694521692dc268410ded61db0c08f760a0220f0704a6b"
+      },
+      "favicon.ico": {
+        "content": "7e6c23672e3ed4e43edf4ed238bb59d3e09f7262c60fef9796786ee27cb2fc9d",
+        "sha256": "e434b9bfd5b5cd4846b97f2958a59408564a8364a528507ba969fc1a2dfa705e"
+      },
+      "apple-touch-icon.png": {
+        "content": "2859edcd6013ec4a53f37d88f3db2978c6488701cc87124fbed5d73b89e197c5",
+        "sha256": "2f8fa5c6ed1ff265cd3638c1d2a2551bdeb35570eefc5174de5260ef0b28344b"
+      },
+      "icon-192.png": {
+        "content": "951ccc59f25245506914f2d30ac93f3e0a39ab5e7b18b36f216e772a4d09b42a",
+        "sha256": "9b86905d6e067e0ccff1595b2b09b7304b8e45b038c3b4d15f0d0f7d647da3e8"
+      },
+      "icon-512.png": {
+        "content": "7ec60814c7ca85e695c39feb45a61e11c704dc43414989ac2a37fd5521969100",
+        "sha256": "d65c2f8a33436bd848412c313adb2b3f6f2b888f4806a92ed382cccc1c777f2d"
+      },
+      "icon-512-maskable.png": {
+        "content": "fb0c523acea47d9bddb64f6c4ab68b94326e968ea89f69591080a061f59b2da8",
+        "sha256": "9ec06806cfbe27006f074871ddaf5e570fcf395b57ad15d70bd8e1c318d0bfbd"
+      },
+      "site.webmanifest": {
+        "content": "56ed056e684119cb79e02e2289fde093b83ebcf7355bd44e7c35a0d73a6fa0d9",
+        "sha256": "84eb8720dbc3a2ada0533d1805583e33466a3690073e92557b68254cb4cb8df2"
+      },
+      "favicon-head.html": {
+        "content": "0adea9d999d3f9be85777b647db54546484894ba60efecb1a6183647061c33c1",
+        "sha256": "ce7292742be2526844099279694d386a76b6c9941f4193132bd8414b857fd4d4"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +78,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest point is the 16px key head, where steel pixels clog the hole. Opening that hole by one clear pixel would sharpen it. The woven strands and gold binding are the second discovery.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The gold shaft with two left teeth reads as a key at 16px on both grounds.",
+    "distinctiveness": "A chunky key paired with a plaited tassel forms a specific hanging arch.",
+    "balance": "Key and braid hang as two near equal weights below the ring, leaving a calm central gap.",
+    "color": "Gold is strong on both grounds, while the plum strands dim on charcoal and the steel ring is quieter.",
+    "scalability": "Key, ring and braid remain at every size, with the plait turning into colored patches at 16px.",
+    "craft": "The ring threads convincingly through the key hole, and the bevels and tassel ends are crisp."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T06:22:10+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "d9df7ea7e6522ff7d920950a5d279810096ad8cb75f5e9f372c49a88b93031dd",
+    "ladder_sha256": "5303cd561d704c429fbed9aa868579357e9d15edaa78c0de11b49356b602586d",
+    "targets_sha256": "dfb01de5a906001c26113293e53214077d03fbe6895eaed62dc9622389d4a254"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "e6cbcefa8d292ba3e4079397f46319715820f13f4a980c0d6bbeea18583dbd4b",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

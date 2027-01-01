@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "5aeda629568efc7d20882f26f43b52d6a13c50b4b17b629fc84531149c050f2c",
-  "contract_sha256": "53ed2b43e5e57ad04369fa0304017f516b497862c49ef10aca31186122f47f18",
+  "source_sha256": "02e5e72b4bb5760b49398938f83ea2282dd0cf0d5ac6ac539e5e7030954eae98",
+  "contract_sha256": "9572f04c0e307ff7298771fdc09d12913bbd9101ed8432426712af96c4c64bcf",
   "project": "Digital Caliper",
   "user_job": "capture a physical dimension before turning it into a model",
   "essence": "measure",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one sliding jaw carries a broad coral proof block instead of a display",
+  "personality": "precise, cool, patient",
+  "signature_device": "A pair of calipers checks the width of an acorn whose cap matches the knurling on the thumb roller",
   "cliches": [
     "ruler",
     "dimension arrows",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#5177E8",
+    "theme_color": "#6486A8",
+    "background_color": "#FFFBEB",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.77
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "fe317945c4998095120da6c7b0a5dd1474b071c8fd4825e22fe2bc78a2dd0070",
+    "artifact_digest": "d677f60219e9f5b01bf3fc5e93de3569f45f8b7dc0f59ee2bdc372d05afa8b6a",
+    "provenance_digest": "8166adeb92529208d747a74b3cc0cf1eef7a7c646b08fe12c5d25a2892091f28",
+    "files": {
+      "favicon.svg": {
+        "content": "02e5e72b4bb5760b49398938f83ea2282dd0cf0d5ac6ac539e5e7030954eae98",
+        "sha256": "dadb3654d34ae40a6c2e8e5588a031bf5fd06f4c0614a9c0aaea461502bee323"
+      },
+      "favicon.ico": {
+        "content": "68e2a9803c3ae1cb119d3b9a9d61b307aed12f619b3803e2bd8ccf3f76304e6a",
+        "sha256": "2e38614d090d6128e58de8ceb6e4c6a16f95d41ca2ba198db0b27d54b0e143ee"
+      },
+      "apple-touch-icon.png": {
+        "content": "be27f383078cf886885dc2cbb22e88c5eaddb0c95b2bacedc679bf37246db455",
+        "sha256": "afec80aa54fb9047f5bdeb1e6b76534fc4add06e177b19be8b4764841e3331ee"
+      },
+      "icon-192.png": {
+        "content": "6160b15df673c9b68c8383dfa61b2198218621799ecc4aa88a7c8a282bdc9809",
+        "sha256": "81d233e097399115c3a014c1a7304b9eb060df1f0d6e33365596df8bf07afb85"
+      },
+      "icon-512.png": {
+        "content": "0b071c42632d08e7a91a6bcfe3700281560a94dd6ef0e8b2cd7051056946b4b6",
+        "sha256": "c57493eb1bc80571b293aa688e9edc0d4fe4a7823539385e91b5f2d3391f21b1"
+      },
+      "icon-512-maskable.png": {
+        "content": "271cf29fca5dee7825e217830d5ca4ddf825168bfdd235d9cce3e0967f852110",
+        "sha256": "262d51eec96db7f4207bde61732943b91be4fa470bc074c59f289566b7baa19b"
+      },
+      "site.webmanifest": {
+        "content": "6bc0b57e09e5086d9ee8b9f316afbcbcb4867260ed91f984a67ac345a8e6ea8c",
+        "sha256": "baffeec6a045a985c7ca0e6c32f60964cd16512ebc24b13f6f409cca25c9af1a"
+      },
+      "favicon-head.html": {
+        "content": "2444adc868c3bbe516aee186a10bf507c2ceb5ed4fe15c9c194e2061dd536fe7",
+        "sha256": "fb206cb143f44f3a3a534705abc2fe639568fff4542aaa0184bb17a4b1bd293f"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is color. A pale steel rim around the dark bezel restores charcoal separation.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the steel clamp, mint display, and amber acorn read on both grounds.",
+    "distinctiveness": "Jaws gripping an acorn hold in silhouette, revealing ticks, cap hatch, and roller ridges at large sizes.",
+    "balance": "All ink stays inside the 512px safe circle and crops, with the readout overhang pulling weight upper right.",
+    "color": "Steel and amber contrast across grounds, with pale prongs softening on white and the dark bezel fading on charcoal.",
+    "scalability": "All three rungs keep the frame and acorn stalk aligned, adding ticks, roller ridges, and cap hatch from 49px up, with separate stalk visibility lost at 16px.",
+    "craft": "Magnified bevels, jaw contact, and voids stay crisp, with a fussy roller tab under the readout."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T03:29:06+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "e2f0e34c6b98c8e037dceb147164ccccbee9e526f7d1f5d63e7bb0be1d0eb35b",
+    "ladder_sha256": "4ac28a6db9aa332bda8262c9dbc5574b37b4ec1d432ed7754617b0d7a64555aa",
+    "targets_sha256": "8e32894b80d805f3b6b016e54d588951d5848d1373279108f3aab018ba266d3a"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "8af05b7f03eb92d53bf6d6f70fe4f7a7b6e26db365d31037d07683ec83a07629",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

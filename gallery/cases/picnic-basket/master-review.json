@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "0e8040f23ba49c8cf0660c1a8820f672cd9cec1ba1fc882261589080ae43c853",
-  "contract_sha256": "5fe35e6c172ff17215f23be6365f147220e3f87358823a12383c95291d462c46",
+  "source_sha256": "4efc5b18b887492450c70ceb723f27e9882903226e4951aea1147dfbfeb1ebe7",
+  "contract_sha256": "6c1ce6698445913b7bed3415022c6ba8f2ef02990398ee211cc0cbb76dbd605c",
   "project": "Picnic Basket",
   "user_job": "organize food and cloth for a shared outdoor meal",
   "essence": "welcome",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 156-unit coral wrap interrupts one side of the arched handle.",
+  "personality": "open, inviting, generous",
+  "signature_device": "The willow weave runs straight into the picnic checks and the first ant has already arrived",
   "cliches": [
     "crossed fork and spoon"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#92562C",
+    "background_color": "#FFF3E1",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "42a25c1407404eae836361677afb036d6abcb6093d0d82f3e66dc9beec9c9740",
+    "artifact_digest": "cdb06c0bf17e8590142c5e50a2e205b59c0c803593d785df952a37f129161681",
+    "provenance_digest": "dd5f8bea8ffc5e443a6a54e5fbe913db0b667e7d42742468d5e5f4a27c6faf82",
+    "files": {
+      "favicon.svg": {
+        "content": "4efc5b18b887492450c70ceb723f27e9882903226e4951aea1147dfbfeb1ebe7",
+        "sha256": "2c31762de113079c245b25060f07529a3588588a874a4cebee58a2d5bb250406"
+      },
+      "favicon.ico": {
+        "content": "b84a348e6fb4051283e53aa9b837326db11e48f365a5851c384878ad79d5e4ca",
+        "sha256": "bceb8b6011d4d4e804cd56f99889aefa7c008dc9b269e04fa0aff8869b14bc55"
+      },
+      "apple-touch-icon.png": {
+        "content": "4a1caf4dbc32eb760a07214405f2fcdc04f89575136102324fec0ed3f7a70bae",
+        "sha256": "20d8585fecdebcfc2f0edd7468b7815f286c392863a09fa64df37190166ec67e"
+      },
+      "icon-192.png": {
+        "content": "c00ce779c782cf4da99392513c58c00172585a08b288144fa926f22a47e8025e",
+        "sha256": "2c4c717bd782bba811e0534a2d8bc2d70bb09169607504b34cfcea61056c4519"
+      },
+      "icon-512.png": {
+        "content": "12e6b23632d0fa5f55676854c421661fcc1e2d49fae3565c6804e78854078b2f",
+        "sha256": "88ea2de5946837c3224be245d5e29a9f0cb7b598ff455dee93c446259339000e"
+      },
+      "icon-512-maskable.png": {
+        "content": "002548254e3cdc2e593b942544e232ac6ef16254cb87c5de93d1ff08eb4b5bff",
+        "sha256": "dcd575f8d271a34fbb6095689d214b8c8f0b5173b0c9b10300724809b38ab150"
+      },
+      "site.webmanifest": {
+        "content": "f9568c33f729d14e10c245410ea4ce24585176527f738dcae8522298b9a2c572",
+        "sha256": "c95f324f8253b0fa970557a5c984d10ae9f312fe4645a7596e05fbf39796b313"
+      },
+      "favicon-head.html": {
+        "content": "a86caa9ca28c31d7e40d50dbe1819b48bc3a319814105b519dd14d56d4c3afc8",
+        "sha256": "adc94e1b711c9e307e374551c68a6d06b2a512d850ca4dd704f58427a3a90bfc"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
-    "distinctiveness": 4,
+    "legibility": 5,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is color at the pale outer cloth edge on white, already transformed from the dark bucket original.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the arched handle, open loop, brown basket, and checkered cloth read on both grounds.",
+    "distinctiveness": "The draped cloth creates an asymmetrical silhouette, revealing a six-legged ant on the gingham at larger sizes.",
+    "balance": "Basket and draped cloth sit cleanly in square crops and the safe ring with mild lower-right weight.",
+    "color": "Warm weave and crimson checks pop on both grounds, with pale right checks softening on white.",
+    "scalability": "The basket and plaid cloth span every rung, shedding the ant, rivet, and weave ticks at small size.",
+    "craft": "Smooth handle arcs, brass rivet, rim-layered cloth drape, and crisp ant legs hold cleanly under magnification."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T06:17:18+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "1c9c57879f7e8095b0d6c843aa0a56c2dfdd6289702736728058154b65e14b32",
+    "ladder_sha256": "dd5b336bf3e47a193dc26c77c73d77b7ed2728ed54554868b5d7b2ca5f558652",
+    "targets_sha256": "bb04cf9b14bc2b59fbb6f4d49f00b913824bb035cb9ef8995831da5310a198e5"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "df7b5657b41131763d8d5850c9aec01107b9313c649809c3250e4426a5461263",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

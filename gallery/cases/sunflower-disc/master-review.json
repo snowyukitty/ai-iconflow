@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "35b38fa51586581bfafc204902ddba4008bb7ec6cd89e204144fcae5a8e20e9b",
-  "contract_sha256": "3e5eb810fa5ac6adee4d4dd3b01357197c043cb27f9be3b1019c64890907f782",
+  "source_sha256": "c9781b952a87e1320decfc8760d9ee881c0d2521caed5066e5e0e736b1bd7c7d",
+  "contract_sha256": "a7e87eef3600b86566b07b3f2e4ff21d50663eafd839fbcdc6783078eeb53262",
   "project": "Sunflower seed disc",
   "user_job": "grow",
   "essence": "radiance",
-  "personality": "specific, clear, crafted",
-  "signature_device": "notched radial petals",
+  "personality": "heavy, ripe, protective",
+  "signature_device": "A ripe sunflower catches the first seed in the cup of its own leaf",
   "cliches": [
     "generic flower"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#D99C2B",
-    "background_color": "#5B4631",
+    "theme_color": "#FCAF09",
+    "background_color": "#FFF1D4",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.793
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "dab6826790e3b5f57a6e748d68d893fb2141cad5a289e77d085182eeda79acd9",
+    "artifact_digest": "6126f148cf9f09d4f7eb6d900ba3cca157cdaa06db263caee598e2a6240e2acd",
+    "provenance_digest": "03d7198f3c455e2b13d3a9d520e33ed27d72c62aed25936c440e4ddc2cb257dd",
+    "files": {
+      "favicon.svg": {
+        "content": "c9781b952a87e1320decfc8760d9ee881c0d2521caed5066e5e0e736b1bd7c7d",
+        "sha256": "ae24d2232143a354e06a93f94c4890bf4cefb2d9f6fe09d23ce63613c56207e6"
+      },
+      "favicon.ico": {
+        "content": "d9755bada81cd8ee6b924719b817eb908e89f93198b7e9c026209b95223ebe35",
+        "sha256": "e6ed8b264acbf2d1772ba53ed250115978f51f9941bdc6f2a0136dee8c7adbb5"
+      },
+      "apple-touch-icon.png": {
+        "content": "f0d2fcc446d5a9d31a68523d3d0bf10fbdc807db16862a09fd5fa7fb67570c45",
+        "sha256": "7c2df9b623c7b64811cf99b2255fd32c381c5477070d83cd7a119e550454b75e"
+      },
+      "icon-192.png": {
+        "content": "089b8f2a2caa3e1f9973fbe8298a4b4df51222d371dd51a6e965cc8d507d4792",
+        "sha256": "eabfc203e300bbbd1b07a74dce58c9b3d4802e0e3d5d14ae26ff1e6c9746df7b"
+      },
+      "icon-512.png": {
+        "content": "fd70f9638f829a200efaef468ee57ab7251fe598cd339ed5c45bc08807da7fb2",
+        "sha256": "75fec3efc77c99f12e68a87a7e1c68e4533f3f33eb13695ad43fee5f0d3535fc"
+      },
+      "icon-512-maskable.png": {
+        "content": "e6b7dbfbdd87cc7e9c3a8ff52841ff7a3550207c8cde18fb745a93656205214f",
+        "sha256": "40c5199f593a822b7ab4ea9bd3b27c1b3cfd3812137aa6ea390f81a7a6899ce6"
+      },
+      "site.webmanifest": {
+        "content": "c86414d7724f3b31bc5e336ca0cd68fd46e7ef1e1512419cd6b1345b8f840478",
+        "sha256": "3c51da0d53dad54410c07f3eefd3d6d876e88d0c1f13ceb95ef11bb93d5a9724"
+      },
+      "favicon-head.html": {
+        "content": "6d77babbee5f5132c828fe9e1b8c977c2776c7595909a91e227f9fe5ca41f590",
+        "sha256": "c2d430a2d7de4ec8fe79f6b43ee2b281d1397c1b1ecd3868b18d83856834b3d8"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color is the weakest axis because the loose seed fades on charcoal. The decisive change already visible is the full petal ring replacing the old ragged cog shape.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The dark round centre inside a jagged yellow ring reads immediately as a sunflower at 16 on both grounds.",
+    "distinctiveness": "A familiar flower gains its own shape from the curled stem and leaf cradling a single seed, with spiralling seeds found second.",
+    "balance": "The high flower head is steadied by the low leaf, though the thick stem weights the right side.",
+    "color": "Yellow petals protect the maroon centre on charcoal, where the brown seed and green stem are dimmer.",
+    "scalability": "Flower, curled stem and loose seed survive every size, and the seed spiral appears from 64.",
+    "craft": "Layered petals have crisp tips and the seed spiral is orderly, with a slightly abrupt leaf tip meeting the stem."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T08:51:12+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "5a52c29155a2a75da4e8d71a398157d847e823951ca66af1b271c10d189d0c85",
+    "ladder_sha256": "863a7989556d15cb6e4b856f22b874e5eb58a514ba696844be53809e2000292f",
+    "targets_sha256": "e5066e39924f1ff32d0cd8059082e1043a714e6d0ae5921afa159500023b58aa"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "ed6806f9ee4c18243d6ae9c29a011ae8473161f3559324df144fd7c8ffdee62b",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

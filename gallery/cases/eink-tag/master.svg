@@ -1,10 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="pixel-grid">
-  <title>E-ink Field Tag</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M192 224h640v512H704v128H512V736H192Z"/>
-    <path fill="#FFF4E8" d="M256 288h512v384H640v128h-64V672H256Z"/>
-    <path fill="#5177E8" d="M320 352h256v64H320Zm0 128h384v64H320Zm0 128h192v64H320Z"/>
-    <path fill="#FF5A4F" d="M640 736h128v128H640Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Last known state</title>
+  <desc>A powerless electronic tag still shows the last thing it saw. Its plug was live.</desc>
+  <g data-lod="glyph mark plate">
+    <path d="M212 552V649Q212 745 357 766L528 792" fill="none" stroke="#2586D0" stroke-width="89"/>
+    <path d="M340 64H667L741 244H269Z" fill="#144A74"/>
+    <path d="M64 298Q64 183 193 183H831Q960 183 960 298V552Q960 633 856 633H168Q64 633 64 552Z" fill="#0F355E"/>
+    <rect x="64" y="138" width="896" height="461" rx="133" fill="#0B68B5"/>
+    <rect x="128" y="199" width="768" height="365" rx="62" fill="#FFF9E5"/>
+    <path fill="#0F171A" d="M128 352H320V304H384V240H592V256H768V320H592V448H768V512H592V528H384V464H320V416H128Z"/>
+    <path data-lod="mark plate" d="M742 232H795V536H742Z" fill="#0F171A"/>
+    <g transform="translate(5 -8) rotate(15 500 810)">
+      <path fill="#597C95" d="M580 704H774V768H580ZM580 832H774V896H580Z"/>
+      <path fill="#F3571D" d="M320 730H384V680H592V920H384V870H320Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <path fill="none" stroke="#72DCF4" d="M190 654Q190 749 272 767" stroke-linecap="round" stroke-width="15"/>
+    <path d="M490 265H553L499 361H549L432 508L465 398H414Z" fill="#FFF9E5"/>
+    <path transform="translate(5 -8) rotate(15 500 810)" d="M452 732V871M520 732V871" stroke="#A6412A" stroke-width="21"/>
+    <path d="M389 99H565" stroke="#A4E1EB" stroke-width="15" stroke-linecap="round"/>
+    <path transform="translate(5 -8) rotate(15 500 810)" d="M625 729H745M625 855H745" fill="none" stroke="#DFF5DE" stroke-width="13"/>
   </g>
 </svg>

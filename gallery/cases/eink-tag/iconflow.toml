@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for technology"
 user_job = "identify a device state in bright field conditions without animation"
 essence = "persist"
-personality = ["specific", "clear", "crafted"]
+personality = ["direct", "persistent", "spare"]
 
 [design]
-palette = ["#191A20", "#FFF4E8"]
+palette = ["#0B68B5", "#F3571D", "#FFF9E5", "#0F171A", "#597C95"]
 cliches = ["battery icon", "wifi bars", "QR code", "notification dot"]
-signature_device = "a stepped clip jaw becomes part of the tag's outer bitmap silhouette"
-device_family = "stepped-silhouette"
-device_detail = "a stepped clip jaw becomes part of the tag's outer bitmap silhouette"
-concept_lens = "specific-object"
+signature_device = "Long after its plug comes out, an electronic tag still shows the last power connection"
+device_family = "dual-reading"
+device_detail = "The two dark prongs on the screen echo a real orange plug hanging loose beneath it"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#FFF4E8"
+theme_color = "#0B68B5"
+background_color = "#F3F3D8"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.754
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for arrival ritual"
 user_job = "announce an arrival at a shared home without a device"
 essence = "arrival"
-personality = ["specific", "clear", "crafted"]
+personality = ["sonorous", "sly", "sleepy"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#A74513", "#EFA318", "#FFBF3D", "#672915", "#4A1B08"]
 cliches = ["a doorway with a notification dot"]
-signature_device = "A 188-unit coral hinge jaw breaks the teardrop's symmetry."
-device_family = "object-silhouette"
-device_detail = "A 188-unit coral hinge jaw breaks the teardrop's symmetry."
-concept_lens = "specific-object"
+signature_device = "The lion that guards the door is fast asleep while a mouse slips past in plain sight on the ring"
+device_family = "physical-contrast"
+device_detail = "A heavy brass loop with a teardrop opening hangs from the jaw of a lion in profile"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#A74513"
+background_color = "#FCF1D6"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.799
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

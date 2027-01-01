@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "6e5de6519547ec08ba07fd6b54ad1f98fd57bea79c2073fd204bb81836d68add",
-  "contract_sha256": "a3daf783b9f2815e9d8ba77a6f52d64b21dcc241a9236dd1d169cb7c6bfde6d5",
+  "source_sha256": "b547d0cb1739c81705c83806b402f2a7415f651169a89b730a4405e4b3c6f84c",
+  "contract_sha256": "7f21ad04a8a34b4f4f287132c7bf69ab07886815cdd574e2e3577e898795afe9",
   "project": "E-ink Field Tag",
   "user_job": "identify a device state in bright field conditions without animation",
   "essence": "persist",
-  "personality": "specific, clear, crafted",
-  "signature_device": "a stepped clip jaw becomes part of the tag's outer bitmap silhouette",
+  "personality": "direct, persistent, spare",
+  "signature_device": "Long after its plug comes out, an electronic tag still shows the last power connection",
   "cliches": [
     "battery icon",
     "wifi bars",
@@ -18,14 +18,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#FFF4E8",
+    "theme_color": "#0B68B5",
+    "background_color": "#F3F3D8",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.754
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "d07888d687c0123bb88f48e1e4ead46a793877ecdf109730fbfa3dab03cc25b1",
+    "artifact_digest": "0641588eedccf1005d811961e54dd0cee4375be20290c7496afa8643b5e2d1bb",
+    "provenance_digest": "873331d2a6605bb5af1044c011505f284d957143e0587f349d7d02d8230e9040",
+    "files": {
+      "favicon.svg": {
+        "content": "b547d0cb1739c81705c83806b402f2a7415f651169a89b730a4405e4b3c6f84c",
+        "sha256": "6db6039020583dba877ffd41794b788b4613e0dfa4c05ae2a6b7689d8f94a8af"
+      },
+      "favicon.ico": {
+        "content": "a7879803c38b84b08529901e145fe396171a23933b2585a3161789c27c485163",
+        "sha256": "5cc9a24e348137a43670b961801a43fdeffbebb497e6f7eac71d62c765b06c77"
+      },
+      "apple-touch-icon.png": {
+        "content": "1a850c61812415c205befb31fa43f302ff65b33e2c38fd8f49dae657d7a0ceb8",
+        "sha256": "e79e2d3eef627f3ca4f04f6e76bab36529b3ebc43e6f7e5d572632d80fe4b463"
+      },
+      "icon-192.png": {
+        "content": "719bfc1676e21ee337174cf250aaa6eb3c7eb574d8a90914ac3b22c8c348d163",
+        "sha256": "867512bcdc2bc7613d05b85004b659868153f6111f5559970d0466dc83297094"
+      },
+      "icon-512.png": {
+        "content": "389c482148aa56020621500d315e25083d87a7f5e1ff378bed6b1738dafb648a",
+        "sha256": "296252bfe626b41bd1dc04180f93fc9b80ad3124c9547c54459fff82ea763a44"
+      },
+      "icon-512-maskable.png": {
+        "content": "77c2b83e4ed121dc01c38e6de941890bcdac27cd037a4b775926592aca665546",
+        "sha256": "cb8752999a0b8986dd17060029b71f042d9f1b95307cbdd348ce3b4ed7902b28"
+      },
+      "site.webmanifest": {
+        "content": "9283bbc1d4e466764625043bc042e979795ddc30758cc89853b7cff6ffc17062",
+        "sha256": "797acd31572d27ad1b83dc8a28936dfeb59f2dc21d5e3766ee730b6877940f66"
+      },
+      "favicon-head.html": {
+        "content": "905ebd39bfbe58e63dbca903b0ccf6ca439dbfac42d6cfa8459ffaf4976dceb4",
+        "sha256": "27cb295ed81f716753cd98338a7c2a1342cfa3e93607c976eda1af14f579ebb0"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -34,6 +81,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "A plug on a screen shows first and the disconnected cord below it is discovered second. Scalability is the weakest axis because the end bar appears only from 64px. Opening a gap before that bar would keep the prongs consistent.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "A black two-prong plug on a cream screen reads at 16px, while the orange plug below softens into a bright block.",
+    "distinctiveness": "A screen picturing a connected plug above a real loose plug creates a memorable visual echo.",
+    "balance": "The wide housing is centered and the hanging plug fills the lower right, with close but unclipped upper corners.",
+    "color": "Black on cream is strong and orange pops on both grounds, while the slate prongs fade at 16px.",
+    "scalability": "Housing, pictured plug and loose plug persist, though the pictured prongs are open when small and closed by a bar when large.",
+    "craft": "Housing corners and cable bend are clean, while the stepped black plug is dense around its bolt."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T07:53:59+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "30f526bd6137c0901b1a331340637de6ef961f6ca40337f37f9482c694124ee3",
+    "ladder_sha256": "02c3f3be9d7129688443976276d03711f438b9f1ac29f0a615dfeaab57340a16",
+    "targets_sha256": "d17556c3f0d0e07ee27f9d2202e0be94787d15f5658c0c9540545c8ac6b4de75"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "e5fe3c3d94f350ebafee52a574a20991dbe2e5710fa5aa93a8dd927101b32a80",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

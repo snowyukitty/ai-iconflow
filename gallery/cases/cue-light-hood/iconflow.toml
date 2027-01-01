@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for performance"
 user_job = "give a performer one unambiguous offstage entrance cue"
 essence = "enter"
-personality = ["specific", "clear", "crafted"]
+personality = ["expectant", "cool", "quiet"]
 
 [design]
-palette = ["#FFF4E8", "#FF5A4F"]
+palette = ["#888EFB", "#1EDC78", "#062445"]
 cliches = ["spotlight cone", "traffic light", "play button", "stage curtain"]
-signature_device = "an asymmetric metal hood leaves one side of the lamp visibly open"
-device_family = "object-silhouette"
-device_detail = "an asymmetric metal hood leaves one side of the lamp visibly open"
-concept_lens = "specific-object"
+signature_device = "An offstage cue lamp switches to green and a dancer steps into the light inside its hood"
+device_family = "dual-reading"
+device_detail = "A round green lens looks out from under a long purple hood on a short stand"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#FFF4E8"
-background_color = "#FF5A4F"
+theme_color = "#888EFB"
+background_color = "#F6F9FD"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.765
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

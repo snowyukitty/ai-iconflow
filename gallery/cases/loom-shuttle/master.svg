@@ -1,5 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Loom shuttle</title><desc>A pointed weaving shuttle with a wide offset thread window.</desc>
-  <path fill="#25243A" fill-rule="evenodd" d="M70 512c139-202 315-300 442-300s303 98 442 300c-139 202-315 300-442 300S209 714 70 512Zm236 0c69 78 142 118 206 118s137-40 206-118c-69-78-142-118-206-118s-137 40-206 118Z"/>
-  <path d="M386 418h274v188H386Z" fill="#F05D52"/><path d="M454 458h138v108H454Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Shuttle at Rest</title>
+  <desc>A crimson spool rides in a maple boat shuttle. Its loose end curls up in the air between passes.</desc>
+  <g data-lod="glyph mark plate">
+    <path d="M572 511C975 30 464 398 284 136" fill="none" stroke="#EF2149" stroke-width="112" stroke-linecap="round"/>
+    <g transform="translate(0 22)">
+      <path fill="#9A3A18" d="M12 621L284 425H730L1010 621L776 887H237Z"/>
+      <path fill="#DF7421" d="M12 621L267 406H762L1010 621L748 789H280Z"/>
+      <path fill="#461B2D" d="M85 620L290 461H738L936 620L725 736H292Z"/>
+      <path fill="#FFE8AC" d="M216 565H801V665H216Z"/>
+      <path fill="#F52647" d="M330 421H697V761H330Z"/>
+      <path fill="#A70B37" d="M464 421H538L473 761H399ZM604 421H677L611 761H538Z"/>
+      <rect x="261" y="393" width="115" height="391" rx="21" fill="#FFDE92"/>
+      <rect x="649" y="393" width="115" height="391" rx="21" fill="#FFDE92"/>
+    </g>
+  </g>
+  <g data-lod="mark plate" fill="none" stroke-linecap="round" stroke-width="18">
+    <path stroke="#FF8E97" d="M292 119C380 248 546 221 648 222"/>
+    <g transform="translate(0 22)">
+      <path stroke="#F5831E" d="M304 837H685"/>
+      <path stroke="#FF8E97" d="M416 467L391 578M554 467L526 587"/>
+    </g>
+  </g>
 </svg>

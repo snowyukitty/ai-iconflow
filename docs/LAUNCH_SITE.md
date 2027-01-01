@@ -139,19 +139,16 @@ every control keyboard reachable.
 
 ## Routes and discoverability
 
-Current indexable routes:
+The homepage, Getting Started, method, gallery and archive have editions in
+English, Japanese, Traditional Chinese, Spanish and French. Each page has a
+canonical URL, a matching `og:url`, alternate links, translated metadata and
+a sitemap entry. The gallery shares artwork, links to the original sources
+and the evidence behind each case across all five editions.
 
-- `/`
-- `/getting-started/`
-- `/how-icons-are-made/`
-- `/gallery/`
-- `/archive/`
-
-The homepage, Getting Started, methodology, and archive routes have localized
-copies in Spanish, Japanese, Traditional Chinese, and Simplified Chinese. Each
-localized page has its own canonical URL, matching `og:url`, complete
-`hreflang` alternates, localized title/description/image alt, and a sitemap
-entry. Gallery remains an English evidence surface.
+The complete route list, including the English tools, reference pages and
+additional collections, lives in [the site generator](../scripts/build_i18n.py).
+See [Languages](../website/README.md#languages) for first visits, saved
+choices and permanent links.
 
 Keyword routes remain expansion candidates, not claims of current coverage:
 

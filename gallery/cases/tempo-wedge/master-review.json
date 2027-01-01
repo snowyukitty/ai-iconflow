@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "941fa8bb63db9c83ce9951cf58736e8d7a5a5a6d426f7a2fb2627081ade23134",
-  "contract_sha256": "c0d0866e221f7cea82263885bfb1b68da61cd9aac9b03e93eae1479f46a7029d",
+  "source_sha256": "b351f2e37a6fc05e9ca7cbdd9c889596e7319c0aaccb213b62b6b01100dff4fd",
+  "contract_sha256": "30de0e03c3f7aaea1b3e66344f3040d5432a38a1963fe91d07be1cc3aa469de8",
   "project": "Tempo Wedge",
   "user_job": "align an ensemble's count-in and transition tempo",
   "essence": "cue",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one edge-open dry cut becomes the off-axis pendulum track",
+  "personality": "precise, measured, brisk",
+  "signature_device": "The metronome swings left while the shadow of its sliding weight beats time on the right",
   "cliches": [
     "note",
     "headphones",
@@ -19,22 +19,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#E96391",
+    "theme_color": "#295A5E",
+    "background_color": "#FDF1D9",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.788
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "0e2a7e6fe42be8fee3168e10d520fd692d13c186beca97997a90e14921e3af07",
+    "artifact_digest": "a4e796046824bcaf71de39ea859efc4a70bcb8612e952cc6eaeffba7512b80d3",
+    "provenance_digest": "b1b3380a6096bd4a585ab6c8ee0298da54a9748fee0be61bba5ee5ed2d7398ad",
+    "files": {
+      "favicon.svg": {
+        "content": "b351f2e37a6fc05e9ca7cbdd9c889596e7319c0aaccb213b62b6b01100dff4fd",
+        "sha256": "ca0249a22aa3e04904ef847376125ea160582d9bd69f9da17ce2a1acd61a289c"
+      },
+      "favicon.ico": {
+        "content": "61067eff8d87152e31d386785a228437a72500801fe3c2fe04c32f6e2fb2b9f3",
+        "sha256": "47f09f0accdd4607254ba3e25885fc2c6304b8189539003d4ce827c7c5a66799"
+      },
+      "apple-touch-icon.png": {
+        "content": "33caaa65863ff5d378051502261a96215ad03903ed44a9bdc338061f6defac3b",
+        "sha256": "cc4a834e178cfb20af00f0a5d1a2bc7c08b11b56772529b01332e5c52e0a6882"
+      },
+      "icon-192.png": {
+        "content": "4c79e2c554c43d77d59678adb1f6e906b742d2982a01403323f5510d6a7e56e0",
+        "sha256": "5ed0588990a52582d856dfd698fee5c5784698e5f99607fa77fac0973c75dcd5"
+      },
+      "icon-512.png": {
+        "content": "c22bcf75c4c7e347cfac82239606ad539c82f2c4bb1429be412ce87e1c2bb306",
+        "sha256": "55978c524bb86880f46705c79bf7134bfe3ae9bb2a44815cbedb679a04ee5620"
+      },
+      "icon-512-maskable.png": {
+        "content": "6ac147a8718ab04df0d797691974ab0af2b64022dc0ca1a19df4cbac36848f32",
+        "sha256": "688f9ee03e657d80707207c49d3aa5032ad4845e72a8591571848e598d608e14"
+      },
+      "site.webmanifest": {
+        "content": "17808ba7d844ebed98127e5aa73a74bf2f2a723fa1252294375468911b100864",
+        "sha256": "7a22e590b4434ebf713caaa9b575f256be32f9ac94e50428b1976f8a3541983b"
+      },
+      "favicon-head.html": {
+        "content": "090b90cd811130ac7b992559cdf12898c4d169a695aed954471aa297449d5931",
+        "sha256": "4cfd2fe26776c10e6cf12d75431bedaa3e93676381ca2014b814c0ad6c235151"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest point is the shadow arm, which muddies the pale dial at 16px. Lightening it or dropping it from the small drawing would clean the face. The shadow suggesting another beat is the second discovery.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The green wedge crossed by a red arm with a gold weight reads as a metronome at 16px on both grounds.",
+    "distinctiveness": "The arm swings outside the case, so the weight breaks the plain triangle outline.",
+    "balance": "The gold weight at left balances the deep side plane, and the near base corner still clears the ring.",
+    "color": "Mint, red and gold separate well, while the dark side and base recede on charcoal.",
+    "scalability": "Wedge, arm and weight hold at every size, and the scale ticks arrive later.",
+    "craft": "Planes and pivot are crisp, though the grey shadow arm looks heavy where it crosses the dial edge."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T06:22:19+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "30e3911e2555f9146825ccd4b4c814959e16e28bafe3c35c33d865f6ddc66571",
+    "ladder_sha256": "bfa6c7b35baced405481859159535b074b7eeebf4673ab0f875b4f812cd15de5",
+    "targets_sha256": "626c0f02fe340ea81f971fd7867c563aea7a35864f1f8ea138babf19deaf269b"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "b16d8cb3c6a09b64666f745bc30b11541aff6736c479fe9dc0b84bc004fb22a9",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

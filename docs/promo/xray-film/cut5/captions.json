@@ -37,6 +37,24 @@
         "Sigue siendo él mismo a 16 píxeles."
       ]
     },
+    "fr": {
+      "label": "Français",
+      "music": "[piano doux]",
+      "cues": [
+        "Souvent, une icône, c’est une lettre sur un carré.",
+        "Un chat endormi pour se concentrer.",
+        "Un héros à capuche pour un jeu narratif.",
+        "Vous ou votre agent dessinez le SVG",
+        "avec le guide d’IconFlow.",
+        "Comparez les finalistes côte à côte, à taille réelle.",
+        "Une fois validé, un seul SVG suffit",
+        "pour le favicon, l’appli, le bureau et la barre des menus.",
+        "Libre et gratuit, sur votre machine.",
+        "L’icône est à vous.",
+        "IconFlow.",
+        "Même à 16 pixels, c’est bien elle."
+      ]
+    },
     "ja": {
       "label": "日本語",
       "music": "［やわらかなピアノ］",

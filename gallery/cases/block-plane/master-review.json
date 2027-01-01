@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "77491192fdfdfa1e04db328a604ab96b884a778b6d54931d6c0ed9e890c32f61",
-  "contract_sha256": "c1b1060e0d9a42ce49a703f6a618cb761197aa61278be30b294a9c372d7941c7",
+  "source_sha256": "af9e549b225a40c7a145117fee2d95ea7ac8cbc9697e2d8d4049f724a8379b22",
+  "contract_sha256": "0209a0f8698f16e46dc8b52680cfe26c5cbb089d6f6b659ed92c07c035255204",
   "project": "Block Plane",
   "user_job": "trim an edge flush during a repair project",
   "essence": "true",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 180-unit coral blade wedge rises above the compact sole.",
+  "personality": "precise, warm, sturdy",
+  "signature_device": "A shaving loops back on itself as the iron of a wooden block plane slices through the grain",
   "cliches": [
     "crossed hammer and screwdriver"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#64AACE",
+    "background_color": "#FEFAF2",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.74
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "f2c6f5bd0dc96305304d312f257c5f30c760b0bc146de0c47a9a55479012d75f",
+    "artifact_digest": "fce7cf31f55ee26d3b0e71478216a92cc70ed51a44e92a86cd331c5c1a6d6084",
+    "provenance_digest": "c3f1af628ff6cf1cfcec430e0a1ac2b5829f0d2034dc56c5372d546da8d249aa",
+    "files": {
+      "favicon.svg": {
+        "content": "af9e549b225a40c7a145117fee2d95ea7ac8cbc9697e2d8d4049f724a8379b22",
+        "sha256": "ee5449949da5f51fa2e541898f9b48c6800587635082c0d9d5b5587419a1ce5b"
+      },
+      "favicon.ico": {
+        "content": "bf9f5d1e2dcb431a05fd70dde7d2710c7e72801830c29147ea60c4cfecfa07a1",
+        "sha256": "f43cbb21cc16feb6ab5dc2dd76231d3a25939e63d6757a3f0f1c1724c37605c6"
+      },
+      "apple-touch-icon.png": {
+        "content": "1737f05bc2d3a5ddaf36814f2c961041c760dd5ea6830886ea1b9e8179cb2081",
+        "sha256": "ebf285f1831e823c156b9a253bcf86b050cdf6e13adf14400f9fa3bf37dac1ca"
+      },
+      "icon-192.png": {
+        "content": "6eb752c745265627ea5061e51ffd9e0a9ceb838abac71ed3ecd88fc8680ef522",
+        "sha256": "895f96461de44ef8457a55dcff3b22491eb8eaadb89cab0be08ac7b839e4e4eb"
+      },
+      "icon-512.png": {
+        "content": "479ee99962dd9703a25af679b15a098902bce139062c755287153585d679bc48",
+        "sha256": "f43e84b53d61205153afaf43b4b81d06645a0135d10e6c78d65f64b8e5c62aa7"
+      },
+      "icon-512-maskable.png": {
+        "content": "6e2ae3a7f4ebc8090ab49645bd65dc159d87dea84c372cb7dac1f649d6f423e3",
+        "sha256": "8489b26d1ce23d7de36493ccde66b7fb7c5699adca68d3a68bd802a699c824bf"
+      },
+      "site.webmanifest": {
+        "content": "b79af335d3cfca87e50ddcc6766f171a030172751e11ceb9fc14cea9f03c9e9b",
+        "sha256": "99c8eb7f2f6a0035e87f211696ddf5ccf6868cbdb643e90b4a569d9c54293ea2"
+      },
+      "favicon-head.html": {
+        "content": "b21bd7a423775a415bb0e98d29ffd860d07ffb7ca9f60ed4f38e4893ab6d2095",
+        "sha256": "10f54393e75ffbf7227500b31c383a30cfd12cf4ed47956fe3b90d9556cd1f28"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is weakest because the curl tip softens on white at 16. The enlarged plain blade in the glyph is the decisive change. The brass screw and grain cuts are second discoveries.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At native 16 a gold curl, pale blue blade and brown block read as a blade shaving wood on both grounds.",
+    "distinctiveness": "The hooked shaving and slanted iron rising from a chamfered block make an uncommon black silhouette.",
+    "balance": "The wide base steadies the two risers, and its lower corners touch the grey ring without clipping in the round crop.",
+    "color": "Gold, orange and ice blue stay bright on both grounds, while the slate sole sinks slightly into near-black.",
+    "scalability": "Curl, blade and block hold the same positions from glyph to plate, with the screw and grain added later.",
+    "craft": "Curl edges and blade bevels are clean at 256, though the iron crosses the front face and flattens the mouth."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T01:57:08+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "cea613da940a1769c393f160e0cfc0480b262d70af201f7a089f8a17bafd58e7",
+    "ladder_sha256": "fbc812a07dbac674e0611de30ffbdc0d1f09bc65ac348dfd0178da589cd4358b",
+    "targets_sha256": "fd58c31334ff76b892fa0f0e9778a3da0f86975ada8af178de838683df25f06e"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "661effe550e33ccd8d2c583c00e9da56ac8026ad98b26a5d44e8069a61555d70",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,10 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="glass-stack">
-  <title>Co-op Camp Stove</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" fill-rule="evenodd" d="M278 310h468l92 430-138 114H324L186 740l92-430Zm92 124-60 266 66 54h272l66-54-60-266H370Zm72 100h140l44 142-114 70-114-70 44-142Z"/>
-    <path fill="#24B6A6" opacity=".62" d="m208 344 230 94-54 292-154-70Z"/>
-    <path fill="#72D7CC" opacity=".62" d="m816 344-230 94 54 292 154-70Z"/>
-    <path fill="#FF5A4F" d="M452 558h120l26 92-86 52-86-52Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Last one up</title>
+  <desc>Three hotcakes hover above a bright blue gas flame. The last one is still in the air.</desc>
+  <g data-lod="glyph mark plate">
+    <path d="M361 643V586L146 543V396H209M532 643V580L755 544V418H693" fill="none" stroke-width="88" stroke="#6189A1" stroke-linejoin="round"/>
+    <path fill="#861D37" d="M129 775Q129 617 357 587L384 540H522L549 587Q776 619 776 775V863Q776 934 705 934H200Q129 934 129 863Z"/>
+    <path fill="#C72834" d="M129 775Q129 617 357 587L384 540H522L549 587Q701 625 701 735V895H175Q129 895 129 850Z"/>
+    <path fill="#F96031" d="M129 775Q129 617 357 587L384 540H522L549 587Q602 611 656 664Q511 625 302 693Q204 727 129 800Z"/>
+    <path fill="#492D3B" d="M299 553H609V659H299Z"/>
+    <path fill="#048CCA" d="M320 561Q248 494 323 394Q336 444 388 459Q406 376 473 329Q485 404 532 434Q578 410 600 384Q583 417 619 455Q657 515 577 561Z"/>
+    <path fill="#7FF4EF" d="M378 561Q363 513 443 439Q456 495 528 495Q539 524 507 561Z"/>
+  </g>
+  <g data-lod="glyph mark plate">
+    <g transform="translate(27 5) scale(.91) rotate(6 449 310)">
+      <path fill="#FCB63F" d="M154 187H470Q485 200 464 216Q483 225 463 246Q486 263 453 281H158Q132 267 154 243Q123 221 155 211Q139 190 154 187Z"/>
+      <ellipse cx="310" cy="189" rx="164" ry="35" fill="#FFD260"/>
+      <path fill="#644539" d="M100 267H614L898 180Q964 159 979 224Q973 267 922 277L678 339L609 361H176Z"/>
+      <path fill="#00786D" d="M91 266H752Q735 362 659 362H209Q148 362 91 266Z"/>
+    </g>
+    <g transform="translate(545 7) scale(.93 1.15) rotate(-10 144 79)">
+      <path fill="#AF461B" d="M4 78C17 36 123 7 184 12C260 13 342 60 314 93Q291 126 169 126Q12 170 4 78Z"/>
+      <path fill="#FCB63F" d="M4 78C17 36 123 7 184 12Q288 13 316 75Q274 120 162 96Q48 90 30 108Z"/>
+      <path data-lod="mark plate" d="M60 66Q146 14 261 56Q209 82 124 66Z" fill="#D7781B"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <g transform="translate(27 5) scale(.91) rotate(6 449 310)">
+      <path d="M151 243Q299 263 463 247M155 212Q298 231 463 213" stroke="#A44926" stroke-width="13" stroke-linecap="round" fill="none"/>
+      <path fill="none" d="M831 238L918 209" stroke="#C4CDD2" stroke-width="23" stroke-linecap="round"/>
+      <path fill="#55D3C5" d="M163 292H404L447 320H190Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <path d="M175 893H688M348 586H558" fill="none" stroke-width="20" stroke-linecap="round" stroke="#FEB155"/>
+    <path d="M737 744V842" stroke-width="18" stroke="#6B1434" stroke-linecap="round"/>
+    <path d="M224 681Q244 658 274 653" fill="none" stroke="#EDFFF4" stroke-width="23" stroke-linecap="round"/>
+    <path d="M391 578V620M453 578V620M515 578V620" stroke-width="16" stroke="#142948" stroke-linecap="round"/>
+  </g>
+  <g data-lod="glyph mark plate">
+    <path d="M390 761H553" stroke-width="55" stroke="#592038" stroke-linecap="round"/>
+    <circle fill="#B1E6FA" cx="352" cy="758" r="72"/>
+    <path d="M320 780L382 732" data-lod="mark plate" stroke="#273754" stroke-width="19" stroke-linecap="round"/>
   </g>
 </svg>

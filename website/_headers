@@ -70,33 +70,6 @@
   Cache-Control: public, max-age=604800
 
 # i18n:start
-/es/
-  Cache-Control: public, max-age=0, must-revalidate
-
-/es/index.html
-  Cache-Control: public, max-age=0, must-revalidate
-
-/es/getting-started/
-  Cache-Control: public, max-age=0, must-revalidate
-
-/es/getting-started/index.html
-  Cache-Control: public, max-age=0, must-revalidate
-
-/es/how-icons-are-made/
-  Cache-Control: public, max-age=0, must-revalidate
-
-/es/how-icons-are-made/index.html
-  Cache-Control: public, max-age=0, must-revalidate
-
-/es/archive/
-  Cache-Control: public, max-age=0, must-revalidate
-
-/es/archive/index.html
-  Cache-Control: public, max-age=0, must-revalidate
-
-/es/404.html
-  Cache-Control: public, max-age=0, must-revalidate
-
 /ja/
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -113,6 +86,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /ja/how-icons-are-made/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ja/gallery/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ja/gallery/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
 /ja/archive/
@@ -142,6 +121,12 @@
 /zh-hant/how-icons-are-made/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
+/zh-hant/gallery/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/zh-hant/gallery/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
 /zh-hant/archive/
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -151,31 +136,70 @@
 /zh-hant/404.html
   Cache-Control: public, max-age=0, must-revalidate
 
-/zh-hans/
+/es/
   Cache-Control: public, max-age=0, must-revalidate
 
-/zh-hans/index.html
+/es/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
-/zh-hans/getting-started/
+/es/getting-started/
   Cache-Control: public, max-age=0, must-revalidate
 
-/zh-hans/getting-started/index.html
+/es/getting-started/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
-/zh-hans/how-icons-are-made/
+/es/how-icons-are-made/
   Cache-Control: public, max-age=0, must-revalidate
 
-/zh-hans/how-icons-are-made/index.html
+/es/how-icons-are-made/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
-/zh-hans/archive/
+/es/gallery/
   Cache-Control: public, max-age=0, must-revalidate
 
-/zh-hans/archive/index.html
+/es/gallery/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
-/zh-hans/404.html
+/es/archive/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/es/archive/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/es/404.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/getting-started/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/getting-started/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/how-icons-are-made/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/how-icons-are-made/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/gallery/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/gallery/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/archive/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/archive/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/404.html
   Cache-Control: public, max-age=0, must-revalidate
 # i18n:end
 
@@ -204,6 +228,11 @@
 # changes in place; an upgrade is a new directory.
 /forge/vendor/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Subtitle translations added after a film release have their own content addresses.
+/captions/*.vtt
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: text/vtt; charset=utf-8
 
 # Film deliverables are content-addressed (film-<sha8>.*), so they never change
 # in place; scripts/film_publish.py writes a new name for every new cut.

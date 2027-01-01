@@ -46,8 +46,8 @@ class QuietPrecisionTests(unittest.TestCase):
             with self.subTest(page=relative):
                 parser = NavigationParser()
                 parser.feed(path.read_text(encoding="utf-8"))
-                prefix = relative.parts[0] if relative.parts[0] in ("es", "ja", "zh-hant", "zh-hans") else ""
-                canonical = [re.sub(r"^/(es|ja|zh-hant|zh-hans)(?=/)", "", a["href"])
+                prefix = relative.parts[0] if relative.parts[0] in ("ja", "zh-hant", "es", "fr") else ""
+                canonical = [re.sub(r"^/(ja|zh-hant|es|fr)(?=/)", "", a["href"])
                              for a in parser.links]
                 self.assertEqual(canonical, expected)
                 route = "/" + relative.as_posix().removesuffix("index.html")
@@ -57,7 +57,7 @@ class QuietPrecisionTests(unittest.TestCase):
                     self.assertEqual(link.get("aria-current"), "page" if href == route else None)
 
     def test_version_comes_from_package_in_every_homepage(self):
-        for prefix in ("", "es", "ja", "zh-hant", "zh-hans"):
+        for prefix in ("", "ja", "zh-hant", "es", "fr"):
             text = (ROOT / "website" / prefix / "index.html").read_text(encoding="utf-8")
             self.assertEqual(re.findall(r'"softwareVersion": "([^"]+)"', text), [iconflow.__version__])
         with patch.object(iconflow, "__version__", "99.1.2"):

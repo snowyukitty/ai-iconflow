@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for new family"
 user_job = "settle a child through protected rhythmic motion"
 essence = "shelter"
-personality = ["specific", "clear", "crafted"]
+personality = ["steady", "warm", "hushed"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#C96F32", "#22778A", "#FFB874"]
 cliches = ["a baby footprint or pacifier"]
-signature_device = "A 190-unit coral blanket cove rises asymmetrically inside the cradle."
-device_family = "object-silhouette"
-device_detail = "A 190-unit coral blanket cove rises asymmetrically inside the cradle."
-concept_lens = "specific-object"
+signature_device = "The cradle leans one way and the quilt pulls the other way, held fast by one sleeping fist"
+device_family = "physical-contrast"
+device_detail = "A curved runner spans both feet beneath a hooded cradle with a quilt hanging over one end"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#C96F32"
+background_color = "#FFF3DB"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.767
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Curled sleeping fox</title><path fill="#91352E" d="M204 689c42-183 164-295 333-286l67-144 90 119 135 35-111 73c51 107 7 214-112 261-136 54-299 36-402-58Zm174-10c111 49 226 25 270-42-83-45-170-40-270 42Z"/><path fill="#F1C064" d="m602 303 83 75-93 60-36-64 46-71Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Sleeping Fox</title>
+  <desc>A fox sleeps in a low curl with its ribs raised by a slow breath, its long muzzle resting in its tail and the cream tail tip folded over its dark nose.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#AC4132" d="M366 500L358 278Q360 248 386 264C432 300 470 350 486 420L470 500Z"/>
+    <path fill="#AC4132" d="M186 670L600 440C640 400 680 338 740 332C800 330 832 366 852 400C920 420 976 544 907 614L900 720L700 780L300 760Z"/>
+    <path fill="#EF641F" d="M150 580C210 530 330 512 392 462C420 438 450 424 482 408L526 226Q534 200 560 220C622 268 656 340 660 432C676 480 684 540 677 592L622 592L596 634C480 644 340 652 250 668C200 668 140 630 150 580Z"/>
+    <path fill="#FFE1A6" d="M398 641C468 612 530 572 566 506C610 520 650 552 677 592L622 592L596 634Z"/>
+    <path fill="none" stroke="#2A1A1C" stroke-width="43" stroke-linecap="round" d="M412 528Q444 568 505 539"/>
+    <ellipse cx="211" cy="600" rx="48" ry="47" fill="#2A1A1C"/>
+    <path fill="#DF8B45" d="M450 832L340 832C170 826 64 730 66 610C68 530 140 462 300 520C250 560 168 550 162 607C174 628 197 645 227 653C280 660 310 683 354 682L413 721L452 784Z"/>
+    <path fill="#FFD382" d="M300 520C250 560 168 550 162 607C174 628 197 645 227 653C280 660 310 683 354 682L413 721L405 755C240 782 100 692 104 599C108 517 210 500 300 520Z"/>
+    <path fill="#EF641F" d="M938 497C1007 666 897 832 700 832L396 832L430 784L360 770L404 722L344 680C420 672 490 670 560 672C700 680 860 700 880 560Q890 520 940 500Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <path fill="#FFE1A6" d="M530 400L556 276C596 320 616 366 618 420Z"/>
+    <path fill="#EF641F" d="M712 520C716 440 790 396 846 440C796 424 744 456 712 520ZM744 600C745 530 804 489 850 520C806 518 770 548 744 600Z"/>
+    <path fill="#EF641F" d="M146 608L123 590L112 604ZM146 629L112 632L123 648ZM157 646L137 662L155 677Z"/>
+    <path fill="#AC4132" d="M536 748Q606 720 681 720L642 748ZM711 769L828 717L813 751Z"/>
+  </g>
+</svg>

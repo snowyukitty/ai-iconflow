@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for shared table"
 user_job = "portion rice gently from a common bowl"
 essence = "serve"
-personality = ["specific", "clear", "crafted"]
+personality = ["warm", "crisp", "familiar"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#103936", "#EB693B", "#FFFBEB"]
 cliches = ["a rice bowl with steam"]
-signature_device = "A 190-unit rice-grain-shaped opening sits in the broad paddle head."
-device_family = "negative-space-cut"
-device_detail = "A 190-unit rice-grain-shaped opening sits in the broad paddle head."
-concept_lens = "specific-object"
+signature_device = "A paddle lifts the toasted crust in one piece as a stray grain slides back towards the rice"
+device_family = "physical-contrast"
+device_detail = "A white mound sits low on a broad red blade with the handle rising clear of it"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#103936"
+background_color = "#103936"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.75
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

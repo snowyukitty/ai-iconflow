@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for food"
 user_job = "refresh"
 essence = "zest"
-personality = ["specific", "clear", "crafted"]
+personality = ["sharp", "juicy", "vivid"]
 
 [design]
-palette = ["#E19A2D", "#F4D36A"]
+palette = ["#008948", "#82BD06", "#F8F19B", "#BD153F", "#E5FF82"]
 cliches = ["generic fruit circle"]
-signature_device = "diagonal pith window"
-device_family = "negative-space-cut"
-device_detail = "diagonal pith window"
-concept_lens = "specific-object"
+signature_device = "One segment of a lime doubles as a measuring glass, with most of its juice halfway up a drinking straw"
+device_family = "physical-contrast"
+device_detail = "A bent red straw rises above a thick green rind with three distinct segments"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#E19A2D"
-background_color = "#F4D36A"
+theme_color = "#008948"
+background_color = "#FFFAE1"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.799
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

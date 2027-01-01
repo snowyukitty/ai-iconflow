@@ -1,10 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="stained-glass">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
   <title>Accordion Bellows</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M142 264h208l74 86 88-100 88 100 74-86h208v496H674l-74-86-88 100-88-100-74 86H142Z"/>
-    <path fill="#7894F2" d="M206 328h118v368H206Zm494 0h118v368H700Z"/>
-    <path fill="#5177E8" d="m350 370 74 86 88-100v300l-88-100-74 86Z"/>
-    <path fill="#FF5A4F" d="m512 356 88 100 74-86v272l-74-86-88 100Z"/>
+  <desc>Three paper dancers take each other by the hand as the bellows of a red accordion open.</desc>
+  <g transform="translate(0 -93) scale(1 1.19)" data-lod="glyph mark plate">
+    <path fill="#42DED0" d="M240 407L323 242L392 362L460 205L528 342L597 152L665 323H680V678H665L597 839L528 696L460 810L392 676L323 786L240 640Z"/>
+    <path fill="#042542" fill-opacity=".83" d="M323 242L392 362V676L323 786ZM460 205L528 342V696L460 810ZM597 152L665 323V678L597 839Z"/>
+    <path fill="#D91832" d="M108 329L238 257Q272 247 272 281V762Q272 794 238 786L108 750Q72 740 66 700Q50 538 66 379Q72 341 108 329ZM650 240Q648 208 682 207L862 222Q905 226 912 268Q955 500 912 742Q905 790 860 796L685 815Q650 818 650 782Z"/>
+    <path fill="none" stroke="#41222C" stroke-width="66" stroke-linecap="round" d="M122 410V653"/>
+    <path fill="#FFF0CF" d="M706 262H874Q890 262 890 278V748Q890 764 874 764H706Q690 764 690 748V278Q690 262 706 262Z"/>
+    <ellipse cx="211" cy="390" rx="42" ry="35" fill="#FFF0CF"/>
+    <ellipse cx="211" cy="530" rx="42" ry="35" fill="#FFF0CF"/>
+    <ellipse cx="211" cy="664" rx="42" ry="35" fill="#FFF0CF"/>
+    <path fill="#161436" d="M690 328H816V396H690ZM690 429H816V497H690ZM690 630H816V698H690Z"/>
+    <g fill="#FFF3D1" data-lod="mark plate">
+      <ellipse cx="323" cy="466" rx="42" ry="35"/>
+      <ellipse cx="460" cy="419" rx="45" ry="38"/>
+      <ellipse cx="597" cy="400" rx="46" ry="39"/>
+      <path d="M272 474L304 497L344 497L394 466L430 452H480L527 482L574 437H615L650 476L650 522L615 499L609 568L640 639L616 655L589 605L559 642L536 618L565 560L567 496L531 523L479 500L480 550L509 610L486 635L451 587L424 642L403 611L435 548L433 497L391 514L343 540L343 584L378 641L351 659L322 621L297 661L273 644L307 586L304 544L272 517Z"/>
+    </g>
+  </g>
+  <g transform="translate(0 -93) scale(1 1.19)" data-lod="mark plate">
+    <path fill="#042542" fill-opacity=".17" d="M323 242L392 362V676L323 786ZM460 205L528 342V696L460 810ZM597 152L650 285V713L597 839Z"/>
+    <g fill="none">
+      <path stroke="#161436" stroke-width="10" d="M816 362H890M816 463H890M690 563H890M816 664H890"/>
+      <path stroke="#FFB45C" stroke-width="26" stroke-linecap="round" d="M116 403Q74 539 116 664"/>
+      <path stroke="#FE7E6E" stroke-width="14" stroke-linecap="round" d="M690 232L850 244M124 352L232 296"/>
+      <path stroke="#4A4568" stroke-width="12" d="M700 342H800M700 443H800M700 644H800"/>
+    </g>
   </g>
 </svg>

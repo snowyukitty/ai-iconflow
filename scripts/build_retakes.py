@@ -30,7 +30,7 @@ from iconflow.config import (  # noqa: E402
 from iconflow.ladder import RungSource, with_media_layer  # noqa: E402
 from iconflow.rasterize import Rasterizer, load_svg  # noqa: E402
 from iconflow.review import visual_silhouette  # noqa: E402
-from scripts.site_chrome import write_text  # noqa: E402
+from scripts.site_chrome import PROOFS, write_text  # noqa: E402
 
 GALLERY = ROOT / "gallery"
 SITE = ROOT / "website" / "assets" / "gallery"
@@ -144,6 +144,26 @@ def validate_record(record: dict, entries: dict, previous: set[str]) -> None:
         if svg_sha256(GALLERY / "cases" / slug / "master.svg") == item["original_sha256"]:
             raise ValueError(f"{slug}: the retake is still the original")
 
+    for item in record.get("kept", []):
+        slug = item["id"]
+        if slug in seen or slug not in entries or not re.fullmatch(r"[a-z0-9-]+", slug):
+            raise ValueError(f"Unknown or repeated original: {slug}")
+        seen.add(slug)
+        if item["face"] not in ("none", "natural", "expressive") or not item["reason"].strip():
+            raise ValueError(f"{slug}: describe the decision to keep this drawing")
+        author, judge = (product(item[field]) for field in ("author", "judge"))
+        if not author or not judge or author == judge:
+            raise ValueError(f"{slug}: the original needs an independent reading")
+        source = GALLERY / "cases" / slug
+        receipt = read(source / "master-review.json")
+        for key in ("source_sha256", "contract_sha256"):
+            if not item[key] == entries[slug][key] == receipt[key]:
+                raise ValueError(f"{slug}: the original no longer matches its receipt")
+        if any(svg_sha256(folder / "master.svg") != item["source_sha256"] for folder in (source, SITE / slug)):
+            raise ValueError(f"{slug}: kept drawing changed")
+        if read(SITE / slug / "review.json") != receipt:
+            raise ValueError(f"{slug}: published receipt differs from the original")
+
 
 def collect(*, prepare: bool = False) -> tuple[dict, dict[Path, str | bytes]]:
     record = read(RECORD)
@@ -199,7 +219,13 @@ def renders(item: dict, rasterizer: Rasterizer) -> dict[Path, bytes]:
     silhouette = io.BytesIO()
     visual_silhouette(files["128.png"]).save(silhouette, format="PNG", optimize=True)
     files["silhouette-128.png"] = silhouette.getvalue()
-    return {folder / key: data for folder in (source / "renders", SITE / slug) for key, data in files.items()}
+    outputs = {folder / key: data for folder in (source / "renders", SITE / slug) for key, data in files.items()}
+    if slug in PROOFS.values():
+        # Static proofs bypass the host redirect function. Reuse the admitted
+        # tab icon byte for byte so the footer cannot become a third rendering.
+        outputs[SITE.parent / "proof" / f"{slug}-16.png"] = files["16.png"]
+        outputs[SITE.parent / "proof" / f"{slug}-32.png"] = src.render(rasterizer, 32)
+    return outputs
 
 
 def verify_native(item: dict, data: bytes) -> None:
@@ -234,6 +260,9 @@ def main() -> None:
     record, outputs = collect(prepare=args.prepare)
     if not args.prepare and (not args.verify_only or args.pixels):
         with Rasterizer() as rasterizer:
+            # Preserve the original tab-sized proof even for the December redraws.
+            for first in sorted((GALLERY / "first-sitting").glob("*.svg")):
+                outputs[first.with_suffix(".png")] = RungSource(load_svg(first)).render(rasterizer, 16)
             for item in record["cases"]:
                 outputs.update(renders(item, rasterizer))
     elif args.verify_only:
@@ -242,6 +271,8 @@ def main() -> None:
             native = (GALLERY / "cases" / slug / "renders" / "16.png").read_bytes()
             verify_native(item, native)
             outputs[SITE / slug / "16.png"] = native
+            if slug in PROOFS.values():
+                outputs[SITE.parent / "proof" / f"{slug}-16.png"] = native
     check_or_write(outputs, args.verify_only)
     print(f"Third sitting: {len(record['cases'])} retakes, {len(outputs)} files")
 

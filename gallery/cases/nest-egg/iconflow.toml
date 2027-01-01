@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for birds"
 user_job = "protect"
 essence = "hatch"
-personality = ["specific", "clear", "crafted"]
+personality = ["quiet", "sheltered", "tactile"]
 
 [design]
-palette = ["#805B42", "#E5B74F"]
+palette = ["#41ADBB", "#B26E49", "#FFE5AC"]
 cliches = ["generic nest circle"]
-signature_device = "egg breaks the rim"
-device_family = "path-relationship"
-device_detail = "egg breaks the rim"
-concept_lens = "specific-object"
+signature_device = "One last strand of grass pins a feather beside a blue egg"
+device_family = "physical-contrast"
+device_detail = "A smooth egg and a tapered feather rise above crossed brown strands"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#805B42"
-background_color = "#E5B74F"
+theme_color = "#41ADBB"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.77
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

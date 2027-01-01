@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "a1d9f8aea168b5cef100285171b2ed52ecc3bcc58fbd9e2a8472f12a767e265f",
-  "contract_sha256": "36947ce227538358418157ebf5f0221784120435b9b3d6506d838a9327091c14",
+  "source_sha256": "a7337f3e83f2279186c2c0973c99ecdcb5267e8af0c011a2e69aa389ffd0698b",
+  "contract_sha256": "f4a1128fe445e199603db0136fef78f73d690c6c7c589f675ad7cfc6e09efed7",
   "project": "Gathering Hand Bell",
   "user_job": "call a shared table to attention without a screen",
   "essence": "gathering",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 192-unit coral clapper swings below the broad bell body.",
+  "personality": "clear, eager, delicious",
+  "signature_device": "A hand bell calls everyone to supper with a ladle for a clapper and spills one drop of soup",
   "cliches": [
     "a notification bell with a red dot"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#4A496B",
-    "background_color": "#F05D52",
+    "theme_color": "#237DDD",
+    "background_color": "#FFFAE9",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "1acfb76265b8284bbc01e164a9cea8907e25e04432038c77b51384a6ad249e01",
+    "artifact_digest": "239cec1b5a12ae124507a7fc31f88439873cc9bcd03b05e4d55b1bf0244a00b0",
+    "provenance_digest": "a2dcf816d1c9559ee99ca0210fc15877f56bbd30695cc3c169e7b269e5afc430",
+    "files": {
+      "favicon.svg": {
+        "content": "a7337f3e83f2279186c2c0973c99ecdcb5267e8af0c011a2e69aa389ffd0698b",
+        "sha256": "f65f3c68f52d8a42c6ce4f6f14f0a6d69a2b9dc56b877fecfed320b9ca23bb87"
+      },
+      "favicon.ico": {
+        "content": "d08e3c363fb64342e635beb3be71853c56c7754794360435574e18d96824192c",
+        "sha256": "250ff8f566e572c43dd038e3a9960aeeec68d6082332cfc8d49ed0adae759563"
+      },
+      "apple-touch-icon.png": {
+        "content": "f93f604d0f85dae952171975e15b7e488c40e5abb5c52d2b110c3831ee5676b5",
+        "sha256": "38c9153da2d69ac88014063b12d63d61cc87c024c192ff5b18c6fa59c0a09a79"
+      },
+      "icon-192.png": {
+        "content": "7bd25044ae7510885cc03138bce4be4c76803ef8848ad1f5b4d943e153ff508b",
+        "sha256": "b5068da1eac1db8c692909e62f6375a8b4b1a9af3647d92c7c889b16724ad7ad"
+      },
+      "icon-512.png": {
+        "content": "a3a72e3c09f17eac59eeec72239c4aa38e4ed0f08d05b6885f1fd4f86143613e",
+        "sha256": "96219fef217faec37b92c18776b151ddbb2aa0a6cee00c14bee697b49ae4350f"
+      },
+      "icon-512-maskable.png": {
+        "content": "afb1e6c6e36a8fb8fd616fd46789d1799b27ebbc5c199137c46956a598351495",
+        "sha256": "ff08dc0b999f4ed4e5199aa7787af6ef0372660692aa4d2bf13845ceef1cf3ee"
+      },
+      "site.webmanifest": {
+        "content": "5ed0fd6435b0c4be2287426e0d04b3100834a5b32f4a9a568012c65c9d8645d0",
+        "sha256": "e60e9ae9ec51617e90e9d383ea6feec6fa32ef3b5477726b7b71be1a444ef777"
+      },
+      "favicon-head.html": {
+        "content": "dd64124b32c9f6db59408a13e6df3c79cd1b0bf750bbd725c65e2108abdb2bb8",
+        "sha256": "4e8fef3e52a86959f40064799744aefca493dfa44ab5d7d5ea7f7b05703e90dd"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
-    "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "color": 5,
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is balance. The angled soup clapper already replaced the flat bell, and nudging slightly left evens upper ring space.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Angled red handle, blue dome, and clapper read instantly as a hand bell at 16px on both grounds.",
+    "distinctiveness": "Tilted beaded handle refreshes the bell shape, and large views reveal a soup bowl clapper with an herb leaf.",
+    "balance": "The bell clears the grey safe ring unclipped, with rightward handle lean leaving wider upper left space.",
+    "color": "Red handle, cobalt dome, sky rim, and gold bowl hold crisp contrast on white and charcoal.",
+    "scalability": "The bell aligns across all rungs, adding the waist line, broth drip, and leaf by 64px.",
+    "craft": "Flared curves, oval lip, glossy handle, broth drip, and bowl rim stay clean under magnification."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T09:02:45+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "ca03f549f1a29071f5000d20ab11887dcc0fb538d2647ed1f1a8d89b6296ad96",
+    "ladder_sha256": "abebbb56c24dafe9653fd3fc3fa8e0fb4bb3e3f3d20a33eb490be4567727acfe",
+    "targets_sha256": "226321ddf62dbe0a2c74049548e9ac14607a066f99c4794bd5b4cb620ec6bb4a"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "0e29980ddbf2570bbd6517c30594295f364523ed39ceb0c602e3ff62cd2c72f6",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

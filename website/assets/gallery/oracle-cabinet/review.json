@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "9ed57aad7ad3a2a86af6a47117f4f5cc0ca8e30872bd95740e834a7b6522d57b",
-  "contract_sha256": "ea156746b623af17fc9d0214359e2a31f7039d997af9e83d293190378945a88c",
+  "source_sha256": "940dedd5d683399e9d4e33e74867f31e35f4b0db31a6914af84f66f17db7c8f3",
+  "contract_sha256": "8298b3a8b42f6c92984292e8db6e512faea6a2e5f1e948fefca309185ca6ccbd",
   "project": "Whisper Drawer Cabinet",
   "user_job": "organize clues delivered by an unreliable object in an original story",
   "essence": "interpret",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one impossible side-pulled drawer breaks an arched apothecary-cabinet silhouette",
+  "personality": "dry, sly, precise",
+  "signature_device": "The cabinet offers a key but neither drawer has a keyhole. Even the feet have the shape of the key teeth",
   "cliches": [
     "crystal ball",
     "eye",
@@ -19,22 +19,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#F2B84B",
+    "theme_color": "#157389",
+    "background_color": "#FFFAED",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.701
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "77d89c4a993dfc4f052e6e86a4de8bd5f4a47b6920656b54979b9a240701b7d3",
+    "artifact_digest": "64cae8c88b1cdfaca18ba15d202b074643e5994de55f108fadbfe5c2676a5c77",
+    "provenance_digest": "a849d683d3aa32c97fb371e8f6f7d6a0ec1bdc553b0f3d27d123217ad4018d97",
+    "files": {
+      "favicon.svg": {
+        "content": "940dedd5d683399e9d4e33e74867f31e35f4b0db31a6914af84f66f17db7c8f3",
+        "sha256": "6d51167817a5fedb6edcb58eb1ce089a8c3762a428b0527ce20ef02004ecb7b1"
+      },
+      "favicon.ico": {
+        "content": "ac9546ce301615ed4cad33d78c7e8e25a9ca829787fadd530082dc42c2cf5352",
+        "sha256": "ff7523d5442f3751e5a4d44fb73c6c32b86bc4fdd25d0cb3c821ae96cd4f094a"
+      },
+      "apple-touch-icon.png": {
+        "content": "eeaa5d721dae7ad6467b07795e439c32dd9b54446c50912a2d3b37b3718055f3",
+        "sha256": "9dcc92678dd4d8542bbf9798bd70e0f8b2cf2325c5c570ff4193240161fe69b3"
+      },
+      "icon-192.png": {
+        "content": "a1b5b1fa482e3d3086c8c8dd3f22851903c5f29f8e1d7a6b1b707e25f428887c",
+        "sha256": "fbd257ca638bf56efdce5faa569475ceeb4b40f8dc9340338a86d7cad131bb5f"
+      },
+      "icon-512.png": {
+        "content": "fc5d6831d0505457b2e70d2c228f4f6a1f044d7907df295e7094a360cc5a8a17",
+        "sha256": "fa293c4ad0f848695ff42eee3eb53c677af20b4eccab8daf33cc04e4277803d4"
+      },
+      "icon-512-maskable.png": {
+        "content": "e7e29909b6171798cc5c9b8f0344a4462556aea3c1e33530fe845b14ad380996",
+        "sha256": "fc740b434853d844d035f754cb618ae343e383e2f07e9f31f3da87a691e7d244"
+      },
+      "site.webmanifest": {
+        "content": "6bb6774f1e3e6786a2780d6ebe078ac5d875b1a867461102a054d5611d97d2c2",
+        "sha256": "2592a7b9566ebe2c762384a89a01ef598c1558091dd8e99243b9d06a7909e841"
+      },
+      "favicon-head.html": {
+        "content": "452c836a45d6ae7e465693e6d3732b6595cdfafa06947e70dadc2df869bc11d7",
+        "sha256": "fa9a89f8c88d992078c1f0a765b816dc14ba5d32f91bcbbdb388735fc6b5a47e"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is legibility because key teeth soften at 16. Open their gap by one pixel there.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Two dark drawer pulls and feet say cabinet on both grounds, with a gold key beside them.",
+    "distinctiveness": "A key nearly as tall as the cabinet breaks the right outline, and its red cord is a second discovery.",
+    "balance": "Cabinet and key center as a pair, with top corners and key teeth unclipped inside the ring.",
+    "color": "Gold separates from teal on both grounds, though tooth tips pale on white and legs recede on charcoal.",
+    "scalability": "Cabinet, two drawers and key persist from 16 to 512, with cord and gold pull slots added larger.",
+    "craft": "Large edges are clean, though cord, cabinet edge and cream gap crowd the key bow."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T04:08:15+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "347c23186c40e17d53c219e3faa014f4cc89383b88831e7af780db91a289cf43",
+    "ladder_sha256": "e00ec1b2f4d4cf1554cba568d3f04e568a04f70d10139b4e3cbf5d8d74f4d363",
+    "targets_sha256": "8ce32d451a32520ca823318ed6bc2608dd08f8ca95d86250e900976a94ea6434"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "1cfb729c38a055d78551005c0ca02261b28ef54c1f6d27a98031859a6dad3470",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

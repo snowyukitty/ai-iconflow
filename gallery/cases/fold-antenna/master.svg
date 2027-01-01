@@ -1,10 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="glass-stack">
-  <title>Fold Antenna</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M452 164h120v696H452Z"/>
-    <path fill="#72D7CC" opacity=".68" stroke="#191A20" stroke-width="48" d="m180 286 272-82v506l-272 82Z"/>
-    <path fill="#24B6A6" opacity=".68" stroke="#191A20" stroke-width="48" d="m572 204 272 82v506l-272-82Z"/>
-    <path fill="#FF5A4F" d="M430 432h164v164H430Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Bad reception</title>
+  <desc>A robin has folded one of the radio aerials. The radio is still tuned to the right station.</desc>
+  <g data-lod="glyph mark plate">
+    <g transform="translate(326 415) rotate(-24)">
+      <path fill="#1083AC" d="M-70-20H70V355H-70Z"/>
+      <path fill="#90DDDE" d="M-58-20H-4V293H-58Z"/>
+    </g>
+    <g transform="translate(656 415) rotate(24)">
+      <path fill="#1083AC" d="M-70-20H70V355H-70Z"/>
+      <path fill="#90DDDE" d="M-58-20H-4V293H-58Z"/>
+    </g>
+    <g transform="translate(326 415) rotate(-24)">
+      <path fill="#378DB4" d="M-55-255H55V1H-55Z"/>
+      <path fill="#C7F2F3" d="M-45-255H-2V1H-45Z"/>
+      <circle fill="#FF4859" cy="-267" r="73"/>
+    </g>
+    <g transform="translate(652 414) rotate(123)">
+      <path fill="#378DB4" d="M-55-255H55V1H-55Z"/>
+      <path fill="#C7F2F3" d="M-45-255H-2V1H-45Z"/>
+      <circle fill="#FF4859" cy="-267" r="73"/>
+    </g>
+    <g fill="#30638A">
+      <path d="M233 396L368 335L391 387L256 447Z" fill="#166485"/>
+      <circle cx="656" cy="415" r="73"/>
+    </g>
+    <rect x="344" y="666" width="282" height="176" rx="88" fill="#1A576A"/>
+    <rect x="180" y="727" width="610" height="216" rx="57" fill="#137B85"/>
+    <rect x="180" y="717" width="610" height="182" rx="57" fill="#23B699"/>
+    <rect x="233" y="765" width="319" height="93" rx="15" fill="#0F4555"/>
+    <circle cx="680" cy="823" r="67" fill="#137B85"/>
+    <circle cx="680" cy="803" r="67" fill="#FFE272"/>
+    <g transform="translate(724 392) scale(1.235) translate(-753 -399)">
+      <path fill="#5166B6" d="M522 243L617 188C657 79 785 114 811 225L848 288L949 299L899 362L835 353Q662 483 633 256Z"/>
+      <path fill="#FF8734" d="M522 243L617 188Q671 211 712 259L815 361Q667 442 632 254Z"/>
+      <path fill="#6DA7DF" d="M737 224Q777 207 863 339Q767 365 737 224Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <path stroke="#C9F1EF" stroke-width="14" d="M281 787V819M326 787V828M371 787V819M416 787V828M461 787V819M506 787V828"/>
+    <path stroke="#EF434E" stroke-width="18" d="M393 761V863"/>
+    <path stroke="#B46816" stroke-width="16" d="M669 791L634 754"/>
+    <path stroke="#8AC7D8" stroke-width="21" d="M625 395L689 436"/>
+    <circle cx="651" cy="122" r="26" fill="#FFF1D4"/>
+    <circle cx="642" cy="123" r="11" fill="#17294A"/>
+    <path d="M732 193Q781 230 845 295Q763 270 732 193Z" fill="#AEC5EC"/>
+    <path d="M711 424L718 371M765 452L765 354" stroke="#C36024" stroke-linecap="round" stroke-width="22"/>
   </g>
 </svg>

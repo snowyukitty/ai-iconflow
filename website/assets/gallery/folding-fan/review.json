@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "7c9a232b7da68fec3c3445b5bc7a4dfc0cb025127d4121bffb9acb0d30179fd1",
-  "contract_sha256": "9b6b027f6b17f2248313db9697438840f3de922585665ebcdb30132656632b10",
+  "source_sha256": "97c7b1306c43b0d5eb5d7ee05ec0d5de7bed43951a8315f8b4fcf58dd932e967",
+  "contract_sha256": "e89c64a4d9f1a8c33f967a6a5b244bb724bf4785aaa9a39050af435fa82a4e43",
   "project": "Folding Fan",
   "user_job": "carry and reveal a practiced cultural gesture",
   "essence": "grace",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 242-unit coral leaf is visibly displaced within the fan arc.",
+  "personality": "elegant, hushed, fluid",
+  "signature_device": "One fold of the fan splits a rising moon into a pair of sails above a ripple of light",
   "cliches": [
     "a flower rosette"
   ],
@@ -15,14 +15,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#2990C9",
+    "background_color": "#FEF5E0",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.758
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "8e699dfe1d4bf59c7d6d0e3182500f5be99c6ed3f8167f2b47c4652236bd64fe",
+    "artifact_digest": "30432a8c70f386f82d1d76a6b1253e54ea2bf5d94dff955ebb15f26c69b818d0",
+    "provenance_digest": "e2825f88f25a666aecc6bf821f96c5de3cf4fa50a579f63129c22d55f2c243c4",
+    "files": {
+      "favicon.svg": {
+        "content": "97c7b1306c43b0d5eb5d7ee05ec0d5de7bed43951a8315f8b4fcf58dd932e967",
+        "sha256": "c35de47e7e0c5f15ee00dfebe4ee8999063b8cb8ea2692743a76531d0ae0bdce"
+      },
+      "favicon.ico": {
+        "content": "8c495767dbabdac10f143a7a961e593ca50b8af5b03991fb006deaacd8d985dd",
+        "sha256": "7c43a268335e86c914d4910442f598e7eafbdf0be3bf22417717eeb6b0e821d6"
+      },
+      "apple-touch-icon.png": {
+        "content": "e07772074377386396e56c4efeb33167e754862506794885c6aed25b3f2ad3d1",
+        "sha256": "a6c4a93d28ed6a0c1644a121026fb7a2a6d2f97ab05b7ec54d28da3b6149039d"
+      },
+      "icon-192.png": {
+        "content": "7267ad8feed8f47ec8ca4ff52379fa1b5d5e89712a9df4109cbe1d9d20907d7f",
+        "sha256": "4cd5e75d30f5dd94e9cd811923e0d461474e122c35aed53134cf23082da29380"
+      },
+      "icon-512.png": {
+        "content": "9bb56d31d024b6f8fbae83dae20cc4578f890aaa5bebefebe722e95b354febff",
+        "sha256": "230f3352994e69b97be146e7259533d66a201e89375dfbf4d05b4a8f22b018cf"
+      },
+      "icon-512-maskable.png": {
+        "content": "a668ba059e43a01f8c3e4b88132fd086c5f89d664f013508748c7c7c7c83c581",
+        "sha256": "3d0ccebd691abdfff99588f577af78184beb5e2821f928f1e2846ff8303647a1"
+      },
+      "site.webmanifest": {
+        "content": "ec584828610c58916c268353c7ed07fdec62faad0bd69083f8a0094f22f81766",
+        "sha256": "3f58ee7cd1e877252fb956bdb67c60eb3d689c929aa3c8678e49c07675f23a95"
+      },
+      "favicon-head.html": {
+        "content": "14e13861e35827edf1d6708dc76adc8c930db8dc41889804b64c202e66936d17",
+        "sha256": "bdd36a5bd900838cc975e2dc29e2c96813e0befa1d53e7d9ef09a81681e7e504"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +78,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is the weakest axis and a narrow pass. Use three wider ribs with open gaps and drop the sun picture at 16px. The tassel and pleats already improve on the old gem-like wedge.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px a blue arc narrowing to a tan pivot reads as a fan, though the ribs fuse and the sun blurs.",
+    "distinctiveness": "The open ribs and tassel make a specific outline, and a sail completing the sun is a neat second discovery.",
+    "balance": "The tilted leaf is countered by the tassel at lower right, and both guard tips stay inside the ring.",
+    "color": "Blue, tan and crimson separate on white, while the ribs turn muddy brown on near-black at 16px.",
+    "scalability": "Leaf, guards, pivot and tassel hold on every rung, with rib gaps opening clearly from 32px.",
+    "craft": "Pleat facets, rounded guards and the pivot join cleanly, with fine wave slivers the most delicate marks."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T12:17:44+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "a86f2d4478dd6bbe61733b156cc46a648ac3da9a3ab15ef47325d0bf2166231d",
+    "ladder_sha256": "6fe23b57707b19ab2b57645a31d72bc42476e3d26723abb5660634496dab5523",
+    "targets_sha256": "3d88c9924d9e7b90844120c15229ede9b8bd7abe43d1b3961cab7abe025ee48e"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "2f938678c1282d7ffad094433b5ce20674aa8000c0c84248e50dbd69582308e1",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

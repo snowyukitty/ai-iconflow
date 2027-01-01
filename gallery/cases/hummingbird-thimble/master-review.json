@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "593cbd579c1f49d12c1fe531b82e7583daa259ae346684eb6cd00c2935655f58",
-  "contract_sha256": "7ecf2eff75236914b69c831bfd8e2220b377ace42cdcc818cdd829c03f54b57f",
+  "source_sha256": "c94101325cedd4fd2d965b22e841e74c30e29cea05230a7596296d2b12622fdf",
+  "contract_sha256": "44338777cdaeb93b65c52c9f4426769bcdaab21497ede74cece9f969ba468fd3",
   "project": "Hovering hummingbird",
   "user_job": "sample",
   "essence": "hover",
-  "personality": "specific, clear, crafted",
-  "signature_device": "needle bill and displaced dot",
+  "personality": "buoyant, precise, vivid",
+  "signature_device": "A hummingbird beats its wings so fast that a drop of nectar stays perfectly still on its bill",
   "cliches": [
     "generic bird silhouette"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#315B8A",
-    "background_color": "#E68B42",
+    "theme_color": "#128F93",
+    "background_color": "#FFFAF4",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.725
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "ea3a4e4bf3adec548f09d6da989ede94356a2fdcaf2c9a0223cdd894676c9825",
+    "artifact_digest": "08c7625b2b4285d4ee757d1769896a19d48159f78aaba2def3ef21a984200d6d",
+    "provenance_digest": "7fb25e4001194fea9a767b34158e85196dd500dbe1bc8e1da4bb2323a2af2482",
+    "files": {
+      "favicon.svg": {
+        "content": "c94101325cedd4fd2d965b22e841e74c30e29cea05230a7596296d2b12622fdf",
+        "sha256": "0ff5ff6822ba2ecd841c68ba8e4567031f975b8c47dbcf304e63d26b170b01d5"
+      },
+      "favicon.ico": {
+        "content": "408c14f700134ea83f88b600ac8e35c4259fd3f9294181cbf80cb75c78f19a8c",
+        "sha256": "8a30e423a575492cce3431093e0524838f2bf690a384cc198a0cedda7659939f"
+      },
+      "apple-touch-icon.png": {
+        "content": "78d55ce519ee48cc2ba1373d5f0f33d2ff550bb9fe9be36574581c74b8f26062",
+        "sha256": "267a16a149cee3fc78541247e45940765cb2a9656cb60e91a0dd7f678dd445c1"
+      },
+      "icon-192.png": {
+        "content": "d37484f2396df0043fe03a9b942abdfcdd912689e8663f42a77c269c6813c229",
+        "sha256": "655257bf3060ad1b2a8c6c846f81896ec045a6a56b39d1bcda013cb495a97687"
+      },
+      "icon-512.png": {
+        "content": "800965498fd9397f0b6ae5a484d9607e972cf6e2ad34e56d8baa257b6c18ba35",
+        "sha256": "7a6e7367afd422c2cd0769fc85da93b800b0e84b92af820f3e18f0b59ae36196"
+      },
+      "icon-512-maskable.png": {
+        "content": "af7281e66eaf2090c048d2d92ffc8315e0330bfb8f79223475f7c150ee554882",
+        "sha256": "43ec10d6de8d45082c8921c9e9bee8263f95289fd3cdf5a72ffa2c520253be0f"
+      },
+      "site.webmanifest": {
+        "content": "8616605841725fa8e643f7f7e16d36295068c74dc21dfb9965460cb8d377ee78",
+        "sha256": "661c6e36981f90fd2e28087fa2539d11e87ecb9a035f7d9c620235a5b20b572e"
+      },
+      "favicon-head.html": {
+        "content": "8f30404300a5dd6a6f18568744c766c32151a7f3a76299233ac5a13eccc593be",
+        "sha256": "bb8cd6f1c36cf9044dd8af04a9e374c62cc60d1393b1427d05c88c9548610147"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color is weakest within the fours, and a lighter navy wing edge would strengthen the small dark version.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The long blue beak, raised wings and red throat read as a small bird at native 16 on both grounds.",
+    "distinctiveness": "A nectar drop hanging from the beak tip gives the hovering bird a specific action, visible even in the black silhouette.",
+    "balance": "Wings at left offset the beak and drop at right, and the upper wing tip sits close inside the grey ring without clipping.",
+    "color": "Crimson throat and amber drop stay vivid on both grounds, while the navy wing edge and eye sink into near-black.",
+    "scalability": "Pose, beak, throat and drop persist from 16 to 512, with pale throat feathers appearing as a large-size discovery.",
+    "craft": "Wing curves and tail points are clean, though the translucent rear wing looks washed out beside the solid feathers."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T15:20:53+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "31767db9655afbd87e51f1f14e94bee861776b720bd01cc2465d175a68cdf292",
+    "ladder_sha256": "edab08f076f29c75ca376abc44611929d2375b7e3becbd93b6f10977640d0205",
+    "targets_sha256": "c3b65d0edf375193aa3af82e573ae5a42a7c1119a4a1fe011ac5e008b4dc1686"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "b7c65a80a174f988bff6d2fbb774bc4d54ec5927a84256fd00073cc1644a47fc",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

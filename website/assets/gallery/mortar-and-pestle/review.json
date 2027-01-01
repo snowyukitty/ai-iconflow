@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "340fc8b5343056354c691c099dbfff4df5de6a01b20d1d06a8fc348df46da4c1",
-  "contract_sha256": "82ed2dc6075e0f93a91a328b5c0e5ed8afcba2b536306254ba7097d799814254",
+  "source_sha256": "44f1a36a4c832b81f2fe1c55dffccfb43713218612c70a790e7c08b3453465b1",
+  "contract_sha256": "ee70e31f7a6df85fd2d4b339fc2a60ee2e52961c8545b6ec209c8f0be7820a53",
   "project": "Mortar and Pestle",
   "user_job": "crush spices into a shared meal's base",
   "essence": "transform",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 190-unit coral grip cap terminates the broad diagonal pestle.",
+  "personality": "sharp, coarse, heavy",
+  "signature_device": "A stone pestle cracks a chile and three seeds slide out into the paste",
   "cliches": [
     "a chef hat or crossed utensils"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#516884",
+    "background_color": "#FFF9EC",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.785
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "75d00e101efb81562ee7aa5983513e9804206d2a729de419c6e606173495dc53",
+    "artifact_digest": "a55994835bf2fcd2609fc71027a3861bb7b5a5a1ceba8a62b407cf9504b19b64",
+    "provenance_digest": "c347b220e520788195b730ec56037999adb2378cada5d4d016afb3ae4b3ae2ff",
+    "files": {
+      "favicon.svg": {
+        "content": "44f1a36a4c832b81f2fe1c55dffccfb43713218612c70a790e7c08b3453465b1",
+        "sha256": "c05e91acc3aa58599ca62be9da60949eb38cb8dbbeb078ddc9524cf14d579f4e"
+      },
+      "favicon.ico": {
+        "content": "73245f75644acdef935b9268a9bb781f899e683428e517270dd0d5b3c3054b6c",
+        "sha256": "d79b5a1573c988878f3dc02ade825618333f38fa99747b0c8dfe20d77559d88d"
+      },
+      "apple-touch-icon.png": {
+        "content": "e59faa08e2fdf0e828081d26f3ff102fdbe7a916a9fb6de91bad792b1f6c8dc6",
+        "sha256": "99316c0789e323777b14672ddd7d09328100ee16fa6127e3cef9704d5aca9c00"
+      },
+      "icon-192.png": {
+        "content": "fd014e913f6d1acb65b2a38a8434069184504a6e81d92245b0f6731ca9a363ce",
+        "sha256": "c0fb14a0fbe4aa9f44e9a0cc52f7a442b2df3b4d584e231d819ced20fa3b264c"
+      },
+      "icon-512.png": {
+        "content": "5caf221cf471b3f847de3399bf87eae8bb0008fb7a76f7f936a044d97c8f945e",
+        "sha256": "5baf04314d97f8f09b42e3e3eb8b11d572d5299b82ffd8a6a39fe2d5e13dac48"
+      },
+      "icon-512-maskable.png": {
+        "content": "0a9fe868d5e9218d2ac6fcf7af29f841c44c63f72a2269b6e7bc58c4b4b15d91",
+        "sha256": "1dccec25feaac4d119f023936587bc0905ff3b91f6db8584f3a4d234264d7e5f"
+      },
+      "site.webmanifest": {
+        "content": "4dde6daa36a57dc3e14fd06ff9429f216217ce7aa31b3de4018bdaad8555096f",
+        "sha256": "0a6250979dcb09d7cf14e6b2da4d83244aa75578c843b2db582e25ac5794f554"
+      },
+      "favicon-head.html": {
+        "content": "ec82a2eee05885a5389923b11f838641786549d202857694a0b10898e7fa293c",
+        "sha256": "5d5cf11fa2c0608939ee2af7f903a712f03556b2354b066c93bbc8f7e5631652"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is color, because pestle and bowl share one grey and the foot recedes on near-black. A slightly lighter foot would sharpen it. The red chili against the dark bowl opening is the decisive visible cue.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Wide bowl, leaning pestle and red chili read immediately at 16 on both grounds.",
+    "distinctiveness": "The familiar kitchen pair gains a specific story as a whole chili is crushed into red pulp.",
+    "balance": "The broad bowl anchors the square, and the left pestle is countered by the chili stem at right.",
+    "color": "Saturated red and green lift the grey stone on both grounds, with the foot darkening on charcoal.",
+    "scalability": "Bowl, pestle and chili keep the same arrangement from 16 to the plate.",
+    "craft": "The rim ellipse and pestle end are clean, and stone chips stay secondary."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T02:53:31+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "b63d9ad5d89fae95231507b994f73e1607899bde39cf535cb74c9bb097b3f9b2",
+    "ladder_sha256": "e7380749cd9f76521735d4c4e5de7693c6522c2dff1543d6b18a61a20a50ee6b",
+    "targets_sha256": "92f130389fa8acb59e96106b54b15f940fdf52e3e57e63f27a33624ea0b5f36d"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "fe545b89b88d5d057f514af9921e054d7bf2be29e206a2fed501efb60a1ae552",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

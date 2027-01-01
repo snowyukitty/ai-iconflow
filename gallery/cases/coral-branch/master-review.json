@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "25e936b06e6f0a45d245c58f2c770541827a82c8181af816d47d3320319d2972",
-  "contract_sha256": "f58d2e580000acaff6aa48e36f4d37d747cb7165cfb497047280bb133386ab70",
+  "source_sha256": "8df4b74bd080ff8f47c1647368d2bdc3006dd102fef8bc2d28eb0bb2d0b1abe7",
+  "contract_sha256": "8e25ca739caaa36f5a83f88b6d42d3794896bebe7ab95d8984ae1b5b8c963fb2",
   "project": "Branching coral",
   "user_job": "restore",
   "essence": "branch",
-  "personality": "specific, clear, crafted",
-  "signature_device": "forked negative bays",
+  "personality": "lively, tidal, resilient",
+  "signature_device": "A passing fish gains a second stripe for the length of a coral branch",
   "cliches": [
     "generic coral fan"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#9A3D3B",
-    "background_color": "#E5B347",
+    "theme_color": "#E2383C",
+    "background_color": "#EFF5E8",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.789
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "723689bb13f5addbce8a330494c826e478f2b195a78caff33f5a88dd4fa45cc4",
+    "artifact_digest": "309dbdd685ff6c54ead57df4a7e8a024c36a785f9f25ebd8c9ef4bafce3b0a6e",
+    "provenance_digest": "8b8c376d681aa8782451bb3e78a81ec102b02b647b9a2f9d15cc2485a730775a",
+    "files": {
+      "favicon.svg": {
+        "content": "8df4b74bd080ff8f47c1647368d2bdc3006dd102fef8bc2d28eb0bb2d0b1abe7",
+        "sha256": "c747b83d0d48dc761856f79b637e05ab73c05de9fe753c000f670144bf93d259"
+      },
+      "favicon.ico": {
+        "content": "4112e0b5f7053f6381c45a2142cb3371a7db181b60b61193fa8bb3143c030420",
+        "sha256": "c0343e5103a929f3aa810b660b99f0141e5656771285ce551f74289af76f5515"
+      },
+      "apple-touch-icon.png": {
+        "content": "f1c4c57c2d160e6f50a8c751ed65bf887eb251ba2687e117724df52e1bff4321",
+        "sha256": "b311bd3512cac92519fc288788c2f133d9a194b08abc9c87cde4883bb4b1da81"
+      },
+      "icon-192.png": {
+        "content": "683ed6a6d8ff02bf6573553184e7bd00feb33dc5e5b8d5d40a64f72d8c941a1a",
+        "sha256": "01c0c5aad28e2d4be6aa9725ecd5317c28f7536e7804a46465009da483e6caa6"
+      },
+      "icon-512.png": {
+        "content": "7cfef0ac0dc279101bad1919a7419904a2eedc1fae2bfbf0ee5486b5e732d97e",
+        "sha256": "ff3c6a81b40a9f8d0198d3516c7a93d95afc46f89bed3e43861bdeec40d66c3f"
+      },
+      "icon-512-maskable.png": {
+        "content": "195bc2b7a0cbba8bc642759357a7735f42a7a8ded63bd0f69385efd05259a50b",
+        "sha256": "a040627f753d196ed88ed76f120be4198c33ff6e78f40403508fcf1601704034"
+      },
+      "site.webmanifest": {
+        "content": "5f85d07c4cb0d1a47c1855584845d659f7da03574ea66070d162a6296870c811",
+        "sha256": "a0437c4f88e14d920ad1744ccef200693712a5c98907cbb0d90e0b6283e37752"
+      },
+      "favicon-head.html": {
+        "content": "d5c3ff2f0ccd03e2a5a0c48787d6e7205001f3ea094419bcd7916a0c28773323",
+        "sha256": "375260cf64fddb71d51896d9df523c935ecb03f42697f81984e0b92125cfc6cd"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is craft. Replacing the spindly twig with plump coral is decisive, and removing the lower-right peach sliver cleans that join.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Bright red branches and teal fish read as coral at 16px on white and charcoal.",
+    "distinctiveness": "Coral arms crossed by a fish tail give a distinct silhouette, revealing behind-stalk depth and polyp pores.",
+    "balance": "Ink stays inside the grey safe ring without clipping, balancing width with tight clearance at top and left tips.",
+    "color": "Coral red and teal pop on both grounds, with cream fish stripes softening on white and mint.",
+    "scalability": "Coral and striped fish stay across sizes, shedding polyp dots on small rungs and adding speckles on large rungs.",
+    "craft": "Smooth coral curves and crisp fish overlaps hold under magnification, with a pale-peach sliver crowding the lower-right join."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T08:00:30+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "6f5132a47a02526ff59d2a2f8c60ace9ae0d5397dd5afa007a08710bf64b97d7",
+    "ladder_sha256": "c7cdbe5ba0e15af69867da8441747b27e0e49edb49e678865925478cfe97cb56",
+    "targets_sha256": "8eebcd10a03f816403aa7ef8487353d7d3ca0d63081485d9b5b81dbbb57d8e45"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "856a5dec1e7cd2c3f8bf25217ccff07d9292a8a6d04a7da9b2adb01ae8403850",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

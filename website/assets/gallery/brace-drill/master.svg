@@ -1,5 +1,56 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Brace drill</title><desc>A hand brace whose crank grip breaks the large C silhouette.</desc>
-  <path d="M234 92h320v128H234zM346 202h112v126c0 68 46 94 126 120 104 34 166 87 166 176 0 91-63 145-168 180-80 27-124 52-124 120v28H346v-54c0-114 76-165 190-203 71-24 102-40 102-71 0-29-31-46-100-68-116-37-192-92-192-212V202Zm0 694h112v36H346zM314 932h176l-88 74Z" fill="#25243A"/>
-  <path d="M596 398h176v322H596Z" fill="#F05D52"/><path d="M642 470h84v178h-84Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Breakthrough</title>
+  <desc>A hand brace does the last eighth of a turn. The point of its bit peeps through the plank.</desc>
+  <g transform="translate(83 -7) rotate(-8 354 504)">
+    <defs>
+      <linearGradient id="tool" x1="0" x2="1" y1="0" y2="0">
+        <stop stop-color="#2E4D67"/>
+        <stop offset=".35" stop-color="#C7DEE3"/>
+        <stop offset=".66" stop-color="#769BA9"/>
+        <stop offset=".72" stop-color="#325A73"/>
+        <stop offset="1" stop-color="#243952"/>
+      </linearGradient>
+      <linearGradient id="wood" x1="0" x2="1" y1="0" y2="1">
+        <stop stop-color="#FF6D27"/>
+        <stop offset=".56" stop-color="#DB3522"/>
+        <stop offset="1" stop-color="#88172A"/>
+      </linearGradient>
+    </defs>
+    <g data-lod="glyph mark plate">
+      <path d="M351 108V176Q351 210 404 210H638Q688 210 688 267V449Q688 494 632 494H413Q354 494 354 535V584" fill="none" stroke="#527D99" stroke-width="119"/>
+      <path d="M351 108V176Q351 210 404 210H638Q688 210 688 267V449Q688 494 632 494H413Q354 494 354 535V584" fill="none" stroke="#B3E8F1" stroke-width="33"/>
+      <path fill="url(#wood)" d="M186 113C180 14 520 14 516 113Q512 150 476 150H219Q186 150 186 113Z"/>
+      <path fill="url(#wood)" d="M607 275Q681 248 769 273Q818 353 769 439Q701 466 608 441Q561 357 607 275Z"/>
+      <path fill="#466179" d="M241 504H465L449 654H256Z"/>
+      <path fill="#B4D5DF" d="M291 652H414V691L389 694L414 720V777L391 775L414 814V872L400 939L351 998L301 944L293 887V796L314 779L291 754V699L311 687Z"/>
+      <path fill="#426380" d="M291 652L389 694L414 720V759L291 699L311 687ZM291 754L391 775L414 814V860L292 796L314 779ZM296 916L390 951L370 975L301 944Z"/>
+    </g>
+    <g data-lod="glyph mark plate">
+      <path fill="url(#tool)" d="M250 591H456L449 654H256Z"/>
+    </g>
+    <g data-lod="mark plate">
+      <path d="M243 105Q264 79 341 82M650 290Q629 354 648 398" stroke="#FD913D" stroke-linecap="round" stroke-width="25" fill="none"/>
+      <path d="M268 549H442" stroke="#709AB1" stroke-width="23" stroke-dasharray="14 17"/>
+    </g>
+    <g data-lod="glyph mark plate">
+      <path fill="#EA9A40" d="M396 819Q463 774 499 717C543 633 660 682 603 746Q581 773 558 764Q618 707 555 706C513 708 534 812 411 842ZM296 738L322 831L281 833L209 759L264 782L239 713Z"/>
+      <path fill="#CC7732" d="M37 795H717V900H37Z"/>
+      <path fill="#F5C04F" d="M37 795H717V837H37Z"/>
+    </g>
+    <g data-lod="mark plate">
+      <path d="M64 861H126L165 853L229 861M443 816L529 816" stroke="#995329" stroke-width="19" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
 </svg>

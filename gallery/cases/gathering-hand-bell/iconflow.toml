@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for neighborhood gathering"
 user_job = "call a shared table to attention without a screen"
 essence = "gathering"
-personality = ["specific", "clear", "crafted"]
+personality = ["clear", "eager", "delicious"]
 
 [design]
-palette = ["#4A496B", "#F05D52"]
+palette = ["#237DDD", "#77D1F8", "#14265E", "#DC3F30", "#FFC83D"]
 cliches = ["a notification bell with a red dot"]
-signature_device = "A 192-unit coral clapper swings below the broad bell body."
-device_family = "object-silhouette"
-device_detail = "A 192-unit coral clapper swings below the broad bell body."
-concept_lens = "specific-object"
+signature_device = "A hand bell calls everyone to supper with a ladle for a clapper and spills one drop of soup"
+device_family = "dual-reading"
+device_detail = "A red grip tips a blue bell so far that the clapper swings out of the flared mouth"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#4A496B"
-background_color = "#F05D52"
+theme_color = "#237DDD"
+background_color = "#FFFAE9"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.799
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for original anime/story"
 user_job = "prepare a small original creature companion for the next journey"
 essence = "depart"
-personality = ["specific", "clear", "crafted"]
+personality = ["handmade", "eager", "nimble"]
 
 [design]
-palette = ["#191A20", "#24B6A6"]
+palette = ["#F2472A", "#BD263B", "#2583AE", "#187ED3", "#FFEDB8"]
 cliches = ["cute animal head", "paw", "wing", "magic star", "franchise creature silhouette"]
-signature_device = "an oversized horn and a full two-pixel girth counter make the saddle unmistakable"
-device_family = "negative-space-cut"
-device_detail = "an oversized horn and a full two-pixel girth counter make the saddle unmistakable"
-concept_lens = "specific-object"
+signature_device = "A loop of thread leaves the seam to fasten a shirt button big enough to be the buckle on a tiny traveling saddle"
+device_family = "physical-contrast"
+device_detail = "The seat dips between a raised cantle and a short horn above a blue stirrup with an open tread"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#24B6A6"
+theme_color = "#F2472A"
+background_color = "#FFF1D9"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.704
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

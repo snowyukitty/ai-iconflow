@@ -1,18 +1,116 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "6c79ab7bf61df58fede089b32c9e59cfec12eab3389fe08aabb9aec1b5713c0a",
-  "contract_sha256": "23d99badd5b0fb4301e35ff4d92bdf70571d10ba124563cfe89472ae69806c45",
+  "source_sha256": "03acb561c054dbb4d5d9e27b7d46df243ddb57b39472d9464908125deae693d7",
+  "contract_sha256": "21cadc4cdc5d67f7bc7fddee6d767421ddb9907f7be84c0910fcaf2deab21e96",
   "project": "Co-op Lock",
   "user_job": "coordinate lobby readiness without scanning avatars or check marks",
   "essence": "sync",
-  "personality": "cooperative, crisp, electric",
-  "signature_device": "two unequal translucent keycaps lock around one shared opaque counter",
-  "cliches": ["controller", "check mark", "two avatars", "chain links"],
-  "targets": ["web"],
-  "build": {"theme_color": "#151927", "background_color": "#151927", "electron_radius": 0.0, "tray_template_mode": "auto", "color_scheme": "light", "tray_source_sha256": null},
+  "personality": "cooperative, tactile, playful",
+  "signature_device": "One player presses a key before the other and their handshake closes the arch of the padlock",
+  "cliches": [
+    "controller",
+    "check mark",
+    "two avatars",
+    "chain links"
+  ],
+  "targets": [
+    "web"
+  ],
+  "build": {
+    "theme_color": "#E43C58",
+    "background_color": "#FFF3E3",
+    "electron_radius": 0.0,
+    "tray_template_mode": "auto",
+    "color_scheme": "light",
+    "tray_source_sha256": null,
+    "maskable_scale": 0.689
+  },
   "warnings": [],
-  "scores": {"legibility": 5, "distinctiveness": 5, "balance": 5, "color": 5, "scalability": 5, "craft": 5},
-  "notes": "The portrait-and-landscape draft split into unrelated rectangles in monochrome. The winner uses two unequal landscape keycaps and one continuous opaque skeleton; the shared square counter stays open at 16 px and the translucent panes remain optional depth.",
-  "status": "ready"
+  "plan": {
+    "schema": 1,
+    "digest": "79586b1ad799dc5013d401d02fc86820e2cbca6a9e0ed27b872961537ce05d07",
+    "artifact_digest": "779f20e0f96c7e7b304f10a91fb66e6bc52c0140a5c468f108abc7954bef675a",
+    "provenance_digest": "5d535abb9d1af8a14788c162199c8caf3a12f7539dbf0d0e417e1ca03fbb38a9",
+    "files": {
+      "favicon.svg": {
+        "content": "03acb561c054dbb4d5d9e27b7d46df243ddb57b39472d9464908125deae693d7",
+        "sha256": "de4d5c0891ce5c3114af0bbdd1e1814105f1a0dde4fff26c8ccde65e32674c05"
+      },
+      "favicon.ico": {
+        "content": "9c359e0de306caf556aabc602242eafbe6c666b2109c5a2ee00dd4cb6606b233",
+        "sha256": "8b569cc62fa2d62261aec1fd2938b3f3405c5566dc6574a4978333502d90b5a9"
+      },
+      "apple-touch-icon.png": {
+        "content": "a9283694bbe10f320d2fdb28b50f61cf880edbfe6c5e6cc60fe79838dc4ebc2d",
+        "sha256": "f5cc2eb524f192f921664b563efaa008f19d492f59635c606f60e29737c85ca1"
+      },
+      "icon-192.png": {
+        "content": "0c024ee3cb5ec528a0e352f17bc6e71f385433c3bbbf6eb1dee65ccf33d76940",
+        "sha256": "bef3897498f172fe0b4a1d6914a91071b535d8b82552fb88ec544e02fc5883a0"
+      },
+      "icon-512.png": {
+        "content": "edde1d2b94aa97fecd936497be4e9a5d7140a77a0e28dc47cfbbe3ea4f54d1df",
+        "sha256": "957f7219aeb630bbfef0ca808da2b555f50767f62ab7768d024fa82238d9fe6a"
+      },
+      "icon-512-maskable.png": {
+        "content": "50f1f0271c9f10dc89df77f51e27d787942189693fb7b8ed4864fee1d9661f95",
+        "sha256": "6f5398e0a10c82f9b9a5531439284a195f3e2b3ac71a218b44b340a94a358882"
+      },
+      "site.webmanifest": {
+        "content": "5beed485b2be3f7af7b7080798111605bd7e06f7b9ddebb5a5dd46e2f38b1a72",
+        "sha256": "73aac7cade9dbf2dd38b281e920676c6ac0e79eec2ba06ed2a923f94acd2ea61"
+      },
+      "favicon-head.html": {
+        "content": "55d8d52fe64954aed5541870ad200f14ea619e5f44edaa6103f76435ca1ae3df",
+        "sha256": "bae66b4525a7d6dc4afa189a1136fd7f18227b8abcc627d1a6946f9929f33641"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
+  "scores": {
+    "legibility": 4,
+    "distinctiveness": 4,
+    "balance": 4,
+    "color": 4,
+    "scalability": 4,
+    "craft": 4
+  },
+  "notes": "Weakest axis is legibility, and the decisive fix is omitting 1 and 2 at 16px to clear shoulder smudges.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The arched shackle and dark keyhole in yellow read as a padlock at 16px on light and dark.",
+    "distinctiveness": "Clasped hands forming the shackle and split 1 and 2 halves give the padlock a cooperative reading.",
+    "balance": "The symmetric lock fits inside the safe ring unclipped, sitting slightly low near the bottom corners.",
+    "color": "Red, yellow, and blue separate strongly on white and near-black, with pale upper plates softening slightly on white.",
+    "scalability": "The same padlock holds across small and large sizes without invented shapes, keeping faint numerals at 16px.",
+    "craft": "Curves, shading, and the keyhole void look crisp magnified, with uneven shoulder heights and tight clasp fingers."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T12:53:39+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "98caef7d25a495d716b039cc75543e8f859996c15bd8e56a27c996166cb3b5be",
+    "ladder_sha256": "59c8a8b2c0d6af187bc7e33ab660a14f4a84375006ec9b264a1da7c01106fb7d",
+    "targets_sha256": "f3310fe253bc9a204f2fd98855f4ecb99939ea1aab5092911cdfb2b00ed0db6d"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "834ef2f2bd770260cbb30acf0e8e9436c5d8539ed22bbf99c40ab4a36ce9f389",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

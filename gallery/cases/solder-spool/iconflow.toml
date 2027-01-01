@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for maker/dev tools"
 user_job = "remember which solder alloy belongs to a bench setup"
 essence = "join"
-personality = ["specific", "clear", "crafted"]
+personality = ["stiff", "bright", "precise"]
 
 [design]
-palette = ["#191A20", "#24B6A6"]
+palette = ["#7367EC", "#BFD0DA", "#EEAA21", "#394F6F"]
 cliches = ["soldering iron", "circuit board", "lightning bolt", "gear"]
-signature_device = "the loose solder end exits through one oversized keeper notch"
-device_family = "negative-space-cut"
-device_detail = "the loose solder end exits through one oversized keeper notch"
-concept_lens = "specific-object"
+signature_device = "The last turn of solder springs away and shows a dot of amber flux in the cut end"
+device_family = "physical-contrast"
+device_detail = "Two deep violet flanges hold silver coils with one stiff end rising clear of the reel"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#24B6A6"
+theme_color = "#7367EC"
+background_color = "#F1F7FA"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.782
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

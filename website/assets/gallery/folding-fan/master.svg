@@ -1,5 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Folding fan</title><desc>A dance fan with a visibly displaced coral leaf.</desc>
-  <path d="M512 856 92 456c88-148 240-260 420-288 180 28 332 140 420 288L512 856Zm0-178 242-230c-63-67-145-118-242-140v370Zm-62 0V308c-97 22-179 73-242 140l242 230Z" fill="#25243A"/>
-  <path d="m512 856 0-548c97 22 179 73 242 140Z" fill="#F05D52"/><path d="m512 678 0-370c38 9 75 22 108 40Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>A fold in the moon</title>
+  <desc>The moon splits as a blue fan unfolds. Its two halves suggest sails above a ripple of light.</desc>
+  <g transform="translate(1024 0) scale(-1 1)">
+    <g data-lod="glyph mark plate">
+      <path stroke="#BE1441" stroke-width="47" fill="none" d="M568 752Q581 893 399 870"/>
+      <path fill="#D82256" d="M434 816Q505 834 474 892Q461 921 429 917C318 880 296 964 172 912L184 887L258 871L196 862L220 785C309 819 342 780 434 816Z"/>
+      <path fill="none" stroke="#D49040" stroke-width="58" d="M317 537L568 725M437 452L568 725M579 425L568 725M721 479L568 725"/>
+      <path fill="#2954AA" d="M43 575L101 442L192 329L310 244L445 193L589 179L732 204L863 266L974 360L756 555L705 512L644 483L578 472L511 478L448 502L394 541L351 594L324 655Z"/>
+      <path fill="#2990C9" d="M43 575L101 442L351 594L324 655ZM192 329L310 244L448 502L394 541ZM445 193L589 179L578 472L511 478ZM732 204L863 266L705 512L644 483Z"/>
+      <path fill="none" stroke="#DF9951" stroke-width="59" stroke-linecap="round" d="M50 577L568 725M968 365L568 725"/>
+      <circle cx="568" cy="725" r="65" fill="#D49040"/>
+      <path fill="#FEE091" d="M452 224C535 205 595 282 572 357L499 372Z"/>
+      <circle cx="568" cy="725" r="33" fill="#FFDA7B"/>
+      <path fill="#FF8A73" d="M218 838Q333 818 381 840Q294 840 226 852ZM226 906Q303 865 378 874Q286 892 247 909Z"/>
+      <path fill="#FFC761" d="M399 809L425 815L412 914L388 912Z"/>
+      <path fill="#FFE4A5" d="M78 578L419 681L366 672L99 595ZM693 609L943 372L954 373L912 414Z"/>
+      <path fill="#FFFBE2" d="M452 224C391 252 353 313 367 371L472 383Z"/>
+      <path fill="#FFF7CB" d="M329 394L394 399L496 411L581 378L668 389L581 400L501 436L400 419ZM385 437L424 438L504 446L580 414L644 426L580 434L508 465L428 450Z"/>
+    </g>
+    <g data-lod="mark plate">
+      <path fill="#CADDE5" d="M166 441L281 425L342 443L283 440ZM216 483L310 452L379 469L322 472ZM625 352L679 358L837 324L674 374ZM660 432L720 404L773 399L714 422Z"/>
+    </g>
+  </g>
 </svg>

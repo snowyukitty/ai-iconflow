@@ -1,5 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Picnic basket</title><desc>A trapezoid hamper with an offset wrapped handle.</desc>
-  <path fill="#25243A" fill-rule="evenodd" d="M178 408h668l-80 440H258l-80-440Zm174 0c0-112 54-188 160-188s160 76 160 188h112c0-180-101-300-272-300S240 228 240 408h112Zm-56 130 26 150h380l26-150H296Z"/>
-  <path d="M570 168h156v318H570Z" fill="#F05D52"/><path d="M614 226h68v202h-68Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Willow Spilling Into Gingham</title>
+  <desc>The woven squares of a round willow basket loosen into red gingham that rolls over the rim and falls toward us with its checks growing as it comes, and one ant has already arrived.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#704121" d="M128 416A384 72 0 0 1 896 416L870 520H154Z"/>
+    <path fill="none" stroke="#A15E2D" stroke-width="98" d="M236 455V400A276 264 0 0 1 788 400V430"/>
+    <path fill="#D79745" d="M128 416A384 84 0 0 0 896 416Q888 560 792 800Q512 906 232 800Q136 560 128 416Z"/>
+    <path fill="#F6C482" d="M320 489L552 497L547 618L332 602ZM350 726L554 725V851Q424 849 375 839Z"/>
+    <path fill="#A15E2D" d="M192 462L320 489L332 602L208 574ZM149 535L208 574L238 700L187 666ZM238 700L350 726L375 838L282 815Z"/>
+    <path fill="#B55523" d="M332 602L538 613V740L350 726Z"/>
+    <path fill="none" stroke="#814221" stroke-width="44" d="M128 416A384 84 0 0 0 896 416"/>
+    <g transform="translate(170 0) scale(.8 1)">
+      <path fill="#FAABA9" d="M452 440Q490 380 560 392Q630 372 690 396Q760 392 806 432Q838 450 842 486Q868 530 872 590Q872 650 900 700Q924 750 900 796Q840 880 764 912Q690 900 584 964Q470 960 392 900Q430 840 440 760Q462 690 456 616Q462 560 448 500Z"/>
+      <path fill="#c52d3b" d="M448 500Q510 520 572 516Q590 570 590 640Q520 640 456 616Q462 560 448 500ZM706 514Q780 512 842 486Q868 530 872 590Q810 630 740 640Q732 570 706 514ZM440 760Q510 800 600 792Q606 880 584 964Q470 960 392 900Q430 840 440 760ZM768 784Q850 770 900 700Q924 750 900 796Q840 880 764 912Q786 860 768 784Z"/>
+      <path fill="#fbebd3" d="M560 392Q630 372 690 396Q704 450 706 514Q640 530 572 516Q556 450 560 392ZM590 640Q660 652 740 640Q742 720 768 784Q690 770 600 792Q586 720 590 640Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <circle cx="236" cy="406" r="28" fill="#673718"/>
+    <circle cx="236" cy="402" r="18" fill="#DB923A"/>
+    <g fill="none" stroke-width="11">
+      <path stroke="#5f3919" d="M332 235L318 167M392 196L401 114M455 171L481 102M527 171L580 102M599 191L659 132M661 218L729 188M240 502L250 578M282 508L292 590M178 566L208 674M276 718L314 818M314 726L346 826"/>
+      <path stroke="#a06a30" d="M153 494Q177 512 196 518M224 612Q282 637 332 639M233 657Q283 681 342 684M207 713Q222 728 247 735M225 748Q244 761 262 770"/>
+      <path stroke="#B55523" d="M345 529Q423 545 510 541M350 568Q446 584 523 581M375 763Q413 780 477 778M387 801Q426 812 463 811"/>
+      <path stroke="#6e2418" d="M392 621L400 716M448 624L450 724M505 640L506 722"/>
+    </g>
+    <g fill="none" stroke-width="11" transform="translate(170 0) scale(.8 1)">
+      <path stroke="#c52d3b" d="M592 556Q652 566 716 554M598 598Q660 608 726 596M612 836Q690 812 774 826M610 888Q690 856 776 866M464 664Q524 690 580 688M460 712Q520 740 584 740M752 690Q816 686 864 640M758 738Q828 728 878 684M466 466Q510 440 556 440M704 440Q760 430 812 458"/>
+      <path stroke="#8f1826" d="M505 523Q518 572 515 626M781 520Q798 570 805 616M526 803Q535 874 498 931M834 772Q851 821 830 852"/>
+    </g>
+    <g transform="translate(170 0) scale(.8 1)">
+      <path fill="#3a1d16" d="M691 716a25 18 0 1 0 50 0a25 18 0 1 0-50 0ZM651 705a16 11 0 1 0 32 0a16 11 0 1 0-32 0ZM616 696a14 12 0 1 0 28 0a14 12 0 1 0-28 0Z"/>
+      <path fill="none" stroke="#3a1d16" stroke-width="8" d="M660 704L648 677L630 671M666 698L669 669M675 704L693 674L715 679M660 709L639 725L641 744M668 710L663 740M678 717L692 749L716 747M636 699L700 713"/>
+      <path fill="none" stroke="#3a1d16" stroke-width="5" d="M626 687L614 671L598 669M622 696L606 704L597 701"/>
+    </g>
+  </g>
 </svg>

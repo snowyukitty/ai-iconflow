@@ -1,18 +1,115 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "8f828f22ad794bec3402d88d1c7492d077c58d9346e7a7d98a795c545fdfb25d",
-  "contract_sha256": "815338dae332f6abc60187b7d208796ede3d6e01355747984c101c5bedc8e116",
+  "source_sha256": "1c96b5a3ae2b766e667e9f1ae74820f61662ed4d33a0f5fb5cd23b0c475bb4b8",
+  "contract_sha256": "0cba57d17f92643eb5dc4c944cf811cff79962b99afd658db5b73d1cf43963a2",
   "project": "Trail Tail",
   "user_job": "recognize and return to a favorite walking route",
   "essence": "roam",
-  "personality": "alert, friendly, direct",
-  "signature_device": "one dog contour becomes the route and carries an off-axis clasp",
-  "cliches": ["paw", "map pin", "dog head"],
-  "targets": ["web"],
-  "build": {"theme_color": "#252731", "background_color": "#FFF4E8", "electron_radius": 0, "tray_template_mode": "auto", "color_scheme": "light", "tray_source_sha256": null},
+  "personality": "confident, brisk, familiar",
+  "signature_device": "A hound takes itself for a walk with both ends of its own leash",
+  "cliches": [
+    "paw",
+    "map pin",
+    "dog head"
+  ],
+  "targets": [
+    "web"
+  ],
+  "build": {
+    "theme_color": "#DF7733",
+    "background_color": "#F5EBDA",
+    "electron_radius": 0.0,
+    "tray_template_mode": "auto",
+    "color_scheme": "light",
+    "tray_source_sha256": null,
+    "maskable_scale": 0.78
+  },
   "warnings": [],
-  "scores": {"legibility": 4, "distinctiveness": 5, "balance": 4, "color": 5, "scalability": 4, "craft": 4},
-  "notes": "The leaner alternate lost the tail-route rhythm at 16 px. The promoted walking contour keeps the dog noun, open belly counter, lifted tail, and off-axis coral clasp on light and dark surfaces.",
-  "status": "ready"
+  "plan": {
+    "schema": 1,
+    "digest": "9ac6a27fe2ee28548b3b3373a503b679d8bd1f6494b52cd026b395e33a5538ae",
+    "artifact_digest": "3bfaf51dde080cea8526809dfd593f8bc3448b6409749816fe7a6b2fc1a2f746",
+    "provenance_digest": "f444cf0e72324a9ba0f6455057b85354a6459ec7a2a68acb3635178b810465cd",
+    "files": {
+      "favicon.svg": {
+        "content": "1c96b5a3ae2b766e667e9f1ae74820f61662ed4d33a0f5fb5cd23b0c475bb4b8",
+        "sha256": "10463217b506b707b276a0385be7abea27672a99b58c2059afe4dc33c156c189"
+      },
+      "favicon.ico": {
+        "content": "7819d60c6f4be3a04eb21bc0c879019fda7669cbcb720f4afebeb8ad8b0bf1d4",
+        "sha256": "4630277ea64f00ac0db05629423cc0d73a27617e1f25154e6753639c3d506466"
+      },
+      "apple-touch-icon.png": {
+        "content": "9e5878881d6ed6ee2161996004e549828f3c17bbcc2466796fc8a6e4bc3882cf",
+        "sha256": "9c5c341675cbf0a278e3f8b94cd6ed1c2c32a638f809869c3d39997fbafb38ca"
+      },
+      "icon-192.png": {
+        "content": "14a9c3fd4dec568738e5114a1caf5838a2d8a7aa81d2ef74f1f539c6eae76ea0",
+        "sha256": "4882a0868faa3126bcfcf1b60e5d937767cd300e4f99aaa3f1ea119a876882a4"
+      },
+      "icon-512.png": {
+        "content": "0501cd30544479bcb827dba0f56d00d6e11574827a4a84e1ec8823f6203b64b3",
+        "sha256": "4bc2a97ed1f7a4e1feef8f6a744e8d89b4f1e825a73632b63974f0baffbee055"
+      },
+      "icon-512-maskable.png": {
+        "content": "7eca590b1f24915f30e3e3c84a772f74c1bb53a0a384e6765e98da86cf945ef8",
+        "sha256": "9e07b29e1d330e8bf9ef6f6683148b15dd911ccde0a97c9fc04a710053024b71"
+      },
+      "site.webmanifest": {
+        "content": "44564430d95cca6fde842ca040df4f1445b57316f70ca2a090a247ad6469b177",
+        "sha256": "32487eff6900052f8543476cfc7368cc20523f39466c3966497adc150cf4838f"
+      },
+      "favicon-head.html": {
+        "content": "62460c8c596ab08c10f939e0dbbbd99c6f2940c0abefc840539064f27992ce2e",
+        "sha256": "6fd28734e70b038e652291409cbea973a39baaf313b76706907474f06a442355"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
+  "scores": {
+    "legibility": 4,
+    "distinctiveness": 4,
+    "balance": 4,
+    "color": 4,
+    "scalability": 5,
+    "craft": 4
+  },
+  "notes": "Weakest point is the leash at 16px on charcoal, where a lighter blue would help. The leash leading back to its own collar is the second discovery.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The orange body, dark drooping ear and raised tail read as a dog at 16px on both grounds.",
+    "distinctiveness": "A hound carrying its own blue leash gives the silhouette a looped front and a small story.",
+    "balance": "The long walking pose sits centered in the ring, with the leash loop offsetting the pale tail tip.",
+    "color": "Orange holds on white and charcoal, while the maroon ear and blue loop darken on charcoal at 16px.",
+    "scalability": "Ear, leash loop and lifted tail stay in place from the 16px drawing to the largest one.",
+    "craft": "Curves on the ear, paws and loop are smooth, though the leash crowds the chin and collar."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T06:22:05+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "5b692e9680c4cf637cc6631a7df124392267aa626b9ccab0c3ca4d1e896ed6d9",
+    "ladder_sha256": "21f7bcca4a2fbb1dc32739fb349cd57a0214481fa99c104bd65bd69ec5294e12",
+    "targets_sha256": "b885afdf4f6829b5409d3c2396517a13c3ff042f3fa31b3e29ed351e5e9a0c41"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "b3daacecf7fd06e35627b7597e4c5121a58812d88274245e7a39f9c6e9fe4e71",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

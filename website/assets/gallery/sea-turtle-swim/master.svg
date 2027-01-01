@@ -1,1 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Swimming sea turtle</title><path fill="#20554F" d="M512 286c112 0 202 96 202 214s-90 214-202 214-202-96-202-214 90-214 202-214Zm-131 93-138-92-49 70 145 116-145 116 49 70 138-92 37-91-37-97Zm262 0 138-92 49 70-145 116 145 116-49 70-138-92-37-91 37-97Z"/><path fill="#E2B54D" d="M425 389h174l49 111-49 111H425l-49-111 49-111Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Against the current</title>
+  <desc>A sea turtle brakes with one hooked flipper while the other sweeps out. A small gold fish slips above its shell on the way past and casts the shadow of a forked tail.</desc>
+  <defs>
+    <linearGradient id="olive" x2=".95" y2=".5">
+      <stop stop-color="#B9CA41"/>
+      <stop offset=".68" stop-color="#5E9E3C"/>
+      <stop offset="1" stop-color="#346237"/>
+    </linearGradient>
+    <clipPath id="plates">
+      <path transform="translate(46 42) scale(.905 .9) rotate(32 512 512)" d="M523 249C686 237 819 392 755 616C706 790 654 903 525 903C365 903 251 674 269 479C282 341 404 257 523 249Z"/>
+    </clipPath>
+  </defs>
+  <g data-lod="glyph mark plate" transform="translate(46 42) scale(.905 .9) rotate(32 512 512)">
+    <path fill="#128F87" d="M346 781Q224 886 267 974Q371 957 426 877L631 874Q672 966 794 931Q802 887 684 777Z"/>
+    <path d="M363 425Q381 337 305 318C165 281 24 414 35 722Q41 798 87 731Q157 590 289 545L352 492Z" fill="#149989"/>
+    <path d="M639 374Q856 296 868 126C870 94 899 94 919 152Q993 433 678 536Z" fill="#1CA89D"/>
+    <path fill="#138E88" d="M431 360C414 272 372 53 503 42C654 38 638 203 593 351Z"/>
+    <path d="M523 249C686 237 819 392 755 616C706 790 654 903 525 903C365 903 251 674 269 479C282 341 404 257 523 249Z" fill="#154840"/>
+    <path d="M518 291C683 257 780 453 705 646C665 747 625 850 523 854Q341 826 309 486Q329 333 518 291Z" fill="url(#olive)"/>
+    <path d="M323 382L429 439L426 575L521 641L615 575L612 439L698 378M429 439L521 373L612 439M426 575L347 647M615 575L692 644" stroke="#285C4D" stroke-width="35" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <g data-lod="mark plate" transform="translate(46 42) scale(.905 .9) rotate(32 512 512)">
+    <path d="M521 280V375 M362 747L449 777L519 759L592 777L660 733 M520 641V759" stroke="#285C4D" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <path fill="#DBF292" d="M447 107Q506 44 567 105Q536 158 506 161Q476 163 447 107Z M168 403Q214 363 285 366Q269 423 187 451Z M95 530Q109 474 157 422L173 469Q153 508 95 530Z M790 332Q837 300 858 266L893 300Q873 358 823 388Z M866 238Q888 205 892 168Q911 228 898 276Z"/>
+    <path d="M80 668Q119 570 224 517 M781 453Q870 416 899 359 M307 901L353 855 M699 872L748 897" fill="none" stroke="#054953" stroke-width="24" stroke-linecap="round"/>
+    <ellipse cx="430" cy="186" rx="15" ry="33" fill="#15283D"/>
+    <ellipse cx="595" cy="185" rx="15" ry="33" fill="#15283D"/>
+  </g>
+  <g data-lod="glyph mark plate" clip-path="url(#plates)">
+    <path fill="#063940" opacity=".46" transform="translate(-234 114) rotate(3 512 483)" d="M369 542C442 443 525 488 580 515L674 455L655 527L701 588L582 553Q450 655 369 542Z"/>
+  </g>
+  <g transform="translate(-247 61) rotate(3 512 483)" data-lod="glyph mark plate">
+    <path fill="#FFB825" d="M354 477C427 378 510 423 565 450L659 390L640 462L686 523L567 488Q435 590 354 477Z"/>
+    <path fill="#FFF5AA" d="M354 477Q434 450 567 488Q435 590 354 477Z"/>
+  </g>
+  <g transform="translate(-247 61) rotate(3 512 483)" data-lod="mark plate">
+    <path fill="#FF9227" d="M368 461Q428 406 511 433L557 460Q490 430 368 461Z"/>
+    <path d="M461 451Q448 484 467 494Q501 499 514 466Z" fill="#E46516"/>
+    <circle cx="412" cy="465" r="15" fill="#2D3E30"/>
+    <path d="M568 469L613 436" fill="none" stroke-linecap="round" stroke="#FFE887" stroke-width="16"/>
+  </g>
+</svg>

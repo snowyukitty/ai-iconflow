@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for maker/dev tools"
 user_job = "match a cutting bit to the correct holding setup"
 essence = "hold"
-personality = ["specific", "clear", "crafted"]
+personality = ["precise", "steady", "forceful"]
 
 [design]
-palette = ["#191A20", "#5177E8"]
+palette = ["#8FB6D8", "#1E548B", "#103E76", "#67BDFF", "#FFA41D"]
 cliches = ["gear", "wrench", "drill silhouette", "settings sliders"]
-signature_device = "one jaw is shortened into an unmistakable release bay"
-device_family = "object-silhouette"
-device_detail = "one jaw is shortened into an unmistakable release bay"
-concept_lens = "specific-object"
+signature_device = "A slotted steel collet holds the cutter perfectly still on its axis while chips of brass fly out in all directions"
+device_family = "physical-contrast"
+device_detail = "Two opposing slots split a tapered sleeve above the blue spiral of a cutting bit digging into brass"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#5177E8"
+theme_color = "#8FB6D8"
+background_color = "#FFF6E2"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.787
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

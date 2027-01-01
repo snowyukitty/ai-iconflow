@@ -1,1 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Herbal sachet</title><path fill="#3C5A45" d="M248 248h528l-28 100 35 422c5 61-45 104-123 104H364c-78 0-128-43-123-104l35-422-28-100Zm91 119h346l-11 316c-3 81-51 112-162 112s-159-31-162-112l-11-316Z"/><path fill="#E4B550" d="m512 199 67 58-67 66-67-66 67-58Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title id="title">Half in the light</title>
+  <desc id="desc">A lavender sprig peeks out over the knot of a green sachet. The stem grows clearer as it leaves the gauze.</desc>
+  <defs>
+    <linearGradient id="woven" x2=".68" y2=".81">
+      <stop stop-color="#DEEDAA"/>
+      <stop offset=".62" stop-color="#A9E8BF"/>
+      <stop offset="1" stop-color="#70BEB1"/>
+    </linearGradient>
+    <path id="outline" d="M309 366L122 109Q157 71 250 110Q363 0 482 102Q512 71 566 79L538 362C787 492 887 733 766 909Q531 990 140 908C27 742 184 470 309 366Z"/>
+    <clipPath id="edge"><use href="#outline"/></clipPath>
+  </defs>
+  <g id="iconflow-mark" data-lod="glyph mark plate">
+    <use href="#outline" fill="#318279"/>
+    <g id="edge-fold" clip-path="url(#edge)">
+      <path fill="url(#woven)" d="M326 331L176 127Q235 123 293 172Q395 49 471 140Q509 122 544 116L530 382Q793 528 707 856C490 947 202 878 155 804Q134 632 326 331Z"/>
+      <path fill="#64AE98" d="M313 318Q334 231 250 109Q366 133 395 312Z M450 323Q439 157 482 101Q504 109 530 126Q487 200 490 334Z"/>
+      <path fill="#E4F9C1" d="M194 700Q175 616 401 327Q304 552 194 700Z"/>
+      <path fill="#6FAC86" d="M546 369Q665 475 686 578L545 437Z"/>
+      <path id="stem" fill="none" stroke="#16523E" stroke-width="62" stroke-linecap="round" d="M304 798Q425 511 588 341"/>
+      <path id="leaves" fill="#23664F" d="M383 647Q231 601 314 463Q452 528 383 647Z M387 662Q490 571 641 633Q550 752 387 662Z"/>
+      <g fill="#7D629E" data-lod="mark plate">
+        <path d="M510 793Q530 721 575 739Q566 796 510 793Z M587 744Q568 692 621 674Q636 720 587 744Z M407 791Q424 752 459 776Q450 813 407 791Z"/>
+      </g>
+      <path id="veil" fill="#DBFFD9" fill-opacity=".29" d="M284 364L532 306L700 537Q633 920 187 840Q135 645 284 364Z"/>
+      <path data-lod="mark plate" fill="none" stroke="#DDF5C1" stroke-width="18" stroke-linecap="round" stroke-dasharray="34 41" d="M165 877Q565 950 747 865"/>
+    </g>
+    <path id="twig" fill="none" stroke="#206454" stroke-width="54" stroke-linecap="round" d="M527 367Q592 287 837 169"/>
+    <path id="leaf" fill="#41995F" d="M569 365Q749 342 956 427Q735 480 569 365Z M545 342Q525 217 626 94Q637 230 545 342Z"/>
+    <path data-lod="mark plate" fill="#A9DB80" d="M646 379Q751 367 882 424Q756 404 646 379Z"/>
+    <g id="spike" transform="translate(783 195) rotate(53) scale(.76 .975)">
+      <path fill="#6544AB" d="M0 -209Q72 -170 66 -101Q130 -139 102 -44Q87 -18 67 -4Q148 -35 104 50Q89 75 70 87Q128 77 101 130Q69 185 0 206Q-95 193 -116 86Q-117 70 -72 82Q-140 28 -108 -20Q-77 -26 -61 -11Q-134 -64 -110 -122L-69 -110Q-53 -171 0 -209Z"/>
+      <path fill="#9D74DE" d="M0 -209Q72 -170 66 -101Q0 -50 -69 -110Q-53 -171 0 -209Z"/>
+      <g data-lod="mark plate">
+        <path fill="#C39BF5" d="M-106 -112Q-19 -101 -6 -23Q-87 -28 -106 -112Z M-95 4Q-21 -17 -2 81Q-71 77 -95 4Z M-102 95Q-46 78 -2 181Q-68 178 -102 95Z"/>
+        <path fill="#B086EF" d="M13 -37Q47 -102 104 -102Q118 -48 13 -37Z M18 60Q40 -4 110 -12Q101 37 18 60Z M18 165Q42 94 98 97Q85 147 18 165Z"/>
+        <path fill="#D9B7FF" d="M0 -209Q47 -179 37 -139Q3 -119 -34 -136Q-40 -176 0 -209Z"/>
+      </g>
+    </g>
+    <path id="tie" fill="#9D3756" d="M244 268Q445 230 590 328L558 426Q395 363 245 414Q202 346 244 268Z"/>
+    <path id="tail" fill="#CC5B63" d="M522 352Q686 436 595 568L570 510L493 526Q571 440 522 352Z"/>
+    <g data-lod="mark plate">
+      <path fill="#D64D63" d="M505 319Q388 265 282 294Q396 288 502 355Z"/>
+      <path fill="#A04052" d="M541 390Q569 418 588 467Q600 421 590 402Z"/>
+    </g>
+    <path id="knot" fill="#F48076" d="M486 311Q538 254 615 302Q679 395 565 435Q486 415 486 311Z"/>
+    <g data-lod="mark plate">
+      <path fill="#F6B18A" d="M514 327Q546 278 599 320Q548 305 514 327Z"/>
+    </g>
+    <g data-lod="plate" stroke-linecap="round" fill="none">
+      <path stroke="#D9EFCB" stroke-width="8" d="M198 724L209 769M222 717L242 806M475 769L537 836M515 767L544 800M548 741L606 800"/>
+    </g>
+  </g>
+</svg>

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "8ec0a5d98bc2088766b4558563598d7897067ce56d315358cafa18d41f4e50d3",
-  "contract_sha256": "8ae3e84b2476c3a53a2120f4a3d3ad775d8a421fb642f0c211f74d0d2e000f28",
+  "source_sha256": "88d2b67fa93bc900f1ad5af68c8f0f5c572f25bcdfb16dbf32fdbb58af9ab7ac",
+  "contract_sha256": "8cd1743f738287e939c6e921388a56b3c4b53076d5463a319f68c9a80cfcbdc9",
   "project": "Tuning Machine",
   "user_job": "record a stable setup for an alternate instrument tuning",
   "essence": "tune",
-  "personality": "specific, clear, crafted",
-  "signature_device": "the peg's winding post has one broad indexed flat instead of a circular knob",
+  "personality": "playful, precise, bright",
+  "signature_device": "Three ukulele strings run taut but a fourth goes slack as the player twists one red key",
   "cliches": [
     "tuning fork",
     "note",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#5177E8",
+    "theme_color": "#3566C7",
+    "background_color": "#FFF4DB",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "78ee74afad47ab126a3ba19fe92a548e804efa0d6ddc91311506f325e344f151",
+    "artifact_digest": "ee323a1bd7136f65eb49dbe6c17aec0c38a49534b53efb99c71bfc460cfb6012",
+    "provenance_digest": "1c61dcfb206e34b46b0706392570f35753e45954735f5be380e7354795700f2a",
+    "files": {
+      "favicon.svg": {
+        "content": "88d2b67fa93bc900f1ad5af68c8f0f5c572f25bcdfb16dbf32fdbb58af9ab7ac",
+        "sha256": "59747964b014f54e7d5eb46a87e3156cca7c3165b621cb932713c75df9ab86de"
+      },
+      "favicon.ico": {
+        "content": "06eaadde4dc2a22aa585ce5a429d77acf8f4a7b72aad9a678e536064622407c2",
+        "sha256": "81da93f74468c8050ef34987931c9e6a39a1d0a93c5ab807491accaab9736d1c"
+      },
+      "apple-touch-icon.png": {
+        "content": "7a7493a0ad8db94411bb77c0b6add2ef149f23a89a9adbcd1fcef5107d97347a",
+        "sha256": "81c7b28a434e70551aedb9e5d89bd7eaf7e90e51c1e04e2760821d7ed53def60"
+      },
+      "icon-192.png": {
+        "content": "eb8a6edf1d42c6483a77671f5e8388742f79804c2718bde9435b47d32221e9d8",
+        "sha256": "c8d39d21250cbe70324b2ae9d4e1e3603778f5536c9d8d0cdbb5c8665ada661b"
+      },
+      "icon-512.png": {
+        "content": "f6ed8ad854658831f2f5b554044f8ead2ec81be3da3407fb8760de9851169b7c",
+        "sha256": "244d660f865afa4aa2e7ba3a223979ab7cf7384c770f4ebe89b512a68cb91d41"
+      },
+      "icon-512-maskable.png": {
+        "content": "f4d5278bf4b2dc295142020767f5835c43eefaf86c20ba87e79a9adb824c3da5",
+        "sha256": "79e51bd0966d99cda5c382d2865a9c3694a43bd691834cf93934749c6c539b5d"
+      },
+      "site.webmanifest": {
+        "content": "c0d447f0df4e2cfef04ec057a669b7f703c093896d653a7fd5ec915b8bd0ce68",
+        "sha256": "770d3fd1fcfd8753c64dbfb314dbbc17e40ce7d500ed11d59985355cc26c83f3"
+      },
+      "favicon-head.html": {
+        "content": "423d2538dc8767dd3fd74d5eca3fb6830b85cc9c0e88970445971752b615b128",
+        "sha256": "c9c91487d68311b1460ec1681b0d0b9db2232f5cccb95a4177521910929f1c36"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
-    "balance": 4,
+    "distinctiveness": 5,
+    "balance": 5,
     "color": 4,
     "scalability": 4,
-    "craft": 4
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is scalability. Redrawing the arrow into a headstock succeeded, and slimmer 16px strings firm the neck on white.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The blue neck and four red pegs read as a guitar headstock at 16px on both grounds.",
+    "distinctiveness": "The flared four-peg silhouette escapes music notes, revealing staggered strings, slotted posts, and a turned lower-right key.",
+    "balance": "The angled neck and four pegs sit centered inside the grey ring with generous margin across every crop.",
+    "color": "Royal blue, red, and gold pop on both grounds, with pale strings softening the bottom neck on white.",
+    "scalability": "The same headstock holds from 16px to 512px, dropping lower frets and gloss with thicker small strings.",
+    "craft": "Crisp tapered edges, clean nut angles, flush string ends, and neat peg highlights hold sharply at 512px."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T05:01:24+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "7c608a3eab62dbfebdf4390273a3ec1b4869cb4e98b551469d3a711b3ae5f11e",
+    "ladder_sha256": "7a17cddf061ef71d0209116e34e9810bc1bdb8e875968a11838d3aa71cdab4cd",
+    "targets_sha256": "b8496db71b3157e2d4e1542d5f6a2e5e877b849262267431f49b7def3d72064d"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "7691b0a866cf4e99d4750832d9ee8e78ecd688c507dfd3a33133f6ce4686d33a",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

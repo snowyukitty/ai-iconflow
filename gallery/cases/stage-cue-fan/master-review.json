@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "50a3567efd588140821191fffcca9ea5cf4508ff7190ba93fecf19347f3a6cc4",
-  "contract_sha256": "1532b6cfa4fb76ad7cf75e55f57d48f5583a7afc40b24d36b2f341c18e8a2fec",
+  "source_sha256": "8366bb2ab603404f5cc052b443f4936107d6e371666379ce2bf0dc13eb8af41b",
+  "contract_sha256": "4acbdebe5cc2a21676883285adf395030bb8117f590e6c4ce61733edfdaf02fa",
   "project": "Stage Cue Fan",
   "user_job": "remember the next blocking direction in a movement performance",
   "essence": "turn",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one vermilion signal leaf drops below the rim to point toward the next stage turn",
+  "personality": "commanding, vivid, quick",
+  "signature_device": "A swallow rehearses a turn on the folds of a stage fan, gliding through the red panel before it doubles back",
   "cliches": [
     "spotlight",
     "theater masks",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#9B7BE8",
+    "theme_color": "#BF6651",
+    "background_color": "#FBF0DC",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "4e11ec8bcec2fad126c749aac3bbf7957aa996a2182abc9b6e50850e051bf590",
+    "artifact_digest": "6f765cf13350521f4425cd22b121868fe83a0a3edc3ea2328023ba5c77809fdd",
+    "provenance_digest": "72330c95694aa9e5730919a5e49e6bf2a8c5fa9ef8dff195b141aaa718704f18",
+    "files": {
+      "favicon.svg": {
+        "content": "8366bb2ab603404f5cc052b443f4936107d6e371666379ce2bf0dc13eb8af41b",
+        "sha256": "e422f0a20cab6854a2ab65ab2c24734877dbeb42bbe2be0dd30251bba9365e99"
+      },
+      "favicon.ico": {
+        "content": "1df5d210d7c4e1cd92d69331c89c4ea288331b150a83b9b42150c1c208250ea8",
+        "sha256": "24b7f4c1a40dd4f14188e95b53bbf21f6c689bd0429aff8daa1842e87fd37f57"
+      },
+      "apple-touch-icon.png": {
+        "content": "49620c4d403fdae2e9ff456c2698ae7a4021478a9901abdb8102b4823c6e60ae",
+        "sha256": "02f2695b2ac1fc2e610624b5e29bb15ca7296153a993f42ffe9622e6fc103980"
+      },
+      "icon-192.png": {
+        "content": "429b90c546f9c87f014901828d84c9e77b54ce43df93be105e1810d9b32f96f7",
+        "sha256": "311e952f66f8b67194d11e26fcfe1fe9653b2d732a2f5b6a6c76a345280f2448"
+      },
+      "icon-512.png": {
+        "content": "eaf0f6d6538c0a92e21a56caa86a6bd7e60596de259b1b6747e8be1e29d5590b",
+        "sha256": "6e07d841bc05928a398803a849bdbf644ec3b72dc9c38992684bf21fe1a4b7ee"
+      },
+      "icon-512-maskable.png": {
+        "content": "95ec47f8cb4e0be06af342dd92621e5eb2158a1b5332d37744aeb2c742c6a57d",
+        "sha256": "58acfd065fa5aa7a7a6ae239a19e9ef3b7184fbe902c24c9c3219da0ed089fc0"
+      },
+      "site.webmanifest": {
+        "content": "32614820496e4d42dba510949f1544af3e24744cb247a4ad8ae6aa393a384faa",
+        "sha256": "51dff99e9a008c2974d90d457ed8c269e88097ddb13e260f3ac75b343e8d3503"
+      },
+      "favicon-head.html": {
+        "content": "87fa9c9669ffb4b836482c4d38dd93866a68d6e672faec4d0317deb378ce1274",
+        "sha256": "af2d00845f33e7048a4519aac4334a762d075cba9a7846f8562c24d8773096ec"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "An open fan shows first and birds in flight are discovered second. Scalability is the weakest axis because the birds are absent at 48px and below. Dropping them there already keeps the small folds clean.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The banded arc, red center rib and gold pivot read at once as a hand fan on both grounds.",
+    "distinctiveness": "Three pale swallows crossing the folds and one red rib give a familiar fan its own scene.",
+    "balance": "The tilted leaf spreads evenly across the ring and the low pivot sits slightly right without clipping.",
+    "color": "Lilac and red stay bright on both grounds while the outer violet folds darken on near-black.",
+    "scalability": "The fan, red rib and pivot persist at every size and the swallows first appear at 64px.",
+    "craft": "Fold edges are crisp and the pivot rings are clean, though the leaf corners and guard sticks end unevenly."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T07:53:53+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "9832fce16addbac6086b846f99eb3078f7aa4afd35093d969405dd2e9cec51a5",
+    "ladder_sha256": "4df2d4518adde16cdcad40333a70c6ba5995730761c9be32b7b9ddfd069b7447",
+    "targets_sha256": "11ad6d0b8becc06fcb562c2c351c5f13b6896ae83fd0a098e72916c1e13c61a7"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "3f0f34602c876e5e4109a751e88cdfba2d3f145187a1b2175f64c229aac2fb76",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

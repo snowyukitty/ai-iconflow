@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Honey jar</title><path fill="#B8752B" d="M283 280h458v91l66 86v227c0 94-58 148-164 148H381c-106 0-164-54-164-148V457l66-86v-91Zm85 150h288v-78H368v78Z"/><path fill="#F0C65A" d="m355 486 76-44 76 44v88l-76 44-76-44v-88Zm162 0 76-44 76 44v88l-76 44-76-44v-88Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>A taste of the label</title>
+  <desc>A ribbon of honey stretches after the red lid. The bee printed on the jar reaches up to taste the spill.</desc>
+  <defs>
+    <linearGradient id="amber" x1=".27" y1="0" x2=".69" y2="1">
+      <stop stop-color="#FFA308"/>
+      <stop offset=".6" stop-color="#FF9A06"/>
+      <stop offset="1" stop-color="#E65313"/>
+    </linearGradient>
+    <clipPath id="lip">
+      <path d="M258 458H766V491Q909 528 909 643V771Q909 960 724 960H300Q115 960 115 771V644Q115 520 258 491Z"/>
+    </clipPath>
+    <clipPath id="print">
+      <path d="M-98 -32Q-37 -95 38 -43L59 -23V41Q-21 89 -106 29L-150 4Z"/>
+    </clipPath>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <path fill="#2587A1" d="M258 458H766V491Q909 528 909 643V771Q909 960 724 960H300Q115 960 115 771V644Q115 520 258 491Z"/>
+    <g clip-path="url(#lip)">
+      <path fill="url(#amber)" d="M177 607Q184 538 296 536Q461 519 567 549Q668 564 789 536C825 535 849 566 849 641V762Q849 891 723 891H310Q177 891 177 766Z"/>
+      <path fill="#E0680F" d="M177 754Q278 862 562 861Q779 866 849 722V762Q849 891 723 891H310Q177 891 177 766Z"/>
+    </g>
+    <rect x="193" y="382" width="640" height="100" rx="49" fill="#136B88"/>
+    <g data-lod="mark plate">
+      <path fill="#FFF7D6" d="M343 544Q567 613 768 568Q802 562 805 592Q815 697 792 779Q785 803 761 811Q607 858 350 833Q326 830 330 793Q336 608 318 577Q314 548 343 544Z"/>
+      <path fill="#FFCE69" d="M729 576L768 568Q802 562 805 592Q815 697 792 779Q785 803 761 811L712 824Q757 766 729 576Z"/>
+    </g>
+    <path data-lod="glyph" fill="#BE4218" d="M266 496C267 550 210 568 210 649C210 795 448 788 448 647C448 573 386 554 441 512L364 464Z"/>
+    <path data-lod="mark plate" fill="#C04513" opacity=".3" d="M291 515C293 580 236 610 242 662C253 771 410 758 410 665C411 618 351 521 452 529Q509 570 566 523L562 490Z"/>
+    <path fill="#FFAD06" d="M568 210C675 309 578 374 467 371C294 354 269 409 268 491C279 557 227 587 227 638C227 747 386 745 386 644C386 595 275 510 441 512C488 509 546 556 561 504C572 461 695 500 686 365Q685 297 802 258Z"/>
+    <path fill="#FFEB4A" d="M566 209C675 309 578 374 467 371C294 354 269 409 268 491C279 557 227 587 227 638Q227 693 292 711C215 647 334 584 308 490Q319 388 457 417C565 441 653 387 663 330L714 247Z"/>
+    <g transform="translate(-9 2) rotate(10 516 195)">
+      <rect x="194" y="91" width="655" height="148" rx="66" fill="#E83242"/>
+      <rect x="194" y="197" width="655" height="62" rx="31" fill="#A4233D"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <path fill="#D65F10" d="M227 632C228 726 352 720 377 655C386 625 350 579 348 558C378 605 391 614 391 647C389 756 229 752 227 632Z"/>
+    <path fill="none" stroke="#84E8DA" stroke-width="17" stroke-linecap="round" d="M150 662V767M715 418H765"/>
+    <path fill="none" stroke="#FFF292" stroke-width="22" stroke-linecap="round" d="M275 610L285 594M304 479Q311 429 375 413M208 741Q209 792 256 828"/>
+    <g transform="translate(-9 2) rotate(10 516 195)">
+      <path fill="#E83242" d="M194 160H849V194Q849 218 827 218H216Q194 218 194 194Z"/>
+      <path stroke="#FFC0A6" stroke-width="17" stroke-linecap="round" fill="none" d="M264 135H389"/>
+      <g stroke="#B42239" stroke-width="22" stroke-linecap="round">
+        <path d="M620 130V180M672 130V180M724 130V180M776 130V180"/>
+      </g>
+    </g>
+    <g transform="translate(556 721) rotate(21) scale(.9) scale(-1 1)">
+      <path fill="#6C2821" d="M-98 -32Q-37 -95 38 -43L59 -23V41Q-21 89 -106 29L-150 4Z"/>
+      <circle cx="90" cy="5" r="45" fill="#6C2821"/>
+      <path fill="none" stroke="#6C2821" stroke-width="12" stroke-linecap="round" d="M116 -16Q121 -68 149 -67M122 -14Q155 -43 173 -22M128 13Q156 22 211 9M28 40L46 73L73 77M-51 40L-64 76L-45 85"/>
+      <path fill="#FFD645" d="M-81 -80H-58V66H-81ZM-22 -80H0V75H-22Z" clip-path="url(#print)"/>
+      <path fill="#E43F29" d="M27 -25C-153 -46 -103 -157 -31 -99Q1 -80 27 -25C-14 -157 82 -155 68 -101Q62 -81 27 -25Z"/>
+    </g>
+  </g>
+</svg>

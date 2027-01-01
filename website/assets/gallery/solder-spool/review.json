@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "8aea759883ce2901ee0958eb05eaf2bb11a104e6c39b28e876b8c6749a8087d1",
-  "contract_sha256": "175ebd0604328ff3e23d075a4d2d85d97a9900ae7299ed290b4d1055327f5f46",
+  "source_sha256": "1a0e2be88dcace5b5f66473fa870142a88742b2a91fbb4559458e653216496ca",
+  "contract_sha256": "3e14cd73bda0f6e9153e82b32e252cdff34b47d1be1f680f13aa1d0610eb8754",
   "project": "Solder Spool",
   "user_job": "remember which solder alloy belongs to a bench setup",
   "essence": "join",
-  "personality": "specific, clear, crafted",
-  "signature_device": "the loose solder end exits through one oversized keeper notch",
+  "personality": "stiff, bright, precise",
+  "signature_device": "The last turn of solder springs away and shows a dot of amber flux in the cut end",
   "cliches": [
     "soldering iron",
     "circuit board",
@@ -18,14 +18,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#24B6A6",
+    "theme_color": "#7367EC",
+    "background_color": "#F1F7FA",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.782
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "a69f7867c6e4ab9bab13e8b440313f93a1132fbc21cbd3a510f87ee78dcfac16",
+    "artifact_digest": "909e9018c557b53a37917f91a428135d93838a49c45ab5e022c074a88042a461",
+    "provenance_digest": "bcac50a7d075481ae85e4dde51032be339d7d6079d2e604403e7d3e6696e3101",
+    "files": {
+      "favicon.svg": {
+        "content": "1a0e2be88dcace5b5f66473fa870142a88742b2a91fbb4559458e653216496ca",
+        "sha256": "d49e75816aea5d58de33cd166953df6dd2ac129c88d1b84c1e78f59be19125b6"
+      },
+      "favicon.ico": {
+        "content": "f85c735996aff7a1693c9be7c22ff0dc5f0964b25676986f3638568e4d9ad331",
+        "sha256": "53ceaf7682543e088ad1ae38cf1bb24d807649bb8b36c3e60974c3ad22f73849"
+      },
+      "apple-touch-icon.png": {
+        "content": "808bd22368ccacc1335ec5ad39c63214b54bfd1f6fc7bc699d98cf4053e9fa05",
+        "sha256": "d8756e83a8190742837a31ed52e2f76b3691151dbc5504e158a9f0b3bbc2feee"
+      },
+      "icon-192.png": {
+        "content": "5995a4fc277062597fe0e43261926e81e8bde3c1d3edb04ea1663077821bb17d",
+        "sha256": "6d2a9306bdb081f2afac47789f55012a3de5a687f0f97da1d30475e524df8ed9"
+      },
+      "icon-512.png": {
+        "content": "653f777b645b053bafa0d1f7c149cc6371b0f95ab2e88ae6131750e9ee42b966",
+        "sha256": "7c9bc470f921a292d3e4fda55746dc0e2510aaebfa599e82d399c4154f1ed45a"
+      },
+      "icon-512-maskable.png": {
+        "content": "6ac544c42f2f740d6f238f2d30ac09c218a4fe646f18b357e7802587c3295726",
+        "sha256": "50bc5920a27d694a89e114054adadca67c46ff8cf42bc2d1c45d81bfd47e5ace"
+      },
+      "site.webmanifest": {
+        "content": "a5c9c8ef372fe129c4dee02d2d47c11c8e172fc19d6052c7e06cb9aa969b5a52",
+        "sha256": "67730ec10fe4486c28c3b706d05d9df31c3143e171eb9e361f2d832e74b03684"
+      },
+      "favicon-head.html": {
+        "content": "98d327e75c4efc9c6f54d7516a04edfefb62ec27e4837ba5f1843016822c1e0a",
+        "sha256": "386dc4cdbafd576e70b67031587e072b41706f50b06bf7043ac43324d05fbfe0"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -34,6 +81,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest point is the raised strand on white at 16px. A darker lower edge along it would secure the cue. The amber core at the cut tip is the second discovery.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Two violet discs joined by a grey barrel read as a spool at 16px on both grounds.",
+    "distinctiveness": "The thick metal strand rising from the barrel breaks the familiar spool outline.",
+    "balance": "The tilt feels lively, and the raised strand and low right disc both fit inside the ring.",
+    "color": "Violet holds on both grounds, while the pale strand is faint on white at 16px.",
+    "scalability": "Discs, barrel and strand persist, with separate windings becoming clear on larger drawings.",
+    "craft": "Metal shading and disc rims are polished, though bright highlights thin the barrel edges on white."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T06:22:22+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "d2917bb4cb294360e0baa44b52150429a720b2ae64618fcc4dcb1534a32f9a04",
+    "ladder_sha256": "876b8b431e6301d211e385b1527694f5ad91b2863074b66e11b5fef1bcfd85f0",
+    "targets_sha256": "dce53b49998a9347905a5fbd1be132262fb7c8adaee44ffc679056b756ff227d"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "42120ba9efbd41bbd8339e909a72a0b0c39a82a269259f49134effa578990a12",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

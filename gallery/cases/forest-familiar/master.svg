@@ -1,11 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Forest Familiar — horned trail owl</title>
-  <desc id="desc">A full-body horned owl is a closed relief field with unequal ear tufts, a split tail, and two broad edge-open wing gouges.</desc>
-  <rect x="40" y="40" width="944" height="944" rx="212" fill="#E7C58E"/>
-  <path d="M282 284L390 168L420 288Q512 236 604 288L690 208L668 326Q778 408 740 548L684 754L590 710L512 852L434 710L336 760L282 548Q246 406 360 322Z" fill="#202126"/>
-  <path d="M278 468L464 410L404 552L278 604Z" fill="#E7C58E"/>
-  <path d="M746 478L566 422L624 566L744 616Z" fill="#E7C58E"/>
-  <path d="M360 340L492 320L458 442L330 462ZM664 346L532 320L566 442L694 468Z" fill="#B84C3E"/>
-  <path d="M404 366L462 356L446 414L388 424ZM620 370L562 356L578 414L636 428Z" fill="#202126"/>
-  <path d="M512 420L574 488L512 548L450 488Z" fill="#E7C58E"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Forest Familiar</title>
+  <desc>A horned owl leads its chick home. The little one peeks out under a wing, copying the tilt of the bigger head.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#A456AA" d="M250 460Q94 488 71 645Q63 682 169 649Q103 708 137 790Q156 811 246 753Q203 813 247 891Q284 925 430 790L500 560Z"/>
+    <path fill="#6C45A4" d="M303 493H775L770 860Q445 999 255 805Q241 685 303 493Z"/>
+    <g transform="translate(500 400) rotate(13)">
+      <path fill="#765BB7" d="M-339-229Q-216-211-140-174L-188-222L-60-189Q20-198 95-172L199-246L181-202L308-279Q321-211 286-145L332-182Q331-118 293-71Q337 55 264 155Q137 285 0 260Q-164 271-273 160Q-343 59-296-71Q-344-105-357-176L-285-134Q-319-170-339-229Z"/>
+      <g fill="#FFF4C6">
+        <circle cx="-140" cy="8" r="158"/>
+        <circle cx="132" cy="8" r="151"/>
+      </g>
+      <g fill="#351C46">
+        <circle cx="-140" cy="8" r="140"/>
+        <circle cx="132" cy="8" r="137"/>
+      </g>
+      <g fill="#FFD237">
+        <circle cx="-140" cy="8" r="122"/>
+        <circle cx="132" cy="8" r="114"/>
+      </g>
+      <g fill="#261024">
+        <circle cx="-122" cy="48" r="57"/>
+        <circle cx="134" cy="34" r="47"/>
+      </g>
+      <path fill="#F89B81" d="M-306-208Q-189-145-135-156Q-50-161-5-91Q29-173 99-173Q194-156 288-250Q248-129 137-113Q69-122 2-40Q-48-108-124-93Q-212-96-306-208Z"/>
+      <path fill="#FF8136" d="M-61 45Q0 -21 63 43Q57 154-14 202Q-7 156-61 45Z"/>
+    </g>
+    <g transform="translate(584 738) scale(.94) rotate(18)">
+      <path fill="#F28E38" d="M-127 60Q-143 3-122-43L-134-115L-66-77Q0-123 65-90L154-126L131-51Q185 38 131 95L12 175L-125 115Z"/>
+      <path fill="#FFF4C7" d="M-115 56Q-150-50-71-61Q-12-75 0-36Q23-77 75-70Q158-60 126 47L57 111L-50 105Z"/>
+      <circle fill="#321842" cx="-58" cy="-4" r="42"/>
+      <circle fill="#321842" cx="65" cy="-19" r="40"/>
+      <path fill="#DA3F31" d="M-25 23Q-3-8 31 19L-6 61Z"/>
+      <g data-lod="mark plate" fill="#FFFAE6">
+        <circle r="15" cx="-71" cy="-20"/>
+        <circle r="15" cx="54" cy="-34"/>
+      </g>
+    </g>
+    <path fill="#AC509D" d="M789 651Q795 522 875 536Q961 604 910 704Q972 706 925 764Q894 816 805 843Q869 845 838 866Q714 959 560 979Q397 958 284 790Q426 851 577 836Q762 822 789 651Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <path fill="#F8AFA6" d="M110 628Q178 575 256 571Q201 600 110 628ZM165 760Q220 670 330 640Q250 700 165 760ZM262 841Q294 781 340 764Q309 803 262 841Z"/>
+    <path fill="#622463" d="M866 591Q923 677 830 782Q903 685 866 591ZM790 740Q760 860 620 910Q725 845 790 740ZM812 827Q744 908 633 923Q755 869 812 827ZM530 896Q436 910 358 859Q443 887 530 896Z"/>
+    <g transform="translate(500 400) rotate(13)">
+      <path fill="#e7a9cd" d="M-12-137L0-76L14-137ZM-64-142L-40-96L-34-142ZM66-142L42-96L36-142ZM-255 120L-150 168L-235 155ZM-215 185L-100 198L-185 217Z"/>
+      <path fill="#311B44" d="M-273-182L-186-151L-237-160ZM284-245L225-195L251-208Z"/>
+      <g fill="#fff6dc">
+        <circle cx="-140" cy="30" r="15"/>
+        <circle cx="111" cy="17" r="14"/>
+      </g>
+    </g>
+  </g>
 </svg>

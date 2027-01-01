@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "debb409b72f66ab726b7b190ad7bb744128eea74432dad8828090e8ecc9aca50",
-  "contract_sha256": "be06029a3c3b95f12edf14db80d340ee77b480a3299b2ee9f20273cd26ce7180",
+  "source_sha256": "518fe472fab3ea957398903a069138d0ced88439df7cdeeaa4f140da55aa869d",
+  "contract_sha256": "958b90b070bae862d0ddf9abb49aa39ed300417be4ec6ecb9133f4a293f57076",
   "project": "Incense Censer",
   "user_job": "begin a quiet reflection period with a physical cue",
   "essence": "stillness",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 202-unit crescent vent is cut directly into the lid.",
+  "personality": "ceremonial, quiet, burnished",
+  "signature_device": "The mountain on the lid of a bronze censer makes a cloud of its own",
   "cliches": [
     "floating smoke curls detached from a bowl"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#34335B",
-    "background_color": "#25243A",
+    "theme_color": "#296369",
+    "background_color": "#F2F1E7",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "96e045112b3230dcf673acea9e054698b0d16d4e54d57d39be9299c1f3ba41f8",
+    "artifact_digest": "db4feee818522a3340d376d83ee37a015f02a9cfa2c7de1794c9d27d660dbdaa",
+    "provenance_digest": "7651f4131f1be78109c3b6e0b6da2c02f2f2b7771391e767c057c02844f77a8f",
+    "files": {
+      "favicon.svg": {
+        "content": "518fe472fab3ea957398903a069138d0ced88439df7cdeeaa4f140da55aa869d",
+        "sha256": "6c8f59a62264a99fc3eb0e77ba6115a1c4b4a8f859730b120da12bba5567511f"
+      },
+      "favicon.ico": {
+        "content": "f7991e461b6356fffeda9a8ea169deba2e9b7d5a2b8aa0b0235c8543ea152046",
+        "sha256": "c0bf7bc2e8131f80cd007565f52a1a192f2da3415ea8c51b089313b27425bd3c"
+      },
+      "apple-touch-icon.png": {
+        "content": "17352d945b950661cc36e5a3a4353bf59adb8c1d3d7b183cc4597363f730ec04",
+        "sha256": "0ccb516939057c3e8929df41c671160aad251f10595e33de1bef5f1087437980"
+      },
+      "icon-192.png": {
+        "content": "1048ec04588e5b2f6eb3b8a32ef45f3be3dc31a788e748a6656d3b641805d9f7",
+        "sha256": "783c285069f923d3d4c5ec0126b9cb812fe2cd9d8b7ae2ebfa228290ae36fc37"
+      },
+      "icon-512.png": {
+        "content": "3694eb940b4dd23d550e183ab935f4ab9361c60f23242af19e66d995c123ba69",
+        "sha256": "ebe629d39053226bfd338194d17fe752d1c0cd60a9e502ce525b346d3c7b01ff"
+      },
+      "icon-512-maskable.png": {
+        "content": "6dbc227a823c7496e4f73f07370993ca58d9a506099e217b251f54e8a8e58f46",
+        "sha256": "5d61608a3098c115e207aa4d0a4b04e8bf2232091c02b44c02dc0a4b2f789e9d"
+      },
+      "site.webmanifest": {
+        "content": "1bd5ad41d25e1faaa5fe7cd6f555c21cf44d83a7bbc323013341f47647f31b48",
+        "sha256": "8ea1e846eaa60fa2f819bd7be53cc6213fb9f89113f2697cf1b0b598ccf4068f"
+      },
+      "favicon-head.html": {
+        "content": "fb23021edf6a7e54280eb94f5a61c04226991fcc0936d6a90c31a39c1728d2b3",
+        "sha256": "d21924e3b0357153cc5b8f528d694b1bad1481bd4e395fca2f6a3fbe38128912"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "A smoking vessel shows first and a mountain with ember openings is discovered second. Color is the weakest axis because the plume recedes on charcoal. A slightly lighter plume on the smallest rung would lift it.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Two looped handles, a footed bowl and a drifting plume read as a smoking urn at 16px.",
+    "distinctiveness": "The lid becomes a mountain range with glowing openings and its peak releases the smoke.",
+    "balance": "Matching handles and a centered foot steady the bowl while the plume drifts left within the ring.",
+    "color": "The orange rim and handles stand out on both grounds, while the lavender plume dims on charcoal.",
+    "scalability": "Bowl, handles, peaked lid and plume keep the same arrangement on every rung.",
+    "craft": "The bowl and plume curves are smooth, though the pointed rim ends protrude slightly behind the handles."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T07:53:57+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "e85a7c3e5de7d7194a9aa82e57ccdf929281146d78ec4d23bcac875862c2f0fc",
+    "ladder_sha256": "86315eb160cb33d4df2ea7b2a9a64017d6ea194b771399cb7e396941c5995516",
+    "targets_sha256": "898b514f44ab2493fec2f7370b4e84cfda6df6fb92b103c9d8138fdafa55b0d3"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "d014d302d8b4809d8abd7250585a2be1aff050958bd42640d9747019a653794b",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

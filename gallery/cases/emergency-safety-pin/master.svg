@@ -1,6 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Emergency safety pin</title><desc>A broad repair pin with a coral coil that dominates the lower turn.</desc>
-  <path d="M774 206 430 748c-57 90-175 115-264 57-88-58-112-177-54-265l342-520" fill="none" stroke="#25243A" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M652 164h218v250H690l-68-102Z" fill="#25243A"/>
-  <path fill="#F05D52" fill-rule="evenodd" d="M158 596c0-119 96-216 216-216s216 97 216 216-97 216-216 216-216-97-216-216Zm116 0a100 100 0 1 0 200 0 100 100 0 0 0-200 0Z"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Caught before it fell</title>
+  <desc>The point of an open safety pin has caught a loose red coat button by one hole.</desc>
+  <defs>
+    <linearGradient id="wire" x1=".7" y1=".1" x2=".2" y2="1">
+      <stop stop-color="#2B517D"/>
+      <stop offset=".4" stop-color="#8AB0C5"/>
+      <stop offset="1" stop-color="#355D7C"/>
+    </linearGradient>
+    <linearGradient id="coat" x2=".2" y2="1">
+      <stop stop-color="#F9472A"/>
+      <stop offset="1" stop-color="#A8183D"/>
+    </linearGradient>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <path d="M825 748H242A126 126 0 1 1 368 622A126 126 0 0 1 116 622C118 573 135 549 166 523L488 293" stroke="url(#wire)" stroke-width="94" fill="none"/>
+    <path d="M701 599L826 608Q885 698 708 711L656 762V841H860Q975 841 975 655Q975 516 855 516H674Z" fill="url(#wire)"/>
+    <path d="M708 701H808Q849 691 849 638Q884 712 811 718H691Z" fill="#24304B"/>
+    <g transform="translate(82 159) scale(.76)">
+      <circle cx="544" cy="331" r="200" fill="#951D32"/>
+      <circle cx="544" cy="297" r="192" fill="url(#coat)"/>
+      <circle cx="544" cy="297" r="153" fill="#941539"/>
+      <circle cx="544" cy="305" r="142" fill="#F55B3D"/>
+      <circle cx="591" cy="245" r="57" fill="#5A1230"/>
+      <circle cx="481" cy="245" r="42" fill="#5A1230"/>
+      <circle cx="598" cy="353" r="42" fill="#5A1230"/>
+      <circle cx="481" cy="353" r="42" fill="#5A1230"/>
+    </g>
+    <path d="M503 322Q719 150 856 111Q746 250 555 388Q472 380 503 322Z" fill="#39779A"/>
+    <path d="M521 338L783 156L541 358Z" fill="#D9E3D7"/>
+  </g>
+  <g data-lod="glyph mark plate">
+    <path d="M855 563Q937 577 924 668M833 752H719M362 730L268 730M134 629A105 105 0 0 1 244 519" stroke="#E7FBFB" stroke-width="32" stroke-linecap="round" fill="none"/>
+  </g>
+  <g data-lod="mark plate">
+    <path d="M359 626Q359 522 249 494L317 442" stroke="#374E66" stroke-width="17" stroke-linecap="round" fill="none"/>
+    <path fill="none" stroke="#FFB574" d="M487 498Q591 499 607 399" stroke-width="8" stroke-linecap="round"/>
+    <path fill="none" transform="translate(82 159) scale(.76)" stroke="#FF916B" d="M384 357A173 173 0 0 1 579 126" stroke-width="22" stroke-linecap="round"/>
+  </g>
 </svg>

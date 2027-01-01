@@ -1,3 +1,4 @@
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
 # IconFlow project brief and deterministic build contract.
 # Relative paths are resolved from this file.
 schema_version = 1
@@ -6,32 +7,33 @@ schema_version = 1
 name = "Forest Familiar"
 master = "master.svg"
 output = "build"
-casebook = "../../casebook"
+casebook = "../../../casebook"
 
 [brief]
-app_intent = "turn a return-home guide into a protective carved companion"
+app_intent = "provide a proofed visual reference for animal-folklore"
 user_job = "guide a small companion home along a remembered trail"
 essence = "return"
-personality = ["watchful", "earthy", "protective"]
+personality = ["protective", "alert", "tender"]
 
 [design]
-palette = ["paper #E7C58E", "ink #202126", "earth #B84C3E"]
+palette = ["#765BB7", "#FFD237", "#F28E38"]
 cliches = ["generic animal head", "fox repeat", "tree badge", "map pin"]
-signature_device = "unequal ear tufts and two broad edge-open wing gouges define a full-body owl"
-device_family = "relief-silhouette"
-device_detail = "a closed horned-owl ink field is carved from both edges while the split tail stays legible"
-concept_lens = "silhouette-first"
+signature_device = "Two owls are learning the same way home and the chick under the wing is copying the tilt of the larger head"
+device_family = "physical-contrast"
+device_detail = "Sharp tufts and two yellow eyes tilt to one side above a second pair peering out of the feathers"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#202126"
-background_color = "#E7C58E"
+theme_color = "#765BB7"
+background_color = "#FFF6DE"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.795
 
 [review]
 status = "pending"

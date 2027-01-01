@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "3e13944d4b201d675e6fd0cfdc9c23f9c6d91b032e7b732117efd26c1a122aa6",
-  "contract_sha256": "ce8b3194152bcf855423cbd849b19af07b493c510c0e1aa5d9c48ab813f54cf8",
+  "source_sha256": "65492ac016efcef97c11c4a4e9377d5a9d7e737df489d5da3f0287407c9b8101",
+  "contract_sha256": "f139c628dee97a2ed460a240fedcd3e755a7de1228c6adc7e242d6e6f8408362",
   "project": "Record Sleeve Dig",
   "user_job": "save an unfamiliar record to revisit after one listening",
   "essence": "discover",
-  "personality": "specific, clear, crafted",
-  "signature_device": "an oversized off-center thumb notch reveals the label without drawing a loose disc",
+  "personality": "nocturnal, bright, curious",
+  "signature_device": "Just one more side before bed. The record eclipses the moon in the sleeve’s round window. Only one house still has a light on",
   "cliches": [
     "music note",
     "headphones",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#7658D8",
+    "theme_color": "#4B78EC",
+    "background_color": "#FFF3DB",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.662
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "15f994c969915075c2bc13ee285884dab87502bcd9efac700e8f6717c31e85ae",
+    "artifact_digest": "573e768a879725960ac21f428f7c23e79deab09aba6d0a8afc18510d5c065665",
+    "provenance_digest": "4c34ea56eec310d7cee5933dcc7b2d66597527005b1e89cc32436a0c1915c62d",
+    "files": {
+      "favicon.svg": {
+        "content": "65492ac016efcef97c11c4a4e9377d5a9d7e737df489d5da3f0287407c9b8101",
+        "sha256": "2590235ff4210f067a5c957081c19f1b81a219ca000d768cdd81cf3e5b1f174d"
+      },
+      "favicon.ico": {
+        "content": "ff255af6a78cf319f6c10692f01815a16480b59ef1e79ab210ecdc4a9b286958",
+        "sha256": "6ae28cfde7343e68c31a006968c8a4caaedd06973b798e813996c97fa82dc347"
+      },
+      "apple-touch-icon.png": {
+        "content": "6ce99db3fe46eb9efbcf725a5b4928c10aee74aba6b9afa48975ac9d02b49c58",
+        "sha256": "47f09dab6f12d0ae92136709502d296d0d908bef7b3ad61afa933fccfc15d8a7"
+      },
+      "icon-192.png": {
+        "content": "2cbaa9a6449f9cf16c0a980587851a49f1cf30d8995c0711356b869e0b82441c",
+        "sha256": "42c7013c67f4783522c034041e104cc43a4f77b1371774e88d93c2c973f80636"
+      },
+      "icon-512.png": {
+        "content": "e8c11ae40654d5602dd56cc5470adc17aa789052f3f0f49a2135e39ab1f75611",
+        "sha256": "86cd6565d79396d2bb1d50a578a46ec531ad536d156c1fd498d7bcc31e5a4ed4"
+      },
+      "icon-512-maskable.png": {
+        "content": "d0c21af82615cf0292c55123fd9aedcfadb851afe3b8f25e94ad8146da62cc68",
+        "sha256": "1d4f20028f87d42d87bb29dc8120c8a9f19c13888a7d36f2876d0e4ebd7f6ac1"
+      },
+      "site.webmanifest": {
+        "content": "5305da4245f95ddcdeddbded5373c82ccff60b9e214d7d5e6e0893e42588f1c6",
+        "sha256": "25b49d6bfbf2f8dced37b8e712ecf1596eb8beb9a2b0f3c42e5da2d2246df930"
+      },
+      "favicon-head.html": {
+        "content": "ccf2661304e2f341ddb58077a2957889ba848beeb9bd8a4c084c65a73acd34be",
+        "sha256": "9f7a2e81eaa9e8f0be49d7d744748dbada76442d3f2e6719a9d5b00799220139"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
-    "craft": 4
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is weakest. Drop the 16px corner fold to sharpen the sleeve and dark vinyl boundary.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px on white and charcoal the blue sleeve, cream cutout, and yellow-labeled disc read with thin dark vinyl.",
+    "distinctiveness": "Its square-and-disc silhouette escapes generic shapes, and larger sizes reveal an eclipsed moon over a lit house and hills.",
+    "balance": "All cues sit inside the grey safe ring without round clipping, riding slightly high in square frames.",
+    "color": "The blue sleeve, cream cutout, yellow label, and lavender rim hold on white and charcoal, softening at the 16px edge.",
+    "scalability": "The same sleeve, cutout, and disc hold from 16px to 512px, dropping landscape and grooves at small sizes.",
+    "craft": "Magnified views show a clean moon void, flush fold joins, smooth concentric grooves, and sharp 16px edges."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T15:01:11+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "3ec2d00a571156d7c3f82056a4aa587202a7d769477b901ca5156b770583e093",
+    "ladder_sha256": "dee12da2e42ccd32f5932f6c43195b4fbab7cad0c136378d5cdb1a37253ad465",
+    "targets_sha256": "67b9e3cba0067ac2ac228491610693de0a766be900152f8f91f64d56a3979939"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "b23316e814550ca8f651d306de68857a56994c862ce79e598638d228f7f6eabe",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

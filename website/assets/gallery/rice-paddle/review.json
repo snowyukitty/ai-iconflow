@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "194484e78caaf55dc4c1d0c006ba1143a245ca69de62a99c19651b47a48c3b1f",
-  "contract_sha256": "1ba7f214756c13d84266fba29350d44d9355b0105a113381763741043e778ca8",
+  "source_sha256": "8fbd91b16f7eee2ef3bf5dbc7f1bd968a2d2667fc37eabd0f5270659e0c82cfb",
+  "contract_sha256": "05bf7b940a52baaae595eec334a7bb87895d5c9c9bfaba1bf8a11fb99b5afc81",
   "project": "Rice Paddle",
   "user_job": "portion rice gently from a common bowl",
   "essence": "serve",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 190-unit rice-grain-shaped opening sits in the broad paddle head.",
+  "personality": "warm, crisp, familiar",
+  "signature_device": "A paddle lifts the toasted crust in one piece as a stray grain slides back towards the rice",
   "cliches": [
     "a rice bowl with steam"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#103936",
+    "background_color": "#103936",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.75
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "779a4d993db4c4b5e713c41a589fc6d04488c8735c01cadb8d61c6b64463994a",
+    "artifact_digest": "efce32af5d73b491bf269f96646f40f6ff94afa49ff9586fc43af64b4df9bdb0",
+    "provenance_digest": "773f029fab651b793b3786db2a0fc3cdbfb5109b4672f995cc05c8dc794651a2",
+    "files": {
+      "favicon.svg": {
+        "content": "8fbd91b16f7eee2ef3bf5dbc7f1bd968a2d2667fc37eabd0f5270659e0c82cfb",
+        "sha256": "2e981f60478c8537c748215f2fbc71eb30d00e2a1ac377ab9d075382131c7dc2"
+      },
+      "favicon.ico": {
+        "content": "513a1b789c37a924b70c921f40c615458a030d6430e09e30a231323b0a45aa2a",
+        "sha256": "e686e62ed75cb9306408bb5ddd0ea3207e755cb3f65fb1cc7fcc9819366dda15"
+      },
+      "apple-touch-icon.png": {
+        "content": "c0d6ef99fc642986d4e6114ad9364cdca430310f8d20c31b585de0214dd5e202",
+        "sha256": "3850ff6d0fa741a5838a8f0e9231ea76d4e441852e711c87a504d85a179d8239"
+      },
+      "icon-192.png": {
+        "content": "dd302365358c35f9d3498621e80d88cbdcadeacb9d31bf6e66a753e9a98bf239",
+        "sha256": "ab9eea3d83ca119b5233c1bdfa09632c0392dfc40bc69596d6ec4c026573d571"
+      },
+      "icon-512.png": {
+        "content": "3b968f6830aca79925092dba711726596bb9e8271425f1b737a9d7f8c5f0f8be",
+        "sha256": "c7664649e3b0cc36f4f5a6ea25f247e10a4a3c700d67a2cb2d1118708118eab5"
+      },
+      "icon-512-maskable.png": {
+        "content": "cd10a3adf70677f4d85e6ea77f28d5533a8e64220a479fa99d2bc1cb70fbcc0d",
+        "sha256": "80b66966f904ac45a5b46965edcd180c86a036578b023fad969f6a6ff22e9871"
+      },
+      "site.webmanifest": {
+        "content": "7f0b95b73d10402c48d600a79c0d51394d834e2417a98b8d5547e06153d99c78",
+        "sha256": "80e7c6e0bf3072d7b27bdc2a4b2aa658e455cc23af4d696dd9df40c230d3d38e"
+      },
+      "favicon-head.html": {
+        "content": "c178e8a837e03c8ae93401138cf322e7f027a539c4d7acd3c08cd5855f7a5d9a",
+        "sha256": "bae73bb71266b4f7dc18e46627c4800fcb35c59914a59b1a9e2a2a2962c26da6"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Distinctiveness is the softest 4 because the visual silhouette keeps only the rice patch inside a square. The decisive change is the bright loaded spoon replacing the old near-black paddle that sank into charcoal.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At native 16 a cream heap sits in an orange spoon on both grounds.",
+    "distinctiveness": "The hooked handle frames a rice mound, and toasted amber grains beneath it are the second discovery.",
+    "balance": "The diagonal spoon fills the tile and its handle tip stays inside the safe circle.",
+    "color": "Orange and cream stand clear of deep green, though the tile edge nearly disappears on charcoal.",
+    "scalability": "Separate grains merge into one cream cap at small sizes while bowl, amber band and handle persist.",
+    "craft": "The bowl rim and handle curve are smooth, but the white neck glint resembles a stray grain."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T01:37:59+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "50770d7cb5980b78537220185c3576b70d07f54453d5a6e5df1b6b5e9c312f55",
+    "ladder_sha256": "62d9a3818301cc06b900d1a233501cb089b6376c3215c208daccff68f328603a",
+    "targets_sha256": "cec0289d482938a9d35f07dfdf9e79cf28e6539da0d3aab2c77865bd87265f19"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "3859ce504b2dbda004e9bbc084761742b56fd8163b6784b400d615be28479102",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

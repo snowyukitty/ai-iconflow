@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comment IconFlow crée des icônes — Du brief au SVG</title>
+  <meta name="description" content="La méthode IconFlow, du brief au SVG sur grille de 1024. Rendus Chromium à 16px et 128px, contrôles, revue notée, receipt lié à la source et coûts.">
+  <meta name="theme-color" content="#191a20">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Comment IconFlow crée des icônes">
+  <meta property="og:description" content="Du brief au SVG, puis à l’épreuve en taille réelle, à la revue notée et au receipt qui identifie la source approuvée. Avec le détail des coûts.">
+  <meta property="og:url" content="https://ai-iconflow.com/fr/how-icons-are-made/">
+  <meta property="og:image" content="https://ai-iconflow.com/assets/marketing/proof-at-16-1200x630.png?v=20260825">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Épreuve IconFlow en taille réelle. À partir d’un SVG modifiable, on obtient les pixels exacts à 16px et un receipt lié à la source.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://ai-iconflow.com/assets/marketing/proof-at-16-1200x630.png?v=20260825">
+  <link rel="canonical" href="https://ai-iconflow.com/fr/how-icons-are-made/">
+  <!-- i18n:alternates -->
+  <link rel="alternate" hreflang="en" href="https://ai-iconflow.com/how-icons-are-made/">
+  <link rel="alternate" hreflang="ja" href="https://ai-iconflow.com/ja/how-icons-are-made/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://ai-iconflow.com/zh-hant/how-icons-are-made/">
+  <link rel="alternate" hreflang="es" href="https://ai-iconflow.com/es/how-icons-are-made/">
+  <link rel="alternate" hreflang="fr" href="https://ai-iconflow.com/fr/how-icons-are-made/">
+  <link rel="alternate" hreflang="x-default" href="https://ai-iconflow.com/how-icons-are-made/">
+  <!-- /i18n:alternates -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="/styles.css?v=20270101g">
+  <link rel="stylesheet" href="/how-icons-are-made/how-icons-are-made.css?v=20270101s">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Comment IconFlow crée des icônes",
+    "description": "La méthode IconFlow part de l’usage, explore plusieurs pistes et produit un SVG modifiable. Suivent le rendu à taille native, les contrôles, la revue notée et le receipt lié à la source. Les coûts sont détaillés.",
+    "url": "https://ai-iconflow.com/fr/how-icons-are-made/",
+    "inLanguage": "fr",
+    "about": {
+      "@id": "https://ai-iconflow.com/fr/#source"
+    },
+    "isPartOf": {
+      "@id": "https://ai-iconflow.com/fr/#website"
+    }
+  }
+</script>
+  <script src="/app.js?v=20270101g" defer></script>
+</head>
+<body class="method-body">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header" data-header>
+  <a class="brand" href="/fr/" aria-label="Accueil d’IconFlow">
+   <img src="/assets/iconflow-mark.svg" width="34" height="34" alt="">
+   <span>IconFlow</span></a>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" data-menu data-label-open="Ouvrir le menu" data-label-close="Fermer le menu">
+   <span class="sr-only">Afficher ou masquer le menu</span> <span></span><span></span></button>
+  <nav id="site-nav" class="site-nav" aria-label="Navigation principale"><a href="/xray/">Rayons X à 16px</a><a href="/forge/">Forge d’icônes</a><a href="/emotes/">Emotes</a><a href="/fr/getting-started/">Démarrer</a><a href="/fr/gallery/">Galerie</a><a href="/fr/how-icons-are-made/" aria-current="page">Méthode</a><a href="https://github.com/snowyukitty/ai-iconflow" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    <!-- i18n:switch --><nav class="lang-switch" data-lang-switch aria-label="Langue"><details class="lang-menu"><summary translate="no" aria-label="Français, Langue, Language"><span class="language-globe" aria-hidden="true"></span>Français</summary><div class="lang-list"><a lang="en" hreflang="en" translate="no" data-home="/" href="/how-icons-are-made/">English</a><a lang="ja" hreflang="ja" translate="no" data-home="/ja/" href="/ja/how-icons-are-made/">日本語</a><a lang="zh-Hant" hreflang="zh-Hant" translate="no" data-home="/zh-hant/" href="/zh-hant/how-icons-are-made/">中文</a><a lang="es" hreflang="es" translate="no" data-home="/es/" href="/es/how-icons-are-made/">Español</a><a lang="fr" hreflang="fr" translate="no" data-home="/fr/" href="/fr/how-icons-are-made/" aria-current="true">Français</a></div></details></nav><!-- /i18n:switch -->
+  </header>
+  <nav class="page-nav section-shell" aria-label="Sur cette page"><a href="#pipeline">Étapes</a><a href="#brief">Brief</a><a href="#svg">SVG</a><a href="#check">Contrôles</a><a href="#review">Revue</a><a href="#cost">Coût</a></nav>
+
+  <main id="main">
+  <section class="method-hero section-shell">
+   <div class="method-hero-copy reveal">
+    <p class="eyebrow"><span class="status-dot"></span> Méthode · la fabrication</p>
+    <h1>Comment IconFlow<br>crée des <em>icônes.</em></h1>
+    <p>Ici, un prompt ne suffit pas. Il faut un brief pour le produit, plusieurs idées à départager et un SVG modifiable sur une grille de 1024. On examine les rendus exacts aux tailles d’usage. Après un contrôle automatique vient la revue, notée par la personne ou l’agent qui dessine. Le receipt (fiche de validation) lie l’approbation à la source exacte. À chaque étape, les vraies pièces du dossier accompagnent l’explication.</p>
+    <ul class="hero-contract" aria-label="Nos engagements">
+     <li>Tous les fichiers présentés sont dans le dépôt</li>
+     <li>Les épreuves de 16px s’affichent à 16px</li>
+     <li>Aucun soutien des éditeurs n’est sous-entendu</li>
+    </ul>
+   </div>
+
+   <div class="specimen-card reveal" aria-label="L’emblème d’IconFlow comme exemple pratique">
+    <div class="specimen-topline"><span>Exemple · Petal Haypile</span><strong>emblème actuel</strong></div>
+    <div class="specimen-stage">
+     <figure>
+      <img src="/assets/iconflow-mark.svg" width="128" height="128" alt="Emblème d’IconFlow tiré de son SVG modifiable. Un pika aux petites oreilles rapporte trois pétales à sa réserve de foin.">
+      <figcaption>master.svg · rendu du navigateur</figcaption>
+     </figure>
+     <figure>
+      <div class="specimen-native">
+       <img src="/assets/proof/icon-128.png?v=petal" width="128" height="128" alt="Rendu exact de l’emblème d’IconFlow en 128 × 128 pixels">
+       <img src="/assets/proof/icon-16.png?v=petal" width="16" height="16" alt="Rendu exact de l’emblème d’IconFlow en 16 × 16 pixels, à taille réelle">
+       <img class="zoom-16" src="/assets/proof/icon-16.png?v=petal" width="16" height="16" alt="Le même rendu de 16 pixels agrandi cinq fois, sans lisser les pixels">
+      </div>
+      <figcaption>128px réels · 16px réels · 16px agrandis</figcaption>
+     </figure>
+    </div>
+    <div class="specimen-receipt" aria-label="Le receipt en bref">
+     <div><span>check</span><strong>0 avertissement</strong></div>
+     <div><span>review</span><strong>6 critères ≥ 4/5</strong></div>
+     <div><span>ship</span><strong>23 fichiers</strong></div>
+    </div>
+   </div>
+  </section>
+
+  <section id="pipeline" class="pipeline-section section-shell">
+   <div class="pipeline-heading reveal">
+    <p class="section-kicker">Le travail pas à pas</p>
+    <h2>Neuf étapes.<br><span>Deux font appel au jugement.</span></h2>
+    <p>Chaque étape laisse une trace. Vous retrouverez le brief, les croquis, le SVG, la liste des avertissements, les PNG, le receipt, les fichiers générés et l’étude de cas. Choisissez une étape pour en savoir plus.</p>
+   </div>
+   <ol class="pipeline reveal" aria-label="Étapes d’IconFlow">
+    <li><a href="#brief"><strong>Brief</strong><small>Usage, essence, clichés, cibles</small></a></li>
+    <li><a href="#diverge"><strong>Exploration</strong><small>Au moins 4 pistes, tri des clichés, un trait distinctif</small></a></li>
+    <li><a href="#svg"><strong>SVG</strong><small>Géométrie modifiable sur la grille de 1024</small></a></li>
+    <li><a href="#check"><strong>Contrôle</strong><small>Sécurité, grille, traits, contraste, recadrage</small></a></li>
+    <li><a href="#check"><strong>Rendu</strong><small>Pixels exacts de Chromium à 16 et 128px</small></a></li>
+    <li><a class="is-human" href="#review"><strong>Revue</strong><small>Six critères visuels évalués par une personne ou un agent</small></a></li>
+    <li><a href="#review"><strong>Receipt</strong><small>Validation liée à l’empreinte de la source</small></a></li>
+    <li><a href="#review"><strong>Livraison</strong><small>Tous les fichiers bloqués au moindre échec</small></a></li>
+    <li><a class="is-human" href="#review"><strong>Bilan</strong><small>Étude de cas et enseignements</small></a></li>
+   </ol>
+   <p class="pipeline-legend"><span>étape technique</span><span class="legend-human">jugement graphique</span></p>
+  </section>
+
+  <section id="brief" class="method-section section-shell">
+   <div class="method-heading reveal">
+    <p class="section-kicker">Étape 01 · Brief</p>
+    <h2>Au départ,<br><span>que veut-on faire ?</span></h2>
+    <p>« Fais-moi une icône de messagerie » donne peu de prise au dessin. Le brief d’IconFlow consigne ce que la personne qui utilise le produit cherche à accomplir.</p>
+   </div>
+   <div class="method-columns">
+    <div class="method-prose reveal">
+     <h3>D’abord, l’usage</h3>
+     <p>Avant le premier croquis, le guide pose cinq questions. De quel type d’icône s’agit-il (application, favicon, zone de notification) ? Quel mot la résume ? Quelle couleur porte la marque ? Quel caractère lui donner ? Où la verra-t-on en petit ? Les études de cas nous ont appris à <em>choisir l’action qui compte pour la personne qui utilise le produit</em>. « Guider », « décider », « comparer » et « repérer » donnent plus de prise au dessin que « jeu », « conférence » ou « voyage », qui appellent les clichés.</p>
+     <h3>Puis un objet concret</h3>
+     <p>La précision donne du caractère. Les meilleurs dessins du recueil <em>incarnent</em> un objet précis qu’on reconnaît à sa seule silhouette noire. On y trouve une étiquette de prix, une pierre taillée, une carte pliée ou un maneki-neko. Le guide cite l’initiale sur fond dégradé comme le cas le plus fréquent d’icône créée par IA qui paraît soignée et s’oublie aussitôt.</p>
+     <p>Quand un produit touche à la vie privée, le brief se résume à un verbe neutre. L’étude publique conserve les preuves visuelles et omet la catégorie du produit, les noms des dépôts et les chemins locaux.</p>
+     <ul class="doc-links" aria-label="À lire aussi">
+      <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/DESIGN_PLAYBOOK.md">docs/DESIGN_PLAYBOOK.md</a></li>
+      <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/LEARNINGS.md">docs/LEARNINGS.md</a></li>
+     </ul>
+    </div>
+    <aside class="panel reveal is-side" aria-label="Dans le brief">
+     <div class="panel-head"><span>iconflow.toml · [brief] + [design] + [build]</span><span>portable</span></div>
+     <dl>
+      <div><dt>Tâche à accomplir</dt><dd>Ce qu’une personne cherche à accomplir. Dans un projet de la série Theme Worlds, il s’agissait de « donner au fil du temps une forme concrète à un petit rituel partagé ».</dd></div>
+      <div><dt>Idée clé</dt><dd>Un seul mot pour trancher. « Ensemble » pour Keepsake Knot. « Rassembler » pour l’emblème Petal Haypile.</dd></div>
+      <div><dt>Personnalité</dt><dd>Deux ou trois traits qui se répondent, par exemple « chaleureux, tactile, affirmé ».</dd></div>
+      <div><dt>Clichés à éviter</dt><dd>Notez les symboles qui viennent trop vite à l’esprit pour mieux les écarter. Un cœur, une bulle de dialogue, des anneaux entrelacés.</dd></div>
+      <div><dt>Hypothèse de départ</dt><dd>Le geste qui donnera au dessin son caractère. Formulez-le avant de dessiner et vérifiez-le une fois le dessin terminé.</dd></div>
+      <div><dt>Cibles</dt><dd>Uniquement les supports qui existent, comme le Web, la PWA, l’application de bureau ou la zone de notification. Le receipt sera ensuite lié à cet ensemble précis.</dd></div>
+     </dl>
+    </aside>
+   </div>
+  </section>
+
+  <section id="diverge" class="method-section is-alt">
+   <div class="section-shell">
+    <div class="method-heading reveal">
+     <p class="section-kicker">Étape 02 · Exploration</p>
+     <h2>Quatre pistes,<br><span>puis un trait distinctif.</span></h2>
+     <p>Beaucoup d’icônes dessinées par IA se ressemblent parce que le travail s’arrête à la première idée. Avec IconFlow, cette étape est obligatoire et chaque piste doit faire ses preuves.</p>
+    </div>
+    <div class="method-columns">
+     <div class="method-prose reveal">
+      <h3>Changer de point de vue</h3>
+      <p>Pour un même brief, le graphiste ou l’agent imagine au moins quatre pistes en changeant d’angle. Il peut partir de l’objet, d’une métaphore, de l’action principale, d’une lettre <em>intégrée</em> à l’objet, d’un système abstrait ou d’une seconde lecture dans les vides. Deux idées de même silhouette comptent pour une seule piste.</p>
+      <h3>Écarter les clichés</h3>
+      <p>Un tableau recense, par type de produit, les symboles trop fréquents et des pistes à explorer. Si votre idée figure dans la colonne des clichés à éviter, poursuivez la recherche. Pour évoquer l’IA, le guide écarte aussi les cerveaux, les robots, les étincelles, les baguettes, les réseaux de neurones et le dégradé bleu-violet habituel.</p>
+      <h3>Choisir un trait distinctif et le mettre à l’épreuve</h3>
+      <p>Retenez un seul trait distinctif. Ce peut être une double lecture, une géométrie singulière, une lettre intégrée au motif, un cadrage inattendu, un duo de couleurs ou un accent. Avant les finitions, passez quatre tests. <strong>Nommez l’objet</strong> à 128px puis à 16px, avec un nom concret. Examinez <strong>la silhouette</strong> sans couleurs. Sous <strong>le masque</strong>, l’essentiel doit tenir dans le cercle central dont le rayon vaut 40 % du côté. Enfin, <strong>alignez l’icône</strong> avec huit favicons concurrents. Comparez les finalistes côte à côte avec <code>iconflow compare</code>. Jugez-les sur leur forme, même si les couleurs à 128px vous séduisent.</p>
+      <ul class="doc-links" aria-label="À lire aussi">
+       <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/CONCEPTING.md">docs/CONCEPTING.md</a></li>
+      </ul>
+     </div>
+     <div class="reveal is-side">
+      <figure class="figure-wide">
+       <div class="figure-art"><img src="/assets/concept-bake.png?v=petal" width="1346" height="682" alt="Planche IconFlow comparant trois pistes à leurs tailles natives et en silhouette" loading="lazy"></div>
+       <figcaption><strong>Une vraie planche de comparaison.</strong> Les trois finalistes à taille réelle et en silhouette. Sans la couleur, on remarque vite une forme trop banale.</figcaption>
+      </figure>
+      <div class="figure-strip">
+       <figure>
+        <div class="figure-art"><img class="is-svg" src="/assets/worlds/keepsake-knot.svg" width="128" height="128" alt="Icône Keepsake Knot. Deux rubans inégaux, l’un bleu canard et l’autre corail, s’entrelacent autour d’une ouverture décentrée." loading="lazy"></div>
+        <figcaption><strong>Keepsake Knot en août.</strong> « Deux rubans de largeurs différentes entourent une ouverture décentrée. » Leur croisement évoquait un bouton de mise en marche. Ce premier dessin a été écarté. <a href="/fr/gallery/#case-keepsake-knot">Voir le nouveau nœud.</a></figcaption>
+        <p class="figure-links"><a href="/assets/worlds/keepsake-knot.svg">Source SVG</a><a href="/assets/worlds/keepsake-knot-review.json">Receipt JSON</a></p>
+       </figure>
+       <figure>
+        <div class="figure-art"><div class="native-row"><img src="/assets/worlds/keepsake-knot-128.png" width="128" height="128" alt="Rendu exact de Keepsake Knot à 128 pixels" loading="lazy"><img src="/assets/worlds/keepsake-knot-16.png" width="16" height="16" alt="Rendu exact de Keepsake Knot à 16 pixels, affiché à taille réelle" loading="lazy"></div></div>
+        <figcaption><strong>À 16px, les deux rubans restent lisibles.</strong> Le petit carré montre le PNG de 16px à taille native, un pixel pour un pixel.</figcaption>
+       </figure>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section id="svg" class="method-section section-shell">
+   <div class="method-heading reveal">
+    <p class="section-kicker">Étape 03 · SVG</p>
+    <h2>Un fil de fer courbé.<br><span>Une chaussette perdue.</span></h2>
+    <p>Un seul trait bleu dessine le cintre. Une chaussette rouge coupe la barre du bas. Retirez-la, le cintre reste reconnaissable. Mais soudain, toute la lessive est rangée.</p>
+   </div>
+   <div class="method-columns">
+    <div class="method-prose reveal">
+     <h3>Commencez par le crochet</h3>
+     <p>Sur la grille de 1024 unités, il en faut 64 pour faire un pixel à 16px. Laissez au crochet la place de rester ouvert. Sur fond sombre, le liseré clair du premier essai bouchait l’ouverture. On a élargi la courbe et gardé un seul trait bleu. Vérifiez aussi l’icône dans le cercle de sécurité des icônes adaptatives.</p>
+     <h3>Changez de lessive</h3>
+     <p>Lancez <code>iconflow new line-mark</code>. Dans le SVG, repérez <code>sock</code> et redessinez son tracé en forme de moufle. Le même tracé dessine le tissu et sa bordure claire. Déplacez le poignet en conséquence. Modifiez le titre et la description, puis examinez le crochet sur fond clair et sombre.</p>
+     <p>Chaque modèle a son petit brief. <code>Job</code> décrit ce que fait la personne qui utilise le produit. <code>Keep</code> indique ce qui doit rester lisible à 16px. <code>Swap</code> désigne la partie à redessiner. Choisissez un sujet adapté à votre produit et faites passer le nouveau dessin en revue.</p>
+     <h3>Comparer un même sujet</h3>
+     <p>Dans Emoji Matrix, chaque sujet se décline dans les vingt styles. Suivez une ligne pour voir ce que devient le même geste en pixels, en verre ou à l’encre.</p>
+     <ul class="doc-links" aria-label="À lire aussi">
+      <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/STYLE_CATALOG.md">docs/STYLE_CATALOG.md</a></li>
+      <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/SVG_TECHNIQUES.md">docs/SVG_TECHNIQUES.md</a></li>
+      <li><a href="/gallery/social-signals/">/gallery/social-signals/</a></li>
+      <li><a href="/gallery/emoji-matrix/all/">/gallery/emoji-matrix/all/</a></li>
+     </ul>
+    </div>
+    <div class="reveal is-side">
+     <figure class="figure-wide starter-preview">
+      <fieldset>
+       <legend>Choisir un modèle</legend>
+       <div class="starter-grid" data-i18n="skip">
+        <!-- starters:begin -->
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-flat-geometric" name="starter" value="flat-geometric">
+         <label for="starter-flat-geometric"><img src="/assets/styles/flat-geometric.svg?v=e6d3d4f88849" alt="flat-geometric" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/flat-geometric.svg?v=e6d3d4f88849" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>flat-geometric</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/flat-geometric-16.png?v=ebdb02503981" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/flat-geometric-16.png?v=ebdb02503981" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-gradient-glow" name="starter" value="gradient-glow">
+         <label for="starter-gradient-glow"><img src="/assets/styles/gradient-glow.svg?v=a8efb28a3e33" alt="gradient-glow" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/gradient-glow.svg?v=a8efb28a3e33" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>gradient-glow</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/gradient-glow-16.png?v=53fb763a313f" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/gradient-glow-16.png?v=53fb763a313f" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-line-mark" name="starter" value="line-mark" checked>
+         <label for="starter-line-mark"><img src="/assets/styles/line-mark.svg?v=81b008ffbf0d" alt="line-mark" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/line-mark.svg?v=81b008ffbf0d" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>line-mark</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/line-mark-16.png?v=d6d5914b60eb" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/line-mark-16.png?v=d6d5914b60eb" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-mascot" name="starter" value="mascot">
+         <label for="starter-mascot"><img src="/assets/styles/mascot.svg?v=290690a9ce17" alt="mascot" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/mascot.svg?v=290690a9ce17" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>mascot</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/mascot-16.png?v=499d13e87424" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/mascot-16.png?v=499d13e87424" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-duotone-cut" name="starter" value="duotone-cut">
+         <label for="starter-duotone-cut"><img src="/assets/styles/duotone-cut.svg?v=21774e8eda7f" alt="duotone-cut" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/duotone-cut.svg?v=21774e8eda7f" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>duotone-cut</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/duotone-cut-16.png?v=37975987f085" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/duotone-cut-16.png?v=37975987f085" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-stencil-cut" name="starter" value="stencil-cut">
+         <label for="starter-stencil-cut"><img src="/assets/styles/stencil-cut.svg?v=9b375a8e5963" alt="stencil-cut" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/stencil-cut.svg?v=9b375a8e5963" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>stencil-cut</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/stencil-cut-16.png?v=e966b67ebe71" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/stencil-cut-16.png?v=e966b67ebe71" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-pixel-grid" name="starter" value="pixel-grid">
+         <label for="starter-pixel-grid"><img src="/assets/styles/pixel-grid.svg?v=3d8c0e971548" alt="pixel-grid" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/pixel-grid.svg?v=3d8c0e971548" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>pixel-grid</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/pixel-grid-16.png?v=23b24b605792" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/pixel-grid-16.png?v=23b24b605792" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-isometric" name="starter" value="isometric">
+         <label for="starter-isometric"><img src="/assets/styles/isometric.svg?v=cb18eeb80a34" alt="isometric" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/isometric.svg?v=cb18eeb80a34" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>isometric</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/isometric-16.png?v=344f189cb19d" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/isometric-16.png?v=344f189cb19d" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-cut-paper" name="starter" value="cut-paper">
+         <label for="starter-cut-paper"><img src="/assets/styles/cut-paper.svg?v=34413325ff3c" alt="cut-paper" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/cut-paper.svg?v=34413325ff3c" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>cut-paper</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/cut-paper-16.png?v=72a2c9f0278a" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/cut-paper-16.png?v=72a2c9f0278a" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-enamel-pin" name="starter" value="enamel-pin">
+         <label for="starter-enamel-pin"><img src="/assets/styles/enamel-pin.svg?v=c3a266be2d97" alt="enamel-pin" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/enamel-pin.svg?v=c3a266be2d97" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>enamel-pin</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/enamel-pin-16.png?v=46856af6b833" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/enamel-pin-16.png?v=46856af6b833" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-blueprint" name="starter" value="blueprint">
+         <label for="starter-blueprint"><img src="/assets/styles/blueprint.svg?v=bf4e2d5e5bb1" alt="blueprint" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/blueprint.svg?v=bf4e2d5e5bb1" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>blueprint</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/blueprint-16.png?v=0ebab5c91670" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/blueprint-16.png?v=0ebab5c91670" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-stained-glass" name="starter" value="stained-glass">
+         <label for="starter-stained-glass"><img src="/assets/styles/stained-glass.svg?v=a9c5116f3b15" alt="stained-glass" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/stained-glass.svg?v=a9c5116f3b15" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>stained-glass</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/stained-glass-16.png?v=1f013f70a1ce" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/stained-glass-16.png?v=1f013f70a1ce" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-risograph" name="starter" value="risograph">
+         <label for="starter-risograph"><img src="/assets/styles/risograph.svg?v=ee5d5245623f" alt="risograph" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/risograph.svg?v=ee5d5245623f" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>risograph</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/risograph-16.png?v=de2b12ecb11d" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/risograph-16.png?v=de2b12ecb11d" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-clay" name="starter" value="clay">
+         <label for="starter-clay"><img src="/assets/styles/clay.svg?v=fe6dc1b9ade3" alt="clay" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/clay.svg?v=fe6dc1b9ade3" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>clay</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/clay-16.png?v=eab6057287b0" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/clay-16.png?v=eab6057287b0" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-cel-shaded" name="starter" value="cel-shaded">
+         <label for="starter-cel-shaded"><img src="/assets/styles/cel-shaded.svg?v=712ae4c37f7f" alt="cel-shaded" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/cel-shaded.svg?v=712ae4c37f7f" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>cel-shaded</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/cel-shaded-16.png?v=996fa89956ea" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/cel-shaded-16.png?v=996fa89956ea" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-chrome" name="starter" value="chrome">
+         <label for="starter-chrome"><img src="/assets/styles/chrome.svg?v=092c42193349" alt="chrome" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/chrome.svg?v=092c42193349" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>chrome</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/chrome-16.png?v=46cae1dea2b2" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/chrome-16.png?v=46cae1dea2b2" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-ink-brush" name="starter" value="ink-brush">
+         <label for="starter-ink-brush"><img src="/assets/styles/ink-brush.svg?v=12b93b99f438" alt="ink-brush" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/ink-brush.svg?v=12b93b99f438" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>ink-brush</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/ink-brush-16.png?v=fe67e52317a1" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/ink-brush-16.png?v=fe67e52317a1" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-woodcut" name="starter" value="woodcut">
+         <label for="starter-woodcut"><img src="/assets/styles/woodcut.svg?v=9d1f574a825a" alt="woodcut" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/woodcut.svg?v=9d1f574a825a" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>woodcut</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/woodcut-16.png?v=fe3e17b4f62e" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/woodcut-16.png?v=fe3e17b4f62e" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-glass-stack" name="starter" value="glass-stack">
+         <label for="starter-glass-stack"><img src="/assets/styles/glass-stack.svg?v=1e4a3127bba1" alt="glass-stack" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/glass-stack.svg?v=1e4a3127bba1" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>glass-stack</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/glass-stack-16.png?v=ce7efacfd148" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/glass-stack-16.png?v=ce7efacfd148" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-woven" name="starter" value="woven">
+         <label for="starter-woven"><img src="/assets/styles/woven.svg?v=777fc69c3094" alt="woven" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/woven.svg?v=777fc69c3094" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>woven</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/woven-16.png?v=075ff73046f3" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/woven-16.png?v=075ff73046f3" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <!-- starters:end -->
+       </div>
+      </fieldset>
+      <figcaption>Les deux petites images montrent le même fichier de 16px sur blanc et sur gris anthracite. Ces dessins donnent un aperçu de la prochaine version sur PyPI.</figcaption>
+      <a class="starter-sheet" href="/assets/style-gallery.png?v=a076fa45f72e">Ouvrir la planche complète</a>
+     </figure>
+    </div>
+   </div>
+  </section>
+
+  <section id="check" class="method-section is-alt">
+   <div class="section-shell">
+    <div class="method-heading reveal">
+     <p class="section-kicker">Étapes 04 et 05 · Contrôle et rendu</p>
+     <h2>Pixels exacts,<br><span>contrôles automatiques.</span></h2>
+     <p>IconFlow produit les images avec une version fixe de Chromium fournie par Playwright, puis soumet le résultat à une série précise de contrôles.</p>
+    </div>
+    <div class="method-columns">
+     <div class="method-prose reveal">
+      <h3>Le rendu est isolé et reproductible</h3>
+      <p>Le moteur traite tout SVG comme une entrée non fiable. Chromium fonctionne sans réseau, sans service workers et sans JavaScript de page. Le contenu actif ou animé est retiré ou figé. L’espace sRGB, les paramètres régionaux et le fuseau horaire sont fixes. Les limites sont de 4 Mio, 50 000 éléments et 128 niveaux d’imbrication. Les déclarations de DTD et d’entités sont refusées. Les PNG de 16px et 128px présentés ici sortent directement du moteur à ces tailles.</p>
+      <h3>Ce que vérifie <code>check</code></h3>
+      <ul>
+       <li><strong>Sécurité du SVG.</strong> Éléments script, iframe, object, embed, audio, vidéo et animation, gestionnaires d’événements, références externes <code>href</code> et <code>src</code>, CSS <code>url()</code> et <code>@import</code>.</li>
+       <li><strong>Grille.</strong> Absence de <code>viewBox</code> ou cadre non carré.</li>
+       <li><strong>Épaisseur minimale.</strong> Tout trait d’épaisseur inférieure à 2,3 % de la largeur du viewBox.</li>
+       <li><strong>Surface à 16px.</strong> En dessous de 6 % du canevas, le motif est trop petit. Un carré aux coins opaques perdra ses angles au recadrage circulaire.</li>
+       <li><strong>Contraste.</strong> Écart de luminance sur fond blanc et sombre à 16px, puis sur gris moyen à 32px.</li>
+       <li><strong>Masque.</strong> Plus de 8 % des détails détectés hors du cercle de sécurité sur l’icône masquable de 512px. Le rayon du cercle vaut 40 % du côté.</li>
+       <li><strong>Singularité, à titre indicatif.</strong> Des glyphes <code><text></code> non vectorisés révèlent souvent un monogramme simplement saisi au clavier. Leur rendu dépend des polices installées sur la machine qui produit les fichiers.</li>
+      </ul>
+      <p>Avec <code>--tray-svg tray.svg</code>, <code>check</code> et <code>review</code> examinent aussi le modèle de la zone de notification. Un avis signale les modèles macOS qui ont perdu tous les traits du motif en couleur. Ce contrôle porte sur une variante liée au dessin principal. Il reste donc en dehors de <code>check</code> par défaut et ne bloque jamais <code>ship</code>.</p>
+      <h3>Silhouette et ressemblance ont chacune leur épreuve</h3>
+      <p>Chaque étude comprend aussi une silhouette visuelle de 128px pour juger du caractère du dessin sans sa couleur. Pour les 400 cases de la matrice, le rapport de ressemblance ajoute aux empreintes des PNG deux empreintes de différence sur 64 bits pour l’alpha et la luminance. Une paire est à haut risque si la somme des distances de Hamming ne dépasse pas 12 pour un même sens ou 6 pour deux sens différents. Un doublon exact bloque l’intégration. Selon le script, cette distance oriente l’examen visuel et ne constitue pas une note d’admission.</p>
+      <ul class="doc-links" aria-label="À lire aussi">
+       <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/iconflow/qa.py">iconflow/qa.py</a></li>
+       <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/WORKFLOW.md">docs/WORKFLOW.md</a></li>
+      </ul>
+     </div>
+     <div class="reveal is-side">
+      <div class="figure-strip">
+       <figure>
+        <div class="figure-art"><div class="native-row"><img src="/assets/worlds/catnap-focus-128.png" width="128" height="128" alt="Rendu exact à 128 pixels du chat endormi en boule de Catnap Focus" loading="lazy"><img src="/assets/worlds/catnap-focus-16.png" width="16" height="16" alt="Rendu exact de Catnap Focus à 16 pixels, affiché à taille réelle" loading="lazy"></div></div>
+        <figcaption><strong>Rendus exacts.</strong> Catnap Focus à 128px et 16px, directement depuis la version de Chromium retenue.</figcaption>
+       </figure>
+       <figure>
+        <div class="figure-art"><img src="/assets/worlds/catnap-focus-silhouette-128.png" width="128" height="128" alt="Silhouette de Catnap Focus sans couleur. On reconnaît encore le chat en boule." loading="lazy"></div>
+        <figcaption><strong>Épreuve de la silhouette.</strong> L’objet doit rester identifiable sans sa couleur. Cette bande sert à évaluer la singularité du dessin.</figcaption>
+       </figure>
+      </div>
+      <div class="panel">
+       <div class="panel-head"><span>terminal</span><span>contrôle sans avertissement</span></div>
+       <pre><code>$ python -m iconflow check master.svg
+OK — no automated warnings. Still do the visual review.</code></pre>
+       <p class="panel-note">Un avertissement demande une correction de la source. Laissez en place les protections du moteur. <code>ship</code> refuse les receipts enregistrés avec des avertissements.</p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section id="review" class="method-section section-shell">
+   <div class="method-heading reveal">
+    <p class="section-kicker">Étapes 06 à 09 · Revue, receipt, livraison et bilan</p>
+    <h2>Observez les pixels.<br><span>Gardez le receipt.</span></h2>
+    <p>Les contrôles automatiques repèrent les risques techniques. La valeur du dessin se juge à l’œil sur les pixels réels. Le receipt en garde la trace et le moteur le vérifie avant de produire les fichiers.</p>
+   </div>
+   <div class="method-columns">
+    <div class="method-prose reveal">
+     <h3>Revue visuelle</h3>
+     <p>Une personne ou un agent de conception ouvre les fichiers et note ce qu’il voit. Commencez à 16px sur fond clair et foncé. Vérifiez la silhouette, la grille de pixels, les masques et chaque cible sur la planche, puis dans Review Lab ou sur les épreuves exportées. Notez de 1 à 5 la lisibilité, la singularité, l’équilibre, le contraste, le changement d’échelle et la qualité d’exécution. Justifiez chaque note. Une forme banale plafonne à 3 en singularité. Il faut au moins 4 pour chaque critère avant de livrer.</p>
+     <h3>Écarter et reprendre fait partie du travail</h3>
+     <p>Montrez les petits formats sans légende à quelqu’un qui les découvre. Demandez ce que représente chacun et lesquels se ressemblent. Passez aux grands formats, puis dévoilez les noms et les premiers essais. Sous 4, corrigez le défaut principal et refaites le rendu. Si le problème persiste après deux retouches, changez d’idée. La première galerie a retenu 100 propositions sur 111.</p>
+     <h3>Un receipt lié à la source et vérifié avant livraison</h3>
+     <p>Le receipt exporté contient une empreinte <code>source_sha256</code> du SVG exact et une valeur <code>contract_sha256</code> qui lie le projet, les cibles, les couleurs, le rayon Electron, le jeu de couleurs, le mode de la zone de notification et l’empreinte du dessin associé. <code>iconflow ship</code> vérifie les deux valeurs, exige une liste d’avertissements vide, <code>status: ready</code> et six notes d’au moins 4, puis relance les contrôles avant d’écrire le premier fichier. Toute modification du contenu du SVG rend le receipt caduc. Seules les fins de ligne sont ignorées.</p>
+     <h3>Les leçons du recueil</h3>
+     <p>Avec <code>iconflow case new</code>, consignez les notes initiales et finales, le cliché évité, le détail qui signe le dessin et une leçon pour le prochain projet. <code>case stats</code> met en évidence les problèmes récurrents. Lisez les leçons de <code>docs/LEARNINGS.md</code> avant le prochain brief.</p>
+     <ul class="doc-links" aria-label="À lire aussi">
+      <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/REVIEW_CHECKLIST.md">docs/REVIEW_CHECKLIST.md</a></li>
+      <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/LEARNINGS.md">docs/LEARNINGS.md</a></li>
+      <li><a href="/fr/gallery/">/gallery/ · 100 études retenues</a></li>
+     </ul>
+    </div>
+    <div class="reveal is-side">
+     <div class="panel">
+      <div class="panel-head"><span>keepsake-knot-review.json</span><span>Extrait d’août</span></div>
+      <pre><code>"source_sha256": "f27c303a…0aaf305",
+"contract_sha256": "14d5aeb4…261de76",
+"user_job": "keep a small shared ritual
+             tangible over time",
+"essence": "together",
+"signature_device": "two unequal bands
+             share one offset opening",
+"cliches": ["heart", "chat bubble",
+            "linked circles"],
+"warnings": [],
+"scores": {"legibility": 4,
+  "distinctiveness": 4, "balance": 4,
+  "color": 5, "scalability": 4, "craft": 4},
+"notes": "Pass 1 rejected the power-sign
+  reading. …",
+"status": "ready"</code></pre>
+      <p class="panel-note">Le fichier complet <a href="/assets/worlds/keepsake-knot-review.json">keepsake-knot-review.json</a> est public. L’empreinte qu’il contient correspond à <a href="/assets/worlds/keepsake-knot.svg">keepsake-knot.svg</a>. Les tests revérifient cette correspondance à chaque construction du site.</p>
+     </div>
+     <div class="panel">
+      <div class="panel-head"><span>ce que vérifie ship</span><span>avant la première écriture</span></div>
+      <ol>
+       <li>Le schéma du receipt et l’empreinte SHA-256 complète du SVG actuel.</li>
+       <li>L’empreinte du contrat couvre le projet, les cibles exactes, les couleurs, le rayon, le jeu de couleurs, le mode et l’empreinte de la source pour la zone de notification.</li>
+       <li>Une liste d’avertissements vide et <code>status: ready</code>.</li>
+       <li>Les six critères renseignés et notés au moins 4.</li>
+       <li>Un second contrôle automatique de la source au moment de livrer.</li>
+      </ol>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <section id="vector-vs-raster" class="method-section is-alt">
+   <div class="section-shell">
+    <div class="method-heading reveal">
+     <p class="section-kicker">Ce qui change</p>
+     <h2>L’IA dessine en vectoriel.<br><span>Le fichier reste modifiable.</span></h2>
+     <p>Dans les deux cas, une IA peut intervenir. Le type de fichier, les écueils et les preuves qui restent diffèrent.</p>
+    </div>
+    <div class="compare-table reveal">
+     <table>
+      <thead><tr><th scope="col">Question</th><th scope="col">Générateur d’images matricielles à partir de texte</th><th scope="col">Dessin vectoriel par IA avec IconFlow</th></tr></thead>
+      <tbody>
+       <tr><th scope="row">Quelle est la source ?</th><td>Une image matricielle produite par un modèle. Le texte de départ reste distinct du fichier.</td><td class="is-us">Un SVG modifiable sur une grille de 1024, avec des groupes nommés par fonction si la variante pour la zone de notification l’exige. Le dessin est dans le fichier.</td></tr>
+       <tr><th scope="row">Peut-on changer un seul détail ?</th><td>On relance la génération. Une petite retouche peut modifier toute l’image.</td><td class="is-us">On déplace un point, élargit un espace ou recolore un ruban, puis on refait les fichiers de chaque cible.</td></tr>
+       <tr><th scope="row">Que voit-on à 16px ?</th><td>L’image est réduite après coup. Les détails risquent de se confondre ou de devenir du bruit.</td><td class="is-us">On tient compte des pixels disponibles dès le départ. On examine le rendu exact à 16px avant de valider.</td></tr>
+       <tr><th scope="row">D’où vient la singularité ?</th><td>Des tendances apprises par le modèle, qui le ramènent vers la moyenne de la catégorie.</td><td class="is-us">D’une exploration obligatoire de plusieurs pistes, du tri des clichés et d’un test de silhouette qui peut écarter un dessin.</td></tr>
+       <tr><th scope="row">Quelles preuves reste-t-il ?</th><td>Une image, une consigne et parfois une graine aléatoire.</td><td class="is-us">Le brief, les finalistes, la liste des avertissements, les rendus exacts, un receipt noté lié à l’empreinte de la source et une étude de cas.</td></tr>
+       <tr><th scope="row">Le moteur fait-il appel à un modèle ?</th><td>Toujours. C’est le principe du produit.</td><td class="is-us">Jamais. Le rendu et la production des fichiers se font en local avec Python et Chromium. Seul l’agent qui dessine, si vous en utilisez un, fait appel à un modèle.</td></tr>
+      </tbody>
+     </table>
+    </div>
+   </div>
+  </section>
+
+  <section id="clean-room" class="method-section section-shell">
+   <div class="method-heading reveal">
+    <p class="section-kicker">Périmètre</p>
+    <h2>Création indépendante<br><span>et limites de la démarche.</span></h2>
+    <p>Les collections d’IconFlow donnent une géométrie originale à des usages et à des significations familières. La méthode encadre le dessin et la provenance des éléments. Elle n’apporte aucune garantie juridique.</p>
+   </div>
+   <div class="boundary-grid reveal">
+    <article class="boundary-card is-do">
+     <h3>Ce qu’implique la création indépendante</h3>
+     <ul>
+      <li>Les modèles et la galerie n’intègrent aucun tracé SVG, code, visuel, police, palette, texte, emblème ou habillage commercial de tiers. L’équipe a étudié d’autres collections d’icônes pour en tirer des leçons, sans les copier.</li>
+      <li>Pour Emoji Matrix, aucun dessin d’emoji d’un fournisseur n’est copié, modifié, décalqué, échantillonné ou intégré. Les points de code et les noms courts servent uniquement à désigner le sens.</li>
+      <li>Les études Social Signals partent d’un usage générique et d’un objet concret étranger à l’habillage d’une plateforme. Aucune silhouette officielle n’est associée aux couleurs officielles de la marque. Les textes publics n’associent jamais le nom d’une plateforme à un dessin d’étude.</li>
+      <li>Les histoires, personnages et jeux originaux doivent éviter toute imitation d’un artiste, d’un studio, d’une franchise, d’un créateur vivant ou d’une marque identifiables.</li>
+     </ul>
+    </article>
+    <article class="boundary-card is-dont">
+     <h3>Ce que cette démarche ne garantit pas</h3>
+     <ul>
+      <li>Les collections sont indépendantes, sans affiliation. Aucune plateforme ni aucun fournisseur d’emoji ne cautionne le contenu de ce site ou n’y est associé.</li>
+      <li>Les exercices ne sont pas des identités en service et ne remplacent aucun logo officiel.</li>
+      <li>Une différence visuelle ne vaut pas validation juridique. Le risque résiduel comprend notamment les marques tierces non repérées, l’appréciation du risque de confusion propre à chaque territoire et l’évolution future des marques.</li>
+      <li>Pour un emblème à enjeu commercial, prévoyez une recherche d’antériorités et un avis juridique professionnel avant de l’adopter. IconFlow rend le travail de conception vérifiable sans se prononcer sur la disponibilité de la marque.</li>
+     </ul>
+    </article>
+   </div>
+   <p class="disclaimer reveal"><strong>L’emblème d’IconFlow.</strong> Petal Haypile représente un pika aux petites oreilles qui rapporte trois pétales à sa réserve de foin. Ce choix est volontairement réversible en attendant une décision sur l’identité définitive. Le code relève de la licence Apache-2.0. Le nom et l’emblème d’IconFlow sont soumis à la <a href="https://github.com/snowyukitty/ai-iconflow/blob/main/TRADEMARKS.md">politique de marque</a> du projet. Consultez <a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/SOCIAL_SIGNALS.md">SOCIAL_SIGNALS.md</a>, <a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/EMOJI_MATRIX.md">EMOJI_MATRIX.md</a> et <a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/GALLERY.md">GALLERY.md</a>.</p>
+  </section>
+
+  <section id="cost" class="cost-section">
+   <div class="section-shell">
+    <div class="method-heading reveal">
+     <p class="section-kicker">Le détail des coûts</p>
+     <h2>Le calcul coûte peu.<br><span>Le gros du coût, c’est le temps de décider.</span></h2>
+     <p>Ici, aucun montant, et c’est voulu. Les chiffres exacts dépendent du modèle ou de l’API de votre agent, de votre hébergement et des tarifs professionnels du moment. Voici les postes qui varient et ce qui les fait évoluer.</p>
+    </div>
+    <ul class="cost-facts reveal" aria-label="D’où viennent les coûts">
+     <li><span>En local, hors ligne</span><strong>Rendu, contrôle, production des fichiers</strong><p>Après le téléchargement initial des dépendances Python et de Chromium pour Playwright, <code>compare</code>, <code>check</code>, <code>review</code> et <code>ship</code> s’exécutent sur votre machine. Aucune clé d’API ni aucun modèle d’image ne sont nécessaires. Le rendu se passe du réseau. Pour tout régénérer, comptez quelques secondes de calcul local.</p></li>
+     <li><span>Utilisation possible d’un modèle</span><strong>L’agent qui dessine</strong><p>Si un agent IA rédige le brief, explore les pistes et écrit le SVG, la facturation dépend du client et du modèle choisis. IconFlow lui-même n’appelle aucun modèle. Les essais, les comparaisons et la lecture des planches consomment des jetons. Un brief vague aussi.</p></li>
+     <li><span>Frais possibles</span><strong>Mise en ligne et vérification juridique</strong><p>L’hébergement du site statique ou de l’application est souvent le plus petit poste, surtout si vous avez déjà un hébergeur. La recherche d’antériorités et l’examen juridique d’une marque commerciale font l’objet d’honoraires distincts. Aucun outil ne les remplace.</p></li>
+    </ul>
+    <div class="method-prose reveal">
+     <h3>Cinq niveaux de coût relatif</h3>
+     <p>L’ampleur du projet détermine le prix. La jauge compare les cinq niveaux entre eux. Le seul coût du calcul ne représente jamais celui d’une identité achevée.</p>
+    </div>
+    <ol class="tier-list reveal" aria-label="Niveaux de coût">
+     <li class="tier">
+      <div><h3>Exercice rapide<small>un modèle, un contrôle</small></h3><p>Choisissez un modèle, dessinez un objet que votre public manipule et lancez <code>check</code> sur le résultat.</p></div>
+      <div><span class="tier-label">Livrables</span><p>Un SVG, une liste d’avertissements vide et les rendus natifs de 16px et 128px.</p></div>
+      <div><span class="tier-label">Niveau de revue</span><p>Autocontrôle sur la planche, sans exporter de receipt.</p></div>
+      <div><span class="tier-label">Motifs de reprise</span><p>Avertissements sur l’épaisseur des traits ou le contraste, objet méconnaissable à 16px.</p></div>
+      <div class="tier-cost"><span class="tier-label">Coût relatif</span><strong>Quelques minutes</strong><span class="tier-meter" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></span><p>Calcul local et très peu de ressources du modèle si un agent intervient.</p></div>
+     </li>
+     <li class="tier">
+      <div><h3>Icône originale à livrer<small>le parcours habituel</small></h3><p>Pour un produit et ses cibles Web, prévoyez un brief, quatre pistes, une comparaison, un SVG de référence, un contrôle, une revue notée, un receipt, la livraison et une étude de cas.</p></div>
+      <div><span class="tier-label">Livrables</span><p>iconflow.toml, finalistes et planche de comparaison, master.svg, planche et receipt, jeu de fichiers favicon/PWA et entrée dans le recueil.</p></div>
+      <div><span class="tier-label">Niveau de revue</span><p>Le graphiste évalue les six critères en taille réelle et en silhouette, généralement en deux ou trois essais.</p></div>
+      <div><span class="tier-label">Motifs de reprise</span><p>Note de singularité sous 4, ressemblance avec une icône système ou seconde lecture involontaire.</p></div>
+      <div class="tier-cost"><span class="tier-label">Coût relatif</span><strong>Quelques heures</strong><span class="tier-meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><p>Le temps de conception et de revue arrive en tête, suivi de l’utilisation de l’agent. Le calcul compte peu.</p></div>
+     </li>
+     <li class="tier">
+      <div><h3>Identité sur plusieurs supports<small>Web, bureau, zone de notification</small></h3><p>Au parcours habituel s’ajoutent une source liée pour le motif seul en zone de notification, les recadrages par plateforme et les fichiers de bureau. Une même empreinte les lie au contrat.</p></div>
+      <div><span class="tier-label">Livrables</span><p>master.svg et tray.svg, contrôle du modèle d’icône pour la zone de notification, jeux ICO/ICNS/PNG, extrait de manifeste et receipt unique pour l’ensemble des cibles.</p></div>
+      <div><span class="tier-label">Niveau de revue</span><p>On examine chaque transformation, des recadrages adaptatifs aux angles des icônes de bureau et au modèle de la barre des menus sur fond clair et sombre.</p></div>
+      <div><span class="tier-label">Motifs de reprise</span><p>Un modèle d’icône pour la zone de notification qui ne conserve aucune caractéristique du dessin en couleur, ou un détail hors du cercle de sécurité de l’icône masquable.</p></div>
+      <div class="tier-cost"><span class="tier-label">Coût relatif</span><strong>De quelques heures à une journée</strong><span class="tier-meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><p>Chaque cible demande sa propre revue visuelle.</p></div>
+     </li>
+     <li class="tier">
+      <div><h3>Identité de marque avec étude préalable<small>positionnement, tours de création, vérification juridique</small></h3><p>Étude du produit, plusieurs tours de recherche avec les parties prenantes, rédaction d’une charte et adoption d’un même emblème sur le site et dans le produit en une opération liée à la source.</p></div>
+      <div><span class="tier-label">Livrables</span><p>Tous les éléments précédents, avec en plus une charte de marque, des règles de palette et de zone de protection, l’historique des choix et le résultat de l’examen juridique de la marque.</p></div>
+      <div><span class="tier-label">Niveau de revue</span><p>Plusieurs regards et plusieurs tours, rejet explicite des essais précédents et vérification professionnelle pour tout emblème à enjeu commercial.</p></div>
+      <div><span class="tier-label">Motifs de reprise</span><p>Changement de positionnement, désaccord entre les parties, résultats de la recherche d’antériorités, nécessité de pouvoir revenir sur une décision.</p></div>
+      <div class="tier-cost"><span class="tier-label">Coût relatif</span><strong>De quelques jours à plusieurs semaines</strong><span class="tier-meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><p>Le temps des professionnels et les services juridiques dominent. Le modèle et le calcul pèsent peu.</p></div>
+     </li>
+     <li class="tier">
+      <div><h3>Grande collection générée et sélectionnée<small>des centaines de cases</small></h3><p>Un script produit les sources à partir de graines définies. Pour chaque case, contrôles, rendu, silhouette, tri par ressemblance et revue visuelle restent obligatoires. Tout échec bloque l’intégration.</p></div>
+      <div><span class="tier-label">Livrables</span><p>Par case, un SVG, les rendus, la silhouette et un receipt. Pour l’ensemble, un rapport de ressemblance, un catalogue avec empreintes et une affiche récapitulative.</p></div>
+      <div><span class="tier-label">Niveau de revue</span><p>Planches couvrant toutes les cases, seconde sélection critique, remplacement des dessins faibles et un fichier de décision pour l’ensemble.</p></div>
+      <div><span class="tier-label">Motifs de reprise</span><p>Quasi-doublons visuels, constructions répétées, écarts de style, cases illisibles à 16px.</p></div>
+      <div class="tier-cost"><span class="tier-label">Coût relatif</span><strong>Des jours, surtout en revue</strong><span class="tier-meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><p>Sur plusieurs centaines de cases, la consommation du modèle devient sensible. Le temps de sélection pèse encore davantage.</p></div>
+     </li>
+    </ol>
+    <p class="cost-footnote reveal"><strong>La jauge compare l’effort entre projets.</strong> Elle ne donne aucun tarif. Les fournisseurs facturent le modèle, l’hébergement et les prestations à des prix qui évoluent. IconFlow n’ajoute aucuns frais et son moteur fonctionne en local. À tous les niveaux, le premier coût d’une identité aboutie est le temps consacré aux choix et à la revue. Cette méthode en fait une étape obligatoire.</p>
+   </div>
+  </section>
+
+  <section class="method-cta section-shell reveal">
+   <div><p class="section-kicker">À vous de vérifier</p><h2>Chaque affirmation<br>a son fichier.</h2></div>
+   <div><p>Parcourez les études retenues avec leurs épreuves natives et leurs receipts, ou testez le moteur en cinq minutes sur votre machine et examinez vous-même les pixels.</p><div class="start-actions"><a class="button button-primary" href="/fr/gallery/">Ouvrir la galerie <span aria-hidden="true">→</span></a><a class="button button-quiet" href="/fr/getting-started/">Getting Started</a><a class="button button-quiet" href="https://github.com/snowyukitty/ai-iconflow/tree/main/docs">Lire la documentation</a></div></div>
+  </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+  <div class="footer-brand"><img src="/assets/iconflow-mark.svg" width="40" height="40" alt=""><div><strong>IconFlow</strong><span>Même à 16 pixels, c’est bien elle.</span></div></div>
+  <p>Code sous licence Apache-2.0 · Identité d’IconFlow soumise à la politique de marque.</p>
+  <nav aria-label="Navigation de pied de page"><a href="/fr/">Accueil</a><a href="/fr/gallery/">Galerie</a><a href="/reference/icon-sizes/">Tailles d’icônes</a><a href="/fr/getting-started/">Guide</a><a href="https://github.com/snowyukitty/ai-iconflow/tree/main/docs">Documentation</a><a href="https://github.com/snowyukitty/ai-iconflow">Sources</a></nav>
+    <!-- site:signature --><div class="site-signature" translate="no"><span class="signature-proof" aria-hidden="true"><span><img src="/assets/proof/printmaking-brayer-32.png?v=babc0ddd12c2" width="32" height="32" alt="" loading="lazy" decoding="async"><img src="/assets/proof/printmaking-brayer-16.png?v=ae20982ae3e7" width="16" height="16" alt="" loading="lazy" decoding="async"></span><span><img src="/assets/proof/printmaking-brayer-16.png?v=ae20982ae3e7" width="16" height="16" alt="" loading="lazy" decoding="async"><img src="/assets/proof/printmaking-brayer-32.png?v=babc0ddd12c2" width="32" height="32" alt="" loading="lazy" decoding="async"></span></span><span class="signature-name">© Snowy</span><a href="https://github.com/snowyukitty" rel="me noopener">GitHub</a></div><!-- /site:signature -->
+  </footer>
+</body>
+</html>

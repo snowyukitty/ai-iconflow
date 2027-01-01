@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "186f89dc8f636e6e123860d507b44425f607b379b57432009589f1396c9d55dc",
-  "contract_sha256": "ceb47fc21ed952544cf8e9c9b6923afff8f878e67cc72c4b9b05af788b7cc404",
+  "source_sha256": "c235cd1a61ed0ef945a781b6c097f36ea92d6b61a52e15d544a124a1d622205f",
+  "contract_sha256": "866450c414e72047dac163b5a7f074263c1d1a85ccc3c4a0e5294315c4902652",
   "project": "Honey jar",
   "user_job": "sweeten",
   "essence": "gold",
-  "personality": "specific, clear, crafted",
-  "signature_device": "hexagonal honey panes",
+  "personality": "slow, sticky, sunlit",
+  "signature_device": "A thread of honey follows the lid and the bee printed on the jar leans out for a taste",
   "cliches": [
     "generic jar"
   ],
@@ -15,14 +15,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#B8752B",
-    "background_color": "#F0C65A",
+    "theme_color": "#FF9A06",
+    "background_color": "#FFFAE7",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.745
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "55af7ab20c4aad2330bab27c90f3a2f86b24b2d6afba603116d778aa63510976",
+    "artifact_digest": "f6dee93182d77c293b56db4c9da58e4fda598adb66d41523ce5cd239ee998f2b",
+    "provenance_digest": "8d8d037c9fbb98d476e93c8736d3b30498078cf8f6b05203bff84bca17f0be08",
+    "files": {
+      "favicon.svg": {
+        "content": "c235cd1a61ed0ef945a781b6c097f36ea92d6b61a52e15d544a124a1d622205f",
+        "sha256": "afaf9237e62099ac982d6ef4ae3f872fc416cd1b6e920a3b2d5abb9240e5830e"
+      },
+      "favicon.ico": {
+        "content": "340b22c843a8990ec96e30b1467fb9011b8118b9c40457532d8ec86e53c5fa70",
+        "sha256": "fd1f786d031655ee2f2364738e994b30685a570bbb02e747d89ca069e18692e8"
+      },
+      "apple-touch-icon.png": {
+        "content": "5f5f559750b893ddc30537d5274bdc7bd4804569616f9340b8a901c2d230baa3",
+        "sha256": "03765ed19b9cb86d62e96ecf9a9e1106a4e22d0ddc76570872dd1a6c281dce01"
+      },
+      "icon-192.png": {
+        "content": "f3fdb5ea4d6631de508da595a21fb81d1326a68fc60c660753c86e7d30be8502",
+        "sha256": "69916e73e517055044057fe1c1ca3ec27126e175ac547ee98bc27f4fae577b1f"
+      },
+      "icon-512.png": {
+        "content": "faedb9d9c1951a626b072b20f7e7ad2c64f52a2c1cda2be49bce7d9d91a974c7",
+        "sha256": "67d80f4efcc1cd3e16a525fea8fab8e4764814c1e2a1a552fd863d93149f2f81"
+      },
+      "icon-512-maskable.png": {
+        "content": "b7caf429055cf5d8579cacac80a77b7bf3a784c3fe3003dbf5d9ee6f9d248604",
+        "sha256": "d4c46566e6d41bcd88ff93134268814e1869ef4964d89da35fc3db028fefe195"
+      },
+      "site.webmanifest": {
+        "content": "6b10c16f5605a44284b2554e92bef4227668b10f56365153cbbca51de020c254",
+        "sha256": "33153d5a0915d8996ba835e403fbbfa15f76df2b629994cf7e91b49e95d31a03"
+      },
+      "favicon-head.html": {
+        "content": "a4e75bec676fc429a81a0c465f2036e0437b31547800c02365ff175baffbed18",
+        "sha256": "be5a293f82578646db4fe791861d042eae9d5c80634e81f47589a8bfea5780c3"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +78,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is weakest because the drip sinks into the orange body at 16. The lifted lid replacing the closed brown jar is the decisive visible change.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Tilted red lid, yellow strand and orange body read as an opened honey jar on both grounds.",
+    "distinctiveness": "The lid hoisted by sticky honey breaks the jar outline, and the label bee reaches toward the drip.",
+    "balance": "The wide base steadies the slanted lid, and all ink stays inside the ring without round-crop clipping.",
+    "color": "Red, yellow and orange stay vivid on both grounds, though the teal neck dims on near-black.",
+    "scalability": "Lid, strand and jar persist from 16 to 512, with bee and label joining at 64.",
+    "craft": "Lid corners and glass curves are smooth, with a thin grey shadow sliver crowding the strand at the neck."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T15:51:53+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "680c4ea9330d123d5873239a0fd3c8b4ebdb9be07d56b29e270d1e0819cd4ff0",
+    "ladder_sha256": "d3969248ab7df9fca24f1f8222ffe47fdcb2bbf209b4e6d3f2795cdd15b68928",
+    "targets_sha256": "279f07b5a5a34a7a34be6a068c55c58f7a6e88e6d9900499caa158d3af1b4e41"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "1efafbd138fc83ea74f9dfe8b58673535fa8c9f39e5c14560af17f415a574757",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "3a674706b7c48345f7ef44838acf2249589b9281f9a5fb49a5c8ae31919e0730",
-  "contract_sha256": "fcde3298e2b01e4737db26dd7c37806f5ef62b241dcef96e6be8bad68f9f5bfc",
+  "source_sha256": "256e1be8ce143b5ff0b2a2bfe9971ace1d3dfb1cadbca85742ebdb2cf8c59d03",
+  "contract_sha256": "d262aa51ac47b1b309e124ce9e58e0f390eaeeaa353ccaf300f773cbc4afdc4b",
   "project": "Thermal Shutter",
   "user_job": "switch a camera between protected and sensing states",
   "essence": "expose",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one large shutter blade leaves a rectangular thermal window instead of a circular aperture",
+  "personality": "cold, watchful, abrupt",
+  "signature_device": "A cold shutter swings aside and a single warm paw registers in the lens",
   "cliches": [
     "camera outline",
     "eye",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#168C81",
+    "theme_color": "#408AD3",
+    "background_color": "#FBF3E9",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "1b76ad890a9aff7183c0ddf8b3077215f72d75877ab5283c8c724e822bef4764",
+    "artifact_digest": "73edddd31ab0f33d2dece2229f57dbb30fee84020f3f475ab83c3a0803fc2a96",
+    "provenance_digest": "4256947a08f509e20d04212fe09509fd47fced69d273f8d72934d656d267ea16",
+    "files": {
+      "favicon.svg": {
+        "content": "256e1be8ce143b5ff0b2a2bfe9971ace1d3dfb1cadbca85742ebdb2cf8c59d03",
+        "sha256": "f1686e7e8d3637d65c7f05b3f1b82f9df118fb2a62906a39d1afd98473226c42"
+      },
+      "favicon.ico": {
+        "content": "8e39a0c97ac2b7bd08d88768b1f4b993c750bff292309d2dc9e051405b85a7de",
+        "sha256": "7ec9e0c792d3334d9d2d7cedfd36e7d5c96a7eb6d3fbaaf215daf54f21f3f8ea"
+      },
+      "apple-touch-icon.png": {
+        "content": "04df2e38502f18cf55fed7173b91a8454799c11509bc546dab4e95ae893f1fac",
+        "sha256": "42863bb1066521135a78386fb6ddbecba2dc5ae1c7d761e72cddd88e8a1ca02c"
+      },
+      "icon-192.png": {
+        "content": "c29698fa44ede841fbd3d21ef891abd9edff8e23e17db9201ea80de4246db6cc",
+        "sha256": "9972f0adc1a36ac2710400bde69554cb03e8b3a0f18a14059de9b4ddc4c702ca"
+      },
+      "icon-512.png": {
+        "content": "ec139664967b79f3db15bf85c9200787f6b1287bbd95193cde0f80be44f71bca",
+        "sha256": "6fd5306abeb736dd0ee83f9a6aec17b4c135e60f370f76c688d4d450a8918bfa"
+      },
+      "icon-512-maskable.png": {
+        "content": "fda464c9e429291517599fecf820ac371cd5773a2f6ca1576e3962e0d4ade3b7",
+        "sha256": "577d59df90e5bda81a39c302043f0f0f40c9d1b545a80309259b4a8732fa4617"
+      },
+      "site.webmanifest": {
+        "content": "f7a0fe388e1b397ebe28b2e9678f6d1eb87696f862846974b80cfb77f33efc40",
+        "sha256": "9dba1d445ad636bbcc43ab42e40802f16d00fea658bceb35b7dee94bedd04cfa"
+      },
+      "favicon-head.html": {
+        "content": "1b10e23991ea33efaeddd8690048c0ac98e7ac8ee885b6b7d72a0ff0e6a2166d",
+        "sha256": "84fbdd2dda589b14f430c480bed55e14651ffdb6d93c52bd5b8504e7d8c2b421"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
-    "color": 4,
-    "scalability": 4,
+    "color": 5,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "An opened lens reveals a paw first and its warm glow suggests a heat view second. Legibility is the weakest axis because the toes blur at 16px. Slightly wider dark gaps between toes and pad would sharpen it.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "A gold paw glows inside a blue ring at 16px, with soft toes that still separate from the pad.",
+    "distinctiveness": "The heat-colored paw and the cover swung from a side pivot turn a common paw into a viewing device.",
+    "balance": "The large lens leans up and right while the pivot and low cover counterweight it inside the ring.",
+    "color": "Hot gold on crimson carries the center and the mid-blue rim holds its edge on white and near-black.",
+    "scalability": "Paw, round lens, pivot and swung cover all remain present from 16px to 512px.",
+    "craft": "The rim and paw curves are smooth, while the faceted cover tip looks abrupt beside the round lens."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T07:53:55+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "f45a63c8a6d5c610ecea52b5407ae8959258aa4587c4657381132a000c05bc1b",
+    "ladder_sha256": "2a1937172232f84abf9625b838784a3aebc8112f6fdf98404d62558343c27ae2",
+    "targets_sha256": "0cfd8270e5c81271b0a7ebc61885cff877704628c233b24f2e9da501ad8793a8"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "8e335a563042f43fa6d74568c824d3629c709c0087c72d44755c8c220539a23d",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for performance"
 user_job = "remember the next blocking direction in a movement performance"
 essence = "turn"
-personality = ["specific", "clear", "crafted"]
+personality = ["commanding", "vivid", "quick"]
 
 [design]
-palette = ["#191A20", "#9B7BE8"]
+palette = ["#BF6651", "#6A38B1", "#B293FF", "#E92344", "#FFFBCE"]
 cliches = ["spotlight", "theater masks", "dancer silhouette", "arrow"]
-signature_device = "one vermilion signal leaf drops below the rim to point toward the next stage turn"
-device_family = "negative-space-cut"
-device_detail = "one vermilion signal leaf drops below the rim to point toward the next stage turn"
-concept_lens = "specific-object"
+signature_device = "A swallow rehearses a turn on the folds of a stage fan, gliding through the red panel before it doubles back"
+device_family = "physical-contrast"
+device_detail = "Three sticks meet at a bright brass pin under the pleated arc, with one red blade in the middle"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#9B7BE8"
+theme_color = "#BF6651"
+background_color = "#FBF0DC"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.799
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

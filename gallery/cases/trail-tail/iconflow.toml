@@ -1,3 +1,4 @@
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
 # IconFlow project brief and deterministic build contract.
 # Relative paths are resolved from this file.
 schema_version = 1
@@ -6,32 +7,33 @@ schema_version = 1
 name = "Trail Tail"
 master = "master.svg"
 output = "build"
-casebook = "../../casebook"
+casebook = "../../../casebook"
 
 [brief]
-app_intent = "remember a dog walking route through one companion mark"
+app_intent = "provide a proofed visual reference for companions"
 user_job = "recognize and return to a favorite walking route"
 essence = "roam"
-personality = ["alert", "friendly", "direct"]
+personality = ["confident", "brisk", "familiar"]
 
 [design]
-palette = ["graphite #252731", "warm paper #FFF4E8", "coral clasp #FF5A4F"]
+palette = ["#DF7733", "#893B54", "#526DE3", "#FFD13B"]
 cliches = ["paw", "map pin", "dog head"]
-signature_device = "one dog contour becomes the route and carries an off-axis clasp"
+signature_device = "A hound takes itself for a walk with both ends of its own leash"
 device_family = "path-relationship"
-device_detail = "single uniform side-view contour with rotated coral square clasp"
-concept_lens = "negative-space"
+device_detail = "A floppy ear swings back and the loop from the collar hangs clear of the lifted paw"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#252731"
-background_color = "#FFF4E8"
+theme_color = "#DF7733"
+background_color = "#F5EBDA"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.78
 
 [review]
 status = "pending"

@@ -1,5 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Folding ruler</title><desc>A chunky zigzag folding rule with one square coral hinge.</desc>
-  <path d="m114 710 232-408 160 92 120-212 278 160-74 130-164-94-120 212-160-92-158 278Z" fill="#25243A"/>
-  <path d="M288 246h192v192H288Z" fill="#F05D52"/><path d="M346 304h76v76h-76Z" fill="#25243A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Folding Ruler One Cat Long</title>
+  <desc>A ginger cat naps on an open folding ruler in the middle of a home repair. The long painted section lies flat beneath the cat while the last section swings up from a red pivot to check its height. Each paw rests on a graduation.</desc>
+  <g data-lod="glyph mark plate">
+    <g transform="translate(23 102) scale(.84)">
+      <path fill="#DD531B" d="M465 640C630 604 683 573 673 397Q671 322 742 342C812 381 776 597 688 644Z"/>
+      <path fill="#EB6A2C" d="M176 643Q168 577 214 496Q172 451 201 348L218 177Q220 145 243 168L317 263Q349 255 388 264L462 168Q485 145 487 180L503 355C590 366 647 438 651 536Q656 604 629 643Z"/>
+      <path fill="none" stroke="#1F1B2C" stroke-width="31" stroke-linecap="round" d="M241 392Q275 427 306 394M393 394Q425 427 458 392"/>
+    </g>
+    <g transform="translate(800 736) rotate(9)">
+      <path fill="#127A74" d="M-96 0V-490Q-96 -512 -68 -512H68Q96 -512 96 -490V0Z"/>
+      <path fill="#FFE680" d="M-68 0V-512H68V0Z"/>
+      <path fill="#1F1B2C" d="M-68 -224H32V-160H-68ZM-68 -352H32V-288H-68ZM-68 -480H32V-416H-68Z"/>
+    </g>
+    <path fill="#127A74" d="M180 640H800A96 96 0 0 1 800 832H180Q152 832 152 804V668Q152 640 180 640Z"/>
+    <path fill="#FFE680" d="M152 668H800V804H152Z"/>
+    <path fill="#1F1B2C" d="M192 668H256V768H192ZM320 668H384V768H320ZM448 668H512V768H448ZM576 668H640V768H576Z"/>
+    <circle cx="800" cy="736" r="104" fill="#B9322B"/>
+    <circle cx="800" cy="736" r="50" fill="#FFF4D8"/>
+  </g>
+  <g data-lod="mark plate">
+    <g transform="translate(23 102) scale(.84)">
+      <g transform="translate(-28 0)">
+        <path fill="#FFBD84" d="M210 639C210 542 325 550 325 639C325 687 210 687 210 639ZM361 639C361 542 477 550 477 639C477 687 361 687 361 639Z"/>
+        <path fill="none" stroke="#B14B17" stroke-linecap="round" stroke-width="10" d="M245 639V660M282 639V660M398 639V660M436 639V660"/>
+      </g>
+      <path fill="#FFB88A" d="M244 219L289 277L237 294ZM460 219L415 277L466 294Z"/>
+      <path fill="#1F1B2C" d="M327 447Q352 441 377 447L352 472Z"/>
+      <path stroke="#1F1B2C" stroke-width="12" fill="none" stroke-linecap="round" d="M352 458Q349 500 316 476M352 458Q355 500 388 476M245 461L178 443M249 484L173 488M459 461L517 443M455 484L530 488"/>
+      <g fill="none" stroke="#AD3F16" stroke-linecap="round">
+        <path stroke-width="12" d="M260 521Q348 567 441 519"/>
+        <path stroke-width="20" d="M352 270V342M309 277V320M395 277V320M549 389L531 429M593 422L568 480"/>
+      </g>
+      <path stroke="#A33D1C" stroke-width="23" stroke-linecap="round" d="M692 422L756 432M690 480L747 494"/>
+    </g>
+    <path fill="none" stroke="#1F1B2C" stroke-width="20" d="M288 668V724M416 668V724M544 668V724"/>
+    <path fill="none" stroke="#1F1B2C" stroke-width="20" transform="translate(800 736) rotate(9)" d="M-68 -256H-8 M-68 -384H-8"/>
+    <path fill="none" stroke="#1F1B2C" stroke-width="16" stroke-linecap="round" d="M776 752L824 720"/>
+  </g>
 </svg>

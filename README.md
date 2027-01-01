@@ -98,7 +98,12 @@ renderer make the demonstration reproducible.</sup>
 One editable SVG enters, its real pixels are proven at 16px, and the reviewed
 source ships to favicon, PWA, desktop, and tray.
 
-The site reads in five languages — English, [Español](https://ai-iconflow.com/es/), [日本語](https://ai-iconflow.com/ja/), [繁體中文](https://ai-iconflow.com/zh-hant/), [简体中文](https://ai-iconflow.com/zh-hans/). The toolkit and its documentation stay English.
+Browse the gallery in [English](https://ai-iconflow.com/gallery/),
+[日本語](https://ai-iconflow.com/ja/gallery/),
+[中文](https://ai-iconflow.com/zh-hant/gallery/),
+[Español](https://ai-iconflow.com/es/gallery/) or
+[Français](https://ai-iconflow.com/fr/gallery/).
+The toolkit and its documentation stay in English.
 
 IconFlow is a local design-and-release workflow for agents, designers, and
 small product teams. It is not a stock-glyph generator or a one-off conversion

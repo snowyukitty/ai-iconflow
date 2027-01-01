@@ -1,9 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="flat-geometric">
-  <title>Patch Bay Merge</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" fill-rule="evenodd" d="M154 218h716v588H154V218Zm104 116v154h154V334H258Zm204 0v154h154V334H462Zm204 0v154h100V334H666Zm-356 264v102h404V598H310Z"/>
-    <path fill="#24B6A6" d="M284 360h102v102H284Zm204 0h102v102H488Zm204 0h74v102h-74Z"/>
-    <path fill="#FF5A4F" d="M548 574h218v150H548Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Patch bay</title>
+  <desc>A green patch cord joins two brass plugs above a slate panel. One is seated, and a cutaway shows its tip glowing live inside the jack. The other tilts in, about to enter the empty jack below it.</desc>
+  <g data-lod="glyph mark plate" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 470V340C256 60 895 32 829 236" stroke="#0FA568" stroke-width="100"/>
+    <rect x="64" y="704" width="896" height="256" rx="36" fill="#496496"/>
+    <rect x="128" y="744" width="256" height="152" rx="24" fill="#101835"/>
+    <path d="M640 704H768V840Q768 864 744 864H664Q640 864 640 840Z" fill="#101835"/>
+    <path d="M442 704H570V840Q570 864 546 864H466Q442 864 442 840Z" fill="#101835"/>
+    <path d="M196 628H316V756H292V788H221V756H196Z" fill="#FCA21C"/>
+    <path d="M223 767H289L316 803L256 870L196 803Z" fill="#45F0A2"/>
+    <rect x="144" y="448" width="224" height="192" rx="36" fill="#087662"/>
+    <g transform="rotate(18 704 620)">
+      <path d="M644 380H764V500L740 527L764 556L704 620L644 556L668 527L644 500Z" fill="#FCA21C"/>
+      <rect x="592" y="200" width="224" height="192" rx="36" fill="#087662"/>
+    </g>
+  </g>
+  <g data-lod="mark plate" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 420V340C256 60 895 32 838 192" stroke="#82E3B3" stroke-width="14" stroke-dasharray="70 50"/>
+    <path d="M104 724H178M334 724H422M590 724H617M790 724H920" stroke="#9DCAE2" stroke-width="14"/>
+    <path d="M441 912L476 877M513 912L548 877M800 900L910 790M880 910L930 860" stroke="#273F6E" stroke-width="21"/>
+    <path d="M152 772L178 804L152 836M360 772L334 804L360 836M462 752L488 784L462 816M550 752L524 784L550 816M660 752L686 784L660 816M748 752L722 784L748 816" stroke="#F7BC35" stroke-width="12"/>
+    <path d="M256 796V824" stroke="#FFFFFF" stroke-width="16"/>
+    <path d="M184 500H328M184 540H328" stroke="#054A31" stroke-width="14"/>
+    <path d="M164 612H348" stroke="#F7BC35" stroke-width="16"/>
+    <path d="M197 702H315" stroke="#7A4300" stroke-width="21"/>
+    <path d="M222 656V690" stroke="#FFD873" stroke-width="14"/>
+    <g transform="rotate(18 704 620)">
+      <path d="M632 252H776M632 292H776" stroke="#054A31" stroke-width="14"/>
+      <path d="M612 364H796" stroke="#F7BC35" stroke-width="16"/>
+      <path d="M645 464H763" stroke="#7A4300" stroke-width="21"/>
+      <path d="M670 408V442" stroke="#FFD873" stroke-width="14"/>
+    </g>
   </g>
 </svg>

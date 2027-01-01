@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for performance"
 user_job = "rehearse which motion cue belongs to which puppet limb"
 essence = "coordinate"
-personality = ["specific", "clear", "crafted"]
+personality = ["theatrical", "agile", "playful"]
 
 [design]
-palette = ["#191A20", "#F2B84B"]
+palette = ["#F08415", "#DE254B", "#227CA3"]
 cliches = ["theater masks", "puppet face", "hand silhouette", "tangled thin strings"]
-signature_device = "two broad control tapes exchange levels once around an offset wooden crossbar"
+signature_device = "A marionette crossbar makes two empty tap shoes dance a step on their own"
 device_family = "path-relationship"
-device_detail = "two broad control tapes exchange levels once around an offset wooden crossbar"
-concept_lens = "specific-object"
+device_detail = "A pair of crossed slats lifts the toe of one red shoe as the other lands flat"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#F2B84B"
+theme_color = "#F08415"
+background_color = "#FFFCF3"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.704
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

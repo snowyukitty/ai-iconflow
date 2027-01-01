@@ -39,7 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.site_chrome import product_metadata, write_text  # noqa: E402
+from scripts.site_chrome import PROOFS, SIGNATURE, product_metadata, signature, write_text  # noqa: E402
 
 SITE = ROOT / "website"
 I18N = SITE / "i18n"
@@ -51,7 +51,6 @@ class Language:
     code: str          # BCP-47 with canonical casing, used in lang/hreflang
     prefix: str        # URL prefix, "" for the English source
     endonym: str       # the language's own name
-    short: str         # switcher label
 
     @property
     def directory(self) -> str:
@@ -59,12 +58,11 @@ class Language:
 
 
 LANGUAGES = (
-    Language("en", "", "English", "en"),
-    Language("es", "/es", "Español", "es"),
-    Language("ja", "/ja", "日本語", "ja"),
-    # Two scripts are offered, so both are named; plain "zh" is Traditional.
-    Language("zh-Hant", "/zh-hant", "繁體中文", "zh"),
-    Language("zh-Hans", "/zh-hans", "简体中文", "zh-Hans"),
+    Language("en", "", "English"),
+    Language("ja", "/ja", "日本語"),
+    Language("zh-Hant", "/zh-hant", "中文"),
+    Language("es", "/es", "Español"),
+    Language("fr", "/fr", "Français"),
 )
 SOURCE_LANGUAGE = LANGUAGES[0]
 TARGETS = LANGUAGES[1:]
@@ -84,6 +82,7 @@ PAGES = (
     Page("/", "index.html", "weekly", "1.0"),
     Page("/getting-started/", "getting-started/index.html", "monthly", "0.9"),
     Page("/how-icons-are-made/", "how-icons-are-made/index.html", "monthly", "0.8"),
+    Page("/gallery/", "gallery/index.html", "weekly", "0.9"),
     Page("/archive/", "archive/index.html", "monthly", "0.9"),
     Page("/404.html", "404.html", linked=False),
 )
@@ -95,7 +94,6 @@ ENGLISH_ONLY = (
     ("/xray/", "monthly", "0.9"),
     ("/forge/", "monthly", "0.8"),
     ("/emotes/", "monthly", "0.8"),
-    ("/gallery/", "weekly", "0.9"),
     ("/gallery/social-signals/", "monthly", "0.8"),
     ("/gallery/emoji-matrix/", "monthly", "0.8"),
     ("/gallery/emoji-matrix/all/", "monthly", "0.8"),
@@ -109,6 +107,7 @@ LINKED_ROUTES = {page.route: page for page in PAGES if page.linked}
 # Generated evidence blocks: the marks, their names, and their readings are the
 # artefact itself and stay English until a later phase.
 SKIP_CLASSES = frozenset({
+    "site-signature",       # the attribution is constant across locales
     "archive-track",        # homepage marquee tiles (137 aria-labels)
     "archive-hero-visual",  # archive mosaic tiles
     "finalist-strip",       # finalist cards, names and scores
@@ -679,13 +678,20 @@ class Rewriter(HTMLParser):
 
         def walk(node):
             if isinstance(node, dict):
-                return {
-                    key: (self.translate(normalise(value), f"ld:{key}")
-                          if key in TRANSLATABLE_JSONLD and isinstance(value, str) and has_letters(value)
-                          else (self.rewrite_url(value) if key in ("url", "@id") and isinstance(value, str)
-                                else walk(value)))
-                    for key, value in node.items()
-                }
+                result = {}
+                for key, value in node.items():
+                    if not isinstance(value, str):
+                        result[key] = walk(value)
+                    elif key == "inLanguage" and value == SOURCE_LANGUAGE.code:
+                        result[key] = self.language.code
+                    elif key in ("url", "@id", "item"):
+                        result[key] = self.rewrite_url(value)
+                    elif (key in TRANSLATABLE_JSONLD or
+                          (key == "name" and value in {"IconFlow Gallery", "Icon cases", "Gallery"})):
+                        result[key] = self.translate(normalise(value), f"ld:{key}") if has_letters(value) else value
+                    else:
+                        result[key] = value
+                return result
             if isinstance(node, list):
                 return [walk(item) for item in node]
             return node
@@ -736,14 +742,17 @@ def alternates_block(route: str, indent: str = "  ") -> str:
 def switch_block(route: str, current: Language = SOURCE_LANGUAGE, label: str = "Language") -> str:
     links = []
     for language in LANGUAGES:
-        current_mark = ' aria-current="true"' if language.code == current.code else ""
+        current_mark = ' aria-current="true"' if language == current else ""
         links.append(
             f'<a lang="{language.code}" hreflang="{language.code}" translate="no" '
-            f'href="{language_path(language, route)}"{current_mark}><b>{language.short}</b> {language.endonym}</a>'
+            f'data-home="{language.prefix}/" href="{language_path(language, route)}"{current_mark}>'
+            f'{language.endonym}</a>'
         )
+    purpose = label if current == SOURCE_LANGUAGE else f"{label}, Language"
     return (f'<nav class="lang-switch" data-lang-switch aria-label="{label}">'
-            f'<details class="lang-menu"><summary aria-label="{current.short} {current.endonym}, {label}">'
-            f'{current.short}</summary><div class="lang-list">' + "".join(links) + "</div></details></nav>")
+            f'<details class="lang-menu"><summary translate="no" aria-label="{current.endonym}, {purpose}">'
+            f'<span class="language-globe" aria-hidden="true"></span>{current.endonym}</summary>'
+            f'<div class="lang-list">{"".join(links)}</div></details></nav>')
 
 
 SWITCH = re.compile(r'<nav class="lang-switch" data-lang-switch aria-label="([^"]*)">.*?</nav>', re.S)
@@ -752,8 +761,8 @@ SWITCH = re.compile(r'<nav class="lang-switch" data-lang-switch aria-label="([^"
 def localise_switches(document: str, route: str, language: Language) -> str:
     """The trigger names the current language; Chinese pages preload their own display face."""
     if language.code.startswith("zh"):
-        document = document.replace('rel="preload" href="/assets/fonts/display-latin-ja.woff2"',
-                                    'rel="preload" href="/assets/fonts/display-zh.woff2"')
+        document = document.replace('rel="preload" href="/assets/fonts/display-latin-ja.woff2',
+                                    'rel="preload" href="/assets/fonts/display-zh.woff2')
     return SWITCH.sub(lambda match: switch_block(route, language, match[1]), document)
 
 
@@ -766,19 +775,35 @@ def replace_between(text: str, markers: tuple[str, str], body: str) -> str:
     return pattern.sub(lambda _: start + body + end, text)
 
 
+def sync_page(route: str, document: str) -> str:
+    """Fill the shared blocks in hand-written and generated English pages."""
+    page = next((page for page in PAGES if page.route == route), None)
+    text = product_metadata(document)
+    if page:
+        if page.changefreq:
+            text = replace_between(text, MARK_ALTERNATES, "\n" + alternates_block(route) + "\n  ")
+        text = replace_between(text, MARK_SWITCH, switch_block(route))
+    if text.count(SIGNATURE[0]) != 1 or text.count(SIGNATURE[1]) != 1:
+        raise ValueError(f"Expected one signature on {route}")
+    proof = signature(route).removeprefix(SIGNATURE[0]).removesuffix(SIGNATURE[1])
+    return replace_between(text, SIGNATURE, proof)
+
+
+def english_pages():
+    for route in PROOFS:
+        source = route.lstrip("/") + ("index.html" if route.endswith("/") else "")
+        path = SITE / source
+        original = path.read_text(encoding="utf-8")
+        yield source, original, sync_page(route, original)
+
+
 def sync_source() -> list[str]:
     """Refresh the generated blocks inside the English pages."""
     changed = []
-    for page in PAGES:
-        path = SITE / page.source
-        original = path.read_text(encoding="utf-8")
-        text = product_metadata(original)
-        if page.changefreq:
-            text = replace_between(text, MARK_ALTERNATES, "\n" + alternates_block(page.route) + "\n  ")
-        text = replace_between(text, MARK_SWITCH, switch_block(page.route))
+    for source, original, text in english_pages():
         if text != original:
-            write_text(path, text)
-            changed.append(page.source)
+            write_text(SITE / source, text)
+            changed.append(source)
     return changed
 
 
@@ -877,7 +902,8 @@ def load_glossary() -> dict[str, dict[str, str]]:
         if not term or term == "english" or "not the command" in note:
             continue
         for code, expected in zip(codes, cells[1:]):
-            if expected and expected.lower() != term:
+            # A shared spelling can be deliberate (French "silhouette").
+            if expected:
                 table[code][term] = expected
     return table
 
@@ -1050,11 +1076,14 @@ def verify() -> int:
     """Check the tracked output against the sources without writing anything."""
     problems: list[str] = []
     source = extract(write=False)
+    for name, original, refreshed in english_pages():
+        if original != refreshed:
+            problems.append(f"{name} has stale generated markup")
     for page in PAGES:
         text = (SITE / page.source).read_text(encoding="utf-8")
         if page.changefreq and alternates_block(page.route) not in text:
             problems.append(f"{page.source} has a stale hreflang block")
-        if switch_block(page.route) not in text:
+        if text.count(switch_block(page.route)) != 1 or text.count("data-lang-switch") != 1:
             problems.append(f"{page.source} has a stale language switcher")
     if (I18N / "en.json").is_file():
         tracked = json.loads((I18N / "en.json").read_text(encoding="utf-8"))

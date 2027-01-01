@@ -45,19 +45,28 @@ Verify the tracked edition from any clean clone:
 .venv\Scripts\python.exe -m unittest tests.test_website -v
 ```
 
-Maintainers with the gitignored `work/gallery-100/` candidate manifests can run
-the command without a mode to rebuild admitted sources and public assets; add
-`--reviews` when every full Review Lab sheet must also be regenerated. The
-deploy-ready output remains under `website/`; source cases and receipts remain
-under `gallery/`.
+The original batch manifests under `work/gallery-100/` describe the
+August selection. When rebuilding with those manifests, the importer
+checks that the same cases are present and verifies their current approved
+files. It cannot issue a fresh score for a case or replace a kept drawing.
+Use `--reviews-only` to render contact sheets from the current sources.
 
 ## Another sitting
 
 Keep the slug, job and August drawing. Copy that SVG to
 `gallery/first-sitting/<slug>.svg` before replacing the master. The original
 hash in `gallery/third-sitting.json` guards the copy. The twelve December
-drawings still belong to `gallery/retakes.json`. The historical batch
-importer verifies and carries forward both groups.
+drawings still belong to `gallery/retakes.json`. The next sitting redrew
+82 and kept six. The `kept` entries identify those six with the reason,
+reviewer and hashes of the original source and contract. Keep the August
+master and receipt in place for those cases. A comparison always needs
+two different drawings. There are 94 pairs and 100 permanent links.
+
+The comparison shows both native 16px PNGs on white and charcoal.
+`build_retakes.py` renders each old tab icon from its archived SVG into
+`gallery/first-sitting/<slug>.png`.
+The test suite checks those 94 files against the original August bytes in
+slug order. Never shrink a screenshot or use the current icon twice.
 
 1. Record the alternatives, chosen action, small cue and the first failed
    reading in `gallery/third-sitting.json`. Name the artist and an independent
@@ -78,13 +87,17 @@ importer verifies and carries forward both groups.
 python scripts/build_retakes.py
 python scripts/build_gallery_page.py
 python scripts/build_collision_index.py
+python scripts/build_i18n.py --extract-only
+# Update the translation catalogs for changed stories.
+python scripts/build_i18n.py
+python scripts/build_i18n.py --verify-only
 python scripts/build_retakes.py --verify-only
 python scripts/build_gallery.py --verify-only
 ```
 
 On the same renderer, add `--pixels` to the retake check to compare all
-four PNG files byte for byte. A new concept or geometry change requires
-another review before rebuilding.
+four current PNG files and the August tabs byte for byte. Every change to
+the source or the review contract requires a new review before rebuilding.
 
 ## Image presentation
 

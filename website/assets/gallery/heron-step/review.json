@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "a681c7b77d7203253f73e0d26999a57f0b67478b311352f152de01ffeddcb108",
-  "contract_sha256": "e71a385eb8744e3fd136b56dddc904b3baca087d6b5d469df7e3895c68f7cf69",
+  "source_sha256": "4ea21c00debebbe2d4c90cb79562057de3c7bcbc82dce914ddbb1ab74f851e3f",
+  "contract_sha256": "f1818c0777364ad24a8bb73f3d7ab948e7c15e266eccb66a149585513f22d641",
   "project": "Stepping heron",
   "user_job": "wait",
   "essence": "stillness",
-  "personality": "specific, clear, crafted",
-  "signature_device": "single lifted leg",
+  "personality": "patient, still, poised",
+  "signature_device": "A heron in a fan print steps so carefully that only the color of its standing foot gives away the waterline",
   "cliches": [
     "generic bird mark"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#344B68",
-    "background_color": "#E6B447",
+    "theme_color": "#0A426A",
+    "background_color": "#FCF8EB",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "72b30f9f3337c2f428d6d4576d549234742a2c28b1cb35d7bd24b0f4bc7557b9",
+    "artifact_digest": "043bf8f4744b299ccc930bd5e88bf553fd69f4d1888d8fa6e914a0d3bb2de39d",
+    "provenance_digest": "2eebfaf65c46e2ad6e9fc1be0b344c46d6610d2ba76c9e7959ee3aedd71440e8",
+    "files": {
+      "favicon.svg": {
+        "content": "4ea21c00debebbe2d4c90cb79562057de3c7bcbc82dce914ddbb1ab74f851e3f",
+        "sha256": "fadfe7b97d9636d3f123d994d28a7333f01a204d3c1d1e9d2862aa01aa1efb92"
+      },
+      "favicon.ico": {
+        "content": "d21ec89daef22ca30b29c9333cffd4281e3d74a22ad2477a0aa6347e6733d0cc",
+        "sha256": "e550f65858b9b4cc6c542922589a03b5ea1c4ed808a567ce38866ac37226fb59"
+      },
+      "apple-touch-icon.png": {
+        "content": "eb15d4bff11a6a63442696bad9a0fd4bb3827ab8ae351e8b0af233d1f640ab15",
+        "sha256": "abeec3280b5d0cd5c335c219d12d7d5c3ab1eb7fadec6f3fd9001d2fb466da50"
+      },
+      "icon-192.png": {
+        "content": "c9ac63551ad0cd69133348559a0695a59e97a4dad1e148005c54e81ea4bebb01",
+        "sha256": "d8bba60a11f37e4caa2b9c296d81932426b33ab3e52845a5b80df4ae2ef502da"
+      },
+      "icon-512.png": {
+        "content": "c3ce0a5100a7fd9acf11c54db3970370031e583604530420856a3797ec34e449",
+        "sha256": "32755923aee3717b928f1538687273f7aa8cf758b7560e2951b4231a2517cd7f"
+      },
+      "icon-512-maskable.png": {
+        "content": "33d96d2d436ad01278943f5f6880572594c015df99316dccebf297f863572bd6",
+        "sha256": "c630afaa69731852facfc263069ecef90286713e2a19f13a3084057b01c33459"
+      },
+      "site.webmanifest": {
+        "content": "96e7b763ca42d8899bc98ce59645924044a4cf5ed999474a03c2aae4b10d06df",
+        "sha256": "6517c4ffa33af9a174643e870378aeb9fa659e40c9ea63233bc52b60b238a40c"
+      },
+      "favicon-head.html": {
+        "content": "be1514308b11cfe83e1e93c6869711cbfc3e372bcbed44a26d8810fd2a545bd5",
+        "sha256": "ad00fa4ef6c60ecd5235942d1d1c5c312f74af4e31610401cf52e2bc4811986a"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color and contrast is weakest, and darkening the stone fan slightly would sharpen its border on white and cream.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The navy bird reads at 16px over blue water on white and charcoal, and its raised leg sits tight.",
+    "distinctiveness": "The fan and inverted underwater foot give a distinct second reading inside a closed monochrome silhouette.",
+    "balance": "The heron centers optically over blue water, staying unclipped inside the safe ring and crops with snug corners.",
+    "color": "The stone fan holds navy contrast on charcoal and white, leaving its pale border faint on white and cream.",
+    "scalability": "The same heron persists across sizes as eye, claws, submerged foot, reeds, and fine highlights emerge progressively.",
+    "craft": "Curves, wing slits, and the waterline leg flip stay crisp at 512px, and the raised knee bends bluntly."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T14:48:34+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "ec9f2693e70b5aec7f8461e22e4d69b359c61e76f68d7ac09ddb2720d2ba60c1",
+    "ladder_sha256": "1ed5bd6c65cc587b440d2698427431f9b776c2f4ed92acc9b2c72934cac151f8",
+    "targets_sha256": "ad2bef80d8388e8aeeb60765c8cbc1b5238743f9cf6970ce9498806e87d0c945"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "87537d885ac713e99a395070b9990d33591de8746e0f2889c7d2d5287d172466",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

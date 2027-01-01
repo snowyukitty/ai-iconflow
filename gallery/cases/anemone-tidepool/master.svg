@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Tidepool anemone</title><path fill="#1E5961" fill-rule="evenodd" d="M512 145 563 330l148-123-66 180 185-16-161 93 161 94-185-17 66 181-148-123-51 185-51-185-148 123 66-181-185 17 161-94-161-93 185 16-66-180 148 123 51-185Zm0 276c-52 0-94 41-94 92s42 92 94 92 94-41 94-92-42-92-94-92Z"/><circle cx="790" cy="728" r="54" fill="#D76D51"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>The rising tide</title>
+  <desc>The rising tide lifts the tentacles of a sea anemone in a rush while its round foot clings to the rock below.</desc>
+  <defs>
+    <linearGradient id="anemone" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#791851"/>
+      <stop offset=".58" stop-color="#E02559"/>
+      <stop offset=".95" stop-color="#FF6042"/>
+    </linearGradient>
+    <linearGradient id="wash" x1=".7" x2=".45" y1=".3" y2=".9">
+      <stop stop-color="#1ACBDE"/>
+      <stop offset="1" stop-color="#1A234D"/>
+    </linearGradient>
+    <linearGradient id="cup" x1=".2" y1="0" x2=".4" y2="1">
+      <stop stop-color="#FFAD7C"/>
+      <stop offset=".45" stop-color="#FE6E64"/>
+      <stop offset="1" stop-color="#C12653"/>
+    </linearGradient>
+  </defs>
+  <g data-lod="glyph mark plate" transform="rotate(9 512 512)">
+    <path fill="url(#wash)" d="M115 755L281 681L360 748L587 772L765 660L887 757L736 897L604 953L479 939L411 956L311 904L243 908Z"/>
+    <path fill="#26578C" d="M115 755L199 762L342 810L488 909L593 892L756 835L887 757L736 897L604 953L479 939L411 956L311 904L243 908Z"/>
+    <path fill="url(#anemone)" d="M344 666C369 591 24 644 80 353C101 234 240 341 165 396Q123 480 279 542C129 356 342 272 232 227C154 177 265 73 330 166C395 296 197 351 409 571C301 262 579 364 496 151C443 50 595 26 607 135C638 344 378 334 585 557C553 370 803 326 747 240C705 164 832 124 855 234C877 382 667 402 675 585C744 412 889 462 881 380C872 279 1021 384 923 474Q866 519 838 522Q819 667 709 684Z"/>
+    <ellipse fill="#FFBE8D" cx="514" cy="660" rx="287" ry="130"/>
+    <ellipse fill="#4D1842" cx="500" cy="623" rx="97" ry="59"/>
+    <path fill="url(#cup)" d="M264 834C210 747 242 657 170 644C73 629 79 517 140 535C227 528 253 655 293 694Q327 673 310 642C264 565 201 504 290 478C361 457 396 552 382 632C371 704 399 763 549 729Q663 719 616 613C583 537 704 467 710 628Q714 680 675 728C791 634 700 449 845 458C962 471 953 595 869 570Q794 542 798 747C789 926 352 989 264 834Z"/>
+  </g>
+  <g data-lod="mark plate" transform="rotate(9 512 512)">
+    <path fill="none" stroke="#FFC0B1" stroke-width="17" stroke-linecap="round" d="M719 363Q812 302 791 228M294 223Q274 165 241 183M577 204Q574 122 532 102M133 564Q176 558 223 610M350 580Q333 494 284 509M118 377L120 335M642 552Q675 537 678 609M806 546Q806 472 886 506"/>
+    <path fill="none" stroke="#FC947C" stroke-width="19" stroke-linecap="round" d="M355 821L345 778M431 870L420 793M606 846L620 811M683 814L701 775"/>
+  </g>
+</svg>

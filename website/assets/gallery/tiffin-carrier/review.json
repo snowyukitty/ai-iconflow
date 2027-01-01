@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "d57e34ba58fbc19990737a3d62681d3415ba23a08e25c6a2b6a6d04c10cb1bab",
-  "contract_sha256": "765f1d23fc0df7d54c0e354f269a325661266821950a1937983b352d9534b038",
+  "source_sha256": "eecd72a717bfd379cb3fa00abd541ff1440b3b258edc3538ac73cbdc61722519",
+  "contract_sha256": "1b7b3630279377034c627267f9a21d2626fc147324edba24b6d0c0057bb10231",
   "project": "Tiffin Carrier",
   "user_job": "carry a multi-course family meal without disposable packaging",
   "essence": "provision",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 168-unit full-height coral latch locks all three tiers.",
+  "personality": "generous, packed, bright",
+  "signature_device": "Lunch spills out of its neat steel frame as the banana leaf opens over both sides of a stack of enamel tins",
   "cliches": [
     "a lunchbox with utensils"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#3F607F",
+    "background_color": "#FFF7DE",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.78
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "65c40bd4609d144838273cfc52df10ec2d7899ef1d98a7ec691ceade3c292417",
+    "artifact_digest": "242c6799bc82264829377417f1684b6b15138023d8509ddff12a0e929d4a192c",
+    "provenance_digest": "600ad00fe2139dadf0a1d01a2867cad0142c6e7607e7aa4dfd067973f4de9a90",
+    "files": {
+      "favicon.svg": {
+        "content": "eecd72a717bfd379cb3fa00abd541ff1440b3b258edc3538ac73cbdc61722519",
+        "sha256": "8d62d6818cc358c5c9690d7edfab3b7edc4529ff17b95d7ebc1a17257fcaaadb"
+      },
+      "favicon.ico": {
+        "content": "3c1e16d25cbfd0d98d2d810a5baf8094a5aadf0ec0d4e847ecf3bbcbc0c51587",
+        "sha256": "571cd80a0ad1f3a9d429d4f5944932cd62cbf57e948941687d2188bb1b466f4c"
+      },
+      "apple-touch-icon.png": {
+        "content": "3eefdec08aeb9753c7b8b2455231d1aabcf7d574f8781896b72ef635b27e0b0f",
+        "sha256": "b88338c91e10c45e664f7ac74bb666191379b1da7e6cba09c9d28c551e3c0511"
+      },
+      "icon-192.png": {
+        "content": "692e75308f69c14465760d4a870424973a9edc6f15dac1ddd280c75c246e3c65",
+        "sha256": "0f637a4c25eb30f6cd61e70a0de73d260c4c505203ee0fb4a3a70849b49d111d"
+      },
+      "icon-512.png": {
+        "content": "da12c46b2cff1ddbbb34a938dcda5bb4b43a87db740d25963a3de58aac11e0f2",
+        "sha256": "7ac85c912dd898a229524ca96980cd21059e18b767df70634499e63fc157ff06"
+      },
+      "icon-512-maskable.png": {
+        "content": "e71ca96ac54c1e9ad7db421915c642c5f1040a1fa7522a5189e1c38d95a5d910",
+        "sha256": "1e457b69a60324912c571c08b87c77cd1c15a48274ff78a94f40608bb8218579"
+      },
+      "site.webmanifest": {
+        "content": "962633b75d2a4dd91273890f1e32c21417ef997aa33aedc06c22d3fd8b1d88f3",
+        "sha256": "ec0cc997ac388ec5486d779a3e238b53f540edf8740538619170b705df5334a7"
+      },
+      "favicon-head.html": {
+        "content": "94246da6c0022545e4aaa3228f07cfc252bc99bb1f208a32254f954aead0b433",
+        "sha256": "846f9e719d0aa0a413b4a78b940448dcd313f6b0899e7b7ee3a4028f67c913e6"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color and contrast is weakest, and lightening the slate-blue frame would sharpen the arch on dark grounds.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Native 16px reads as a lunch carrier on both grounds from its brown grip, open arch, and stacked tins.",
+    "distinctiveness": "Flared banana leaves and a tilted frame escape generic shapes, revealing rice, a fried egg, and a red chili.",
+    "balance": "It sits grounded in squares and keeps both leaves unclipped inside the safe ring, shifted slightly left.",
+    "color": "Teal and amber pop cleanly, with the blue frame dimming on dark and egg white softening on white.",
+    "scalability": "The same frame, grip, leaves, and stacked tins hold across sizes, adding the egg and chili on larger rungs.",
+    "craft": "Curves and voids stay crisp at 512px, with the navy divider overlapping only the left blue rail."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T05:18:30+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "89b5e14e1539d0cb06a9cdf0007081c6533ae4627aeed72a8e14f6dd6d22c796",
+    "ladder_sha256": "cc743e4f2ba10ddd78578d926a7b4ee32f5bff7806ed7dabbf3f20b19a24e530",
+    "targets_sha256": "97142f843b64dae39c3f12abfc57123fd2aa1203f7bc8c5404a4d7b3af435f62"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "78133accd4ae5a96dfad43c45c4e55a58133f3ba1361069d3623da74400dcf3c",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

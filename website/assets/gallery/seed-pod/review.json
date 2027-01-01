@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "2b53e484725178f6ce0b05cbc859a3483af831b547ad40b0f784f71383b17fd1",
-  "contract_sha256": "d75a8e1c28f98a1ee2901e3919c575d3b087ad875deb80e7074137b477f142c3",
+  "source_sha256": "f7d9a61854c1bb37a34f5b37411f4d637c20ff05d9f2d09637d883bd67aa1074",
+  "contract_sha256": "7318dc438c254d679b12b829adf1297e9a138892e99423d7371ca9900a854a86",
   "project": "Milkweed seed pod",
   "user_job": "disperse",
   "essence": "release",
-  "personality": "specific, clear, crafted",
-  "signature_device": "split pod seam",
+  "personality": "windy, fragile, fertile",
+  "signature_device": "The first milkweed seed to leave its husk opens a fan of silk in the wind",
   "cliches": [
     "generic sprout"
   ],
@@ -15,14 +15,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#4D5543",
-    "background_color": "#E4B450",
+    "theme_color": "#9AC041",
+    "background_color": "#FFFDF3",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.699
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "71b0913deebf40ff0aa6fa91d078c44be405dfb945634302ffde438942755f48",
+    "artifact_digest": "7c17bc54015cf47234867a3df8018e6dfbf633ce0ecda6b90438586aeb97ca74",
+    "provenance_digest": "3fe609b3df98dca1e886f342b9bf76f5a8193fdec8a95011a0d689bbea402562",
+    "files": {
+      "favicon.svg": {
+        "content": "f7d9a61854c1bb37a34f5b37411f4d637c20ff05d9f2d09637d883bd67aa1074",
+        "sha256": "a771811e03c631cfc8cde0af868709cd9cc6b7f8f2ea35741206342272d607a4"
+      },
+      "favicon.ico": {
+        "content": "b18e2ccbb76949c0981fabb943a9959bbcbd82bf075ece0060c82f69d08316be",
+        "sha256": "0b8a9b357d827afe098c1fe32a1fa0a954cabba48fd4d0c40920b949f9646435"
+      },
+      "apple-touch-icon.png": {
+        "content": "97c8e387d7f3bfe2d519ee7c343f8e572a87e981c8f84b967f94074a12f309f1",
+        "sha256": "ea04202b3a7ce6f030cc7194ff0815cff389d92bd4648df9753349ddeb3871c7"
+      },
+      "icon-192.png": {
+        "content": "4d3b2d933c4c4f7c4752c7109962a2240bbad076ef16623c18e3779a3d927e70",
+        "sha256": "b9813a5162f12d75ec6a303f371bc6465787e4634353ce3fb847459a27abcc8f"
+      },
+      "icon-512.png": {
+        "content": "4837955ce9a9b6f90ccaae4108b91812e8ba1f8968d11a5a12f3a06c6b3c8ffc",
+        "sha256": "a80a9aefe168e6d72979dd6b427c61be3c7c80138e49a9223b56f415f6cc7849"
+      },
+      "icon-512-maskable.png": {
+        "content": "2c517bd63efdc48273acc01768e41402d6b14f809969ea9dd3fa664e9d901e64",
+        "sha256": "ec5e9d0fbc864a782911a5db460bb34abfcd0d733b364136c92b71cefb916f2b"
+      },
+      "site.webmanifest": {
+        "content": "dd546935144c74bedf6925deb41fd16bb41bb62d9f83ca5fcd0a1707a8c85b5c",
+        "sha256": "4326cd28d061f98518e83df69025822272360faca0dfcdea5ded7468c43729dd"
+      },
+      "favicon-head.html": {
+        "content": "48d7d25836755abe80b624e69d3bd301c0fef11079c0050790962c0e3b942566",
+        "sha256": "0bda256ae4261437768d884398fc636324e8d23ca3955211aa8666bee8d2b0af"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -31,6 +78,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is legibility because the upper seed blurs to grey brown at 16. Enlarging and darkening that seed would weaken the avocado reading.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At native 16 a green husk with dark seeds and a separate teal tuft reads as a seeded pod, close to an avocado.",
+    "distinctiveness": "The thorny husk and detached plume form an unusual outline, and the escaping seed under the plume is the second discovery.",
+    "balance": "The heavy pod at lower left is countered by the plume, whose outer tips slightly cross the grey ring without crop clipping.",
+    "color": "Lime, cream and brown separate well on both grounds, while the pale teal plume softens on white.",
+    "scalability": "Pod, two seeds and flying plume survive every rung, with the plume simplified to a solid fan when small.",
+    "craft": "Husk points and seed highlights are crisp at 256, while the thin plume slits break up in the 128 silhouette."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T03:00:56+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "e76811fa9b62dae7d810845f092d4e38aef3b81031aa64e3b5c6825a5f5a28b4",
+    "ladder_sha256": "5a67d1904a3f9323b26fd05e5a43ab50202645f18a8ebbacb427c84bc35f3a50",
+    "targets_sha256": "6cbe608c6e4dd4a938038904bd323b6e2c97b58ea05fdf3d7e60df2c92cd3e22"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "2c7b9e8fde3e0cb28d7d0567be08a99fa9d214f9786f42efa6efa6d6a0d7fdc9",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for music"
 user_job = "save an unfamiliar record to revisit after one listening"
 essence = "discover"
-personality = ["specific", "clear", "crafted"]
+personality = ["nocturnal", "bright", "curious"]
 
 [design]
-palette = ["#191A20", "#7658D8"]
+palette = ["#4B78EC", "#FFF4D9", "#281B41", "#9BA4FA", "#6860A7", "#FFC931", "#544AA6", "#FFEFCC", "#C9C9FF"]
 cliches = ["music note", "headphones", "plain vinyl circle", "waveform"]
-signature_device = "an oversized off-center thumb notch reveals the label without drawing a loose disc"
-device_family = "negative-space-cut"
-device_detail = "an oversized off-center thumb notch reveals the label without drawing a loose disc"
-concept_lens = "specific-object"
+signature_device = "Just one more side before bed. The record eclipses the moon in the sleeve’s round window. Only one house still has a light on"
+device_family = "dual-reading"
+device_detail = "A folded corner of the square blue sleeve reveals the gold label and spindle hole"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#7658D8"
+theme_color = "#4B78EC"
+background_color = "#FFF3DB"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.662
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

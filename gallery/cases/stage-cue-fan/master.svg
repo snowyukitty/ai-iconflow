@@ -1,11 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="duotone-cut">
-  <title>Stage Cue Fan</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M132 686q54-424 380-548 294 112 374 460L692 738 512 886Z"/>
-    <path fill="#9B7BE8" d="M210 638q54-300 302-414v518L374 694Z"/>
-    <path fill="#7658D8" d="M552 246q184 112 252 322L620 700l-108 42Z"/>
-    <path fill="#FF5A4F" d="m512 224 118 102-72 472-92 74 12-524Z"/>
-    <circle cx="512" cy="806" r="76" fill="#191A20"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Three beats to fly</title>
+  <desc>A swallow shows three steps on the folds of a fan. Wings up. Glide through the red. Turn back.</desc>
+  <g transform="rotate(-9 512 512)">
+    <g data-lod="glyph mark plate">
+      <path d="M84 451L512 832L941 451" stroke="#BF6651" stroke-width="100" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+      <path fill="#6A38B1" d="M38 404L205 238L368 507L267 615Z"/>
+      <path fill="#B293FF" d="M203 237L387 160L473 448L364 508Z"/>
+      <path fill="#E92344" d="M385 161L639 161L557 452L468 452Z"/>
+      <path fill="#B293FF" d="M637 160L817 240L661 507L553 449Z"/>
+      <path fill="#6A38B1" d="M815 239L986 404L755 614L656 507Z"/>
+      <path fill="#E92344" d="M468 444L557 444L537 830H486Z"/>
+      <circle cx="512" cy="833" r="92" fill="#78395C"/>
+      <circle cx="512" cy="833" r="55" fill="#FFA940"/>
+    </g>
+    <g data-lod="mark plate">
+      <path fill="#FFCE53" d="M216 437L162 343Q260 351 262 401ZM503 341L406 277L472 296L531 327ZM742 410Q743 457 787 479L788 418Z"/>
+      <path fill="#FFFBCE" d="M159 479L230 405L236 296Q290 343 272 395Q306 363 343 389L307 406Q301 429 258 441L213 522L214 455Z"/>
+      <path fill="#FFFBCE" d="M373 329L470 313Q526 274 576 311L546 322Q528 351 499 355Q463 395 391 399L468 347L374 373L422 338Z"/>
+      <path fill="#FFFBCE" d="M880 447L804 391Q767 357 682 389L723 402Q736 431 782 436Q761 483 782 533L811 428L854 481L831 426Z"/>
+      <circle cx="512" cy="833" r="20" fill="#78395C"/>
+    </g>
   </g>
 </svg>

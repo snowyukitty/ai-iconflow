@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "bae7ba3486da8a141068f2a8af2362d507bce267437aeb23143835a1915d8f46",
-  "contract_sha256": "b2b73fdc3c43d47461400f69a1db444ac92033d6d96f45c9ee93772a4caa3921",
+  "source_sha256": "ad7f47d35706607fd5b59bb02bdc2084998cd45060341c7901f15bef3af947bf",
+  "contract_sha256": "9ec8d40e03326f604c87b3a5d159e69adb80c49d2faa92d8b2f423e04d53a280",
   "project": "Folding Ruler",
   "user_job": "measure an irregular home repair without a powered tool",
   "essence": "measure",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 192-unit coral square hinge turns the chunky zigzag.",
+  "personality": "precise, interrupted, playful",
+  "signature_device": "A ginger cat interrupts a home repair to offer a new unit of length, one paw on each mark of the folding rule",
   "cliches": [
     "a generic ruler tick strip"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#FFE680",
+    "background_color": "#FFF6DF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.764
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "6a13d0b65b4e5ea486e57e9c183f7aab123b01d068d68d2a4dbbe3b60821d55d",
+    "artifact_digest": "0286c58a4d1740c3c5124c0831c013f67f4661ee4c03f3979887f21b7ce2cec1",
+    "provenance_digest": "0f72a4ca7d751e758fd4315ea510bb31eeceeb167c18aa61b66e25f99585f6bf",
+    "files": {
+      "favicon.svg": {
+        "content": "ad7f47d35706607fd5b59bb02bdc2084998cd45060341c7901f15bef3af947bf",
+        "sha256": "1fde8262d0438b9539c110e6571aea40c521c7a5dd45d69d2a151a02ec1ece67"
+      },
+      "favicon.ico": {
+        "content": "8a16c82ea91179637d7de43f1b969e102274cdcba656b779e5eca94e659ea419",
+        "sha256": "890448e6675a5c2fe4e53a64a40262359a390788fd40cb556149a467369edd9f"
+      },
+      "apple-touch-icon.png": {
+        "content": "f955b945893a657c4ea12c6f2a1c2f517078ffb0c63d878399342bf1dab19604",
+        "sha256": "8af355ba26549432a1d54b4baf4445e10baf7245db0a86706d790a49de0e3f44"
+      },
+      "icon-192.png": {
+        "content": "9fc008677b2dce77f968b0a722d0f3ddf10f4f4b747b014399c3641f2131833e",
+        "sha256": "0113638c1096ab3193ecbfc38f8ac81a521105a06dcd324ed319e714739f11d4"
+      },
+      "icon-512.png": {
+        "content": "a418ccb503434fb23288b03afee9b598d352533ee3a23ec9541fe22130521996",
+        "sha256": "23b96084b675e6c2a1949288e9a30bd6038ae12769c855e2f82c81bcd11e97e8"
+      },
+      "icon-512-maskable.png": {
+        "content": "e9db241c7201b7eee02c56275fc435e79e208d2175e080f278657e68123e2d22",
+        "sha256": "b5861698015b6a500add819712db1357d863edc86c7700dc3bc0512fedf0bedc"
+      },
+      "site.webmanifest": {
+        "content": "333bbf56d1aad25ac8b24fdae58cbf6b63e41d527b0b86f6a982306c074d5f11",
+        "sha256": "8800e07ff46c0c7e03f649fe2b0c5bca1c7110e3ade0c8e576cb3b54f9a72ee9"
+      },
+      "favicon-head.html": {
+        "content": "6a5a3a04fc2608e4f3240179b3dd30ae0aa4b2ef8eda53aa401a17dc03caea65",
+        "sha256": "c8f283568475104bd5eed13cccfc1bb325b4e27a2cf912b8260d6d1cd8b13eea"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is 16px legibility. Replacing the dark zigzag with the cat and ruler fixed dark tab visibility.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the orange cat and notched yellow ruler read on both grounds, with crowded 1px ticks.",
+    "distinctiveness": "The cat and bent ruler silhouette escapes generic tools, revealing sleeping eyes, paws and a slotted rivet.",
+    "balance": "All cues clear the grey safe ring across crops without clipping, sitting slightly low with tight right space.",
+    "color": "Orange, yellow, teal and crimson pop on charcoal and read on white, where pale yellow tips soften.",
+    "scalability": "The same cat and ruler hold across sizes as sleeping eyes, stripes, paws and rivet slot emerge.",
+    "craft": "Magnified ear curves, tail void, paws and rivet join cleanly, with flat blade ends meeting rounded trim."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T08:20:28+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "c4cafceaa5871d84a1ef7056cc916ba488648a74ba99ff670b8e6d31b5084c33",
+    "ladder_sha256": "b8128b5d0a8f8b4525464e4bb003366d70b305122366b16e1141bc032975249c",
+    "targets_sha256": "016161e00077449e1e7f76e489de6fa43e4374ad36621fb3aefc3e7adf47488e"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "f6670bd0ea9657c527f187c32ae7e04c1601dc764f948f421230768cd1ef2be0",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

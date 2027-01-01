@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for nature"
 user_job = "grow"
 essence = "radiance"
-personality = ["specific", "clear", "crafted"]
+personality = ["heavy", "ripe", "protective"]
 
 [design]
-palette = ["#D99C2B", "#5B4631"]
+palette = ["#FCAF09", "#80301C", "#582337", "#14815B", "#6CAD3A"]
 cliches = ["generic flower"]
-signature_device = "notched radial petals"
-device_family = "negative-space-cut"
-device_detail = "notched radial petals"
-concept_lens = "specific-object"
+signature_device = "A ripe sunflower catches the first seed in the cup of its own leaf"
+device_family = "physical-contrast"
+device_detail = "A dark seed head carries a short ragged fringe of yellow rays above a single green leaf"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#D99C2B"
-background_color = "#5B4631"
+theme_color = "#FCAF09"
+background_color = "#FFF1D4"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.793
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

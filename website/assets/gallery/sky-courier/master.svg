@@ -1,10 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Sky Courier — wing satchel</title>
-  <desc id="desc">A black calligraphic messenger satchel rises into one swept wing, with a broad paper-colored dry cut in its flap.</desc>
-  <rect x="40" y="40" width="944" height="944" rx="212" fill="#F2E7D2"/>
-  <path d="M190 688L254 374L404 426C470 304 582 218 812 184C708 286 672 386 680 486L842 424C796 562 714 648 610 686L518 820L396 716Z" fill="#202027"/>
-  <path d="M372 476L648 506L610 718L330 684Z" fill="#D95045"/>
-  <path d="M402 516L610 538L588 606L390 584Z" fill="#F2E7D2"/>
-  <path d="M604 254L780 214L664 390L572 404Z" fill="#F2E7D2"/>
-  <rect x="446" y="622" width="78" height="72" rx="14" fill="#202027"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Sky Courier</title>
+  <desc>A plump magenta satchel banks in to land with one feathered wing swept back from its shoulder. The strap that buckles it shut is a bookmark with its tail blown sideways. The other wing is still packed and peeks out under the flap.</desc>
+  <g data-lod="glyph mark plate" transform="translate(1024 0) scale(-1 1) rotate(-15 512 512)">
+    <path fill="none" stroke="#A51857" stroke-width="98" d="M155 407V306Q155 205 230 205H422Q508 205 508 320V431"/>
+    <path fill="#931742" d="M500 440H650C750 450 790 560 782 680C776 810 700 890 590 890H400Z"/>
+    <path fill="#A51857" d="M130 500L100 804Q108 887 229 891H480Q598 887 614 773L606 474Z"/>
+    <path fill="#299CBF" d="M585 503C569 310 652 241 760 214Q812 206 868 112C926 185 901 287 800 343Q890 331 939 262C971 370 901 441 778 496Q871 502 908 461C915 617 722 672 635 617Z"/>
+    <path fill="#B1FFF1" d="M640 470C640 350 694 294 732 263C752 330 724 339 690 376C750 395 733 424 702 466C756 498 700 537 666 563L620 540Z"/>
+    <path fill="#EC2E63" d="M84 540Q84 376 156 376H540C620 376 650 420 646 500L640 580Q634 659 530 687L384 711H272L144 683Q84 667 84 540Z"/>
+    <path fill="#299CBF" d="M180 689L267 705Q265 807 166 838Q129 843 146 806L158 781Q79 825 53 781L114 741Q19 745 28 663Q92 706 180 689Z"/>
+    <path fill="#F6EBD6" d="M280 375H410V600C412 690 450 740 527 767L420 792L366 850C306 780 280 700 280 600Z"/>
+    <rect x="245" y="536" width="200" height="128" rx="30" fill="#141B45"/>
+  </g>
+  <g data-lod="mark plate" transform="translate(1024 0) scale(-1 1) rotate(-15 512 512)">
+    <path fill="none" stroke="#00648A" stroke-width="18" stroke-linecap="round" d="M769 296Q848 271 856 212M783 420Q854 410 911 345M750 566Q820 559 868 521 M210 741L187 779M160 739L119 766"/>
+    <path fill="none" stroke="#A10F4C" stroke-width="18" stroke-linecap="round" d="M140 560C146 610 176 628 220 628M490 628C560 628 588 604 592 560 M112 472Q122 427 186 419"/>
+    <path fill="none" stroke="#5E0A33" stroke-width="24" stroke-linecap="round" d="M704 690C700 770 670 816 622 838"/>
+    <rect x="288" y="574" width="114" height="52" rx="10" fill="#F6EBD6"/>
+    <rect x="330" y="554" width="30" height="88" rx="12" fill="#FFCD4F"/>
+  </g>
 </svg>

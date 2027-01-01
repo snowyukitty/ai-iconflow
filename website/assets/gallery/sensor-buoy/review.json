@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "4c5ec683c96ce90d37455ee227b8d60e7e767d3eb94e5dd604cff41691f69596",
-  "contract_sha256": "f91b5fe392fda575a9d112b51b5175d90e06a39c7a12b290951e5b540a275a0f",
+  "source_sha256": "28e35c78a3bd15ee4c505000ac1fba1c2a0468036b3a424bbeadf8ae58868b64",
+  "contract_sha256": "21a4aa72b99b10737f3a44577d71cc7de07a97fd9dbf87001491dd0c984e29ff",
   "project": "Sensor Buoy",
   "user_job": "see whether a remote field sensor is anchored and reporting",
   "essence": "report",
-  "personality": "specific, clear, crafted",
-  "signature_device": "the anchor line returns into the buoy body as one broad reporting loop",
+  "personality": "tense, stubborn, buoyant",
+  "signature_device": "The taut chain of a sensor buoy leads to the one rubber plug keeping the sea from draining away",
   "cliches": [
     "wifi bars",
     "antenna tower",
@@ -19,22 +19,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#FFF4E8",
-    "background_color": "#191A20",
+    "theme_color": "#008996",
+    "background_color": "#FCF8E0",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "73acd14e47a1fbaafa39527c3daf02deec01b2a28f8c84d1c8441525f7943136",
+    "artifact_digest": "9066f5f5a6002dd5bce818c15e680a0c850c6d4aecbe5010572d338c119ed29b",
+    "provenance_digest": "08c7d46010c75b811f03dc415fd8ab30b6e3c5349631225e7e86b905bd6d71a0",
+    "files": {
+      "favicon.svg": {
+        "content": "28e35c78a3bd15ee4c505000ac1fba1c2a0468036b3a424bbeadf8ae58868b64",
+        "sha256": "574b3dce963a3651e4bc0f6fbc458d4b23c7ffe08e8c1c8820abe6661afab1e7"
+      },
+      "favicon.ico": {
+        "content": "c713ca9b040495ab8b58f8a9a4e34cc59d1b0ff24786e9fcc29c80cc5ae8c8b9",
+        "sha256": "0f8da73eb2de7c38c48eccec5a57d5bd39737c7749978aee45012bc164ff5d7c"
+      },
+      "apple-touch-icon.png": {
+        "content": "d29fe37de02254fc05d152e44713771d4518c2286a5ceab52a93e74340f20393",
+        "sha256": "770d67184b28a84dc38e297d1046453910eed11d10f1149b82e02a0c2e10e60f"
+      },
+      "icon-192.png": {
+        "content": "216c601610cce587ec99a78be0efe275465f66a226f86e10d47646da209e90d9",
+        "sha256": "7fe8e664c4447dc7c9920d2c9ff5da503d3fa5beccf3862383077a2bff3a93e7"
+      },
+      "icon-512.png": {
+        "content": "f4ed1c79f8e0c6813277d00b0ca9562dc2de3a4804c1f92e8e40299a06d632dd",
+        "sha256": "5aaa43d0a6979374009ae3676c8977948ca4512e6b0249dfda50caa351c11305"
+      },
+      "icon-512-maskable.png": {
+        "content": "dc0adb8fd445486d0bcf45f5069d76f6c6ddba999f0dd644e76b422fea7fd2f6",
+        "sha256": "20981c577c338cc53d2e1d15e2c2a580467afe23c5bca91b4a34ef2ae039f5b5"
+      },
+      "site.webmanifest": {
+        "content": "2bf55feb45299a60b2bc3940d6bfc723630872bc4d3fbbc96eaff24626d02681",
+        "sha256": "3e8f6343ddb6db3f6b23da1e9cb32ebe36b8e9e84992928a1f53c3c2588a91c7"
+      },
+      "favicon-head.html": {
+        "content": "16671dd996a6fd9473059f07fa3ce28ae9982a2f92bfc94497d3b59756ab32a4",
+        "sha256": "bf009d941b6758094796381346e48732ccb7f7760d3f662c8d9d427131710120"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
-    "distinctiveness": 4,
-    "balance": 4,
+    "legibility": 5,
+    "distinctiveness": 5,
+    "balance": 5,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is color. Tinting the cream mast band sharpens white.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the curling teal wave, yellow float, and red beacon read immediately on both grounds.",
+    "distinctiveness": "The silhouette of a hooked wave and tilted beacon reveals a solar panel and tethered subsea sensor pod.",
+    "balance": "The wave curl hugs the grey safe ring with balanced beacon poise and zero crop clipping.",
+    "color": "Teal, gold, and red pop on both grounds, and the pale cream mast stripe blends into white.",
+    "scalability": "The same wave and buoy hold across rungs, omitting the solar grid and pod at small sizes.",
+    "craft": "Wave swirls, solar grid, and beads are crisp, with the submerged pod grazing the lower wave outline."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T09:45:29+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "010c28dcc8e56c41eb6aa072d3d095eecb1c12829e2632a5ce9b11899622d1ea",
+    "ladder_sha256": "29135fee7dda9f0b825b66ecb8a5e531c6ad6b711c88321e11f9a0998e3d051e",
+    "targets_sha256": "6eb3abc0c80f6f5c70e1e460665958cd3ae0352746284254a6507123bd4d5cd0"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "8195ef3b54e014078e362a1fa7a9abec12cfa5174e8dbeec0b0fc898affb17e4",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

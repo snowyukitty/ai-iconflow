@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "f4f536c95e39f464eb2a87e90659107d427cf1bffa8d39a234e1acd651b4bf52",
-  "contract_sha256": "50dfcc804cbd66b7b22b7dd8eafe2d364a96168e7f52040238352ed8e59a1691",
+  "source_sha256": "d635fd83111fe52113fc0986de208365806fe82f3feb841818db2e9dd72ae2c7",
+  "contract_sha256": "936c7b0849bb5e8cbcf38e682d6e5beee03325e36c5fd6d4af02dad3b5a3346f",
   "project": "Rocking Cradle",
   "user_job": "settle a child through protected rhythmic motion",
   "essence": "shelter",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 190-unit coral blanket cove rises asymmetrically inside the cradle.",
+  "personality": "steady, warm, hushed",
+  "signature_device": "The cradle leans one way and the quilt pulls the other way, held fast by one sleeping fist",
   "cliches": [
     "a baby footprint or pacifier"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#C96F32",
+    "background_color": "#FFF3DB",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.767
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "4ff55527db8f35a1ba42f45123fdcbfef4f442af4ef8f4cd10aadeb3eda94f3d",
+    "artifact_digest": "f9ea95e29b38239b22b24c0b05717f039f4b769814adccaf69545c0ce5517e99",
+    "provenance_digest": "091a3f347d32712cca31fb8c73ef94fc77331c41dabac9d3a3a494a98a83cbdc",
+    "files": {
+      "favicon.svg": {
+        "content": "d635fd83111fe52113fc0986de208365806fe82f3feb841818db2e9dd72ae2c7",
+        "sha256": "f600b73e8a0eac57f5ae3454923cb58cc0750f2a508bc78533d5ac9419a3b07e"
+      },
+      "favicon.ico": {
+        "content": "7be6d2a1f6aabb58d10329f4015fc8329bf4c577bbda9448a39d4485a4be8309",
+        "sha256": "33f34b565f6888ccf21d5c708d8007560f76a1f3cec453e2c3fcb72c08e675cf"
+      },
+      "apple-touch-icon.png": {
+        "content": "865c9d025c1f156fe0f9bc3567e6bbf3e50f051e162e7bf2270c4d5d6b82af4e",
+        "sha256": "bf81bbd8cbab11db2d05b613a6fc7a557e87dda4d6eab650faf2418f8c97d7cc"
+      },
+      "icon-192.png": {
+        "content": "a3189537c2e5b7220dc0377d43c570bac80d23dfd3fe5ed009b83c9b3aca14a6",
+        "sha256": "5042b8405525714680604604682c1164f07e7715610ce384816836338da8b063"
+      },
+      "icon-512.png": {
+        "content": "6b95d79b68791e0cb49e6ce3f50c60cf9c5c9d0638f1e6875b5b31b73fec7dd2",
+        "sha256": "73a516ac1e9599187127e5db32c6c99d3deb96a661f6ad584cde13f7db63d377"
+      },
+      "icon-512-maskable.png": {
+        "content": "f01c18913768153727f4584e9450ec7e55854e1638018233ac66e0766627e8d8",
+        "sha256": "0e3fb9044d1f2bacf6650dedf2006e9ffb35f6bd9183b9feb541de457e49e2d7"
+      },
+      "site.webmanifest": {
+        "content": "01dd2d021bd13356f211c9b22ed75afa1ecf17e8f36d1060a1d391f838e87b7d",
+        "sha256": "6f0ec4d98fcfe015ca7990f9419ea1713878ad0b366adafda6e32805e1becc5d"
+      },
+      "favicon-head.html": {
+        "content": "8741d7afadb54a6f05dcbace00f5fc0d127b33929e4dc329b7da0f8decca39c2",
+        "sha256": "74fac0154e5a8bc91eb160c2dae57e4e20f004926cd8761deb7ed3813962f8d9"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
-    "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "color": 5,
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is balance. Redrawing the cryptic cup into a cradle succeeded, and lifting slightly evens circular clearance.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The rocker arc, leg gap, hood, and teal blanket read as a cradle at 16px on both grounds.",
+    "distinctiveness": "The hooded silhouette and crescent runner escape generic icons, revealing a sleeping baby under a plaid quilt.",
+    "balance": "All ink clears the grey ring, sitting low with wide top headroom and tight lower rocker tips.",
+    "color": "Warm wood and teal pop on white and near-black, with the pale pillow tucked inside the hood.",
+    "scalability": "The same cradle holds from 16px to 512px, dropping baby features, wood detail, and stitches when small.",
+    "craft": "Smooth hood and rocker arcs, clean leg joins, quilt stitches, and crisp baby linework hold at 512px."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T05:01:18+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "8b59676ac77f2ce6b80ce98be33ea574f8dd7b2bc80f94b05c5c91a4cfdde3ea",
+    "ladder_sha256": "b82fae48274063ab248d8e01709477de0a47dd62a68ef87aee209372d111746a",
+    "targets_sha256": "2ba07c5be5cb3951abc9dee0583ff28a1ebf3bc6016eed57271dcf93882f5a16"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "54c1d2170daffa218418b5a4d15cbee14e4bfee1bdff7c7885967f1b14f93e36",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

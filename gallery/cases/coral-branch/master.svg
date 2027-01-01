@@ -1,1 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Branching coral</title><path fill="#9A3D3B" d="M468 833 445 621l-126-162 58-39 95 111 18-191-94-125 61-42 80 107 90-155 68 39-102 178 142-77 36 68-172 118 113 94-53 58-131-89-12 220h-70Z"/><circle cx="756" cy="306" r="54" fill="#E5B347"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Now you see it</title>
+  <desc>A little fish disappears behind a branch of red coral the width of its own stripe.</desc>
+  <g transform="rotate(-12 512 512)">
+    <g data-lod="glyph mark plate">
+      <path fill="#008C9C" d="M190 267C235 170 413 118 546 140L641 166Q704 184 749 219L842 130L855 232L955 337L749 322Q707 346 664 359L566 378C412 405 238 356 190 267Z"/>
+      <path fill="#F2DBA3" d="M546 140Q626 260 566 378L664 359Q709 257 641 166Z"/>
+      <circle cx="311" cy="252" r="33" fill="#FEF6DA"/>
+      <path fill="#C51E4D" d="M170 803Q199 707 293 752Q402 821 430 578L532 465Q583 711 711 635Q741 729 666 768Q701 810 801 793Q866 790 797 861Q617 973 400 919Q215 913 170 803Z"/>
+      <g fill="none" stroke="#E2383C" stroke-linecap="round">
+        <path stroke-width="116" d="M483 774C535 614 475 476 466 361Q433 254 489 71M472 552C179 739 145 496 103 354M666 703Q816 663 872 512"/>
+        <path stroke-width="98" d="M727 660L659 514M202 583Q142 607 58 523M700 695L870 730M224 580Q268 564 304 495"/>
+      </g>
+    </g>
+    <g data-lod="mark plate">
+      <g fill="#8E163F">
+        <ellipse cx="489" cy="73" rx="32" ry="27"/>
+        <ellipse cx="872" cy="503" rx="29" ry="25"/>
+        <ellipse cx="103" cy="354" rx="31" ry="25"/>
+      </g>
+      <g fill="#8E163F">
+        <circle cx="506" cy="436" r="22"/>
+        <circle cx="475" cy="293" r="17"/>
+        <circle cx="470" cy="532" r="19"/>
+        <circle cx="787" cy="608" r="17"/>
+        <circle cx="305" cy="487" r="17"/>
+        <circle cx="166" cy="493" r="18"/>
+      </g>
+      <g fill="#F3837A">
+        <ellipse cx="376" cy="829" rx="30" ry="18"/>
+        <ellipse cx="521" cy="869" rx="21" ry="16"/>
+        <circle cx="664" cy="824" r="17"/>
+      </g>
+      <g stroke-width="17" stroke-linecap="round" fill="none">
+        <path stroke="#61BBB3" d="M557 234Q579 278 546 342M709 238L722 312"/>
+        <path stroke="#F38E73" d="M481 467L463 381M457 181L475 138M126 404L148 449M581 763Q613 724 650 718"/>
+      </g>
+    </g>
+  </g>
+</svg>

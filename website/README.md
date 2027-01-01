@@ -4,8 +4,8 @@ Static, dependency-free promotional site for IconFlow. The product name is
 `IconFlow`; the canonical host is `ai-iconflow.com`, served by the `iconflow`
 Cloudflare Pages project.
 
-Exactly one host serves content. Every other host the site answers on issues a
-permanent, path- and query-preserving redirect to the apex:
+Only the canonical production host serves pages. Other production hosts
+redirect page requests permanently, preserving the path and query.
 
 | Host | Project | Behavior |
 |---|---|---|
@@ -20,6 +20,10 @@ not support domain-level redirects there, and a project cannot host-match its
 own default host. Hence the middleware. `rel=canonical` alone was not enough —
 it advises crawlers, but every internal link is root-relative, so a visitor who
 landed on the old host stayed on it for the whole session.
+
+The film, captions, footer proofs and language globe are static files.
+They bypass the redirect function. Page requests still go through the host
+check. See [Footer proofs](#footer-proofs) for the source of each drawing.
 
 The site deliberately uses repository-authored, reviewed assets only. The
 technique SVGs are labeled as scaffolds rather than finished identities.
@@ -42,6 +46,9 @@ layers so the whale can come through it. Keep the fold in front of the tail
 and the near flipper clear. The generator writes the WebPs, `cast.json`,
 `picture-day-cast.css` and the two marked blocks in `index.html`. The manifest
 binds each vector and its native 16px PNG to the files on the site.
+The first view in the camera uses the same 16px whale as the contact
+sheet. Its URL in the generated CSS includes the digest of that PNG.
+Keep it at its intrinsic size while sizing the rest of the camera.
 
 ```powershell
 .venv\Scripts\python.exe scripts/build_picture_day.py                 # sprites, layout and manifest
@@ -50,8 +57,9 @@ binds each vector and its native 16px PNG to the files on the site.
 .venv\Scripts\python.exe scripts/build_picture_day.py --verify-only
 ```
 
-Regenerate the language pages after making changes. Check both share images
-whenever the opening changes. The square card has its own camera position.
+The wide photo's digest is part of both preview URLs. Regenerate the language
+pages after changing the shot so every link points at the latest card.
+Check both share images. The square card has its own camera position.
 Press the shutter at desktop and phone widths, select every frame, and check
 that each download is identical to its registered PNG. The photographer must
 make the empty seat with reduced motion as well as with the timer.
@@ -86,21 +94,29 @@ the English source and the translations when the new wheel goes live.
 
 ## Languages
 
-`first-visit.js` runs on the English root only. A language picked from the menu
-wins (`iconflow-lang` in local storage), then the country in Cloudflare's own
-`/cdn-cgi/trace` (Japan, Taiwan), then English. No Function runs and nothing is
-stored about the address.
+The root opens in Japanese for first-time visitors in Japan and in English
+elsewhere. `first-visit.js` uses the country code from the site's own
+`/cdn-cgi/trace`. A failed or late lookup leaves the page in English.
+Interaction cancels the lookup. No address or country is saved.
 
-English is the source of truth and stays at the root. `scripts/build_i18n.py`
-renders the other four languages into prefixed copies:
+One menu in the header holds five ordinary links. A choice there sets
+`iconflow-lang` in local storage, including when the reader picks English.
+It takes precedence on the next root visit. Explicit language paths and
+deep links open directly. The menu carries the query and fragment with it,
+so a link to `#case-fox-curl` stays on the fox across editions. Previous
+`/zh-hans/` choices migrate to `/zh-hant/`. The site middleware sends
+old links to the corresponding Traditional Chinese page with a 301.
+
+English is the source. The five editions cover the homepage, Getting
+Started, method, gallery, archive and 404 pages.
 
 | Language | Prefix | `lang` / `hreflang` |
 |---|---|---|
 | English | *(root)* | `en`, plus `x-default` |
-| Español | `/es/` | `es` |
 | 日本語 | `/ja/` | `ja` |
-| 繁體中文 | `/zh-hant/` | `zh-Hant` |
-| 简体中文 | `/zh-hans/` | `zh-Hans` |
+| 中文 | `/zh-hant/` | `zh-Hant` |
+| Español | `/es/` | `es` |
+| Français | `/fr/` | `fr` |
 
 ```powershell
 .venv\Scripts\python.exe scripts/build_i18n.py              # sync + extract + render
@@ -108,8 +124,12 @@ renders the other four languages into prefixed copies:
 .venv\Scripts\python.exe scripts/build_i18n.py --verify-only
 ```
 
-Run it **after** `scripts/build_archive.py`: the archive page is generated, and
-the language copies are generated from it.
+Run the page builders first, including `scripts/build_archive.py` and
+`scripts/build_gallery_page.py`. For a copy change, run
+`scripts/build_i18n.py --extract-only`, complete the four translation
+catalogs, then run the full language build. Refresh heading fonts last.
+When either font changes, use a new matching version on both the CSS font
+URLs and the homepage preload. Rebuild the translations to carry it across.
 
 `--status` also prints how closely each catalog follows the terminology table
 in `GLOSSARY.md` — the table is parsed out of the Markdown, so the document
@@ -127,16 +147,22 @@ missing one key is not written at all, rather than serving a page with English
 holes in it. `--check-catalog website/i18n/<code>.json` validates a single
 draft (completeness, placeholders, runtime tokens) without writing anything.
 
-The `hreflang` block, the language switcher, `sitemap.xml`, and the `_headers`
-revalidation stanzas are generated between markers; edit the route table in the
-script, not the output. Only prose moves: mark names, commands, file names,
-hashes, scores, and the 137 archive readings stay English because they are the
-evidence — and the build **fails closed if a translation drops one**, so a
-description that quietly loses "Chromium" or "16px" cannot ship. `/gallery/` and its collections are English-only in this phase and
-translated pages link to them at their English URL on purpose.
+The route table controls alternate links, the menu, `sitemap.xml` and
+the generated revalidation rules in `_headers`. Keep mark names, commands,
+file names, hashes, scores and the 137 archive readings intact. Localize
+the gallery's subject names, short descriptions, controls and dialogs.
+A search can match the local subject or the English name. Keep the
+additional collections, tools and reference pages at their English URLs.
 
-Language selection is by link only — no `Accept-Language` redirect and no
-geo-targeted banner — so a shared URL always shows the same page.
+## Footer proofs
+
+The signature shows one drawing at 32 and 16 pixels on white and in
+reverse order on charcoal. Choose a drawing for each page in `PROOFS`
+in `scripts/site_chrome.py`. For gallery marks run `scripts/build_retakes.py`
+before the page builders. It copies the approved 16px PNG to `assets/proof/`
+and renders the 32px file from the same SVG. The archive and emote pages
+use the existing product proofs. Preserve the surrounding license notices.
+Run the language build and inspect both backgrounds at native size.
 
 ## Retakes and badges
 
@@ -163,8 +189,12 @@ The initial HTML contains every case, its subject, signature, native proof,
 case-record link, and stable fragment permalink. JavaScript progressively adds
 search, subject and technique filters, proof dialogs and four views. Actual
 16px puts the same PNG against white and charcoal. Before & after pairs each
-redraw with the August source at equal size. The originals travel inside
-the HTML so one comparison never fans out into dozens of new requests.
+redraw with the August source at equal size. Below each drawing the two
+swatches use that edition's native PNG. The original vectors and 16px
+files travel inside the HTML so comparisons need no extra requests.
+The proof bar stays in view as a reader scrolls a case. The technique
+link opens the corresponding radio on the method page. The selector
+uses a translated name while the command keeps the original preset.
 If scripts or the catalog request fail, all cases remain readable.
 
 The gallery hangs two pulls from the print roller on the wall. Its first
@@ -190,7 +220,8 @@ Video never enters git.
 | What | Where |
 |---|---|
 | Web deliverables: AV1 WebM, H.264 MP4, posters and five WebVTT tracks, all named `film-<sha8>.*` | `website/media/film/` (gitignored), plus the Release bundle `website-media-film.zip` |
-| What the page references: names, bytes, SHA-256 | `docs/promo/film-manifest.json` (committed) |
+| Immutable release inventory with sizes and SHA-256 | `docs/promo/film-manifest.json` (committed) |
+| French captions for the current player | `website/captions/`, generated from the same cut |
 | 4K master and the 720p GitHub cut | GitHub Release `film-vN` |
 | Film source, timeline and caption translations | `docs/promo/xray-film/cut5/` |
 
@@ -202,7 +233,14 @@ pwsh scripts/deploy-site.ps1 -Preview     # https://preview.iconflow.pages.dev/#
 pwsh scripts/deploy-site.ps1              # production
 ```
 
-Why it is built this way:
+To update site languages without replacing the release, run
+`python scripts/film_publish.py tracks`, rebuild the languages and run
+`python scripts/film_publish.py verify`. The player selects four tracks
+from the pinned film plus the French track. The check compares the cues
+with the cut, verifies the original files and checks the player on every
+homepage. The older release retains its own fifth track.
+
+### How the film is delivered
 
 - **Two encodes.**
   - The AV1 encode starts from the graded master. SVT-AV1 strips the film
@@ -214,7 +252,7 @@ Why it is built this way:
 - **Content-addressed names, served `immutable`.** An update never needs a
   cache purge. `build` keeps the files the committed manifest still names, so
   a rollback deploy stays whole.
-- **`_routes.json` excludes `/media/*`.** The root `functions/_middleware.js`
+- **`_routes.json` excludes `/media/*` and `/captions/*`.** The root `functions/_middleware.js`
   would otherwise run on every byte-range request a seeking player makes.
   Those requests would count against the Functions request allowance.
 - **The deploy refuses missing media.** `deploy-site.ps1` runs

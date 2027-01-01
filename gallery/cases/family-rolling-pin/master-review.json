@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "0b4b788252f1802869bcb6e3aaf666b3156451222591df8e517738cbac7b4a3d",
-  "contract_sha256": "cc0fdce423447b8d4fa7d3adf16551a972a142868bf5dd1239f1afe702ffabe0",
+  "source_sha256": "0be03e89826f088263f77a55bb2a8f418ab2334337c92fc49807f577afce13d5",
+  "contract_sha256": "a9ae98a130fd2ddd3b1011fd2bdf39d980166937549fdf6f2ea01fadb18f645f",
   "project": "Family Rolling Pin",
   "user_job": "roll dough to an even thickness for a shared recipe",
   "essence": "tradition",
-  "personality": "specific, clear, crafted",
-  "signature_device": "A 176-unit coral heirloom handle intentionally differs from its mate.",
+  "personality": "warm, familiar, handmade",
+  "signature_device": "A rolling pin stops halfway between the handprint of a grown baker and the much smaller handprint of a child",
   "cliches": [
     "a cupcake or chef hat"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#25243A",
-    "background_color": "#F05D52",
+    "theme_color": "#DC3140",
+    "background_color": "#FFF6E9",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "cfd8fd97e0eddae3868d998cce2c35e51e30848b35dbca20d7d33b8c1e154851",
+    "artifact_digest": "ed99ed9cd2bab24ccb713dedcf68b6128de3cb8c6f6df3fe3e7ed74fbf5d342c",
+    "provenance_digest": "45356dfde706ffc28449cab2f8db55884c4dd7a637f1c7bd4bf6fd7330d93c4a",
+    "files": {
+      "favicon.svg": {
+        "content": "0be03e89826f088263f77a55bb2a8f418ab2334337c92fc49807f577afce13d5",
+        "sha256": "affac29e6312915a4a7c223feab037efcf9cb9c4ac750e7bc699d722b400df56"
+      },
+      "favicon.ico": {
+        "content": "6446017c3163b41e55846bcb203ac24f5b35e0a09038080df28f1610e9bb8ee3",
+        "sha256": "1666d1cbdd60cedf967d31c305c4a5d42f7a503f84530b30fb96018c804235b5"
+      },
+      "apple-touch-icon.png": {
+        "content": "ab9e47929f5ff7f5d19db20b551ebc7725681e2c631bd2ba1586ba1f52d2c9f2",
+        "sha256": "3862e2c74e8664eb18fbe723a34dcb9ee046c41edfddf83e171c580a5cdbcd2b"
+      },
+      "icon-192.png": {
+        "content": "c39fba9d60e88a87b74be86a7cd1a76e5a075d7b64b552f079ba93d4930500cd",
+        "sha256": "0981f241c7510f5aec19e7a8944d752c4f874dd580a154f219daecea0a82542a"
+      },
+      "icon-512.png": {
+        "content": "938b8bfbfece167eca46fa754d1f8b7a779389ce7b47d8a421a142ab14877bfc",
+        "sha256": "913c3046eaf6a65eb4d13ea2c844e0ad481570e28e255c785f3bba055ff7bc4e"
+      },
+      "icon-512-maskable.png": {
+        "content": "b3511232b19e9f980ac6c8f42ec1dbeefaa78bcca45caf302f7b0db08bf38a15",
+        "sha256": "4cf0a9398a378cd9d3d786c9980cfa6c55c6168e88fa1cb8ab3ccb1905ca19a8"
+      },
+      "site.webmanifest": {
+        "content": "84332b88bba70acb9abbd5e045b695e428ec800117d5b4738c0b2d9dba60523a",
+        "sha256": "54f0ee1ad1a36ad4ea7a71c92dd6378f75fd20dad04539a3cbab0a6145250989"
+      },
+      "favicon-head.html": {
+        "content": "e077e8ab6a1cd260b3687bb7bd0241452305f4456de7e0900703a6e922e81892",
+        "sha256": "7bb9b42ebc39fdd5bcbf8f650fc10c31b4f9ee68bd8da13eea549888839337a1"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
-    "balance": 4,
+    "distinctiveness": 5,
+    "balance": 5,
     "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is color. Replacing the dark capsule with wood and dough already transformed readability, and a tan upper dough rim sharpens white.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the brown pin with red handles on yellow dough reads cleanly on both grounds.",
+    "distinctiveness": "The crossed silhouette avoids generic bakery icons, revealing adult and child handprints pressed into the dough.",
+    "balance": "Opposing diagonals center across squares and crops, staying inside the grey safe ring with zero clipping.",
+    "color": "Walnut, red, and yellow pop on near-black, and the upper pale dough edge softens on white.",
+    "scalability": "The same rolling pin and dough hold across all rungs, omitting woodgrain and handprints at small sizes.",
+    "craft": "Magnification shows crisp barrel bevels, neat handle collars, a clean cast shadow, and smooth debossed handprints."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T09:45:24+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "fef2e9ee1d119a61ea4f9561e7f2ed473b356e3f9dabd7de47979c6509bfb92a",
+    "ladder_sha256": "b2a5436eb19bdbe27b872098bc4e0bfb91beeade8d3137f3a03563608eb35377",
+    "targets_sha256": "ec7f3175dd8e0c71690a19f3ae38182b0658b077ba7302e80bd5647375ba1200"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "662f13794a5ce106067507242a34efcb428cab24bfc35ef25f142568d90f15ee",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

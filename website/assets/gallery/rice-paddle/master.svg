@@ -1,5 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Rice paddle</title><desc>A broad shamoji paddle with one rice-grain-shaped grip window.</desc>
-  <path d="M216 112h436c151 0 250 137 218 284l-55 251c-18 82-93 141-203 159v132H412V806c-110-18-185-77-203-159l-55-251c-32-147 25-235 62-284Z" fill="#25243A"/>
-  <path d="M412 704h200v234H412Z" fill="#F05D52"/><path d="M470 762h84v118h-84Z" fill="#25243A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title id="title">Save the crust</title>
+  <desc id="desc">A wooden paddle lifts the crackling underside of a scoop of rice. One grain slides down the handle.</desc>
+  <rect id="iconflow-background" x="24" y="24" width="976" height="976" rx="226" fill="#103936"/>
+  <g id="iconflow-mark" transform="translate(9 -7) rotate(-23 512 512)" data-lod="glyph mark plate">
+    <path id="edge" fill="#AE4326" d="M74 489C33 773 510 838 648 652C769 522 890 451 942 410Q951 380 946 353L790 421L629 525L492 547Z"/>
+    <path id="blade" fill="#EB693B" d="M74 489C74 363 466 338 599 460C667 523 745 323 844 228Q929 245 946 353C833 417 758 447 624 629Q452 766 185 643Q57 577 74 489Z"/>
+    <path id="wood" fill="#FF995C" d="M233 610C644 724 766 358 834 275L870 288C736 424 603 798 233 610Z"/>
+    <g id="portion" transform="translate(8 151) scale(.96 .823)">
+      <path id="shadow" fill="#9B4027" d="M163 424Q200 592 532 528Q650 489 560 416Z"/>
+      <path id="rice" fill="#FFFBEB" d="M148 379Q112 358 169 318C141 278 172 216 226 245C230 211 255 189 285 207Q334 100 385 170C413 129 451 158 453 204Q502 187 513 235C555 212 583 253 551 298Q637 289 587 341L561 416L440 462L269 492L171 434Z"/>
+      <path fill="#FFFBEB" d="M180 313C123 318 130 260 194 287Z M371 188C306 123 375 93 396 184Z M478 229C513 162 571 192 512 235Z"/>
+      <path id="crust" fill="#FFB139" d="M149 380Q185 421 255 408Q288 439 352 405Q414 414 437 392Q497 393 523 361Q573 370 587 341L609 416L576 462L533 454L538 482L468 499L434 478L416 509L369 508L327 486L313 506L207 484L182 448L158 451Z"/>
+      <g data-lod="mark plate">
+        <path fill="none" stroke="#D2CBAF" stroke-width="31" stroke-linecap="round" d="M204 340Q233 356 241 321M260 257Q291 244 300 282M304 349Q321 320 352 329M369 232Q396 238 405 260M453 315Q491 301 490 266M232 389L263 373"/>
+        <path fill="none" stroke="#A94419" stroke-width="29" stroke-linecap="round" d="M491 454L517 435M550 411L575 393M258 459L228 444"/>
+        <path fill="none" stroke="#DB722B" stroke-width="25" stroke-linecap="round" d="M390 472L359 454M292 442L314 454"/>
+      </g>
+    </g>
+    <g data-lod="mark plate">
+      <path fill="#FFFBEB" d="M316 341C271 359 222 380 216 349Q232 310 316 341Z"/>
+      <path data-lod="plate" fill="none" stroke="#BB4224" stroke-width="13" stroke-linecap="round" d="M795 400Q851 337 907 321"/>
+      <path fill="#A63727" d="M603 530C580 570 714 515 688 490Q655 479 603 530Z"/>
+      <path fill="#FFFBEB" d="M601 515C658 469 725 469 686 502C653 538 560 556 601 515Z"/>
+    </g>
+  </g>
 </svg>

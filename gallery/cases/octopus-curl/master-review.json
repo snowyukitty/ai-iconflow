@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "172a56f3bc6bf8dc3437e7b9ffc9016fc6c97a05d84b4699d29b69a609754e23",
-  "contract_sha256": "68e36df4074661fcddee2ede2163ed62216e14526024959da932dfff97f95222",
+  "source_sha256": "14865da862a4f870476c2ab427d885002482d907884368cdb6b43c72500d4889",
+  "contract_sha256": "a73c04b961b06ddac9a543af739022122a9390281188fef1e7dfa2d161a748dd",
   "project": "Octopus with curled arm",
   "user_job": "adapt",
   "essence": "curl",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one arm curls into a hook",
+  "personality": "buoyant, curious, close",
+  "signature_device": "An octopus sticks one arm to the aquarium glass and swings from it",
   "cliches": [
     "generic octopus badge"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#714C82",
-    "background_color": "#E3A34B",
+    "theme_color": "#EE3350",
+    "background_color": "#101B35",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.68
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "d9adccb16492e7fc3c650aebf16c7812915bb0ee385942552f8d181ba6d016b3",
+    "artifact_digest": "b6d4d473103019677accc225e16526a5eb17d131c90830a477d1cfafc61bbfe8",
+    "provenance_digest": "3899296bd0fb647fbb95cd7bfa46299b897ac2327388bf86d8dad7cd8f096a8e",
+    "files": {
+      "favicon.svg": {
+        "content": "14865da862a4f870476c2ab427d885002482d907884368cdb6b43c72500d4889",
+        "sha256": "0ff75bd67f900a384fa5940a49db779897fbd8ba7747a49d4e3183f79b19f6b9"
+      },
+      "favicon.ico": {
+        "content": "71e58df5c0cbc748fcb67a430b29c4b33b999457fd8d05f8212064e6f756df1e",
+        "sha256": "65816c74bf84cb13d44aa1fe5c15f8c952a0e1b7ac49c4aae61964ed6e8fdd77"
+      },
+      "apple-touch-icon.png": {
+        "content": "180cb190ab66d0a6e8a26de4ddb05931793cc7e6bb8af510b7f62381a4adb2a6",
+        "sha256": "2aefb9b96782135b4a9b81199d824d2afe346e69ee78155cde99ebbf97871e9b"
+      },
+      "icon-192.png": {
+        "content": "757af523af4361f2649156cece0048afd952182ebf97c0b29fbf5c61742087e4",
+        "sha256": "6b6f75da35c4d2a4888236ec90505058b312313b32e1544ab721896375eb099a"
+      },
+      "icon-512.png": {
+        "content": "85f1a0507da25bff85e9bc63a6cea5f9f9c4c39ceb54c7b7f4401244c47df1d3",
+        "sha256": "bff114c92c1ca1f8b047e7b098387d9b635889270f8bdf9fb8507b3da911da37"
+      },
+      "icon-512-maskable.png": {
+        "content": "a10d5e873b0dcf13eaed15a6e8fde091eb39d07c3ade2bc0dc9c12f83a92c27f",
+        "sha256": "b0cff8f1b0aaeffa605a0aff1511a937c2cbd732ef65b3899f3e2ac1924b3d28"
+      },
+      "site.webmanifest": {
+        "content": "7e27a348934803aba66e621ae68b7d7476e862d573a900b4cf602eb1ccb54e32",
+        "sha256": "db799d06d1430f2b357af220cd014d22ab372c6c5160a1247cafed7ae119e5e4"
+      },
+      "favicon-head.html": {
+        "content": "a3ad135f9e80478a0944035caaea8555de1ee633d739f5a227012446ebf56906",
+        "sha256": "2f0cc437e28ca20957d34ef9a27ed09967ae87b95c06ea476a3ef229a721accf"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is small-size legibility because the pale front arm competes with the head. Darkening its upper join would separate them. The curled arm and glinting sucker are the second discoveries.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The domed coral head, yellow eye and fringe of arms read as an octopus at 16 on both grounds.",
+    "distinctiveness": "The heavy-lidded eye and huge foreshortened sucker arm give a specific character, although the outer alpha is only a rounded tile.",
+    "balance": "Head and front arm form a strong diagonal, and only the lower right arm tip passes the safe ring without circle clipping.",
+    "color": "Coral and yellow stand out from navy on both grounds, while the magenta rear arms are quieter.",
+    "scalability": "The same pose, eye, curl and large sucker remain on all three rungs.",
+    "craft": "The curled arm and sucker rings are smooth, though the front arm merges softly into the head below the eye."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T01:44:45+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "59497345fb39c8d507c34fe31b137f9c1830bdd311c4698537402217b42b0760",
+    "ladder_sha256": "35b8a88358c0b1e77398a13f54862e650118ba40fe39d61cd6141d0812a5db63",
+    "targets_sha256": "73c961d3fc54dfc1fbae06fe231cdaa48afe70c66c9026fdfe481df33bc3fb0d"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "c9f421335052b79e3ade93790db96a8075c3a011860ed40a711ba568f203ddc7",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

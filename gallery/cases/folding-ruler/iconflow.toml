@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for repair planning"
 user_job = "measure an irregular home repair without a powered tool"
 essence = "measure"
-personality = ["specific", "clear", "crafted"]
+personality = ["precise", "interrupted", "playful"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#FFE680", "#127A74", "#B9322B", "#1F1B2C", "#EB6A2C"]
 cliches = ["a generic ruler tick strip"]
-signature_device = "A 192-unit coral square hinge turns the chunky zigzag."
-device_family = "stepped-silhouette"
-device_detail = "A 192-unit coral square hinge turns the chunky zigzag."
-concept_lens = "specific-object"
+signature_device = "A ginger cat interrupts a home repair to offer a new unit of length, one paw on each mark of the folding rule"
+device_family = "physical-contrast"
+device_detail = "Two graduated lengths open on a red pivot around a pair of pointed ears"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#FFE680"
+background_color = "#FFF6DF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.764
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

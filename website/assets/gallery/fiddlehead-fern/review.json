@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "fb3ebcf525fb74e69383d83171d8d24520c5b25d7545be4cbf41b6ec240d45db",
-  "contract_sha256": "62b66668cf9a152edd7b8250d04f0357777c2d29af98bef2c69f219ce96c7839",
+  "source_sha256": "e8237a65f67abada75bba74a50dad7331eedf4ff27c3f19317db997a8bdf2475",
+  "contract_sha256": "1b05f2a42f09f14c7cb10f37bc4c677810301ab1f51f080134e26c94c2f75596",
   "project": "Fiddlehead fern",
   "user_job": "unfurl",
   "essence": "unfurl",
-  "personality": "specific, clear, crafted",
-  "signature_device": "spiral coil terminus",
+  "personality": "slow, springy, bright",
+  "signature_device": "A snail on a fiddlehead gains an inch overnight without taking a step",
   "cliches": [
     "generic leaf"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#2E5C45",
-    "background_color": "#E2B448",
+    "theme_color": "#008465",
+    "background_color": "#FFF4DC",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.793
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "1c23008ac21520b48e09a1eef76662d1e21fbe32b8de5a6505627cf2a00b63f1",
+    "artifact_digest": "837b6f0dda0e5cfe5fea955e29a0f94d311867256c84ffba75c6ec24d69b50ff",
+    "provenance_digest": "1fbb5753ea656663c9c59725b972b90f716de3449ce54663faea3e27126983e2",
+    "files": {
+      "favicon.svg": {
+        "content": "e8237a65f67abada75bba74a50dad7331eedf4ff27c3f19317db997a8bdf2475",
+        "sha256": "f02f10a6a7c4aa3e8662b8314d034d1ac49353647de24257bbd53066eae91565"
+      },
+      "favicon.ico": {
+        "content": "05bab5fbddd72218ba8e2097a71cf80a45aa4aee7401c56727acb658d98dc374",
+        "sha256": "76dfdea43f67bc863494b549fb0fd9390f18cb883bf00fa36ca18fbc19552546"
+      },
+      "apple-touch-icon.png": {
+        "content": "d5b570cfae031eb5cf90a740f12a57fe30da26d8353d88679bb4abcc1192af40",
+        "sha256": "21707fb9eb7ec5ef19f6695f5a5de2dc4e7e730951b9849b5ebcfcaf90aea52d"
+      },
+      "icon-192.png": {
+        "content": "8bf9b0f04f7e0832b94182057a4eec3beba2661605a0975d94b9d7a5197d5d38",
+        "sha256": "0755100aa490d5081238c9a1b91d46e5d13c8362415f964e76c3ad950086f436"
+      },
+      "icon-512.png": {
+        "content": "b5c47ac9f129db7b25247ce836b8e030943c593d120a5e5d823756a01f468407",
+        "sha256": "0aa3e8d4e2152349dd378406c0324e9580c55ba4b0c3a9d2722359b75074fe52"
+      },
+      "icon-512-maskable.png": {
+        "content": "93780c3a0e557a9c8f2a36fd76fc4e23ad1cef2b0a60f675e15c24db3a41f8ce",
+        "sha256": "19bb246d989d87ab546d92f666549dd6df6ce5dd378414564a231abab99ef9b0"
+      },
+      "site.webmanifest": {
+        "content": "66d66d0eba1434eeb0a52dfe4636a8ec48f07bc1e087303c3bf5783b8e4afdb2",
+        "sha256": "b30778446aaeb44afe8e03ca12c17c3e22cf491eba172b650e3f64496f2ded5a"
+      },
+      "favicon-head.html": {
+        "content": "8d4ca39d0ec1f014a1ac03eef42c4066ce53fa37cd3e5313dc4469d188276e08",
+        "sha256": "400ea824049a107cbe7d984c04d3e6c97414419c58621b10f1092604a683361e"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color is the weakest axis because deep green narrows the coil contrast on charcoal. The decisive change already visible is the thick coil replacing the old hairline hook.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The open spiral and leafy edge read as a curled plant at 16, with the coil softer on charcoal.",
+    "distinctiveness": "A snail riding the coil repeats its spiral in the shell, giving the fern a memorable outline and a witty second discovery.",
+    "balance": "The stem and left leaf counter the broad right frond, and the antennae stay inside the ring.",
+    "color": "Lime and orange lift the mark on both grounds, and the deep green coil is subdued on charcoal.",
+    "scalability": "The coil stays constant, while the snail becomes an orange cap at 16 and gains its shell swirl from 64.",
+    "craft": "The coil tapers smoothly around a clean void, with a slightly blunt join where the lower leaf meets the stem."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T08:51:14+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "7a51550d7f2117c2e36222dbf51f9dddd6be30f282cfe0314d8d9606fcab3330",
+    "ladder_sha256": "e2afeb034ba78ed072cf8c83617ea18bbf14c41507834d296d04099074d71810",
+    "targets_sha256": "ca2bcc09f6bb5e963630fb27882d6ebf9b105501df5ea3f7a42176645b715e62"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "ba0330f33eb3129afd6924a48c606923d647b0baeae5a75f4cbcbbe38d272756",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

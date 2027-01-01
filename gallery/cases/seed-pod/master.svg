@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Milkweed seed pod</title><path fill="#4D5543" d="M512 148c138 85 217 202 217 364 0 167-76 280-217 365-141-85-217-198-217-365 0-162 79-279 217-364Zm0 133c-75 74-116 151-116 231s41 157 116 230c75-73 116-150 116-230s-41-157-116-231Z"/><circle cx="704" cy="284" r="54" fill="#E4B450"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Lift</title>
+  <desc>A single milkweed seed lifts away from two others waiting in a split pod. A fan of silk opens in the wind.</desc>
+  <defs>
+    <linearGradient id="pod" x2=".05" y2=".95">
+      <stop stop-color="#889E36"/>
+      <stop offset=".48" stop-color="#9AC041"/>
+      <stop offset="1" stop-color="#5F8E40"/>
+    </linearGradient>
+  </defs>
+  <g data-lod="glyph mark plate">
+    <g transform="translate(-186 -49) scale(1.065 .98) rotate(57 512 623)">
+      <path fill="#84A934" d="M746 692Q922 669 917 795L831 838Q858 767 743 755Z"/>
+      <path fill="url(#pod)" d="M118 642Q230 607 311 521L305 455L371 472L456 451L498 464L563 438L638 397L697 344L740 424Q864 436 888 588Q912 707 838 782L798 830L767 836L670 872L607 931L572 868Q514 867 458 849L381 858L350 793Z"/>
+      <path fill="#BDD059" d="M118 642C287 663 378 509 626 470Q844 444 855 616Q831 795 598 792Q404 792 118 642Z"/>
+      <path fill="#FFF6D7" d="M243 646Q450 516 691 500Q827 504 814 642Q749 780 509 740Q350 721 243 646Z"/>
+      <path fill="#C5EEE0" d="M275 632Q498 491 698 508L772 554Q561 551 466 657Z"/>
+      <path fill="#622F1B" d="M288 675Q404 493 472 586Q533 731 288 675ZM596 688C534 460 789 485 776 609Q742 705 596 688Z"/>
+    </g>
+    <g transform="translate(231 17) scale(.755) rotate(-3 685 240)">
+      <path fill="#1A8394" d="M612 418Q588 304 434 187Q450 112 561 166L511 79Q631 60 665 108Q703 12 781 41L785 133Q896 68 950 174L850 216Q934 205 966 275Q829 301 749 365L660 444Z"/>
+      <path fill="#ABE5DB" d="M642 411Q595 254 469 187Q531 159 604 221L568 127Q608 122 690 153L761 72L746 198Q850 98 911 173L770 256Q856 222 919 255Q729 299 670 415Z"/>
+      <path fill="#C26622" d="M679 360Q715 540 592 556Q497 555 511 466Q521 399 679 360Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate" fill="none" stroke-linecap="round">
+    <g transform="translate(231 17) scale(.755) rotate(-3 685 240)">
+      <path stroke="#ECFFFF" stroke-width="14" d="M611 312Q589 235 531 217M637 333Q616 244 587 177M651 329Q658 208 637 157M660 335Q697 163 729 149 M676 336Q757 202 852 160 M717 314Q798 269 862 253"/>
+      <path stroke="#367584" stroke-width="15" d="M740 322Q866 260 913 267M664 353Q695 232 728 213M609 307L564 231"/>
+      <path fill="#6D3321" d="M569 509Q561 436 645 410Q649 511 569 509Z"/>
+    </g>
+    <path transform="translate(-186 -49) scale(1.065 .98) rotate(57 512 623)" stroke="#CD7438" stroke-width="27" d="M357 651Q414 579 449 608M625 638Q626 560 712 575"/>
+    <path transform="translate(-186 -49) scale(1.065 .98) rotate(57 512 623)" stroke="#4B772F" stroke-width="22" d="M460 788Q513 813 579 819M654 817L731 799M727 448Q805 464 828 520"/>
+  </g>
+  <g transform="translate(-186 -49) scale(1.065 .98) rotate(57 512 623)" data-lod="mark plate">
+    <path fill="none" stroke="#62A3A9" stroke-width="12" stroke-linecap="round" d="M362 559Q400 541 451 551M467 518Q500 500 602 525M480 538Q514 518 580 551M503 575L535 564"/>
+    <path fill="#3F762A" d="M304 546Q393 485 435 476L393 508Q317 554 304 546Z"/>
+  </g>
+</svg>

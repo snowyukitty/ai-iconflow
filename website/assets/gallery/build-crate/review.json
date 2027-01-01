@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "4b42e36e40aa233ed693ed4780e71bb00060469850aa24b29aabd1581d464d30",
-  "contract_sha256": "bb2fff0ff45474824926e8c96cc29488f0a614047e94964944670aa9647d4cf6",
+  "source_sha256": "e185c7121c7a11a853e071ab47ef668cc9055bc40cd6c3eb85e436c06377a669",
+  "contract_sha256": "53781d37de6b49a684ba968fc3b5622d43eeca60a6d287b4f2f821cebbf8565c",
   "project": "Build Crate",
   "user_job": "trace a release artifact from source branch to verified package",
   "essence": "prove",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one 190-by-144-unit vermilion manifest tab locks to the lower-right brace",
+  "personality": "brisk, watchful, sturdy",
+  "signature_device": "While a woodpecker drills into the lid of a pine crate, the worm slips out through a knot at the bottom",
   "cliches": [
     "terminal",
     "braces",
@@ -21,14 +21,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#F2B84B",
-    "background_color": "#191A20",
+    "theme_color": "#DC802F",
+    "background_color": "#FFF7E3",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.722
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "8a0ed2f6ae35be64333ee49133d11c980e41ffa86b2840b97c7aaac0cafdd85f",
+    "artifact_digest": "4ec9c597bc34034ccfc1b0e7d422b6f7d66c91fc7bf061e8722646e710ac6b0d",
+    "provenance_digest": "4ba83455e19b5832a42bcba296ba7a097ccdb230c20764fdfceac9d458eac8f1",
+    "files": {
+      "favicon.svg": {
+        "content": "e185c7121c7a11a853e071ab47ef668cc9055bc40cd6c3eb85e436c06377a669",
+        "sha256": "d0ee3c3f751e1db6167e941d7fc6815bb01363c0459fc83a29a62f5549fd4233"
+      },
+      "favicon.ico": {
+        "content": "24f8eb23b7ef269cd901a855410675d593d9dcdc1e9999fe98311b135db280fa",
+        "sha256": "63530d3117a69300425df3874eec53c8cfed5f01949778c59b3146905b160de9"
+      },
+      "apple-touch-icon.png": {
+        "content": "dbc6853251fd7cb87601931caac170ab41e2ef35a2743799c9b1326681546122",
+        "sha256": "08784eb6fc3d6810e5ba7b284ae6e907d7aa9bae00106115309bb20032d37bcb"
+      },
+      "icon-192.png": {
+        "content": "6f95b563b704e0cdc45a3db4df530710b633ac409984eff41639d15647c71408",
+        "sha256": "8bf6d33b88e2f486d876c52b1e2785d273db9f3bff0f186f8d4599ab2453d1ea"
+      },
+      "icon-512.png": {
+        "content": "17c013e609c591cf3d973b0dbcc16028727b8ef5b0975d1cdcb6cca5e0169dbd",
+        "sha256": "53c116eda38d453b6371fa0502a6c4d814d9c45e7b29c269b5c9ba98b915765a"
+      },
+      "icon-512-maskable.png": {
+        "content": "4820c6ff4f3c5645fc21e9137334111edf1faf38c8227aed9a10dab07eccbc63",
+        "sha256": "01b5654477dadbc4d5d7e58aef4be15d4b0f0c7235ce9de27fe6c59e8c79a8f3"
+      },
+      "site.webmanifest": {
+        "content": "409835a80fbd407f83fe50e86608828a6d5d0d12290ea93a8f72c292a1f3f297",
+        "sha256": "43c25fda0f731481810e2f1656c89d64bb4c936990c02094a9fd9aff5d86460a"
+      },
+      "favicon-head.html": {
+        "content": "a0e1d1420d63a7e65c19cb0a4b758fa9511f572eeae2f4b8e57adfd35b942480",
+        "sha256": "ef28b3b91d87c8bd1e2f60adeac133c19cbca1598f938e9d37ba5916b0f2433e"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -37,6 +84,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is weakest because the bird becomes color patches at 16. The simplified small drawing already helps by dropping claws, worm and chips. The worm is the second discovery.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The pale X brace on an orange box reads as a wooden crate at native 16 on both grounds.",
+    "distinctiveness": "A woodpecker drilling the lid makes a stock crate specific, though its beak sits inside the solid silhouette.",
+    "balance": "Crate and bird share the weight around the center, and the red crest tip stays just inside the grey ring.",
+    "color": "Orange wood and the red crest hold on white and charcoal, while the navy neck sinks slightly into the dark ground.",
+    "scalability": "Crate, X brace and bird persist on every rung, with claws, worm and flying chips joining at larger sizes.",
+    "craft": "Plank joins, beak tip and wing overlaps stay clean at 512, with slim claws the most delicate strokes."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T14:42:05+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "3417bc419bc8d98f28eb1dbd28d8e33e1a44e96220ebe386f8ef0c423170183a",
+    "ladder_sha256": "82b939b33cc61e17ead4081b46a6b77c2bc83d0f67865a4630218e5b58a6d081",
+    "targets_sha256": "4647c5ed71066dcb51d4fe8f6f7a297b3a9529c2558fe88721bcee623324f287"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "7a0e280da79158cc456b8a10ce14bf95d6f631e20c06bc9d85f2a331183e016d",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

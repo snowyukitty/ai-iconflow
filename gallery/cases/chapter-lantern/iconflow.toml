@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for original anime/story"
 user_job = "resume an episodic story at the exact active thread"
 essence = "continue"
-personality = ["specific", "clear", "crafted"]
+personality = ["luminous", "steady", "intimate"]
 
 [design]
-palette = ["#191A20", "#F2B84B"]
+palette = ["#126070", "#078982", "#FF962D", "#C78B2D", "#D61934"]
 cliches = ["manga eye", "chibi head", "open book", "play button", "franchise costume"]
-signature_device = "a page-shaped missing corner changes the lantern's outer contour"
-device_family = "object-silhouette"
-device_detail = "a page-shaped missing corner changes the lantern's outer contour"
-concept_lens = "specific-object"
+signature_device = "The base of a storm lantern is the book you fell asleep reading, and its red bookmark keeps the flame going"
+device_family = "dual-reading"
+device_detail = "A brass handle arches above two green rails framing a single flame with a red wick"
+concept_lens = "material"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#F2B84B"
+theme_color = "#126070"
+background_color = "#F4F5DE"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.795
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Arcing koi fish</title><path fill="#0E5A5B" d="M182 559c120-195 332-279 548-214l127-79-33 139 78 103-135-7c-166 146-398 173-585 58Zm183-28c106 64 229 51 322-5-93-55-215-57-322 5Z"/><path fill="#F2B84B" d="M616 391c68 8 125 31 178 69l-76 42-90-55-12-56Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>One missing span</title>
+  <desc>A white koi passes under the reflection of a footbridge. For a moment, a red saddle on its back completes the arch.</desc>
+  <g data-lod="glyph mark plate">
+    <circle cx="512" cy="512" r="479" fill="#0C5775"/>
+    <path data-lod="mark plate" fill="#DB402D" d="M64 476Q258 350 539 339L548 419Q213 459 78 586ZM681 340Q866 377 949 426L952 530Q869 470 727 434Z"/>
+    <path fill="#BFF0E3" d="M465 540Q277 384 164 629Q289 715 421 623ZM643 579Q847 441 912 591Q828 741 626 703Z"/>
+    <path fill="#FFFBDF" d="M327 789C351 556 619 463 458 261Q428 231 378 245Q261 275 201 191Q280 206 315 149L333 204Q354 139 407 78Q479 97 489 196C723 250 836 449 656 738Q537 926 366 865Q303 847 327 789Z"/>
+    <path fill="#EF492A" d="M539 339Q606 348 681 340Q711 387 727 434Q617 410 548 419Q553 367 539 339ZM514 509Q529 470 635 511C726 549 627 568 596 605Q538 655 480 593C456 564 488 537 514 509ZM446 686Q503 641 540 699Q565 751 474 761Q418 761 446 686Z"/>
+    <g fill="#0F203A">
+      <circle cx="379" cy="741" r="28"/>
+      <circle cx="525" cy="809" r="28"/>
+    </g>
+  </g>
+  <g data-lod="mark plate" fill="none" stroke-linecap="round">
+    <path stroke="#FF8442" stroke-width="20" d="M114 379Q260 312 429 302M753 313Q859 328 920 362M155 340L204 454M282 307L300 405M384 284L394 389M835 301L806 410M920 336L875 430"/>
+    <path stroke="#A0E5DA" stroke-width="15" d="M94 500H170M856 464H914M680 264H791"/>
+    <path stroke="#49A7A7" stroke-width="16" d="M742 584L821 550M729 627L851 585M710 666L804 636M226 592L312 548M264 632L364 577M324 636L361 610M406 137L433 207M364 202L402 217M274 224L315 216"/>
+    <path stroke="#0C5775" stroke-width="16" d="M558 657Q621 664 677 576"/>
+    <path stroke="#BF2933" stroke-width="16" d="M523 536Q532 511 556 523M552 566Q565 543 592 554M545 599Q533 583 512 590"/>
+    <path stroke="#BFF0E3" stroke-width="19" d="M341 789Q258 747 227 795M427 858Q484 932 564 904"/>
+  </g>
+</svg>

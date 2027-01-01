@@ -1,11 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="risograph">
-  <title>Record Sleeve Dig</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" fill-rule="evenodd" d="M186 180h652v664H186V180Zm402 0a76 76 0 0 1-152 0h152Z"/>
-    <path fill="#7658D8" d="M250 244h524v536H250Z"/>
-    <circle cx="588" cy="530" r="202" fill="#E96391" opacity=".82"/>
-    <circle cx="588" cy="530" r="72" fill="#FFF4E8"/>
-    <path fill="#191A20" d="M250 244h116v536H250Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>One More Side</title>
+  <desc>A record eclipses the moon through the window in a paper jacket. One window is lit beneath the moon as the sun comes up on the label.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#FFF4D9" d="M135 360H571V797H135Z"/>
+  </g>
+  <g transform="translate(672 352) scale(0.94)">
+    <g data-lod="glyph mark plate">
+      <circle r="320" fill="#281B41"/>
+      <path fill="#6860A7" d="M-184 -209A278 278 0 0 1 -49 -274L0 0ZM160 228A278 278 0 0 1 30 276L0 0Z"/>
+      <path data-lod="glyph" d="M-276 0A276 276 0 1 1 0 276" stroke="#9BA4FA" stroke-width="88" fill="none"/>
+      <path data-lod="mark plate" d="M-299 0A299 299 0 1 1 0 299" stroke="#9BA4FA" stroke-width="42" fill="none"/>
+      <circle r="134" fill="#FFC931"/>
+      <circle r="43" fill="#281B41"/>
+    </g>
+    <g data-lod="mark plate" stroke="#9BA4FA" stroke-width="11" fill="none">
+      <circle r="222"/>
+      <circle r="189"/>
+      <circle r="163"/>
+    </g>
+  </g>
+  <g data-lod="glyph mark plate">
+    <path fill="#4B78EC" fill-rule="evenodd" d="M64 256H534L704 561V896H64Z M228 565A141 141 0 1 0 510 565A141 141 0 1 0 228 565Z"/>
+  </g>
+  <g data-lod="glyph mark plate">
+    <path fill="#C9C9FF" d="M534 256L704 561L444 401Z"/>
+  </g>
+  <g data-lod="mark plate" fill="#FFEFCC">
+    <path fill="#544AA6" d="M64 826L132 790V743H158V775L221 736L295 791V847L358 798L412 831L486 762L525 788L602 735L704 796V896H64Z"/>
+    <path fill="#FFC931" d="M169 799H199V840H169ZM206 799H236V840H206Z"/>
+    <circle cx="180" cy="426" r="14"/>
+    <circle cx="311" cy="346" r="10"/>
+    <circle cx="129" cy="558" r="7"/>
+    <circle cx="552" cy="651" r="10"/>
   </g>
 </svg>

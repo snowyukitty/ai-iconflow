@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "35fddab67e436491e01d70b4efd12c32da688f1f0beb80695bd13cd6d8004406",
-  "contract_sha256": "16b564bcc8ad659fca817794625db3c8dacd4ebd6bdef345d65a5f54120da6a5",
+  "source_sha256": "37a1efff0e82eb7d41d9260aec7c3dd76a5d712499696f6ed22b89be1ba6fc77",
+  "contract_sha256": "a741d494ad82a2448298a5a067a0d657559a25d8babec0b63075f76625f718f2",
   "project": "Cue Light Hood",
   "user_job": "give a performer one unambiguous offstage entrance cue",
   "essence": "enter",
-  "personality": "specific, clear, crafted",
-  "signature_device": "an asymmetric metal hood leaves one side of the lamp visibly open",
+  "personality": "expectant, cool, quiet",
+  "signature_device": "An offstage cue lamp switches to green and a dancer steps into the light inside its hood",
   "cliches": [
     "spotlight cone",
     "traffic light",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#FFF4E8",
-    "background_color": "#FF5A4F",
+    "theme_color": "#888EFB",
+    "background_color": "#F6F9FD",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.765
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "737c3f64e389938041cd9bdef9694524a36b2e969d7a7849f9040e6d4a4ef812",
+    "artifact_digest": "16fef0da4c477bc0f47d2b9b4868fea84c44852173a978e18c325a38ee33b2c6",
+    "provenance_digest": "c67f895ee4f5ddc5d5083549eb226427ae186f2c6e948c9e0496b1a879450455",
+    "files": {
+      "favicon.svg": {
+        "content": "37a1efff0e82eb7d41d9260aec7c3dd76a5d712499696f6ed22b89be1ba6fc77",
+        "sha256": "fc5e4b3bb88ba5e3fe9438d20878c1d017b2be3f7dd9a10c6a25105d53c0ed12"
+      },
+      "favicon.ico": {
+        "content": "5354852331dedc67e7f17a5c736e3d19b60a03b685a1fceb45bf9f6d246f19a2",
+        "sha256": "9e411ab8e60defcd1eca16d3c45bd5e9144b37386a082d90573ea21ed4664477"
+      },
+      "apple-touch-icon.png": {
+        "content": "71c182205578116622a33e58c13c58673faf5f1140e2feed343e07623d63d311",
+        "sha256": "9830463a12cd8aceec88c6bb636631b0d0de228bcc2cfa29213ab1de5550aa46"
+      },
+      "icon-192.png": {
+        "content": "6f6c2cbd6bfd7e2f377a460e5606cf9edc193fb8a9e5f9d9406b94288ab12c8d",
+        "sha256": "0e4d0cf359163ed2ad445950a7a5b5a5cc9f3b091351c75c01f65ea82430d357"
+      },
+      "icon-512.png": {
+        "content": "b088bbdfe46f6865d5447855f3232988069247932dc7e6a6cb34e195554f7a37",
+        "sha256": "09b6df03c18f62eefd5498c5e0778a66df8b9c62ce117e0e8da4416bbd49efd3"
+      },
+      "icon-512-maskable.png": {
+        "content": "41b1f4b3fd75c0cb17fb21a466dd1a6305139b42d39605d765ff023800f4e5f1",
+        "sha256": "18d715a3904826236a89131eda2b0fefeb3b1d8f0eadab7ad1d3af48e549174d"
+      },
+      "site.webmanifest": {
+        "content": "e153992d8bdafd1d3d83c3e42c9c1fc8c16f3f358a07d3ec6187b71b14f35203",
+        "sha256": "a9b68f671174375dcaecdb21b1a6a6f208c9177e69f4cef2a0711d2a3d02102d"
+      },
+      "favicon-head.html": {
+        "content": "e906d9e1956631d64820b792e855d85b02f48a8eff3a5010d656ec33f12516e0",
+        "sha256": "30a67fd8eb100c7b1c0becd5a618d10021d24b36ca08866b87fbbfce6772999e"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
-    "craft": 4
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color contrast is weakest. The hooded lamp replaces the flat original and lifting navy bezel and base shadows sharpens near-black.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the hooded blue barrel, base, and glowing green lens read as a spotlight on both grounds.",
+    "distinctiveness": "The hooded notched lamp forms a distinct silhouette and large sizes reveal a dancer inside the lens.",
+    "balance": "Weight centers and ink fits inside the safe ring at 201.5 with tight hood clearance and zero clipping.",
+    "color": "Indigo, lavender, and green separate on white and hold on near-black with dim navy shadows under bezel and base.",
+    "scalability": "The lamp holds across sizes, dropping the dancer, vents, and base glow through 48px and revealing them at 64px.",
+    "craft": "Smooth hood arcs, concentric vents, crisp dancer voids, even glow, and clean base bevels hold magnified."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T03:34:23+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "293c0a11a05a2f720d0931d71cc89f6cef68cd8084b87fbb1837c2574b50a523",
+    "ladder_sha256": "6707ca5a3b5f068a2352e2aaf1352cd6eb968403e2c7970bd512e688653a1620",
+    "targets_sha256": "af16191f68a47356f191bb4c7376fe1257cc9f88f310daee8ec2e4f0499abff2"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "8402190acd366c1bb176e9dc6ac427f0e67fddc733491996f69c7a67c9035050",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

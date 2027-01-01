@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "1095045233fc5b32fca778d6d55af54e740aa722e891f02bb09caa33afabb605",
-  "contract_sha256": "50562c29364e41dcc04349cc0467fa5583f844cf882e733a61bbb688726820a1",
+  "source_sha256": "7f4b49e592e17780dbe4dc46f93d4453a08c0b9e68d0c8cd5e9475772fb4dbc0",
+  "contract_sha256": "6c49c6a7ab558e226744a1a676ba6d26539329cb2b057a6fead0764bef1dd539",
   "project": "Quest Satchel",
   "user_job": "group unfinished side objectives by the journey they belong to",
   "essence": "carry",
-  "personality": "specific, clear, crafted",
-  "signature_device": "the flap has one deep route-shaped corner fold offset from the clasp",
+  "personality": "roaming, worn, soft",
+  "signature_device": "The mountain route stitched onto a satchel ends where the clasp opens",
   "cliches": [
     "quest exclamation mark",
     "scroll",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#D9A73E",
-    "background_color": "#191A20",
+    "theme_color": "#8F426C",
+    "background_color": "#FEF0D9",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "7e2397d73224978c1c8cad4fd000a236b0179d81c7b70d1b939385a12df9f1ab",
+    "artifact_digest": "e7a59f6a8f8614bb35765e28e59066e67e3a48eeb16f74c3abdc7a516a73c10f",
+    "provenance_digest": "49eb857f42f176ed4450abe0b81658c4660454297a37f4a2e3584ae299e675ed",
+    "files": {
+      "favicon.svg": {
+        "content": "7f4b49e592e17780dbe4dc46f93d4453a08c0b9e68d0c8cd5e9475772fb4dbc0",
+        "sha256": "8ad78a1ccd1dea809471e1d34273be753718554366cc82816ee1f5118efc2de6"
+      },
+      "favicon.ico": {
+        "content": "03956dbc9d946e18ee9ec3f0fcd30beea2e498d1b85b7e92d356b4de717bf056",
+        "sha256": "67de83c475c76fbedb98430a92de7f99407d677e07f6fcf97220908847ed164a"
+      },
+      "apple-touch-icon.png": {
+        "content": "5f1d08aad0a28b386dc30a235e5f2a6e8211e4c548fd967780996c5bedd405a5",
+        "sha256": "c55ec1b84f0c84e1901b45055ca5c788225d5360724f3082d76c70aed5ff9956"
+      },
+      "icon-192.png": {
+        "content": "e101e9eb5288d86fa96d997b619c917f593cedbfbe481cbaa48b8551e42a612e",
+        "sha256": "cfe4acf53f7e8c528c9b16956781d334619d14630434b89360c841a8d1ec5654"
+      },
+      "icon-512.png": {
+        "content": "aaa0169213d8993751cbf49ee0f3e96cce6b8132e9d2f78d9bd598aa3f978227",
+        "sha256": "4e339619ae1978212af55067c576d1155888670103c2d19f7d5af631a9b8ede5"
+      },
+      "icon-512-maskable.png": {
+        "content": "62de4a7db428cf64871a08c5b076b4be744d625010a3a82569dabca1a657ba25",
+        "sha256": "f065e74ff78c552d5237bb92ff2901ad29fbb9565d13fa6cc154954a2a2cc222"
+      },
+      "site.webmanifest": {
+        "content": "dd091b685ec99e6e35d1137599d6b9fcc1b0a2ec129a39ae7d87c6ced794ef06",
+        "sha256": "f62bd5bd3cd86f3b1aa0892fa29b34c54b0ba2e1b1a22ea9de7480e700ea851c"
+      },
+      "favicon-head.html": {
+        "content": "0cc1cd4cf1babf4eb8f1ec7e0578c82d49c565439329bcae53d1f37c1b79f175",
+        "sha256": "2be07d05ef4b9adb6d05ebee22d0e1e261333d5643c77cfe284f3fb04f8dd6c2"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color is weakest in the dark lower body, and a slightly lighter plum edge would help on charcoal.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The open orange strap over a rounded plum body reads as a bag at native size on both grounds.",
+    "distinctiveness": "A sunset mountain on the flap sends a pale trail into the buckle, giving a familiar bag its own adventure story.",
+    "balance": "The strap leans left while the deep side panel steadies the right, and everything stays inside the ring.",
+    "color": "Peach and orange glow on both grounds, though the plum underside sinks toward charcoal.",
+    "scalability": "Strap, flap, mountain and clasp persist at every size, with stitching and the buckle opening found later.",
+    "craft": "Strap overlap and flap curves are clean, while the buckle crowds the end of the trail."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T07:35:06+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "fb01c2ee833214a4ae05916f9391e23762137c07d05561bf7c325bb598db86a5",
+    "ladder_sha256": "60ef6a62ec73c9d81c774ae35484434502ee3d635d74aa424e56fb753fed93a3",
+    "targets_sha256": "b619dfa6a91e014aa4b8dfb78d4341032386263aad6974ecc0fb58145a9b9783"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "0a545c1eecce6dbcdd53f5b9ce21dae2508e68d0304ea087459682a332c28d69",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

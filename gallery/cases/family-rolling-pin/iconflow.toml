@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for family baking"
 user_job = "roll dough to an even thickness for a shared recipe"
 essence = "tradition"
-personality = ["specific", "clear", "crafted"]
+personality = ["warm", "familiar", "handmade"]
 
 [design]
-palette = ["#25243A", "#F05D52"]
+palette = ["#DC3140", "#BF8055", "#643019", "#FFD78B", "#B96233"]
 cliches = ["a cupcake or chef hat"]
-signature_device = "A 176-unit coral heirloom handle intentionally differs from its mate."
-device_family = "negative-space-cut"
-device_detail = "A 176-unit coral heirloom handle intentionally differs from its mate."
-concept_lens = "specific-object"
+signature_device = "A rolling pin stops halfway between the handprint of a grown baker and the much smaller handprint of a child"
+device_family = "physical-contrast"
+device_detail = "Two bright handles turn a walnut barrel across the narrow waist of the dough"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#25243A"
-background_color = "#F05D52"
+theme_color = "#DC3140"
+background_color = "#FFF6E9"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.799
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

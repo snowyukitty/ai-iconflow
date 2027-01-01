@@ -1,11 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="enamel-pin">
-  <title>Costume Trunk</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M184 226h656v594H184Z"/>
-    <path fill="#24B6A6" d="M246 288h532v470H246Z"/>
-    <path fill="#191A20" d="M246 440h532v64H246Zm206-152h64v470h-64Z"/>
-    <path fill="#FF5A4F" d="M624 288h218v236L730 468Z"/>
-    <path fill="#FFF4E8" d="M276 318h128v84H276Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Black tie required</title>
+  <desc>A wardrobe trunk has dressed for the stage. A silk hat tips its lid and a red bow tie fastens at the lock.</desc>
+  <g data-lod="glyph mark plate">
+    <path fill="#154E51" d="M68 398Q109 249 288 249H787Q909 261 956 398V753L819 875H210L68 753Z"/>
+    <path fill="#18A47C" d="M68 402Q103 229 278 225H748Q927 239 956 402Z"/>
+    <path fill="#0B5454" d="M132 402V297Q164 266 244 231V402ZM780 402V229Q854 247 892 281V402Z"/>
+    <path fill="#CB9650" d="M68 453H956V515H68Z"/>
+    <path fill="#157B68" d="M68 515H956V753L819 875H210L68 753Z"/>
+    <path fill="#0B5454" d="M132 515H244V875H210L132 808ZM780 515H892V808L819 875H780Z"/>
+    <path fill="#F32D4A" d="M418 509L168 315Q117 525 168 675L418 565ZM606 509L856 315Q907 525 856 675L606 565Z"/>
+    <path fill="#FFDD56" d="M336 384H688V676L512 768L336 676Z"/>
+    <path fill="#110F29" d="M512 416A98 98 0 0 1 544 607L571 666H453L480 607A98 98 0 0 1 512 416Z"/>
+    <path fill="#FFB856" d="M68 686H103L242 800V875H210L68 753ZM956 686H921L782 800V875H819L956 753Z"/>
+    <g transform="translate(-8 0) rotate(9 533 216)">
+      <path fill="#7344A4" d="M301 74Q516 -20 731 57L683 277H335Z"/>
+      <path fill="#FF849A" d="M319 177H705L682 267H334Z"/>
+      <path fill="#8D58BF" d="M137 216Q504 193 843 216Q776 340 515 338Q179 331 137 216Z"/>
+    </g>
+  </g>
+  <g data-lod="mark plate">
+    <path fill="#B31953" d="M190 591L336 515V550ZM834 591L688 515V550Z"/>
+    <g fill="#BF672A">
+      <circle cx="158" cy="779" r="18"/>
+      <circle cx="866" cy="779" r="18"/>
+    </g>
+    <path d="M382 87L382 134M227 240Q416 281 565 257" fill="none" stroke="#EFACF6" stroke-linecap="round" stroke-width="19" transform="translate(-8 0) rotate(9 533 216)"/>
   </g>
 </svg>

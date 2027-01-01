@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "d7cdcbe09566f5fec8448a480ab1f53eae48445774a224f13edce599d0e07b29",
-  "contract_sha256": "9290239b2748f8cf5f6d6d7fbccf356086e29538c6988b2f7c3e8c423c31eb37",
+  "source_sha256": "dc5d47636f92022b5790456ce106be0caf2aa099688769ba67f832fdc77af18b",
+  "contract_sha256": "6a59c0da6c602b2ce614b5afa5a9fa7da86c39c53e7ec5d872b4a8485a7138cd",
   "project": "Pinecone",
   "user_job": "shelter",
   "essence": "scale",
-  "personality": "specific, clear, crafted",
-  "signature_device": "alternating scale cuts",
+  "personality": "resinous, crisp, warm",
+  "signature_device": "A drop of resin hangs straight down from one woody scale even as the pinecone tips to the side",
   "cliches": [
     "generic pine tree"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#76553E",
-    "background_color": "#D09A3B",
+    "theme_color": "#783C33",
+    "background_color": "#FFF8E6",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "f944037643e4e62f0154bc4cf84e18b1ace6faa9cb97c3128bf166af17e3a838",
+    "artifact_digest": "e6aa2d916597bdd9699759f6c3972a96599996b96880b64bc869d22adfb99c12",
+    "provenance_digest": "8dba3cc227d2fb95f8a12985031c12f445b1d60e312ca781c718afddd676664f",
+    "files": {
+      "favicon.svg": {
+        "content": "dc5d47636f92022b5790456ce106be0caf2aa099688769ba67f832fdc77af18b",
+        "sha256": "478e0056220b83378fea9315ec3cb44aab3216e251c9f068b5cd86624190fab2"
+      },
+      "favicon.ico": {
+        "content": "9a320290f0dbd650842ba71f6a4b435e5daf947b0d072bfa9cf9d3f60574720c",
+        "sha256": "e03a88e1a67bdb655a1a96b52a1f58a349c8bcfcc00795c63bf3b4f27fa0b9e0"
+      },
+      "apple-touch-icon.png": {
+        "content": "3ca30823a7b28f21795b0c854d653caacac3032812e1702214efd109c4823366",
+        "sha256": "3785c674c0d15457259eda50d972badad260f0547bc825a7343a1b7cf9a83c2f"
+      },
+      "icon-192.png": {
+        "content": "1047d5eb7fe81752601de973536c88cffda417f7b42ea0d0e67f25419a298168",
+        "sha256": "b6d5faac41633921db0281a30e71da171eb4c5248c8310fe2ed68280021944bc"
+      },
+      "icon-512.png": {
+        "content": "b10f5ff422b8fc96e9eb4dc3bd87bccea91187f8c40d7f928c0b1efefd592cf7",
+        "sha256": "65927faa596c2c868c5c5f418038d9dfc95951d06bb93e0feaa78d6b9775bb92"
+      },
+      "icon-512-maskable.png": {
+        "content": "ff8005587f384b9a78e73787a7d6d0347478dcb785977edd57fe301e118bc50e",
+        "sha256": "39211e0d115a5a70c723f061502700ca5405675ce3975fc4cbf1585f64a24903"
+      },
+      "site.webmanifest": {
+        "content": "a11f6dd8f1e4761aa69a6723423c321cad5a9aa84af95974fb1aeb3a113a24f2",
+        "sha256": "476f1f2ea135b8969f023aa0f4a1a992374826f443620bc27d51a010761632f2"
+      },
+      "favicon-head.html": {
+        "content": "fa05e6b67ba55b682b78f9482f828947995f6c526b124aeaab026540cf911ba2",
+        "sha256": "8530184c4d9539259bc32608c11f1411970f3018b5cd619735c5ec367505a8c4"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Legibility is the weakest 4 because the 16px scales approach a brown checker pattern. The stem and gold drop already rescue the subject, and fewer larger scales at 16px would sharpen it.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the stem, tapering body and staggered tan scales read as a pinecone on both grounds.",
+    "distinctiveness": "Jagged scale tips shape the outline, and the hanging gold resin drop is a specific second find.",
+    "balance": "The tilted cone fills the centre well, and the low right drop stays clear of the ring.",
+    "color": "Tan facets and yellow resin carry both grounds, while the maroon scale edges sink into near-black.",
+    "scalability": "The same scales, stem and drop appear on every rung, with seed hollows clearer at large sizes.",
+    "craft": "Facets meet in crisp angles and the resin drop has a smooth neck and a clean highlight."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T04:44:54+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "98e15936045e387156d2e118a7b249b6f2a87b8efcd21b6e578e17ec53f8553f",
+    "ladder_sha256": "b5c7e65903409fb2b539bfe3daf898a7a44915d821b9089ca6d30e5d2cfc0c80",
+    "targets_sha256": "605b58f217e40b32422d95baba118dc0a49b562765c12bbb48b6f20c013494f8"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "4eb0b09e93e9a9f0f94d0140ba712aede1e459003271edc114b9db761278be2a",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

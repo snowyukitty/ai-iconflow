@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "2988845c872060f599c56dd53f1ffb3f747f55a4fe912a50242eb64f61eec59d",
-  "contract_sha256": "572bd575efcc8a2dcfa52b6c81b47fdfae023654265a5021637bf4c971e3cf94",
+  "source_sha256": "6a2cf8627da4282cc16090683681ad36a35a1f03180793b12e4abcd8b64e9637",
+  "contract_sha256": "fea3b9e5d198d971901f0cda176d8cc485ab16f51751f66174b83617b85ea9cd",
   "project": "Soil core sampler",
   "user_job": "measure",
   "essence": "core",
-  "personality": "specific, clear, crafted",
-  "signature_device": "visible stratified core",
+  "personality": "patient, exact, earthy",
+  "signature_device": "The sample rises with its tuft of turf and a stretch of root that fits the two broken ends in the soil",
   "cliches": [
     "generic flask"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#5B5547",
-    "background_color": "#C67E3D",
+    "theme_color": "#167796",
+    "background_color": "#DAF3F5",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.723
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "034873daecd4754d24e7206c82826eb4122869837f335e00fc69c49292e69013",
+    "artifact_digest": "33a36d1d0e60b91dc238d3edd3fc475a0ae7542b150b5bd850e316b93f9c1b34",
+    "provenance_digest": "1b77475fcfa1aeffb754adf754abce50701aa32160e30e87aced4b4652f51d1e",
+    "files": {
+      "favicon.svg": {
+        "content": "6a2cf8627da4282cc16090683681ad36a35a1f03180793b12e4abcd8b64e9637",
+        "sha256": "fb81517a30ba6fe0fc2fd92486a8b2814aecfa7b851f4257935a535054806329"
+      },
+      "favicon.ico": {
+        "content": "6c5e3cf09929c02674866c70bc8e832af80d235989d3061b97887a98d6f6c709",
+        "sha256": "252ad7531bdd02947e16ce5864211852e14e48ec1b86d89a99f3768120d0704a"
+      },
+      "apple-touch-icon.png": {
+        "content": "e69a56bafb3470d8e2c0db6c3fb8fd65f208f18c8d747b01d45f03cffb59d2de",
+        "sha256": "7d0666b4e60d799178c0035852a7afc798316402599f41b9102d839ba1436286"
+      },
+      "icon-192.png": {
+        "content": "d4fda98993a3d12378216ce54415a2db0e9909bccc37f87f2cce4a6e4f6f3093",
+        "sha256": "8cd08c59ef70f6e215b9c9e69116c9541abee20f783fab30a6848c1fcd2d7245"
+      },
+      "icon-512.png": {
+        "content": "8a42182b3db011c597f70c55b14d0e72a9234db70a40ddefa1224f95a5e760b3",
+        "sha256": "548bf1a0e670c675bced6486a565a3db93a60900c879cdf2d289f084cccfe83d"
+      },
+      "icon-512-maskable.png": {
+        "content": "311c544fdb578eb8fc19ebc8042eb24ff2439308194159386210199108021361",
+        "sha256": "3080e981cb37a2d0d9dbcc84a7e64311a26d66a980934eb3b4b796ba51e29666"
+      },
+      "site.webmanifest": {
+        "content": "d3b4324d010fa467b16fdb407d49090171c022c669237f9fb486cb2ae9d603fe",
+        "sha256": "c6bc8db60f13ba03606d735219df4d823f9be9ae7901fee7784ee59537290790"
+      },
+      "favicon-head.html": {
+        "content": "579ec746a67e4dfcf477f073b38a8ec98a142649ec366629f0e20c5be911eb9d",
+        "sha256": "ee149afab05b4d5a65ec202525b98d8ff25e2f942965cd94e9d3f129b5739836"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
-    "balance": 4,
+    "balance": 5,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Distinctiveness is the weakest axis because the plain silhouette leans toward an anchor. The coloured core and wide hole already correct that reading, and a slightly longer barrel would help further.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px a blue T handle lifts a banded plug above a clear gap in green topped ground.",
+    "distinctiveness": "The lifted core matches the layers of the cut soil, and pale roots are the second find.",
+    "balance": "The handle, barrel and bowl share a steady central axis with even room inside the ring.",
+    "color": "Green and sand stay bright on both grounds, while the dark brown layer recedes on charcoal.",
+    "scalability": "Handle, striped core and open hole remain at every size, with roots and gauge ticks added later.",
+    "craft": "The hole has straight walls and the slanted cutting edge is clean under magnification."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T04:44:49+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "a7d3e291d5f32dd62adb6409ef5d8e2f691175759055db57eddfebcebe3b87e6",
+    "ladder_sha256": "33d0e329b1f06e2640d1b21f5de5f469818b0764a92a403cf21cc51fafbe883c",
+    "targets_sha256": "131efcfecb44efb1e9ed26b823875e8b05303cfdbbd5c218b4f6ef917165c900"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "20f395082aa080f1a96d9e00548d8d51c825a495649ab682a9fff659a48ae9cf",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

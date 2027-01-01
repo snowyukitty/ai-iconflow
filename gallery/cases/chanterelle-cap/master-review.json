@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "460b1f21cb49cbbb793f390c3c9b7ea82766b70ed70c42c7dfe4e0cc3cb9e44c",
-  "contract_sha256": "3d3c4ed0836ce763e8f7e608717b2695db987ab3a22e7008278aa0dd728ec987",
+  "source_sha256": "60045f4c7240f226f5a06eb27128b768cb17b1e6736fb38e5e1243c0fd9fe201",
+  "contract_sha256": "f2b3fd0bbdc116778f6cfec7289393aa847e39a7d0f07e76082fbf5b34b822d2",
   "project": "Chanterelle mushroom",
   "user_job": "forage",
   "essence": "earth",
-  "personality": "specific, clear, crafted",
-  "signature_device": "folded cap edge",
+  "personality": "earthy, close, sheltered",
+  "signature_device": "A young chanterelle lifts the rim of a larger cap to make room for itself",
   "cliches": [
     "generic mushroom"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#C07A2F",
-    "background_color": "#F0C15B",
+    "theme_color": "#CE4E1B",
+    "background_color": "#FFFFFF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.75
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "f1d947d048d91af2a62593e52d4df4b6cfa678d0c9ef417bf4a0f6052aebbdc3",
+    "artifact_digest": "f12a5f5b696611df1afe425e8c9813819622479f6254183ab20f9f7a239e88a2",
+    "provenance_digest": "f8910119ce00821a54100937de06998bb5d35fd8f078f03d59a86fde3e370bf0",
+    "files": {
+      "favicon.svg": {
+        "content": "60045f4c7240f226f5a06eb27128b768cb17b1e6736fb38e5e1243c0fd9fe201",
+        "sha256": "d352a98bf352e75fa56a4f5bb303e4270370a323de00b59f0f0600a36326504f"
+      },
+      "favicon.ico": {
+        "content": "8bb5b90e35b4a999f570d3b7723ce37f33b6e1c959b895415dd6a9dbc8eeed10",
+        "sha256": "bdb0cf168012b2d93f6390a1fa6ede2f5e5fcc6d2015686971698a03a66c0935"
+      },
+      "apple-touch-icon.png": {
+        "content": "c565416b190376ac27e38bf3123717872c8b27998a8e279295964d2a28f34685",
+        "sha256": "231ea39bad67d8189b8ee43c005ca0d75adf1c06b5f0348b1818afa21d0a115f"
+      },
+      "icon-192.png": {
+        "content": "82587084dc48b1caa948db5a315afd0890e3f5f846b9acd0f1c402724371b91e",
+        "sha256": "aa30ee14d26dbf62137fc06f9121a7fb62590338531ab9ec893abbad3a4d8c79"
+      },
+      "icon-512.png": {
+        "content": "e28f99f8e36853e04d787dd4691658aa95c09740c0e2b78dd487c1f2188e29f7",
+        "sha256": "972db8d19a5dbbd34c4b4f60c4fb7b4aae991afabae8ffbd2006e48377f072a3"
+      },
+      "icon-512-maskable.png": {
+        "content": "bd254b7e614953f36f40f16853022a7440666814034be94dfcc1802540c55206",
+        "sha256": "f04870162cec1bbcd05feab10e2e7b29217793d5a7a8593caee655d25840b02a"
+      },
+      "site.webmanifest": {
+        "content": "851b19aa6de7cb5c5a998594dc30872488004e425e91f99b9575d71f54a92398",
+        "sha256": "b1fb133e16b6f80d621dfcb3fa0e3deb45afd74c02bc5ab0d2e788d4ca0ba18c"
+      },
+      "favicon-head.html": {
+        "content": "b7928f12baf5d16934a4ae1c2e86a88e0690b87285016432eef177fc2c4e6ab5",
+        "sha256": "d4c6512209cdebecdd7b5cae5f83458b43441557a5c096bc79025c3194683448"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest point is legibility at 16px, where the small cap touches the large one. The decisive visible change is the flared ridged body that replaced the old generic button mushroom.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "A rust cap over a pale flared stem reads as a mushroom at native size on both grounds.",
+    "distinctiveness": "The wavy lopsided cap and forked ridges name a particular mushroom, and the small one tucked beneath is found second.",
+    "balance": "The broad cap leans left while the smaller mushroom and green base steady the lower right.",
+    "color": "Orange and rust hold on both grounds, while the pale yellow stem softens on white and the green base dims on charcoal.",
+    "scalability": "Both mushrooms, the ridges and the grass base appear on every rung with the same outline.",
+    "craft": "Cap waves and branching ridges flow cleanly, and the gap between the stems stays open at large size."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T01:38:07+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "214a416ce9af9916950e24d98372f6052209f92d019a07ac757ad9a523c036d1",
+    "ladder_sha256": "d8a6a414473b75d3761c57edb89e3094da751178ddb94ca84aa600d152b8073d",
+    "targets_sha256": "4f9d7ab539fa2b9c23478d45bbf626f6f88f9222c09827c2fd23883e83a7a281"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "88d084e7b5cf3cdb4e183d0c2184fd877a388b8f4cc90d185dd6aaad1330a1b5",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

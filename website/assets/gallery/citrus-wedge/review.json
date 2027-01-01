@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "7e7d97809cf03268dd7f62ae79960d49ed92e1a183b09bc55ea68a2f1378c029",
-  "contract_sha256": "a7a1f80ffbd60c7cab030473e9b9d43a6e17020b785e966acc307353d7b4b2dc",
+  "source_sha256": "b9c33473fbb60ec88f9e6bc0ceaa6978110d8d2b2fe2efed4dd034a64efb9afb",
+  "contract_sha256": "16dc2c5cee3115562a972c5d298f4ad491966bd5b3db44dfd097b82f9d830cc6",
   "project": "Citrus wedge",
   "user_job": "refresh",
   "essence": "zest",
-  "personality": "specific, clear, crafted",
-  "signature_device": "diagonal pith window",
+  "personality": "sharp, juicy, vivid",
+  "signature_device": "One segment of a lime doubles as a measuring glass, with most of its juice halfway up a drinking straw",
   "cliches": [
     "generic fruit circle"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#E19A2D",
-    "background_color": "#F4D36A",
+    "theme_color": "#008948",
+    "background_color": "#FFFAE1",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.799
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "6d5ea0f976e603351cd587101802b8b09a83077f2267c228529e655730063803",
+    "artifact_digest": "681392af77fa9148f6e9ce41143e3bad4f0c5c833244968c4b08e580904be879",
+    "provenance_digest": "9b9fbe2931a02a5e6c290da7b010eba24fa25c631368c0560f40cd5bf09729a6",
+    "files": {
+      "favicon.svg": {
+        "content": "b9c33473fbb60ec88f9e6bc0ceaa6978110d8d2b2fe2efed4dd034a64efb9afb",
+        "sha256": "d2a611c6be1497d3cfba4d776a410bb8e97600db8b135f516168a2fd4b1b348d"
+      },
+      "favicon.ico": {
+        "content": "1793c083dd915f018ab0d9cbf4cecff58cd6bc2912f444c55fb3a6579817c2e4",
+        "sha256": "1927e874dc3d08db1e7367e7975a641dc9d5fe6e6d5fd5470db1f93f969561ac"
+      },
+      "apple-touch-icon.png": {
+        "content": "1ad142bf584659bd410c2c6fa58ffe5c21e01239076330fc85f81e335bc41328",
+        "sha256": "96d6b338c1ca7d650fbb3091112ea27ca02957de60e6b73303c3e82d00664b5d"
+      },
+      "icon-192.png": {
+        "content": "0fb91b447bd160fb7bada12d479e3683015faa6e70948250a7e59c2606a1b14b",
+        "sha256": "70a08b0d264a8b4d5d25e1be2a05ba310a51c220b9a5cbcdd8339f1fcde8143e"
+      },
+      "icon-512.png": {
+        "content": "f66735144f96fc20800eb95aa66a7629f38f1bd00786fb496aa35b0bdfe42ec6",
+        "sha256": "93397d5ad8ee689a9c11669cfa1b754ac952144ef53683d512f5bc45f81d3c52"
+      },
+      "icon-512-maskable.png": {
+        "content": "ec3ae37f9ef17eb27494ecb152fe36c2473c1ca47872c940f05b0eaaffccae09",
+        "sha256": "980c4a6f9dee222a580d43286ffe02c0970db22527ada86db27d1157d82bafca"
+      },
+      "site.webmanifest": {
+        "content": "90b4cef8d621789ab23254955a14f8d68a19203d0008de1f5c8347ce832fbe7d",
+        "sha256": "2017fc8e3732cc02dcda20c98ef9bc117e387dccedf5d524688986e8385677aa"
+      },
+      "favicon-head.html": {
+        "content": "a0847b35eced196716901d5b109c0bdd56006730fa6d4da6f42499fa9ee657d4",
+        "sha256": "6467a41cd66e431e9e63aeb5222f6abad29057f787b9c2d39b96b7f28176d752"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is color and contrast. Deepening the pale cream pith slightly anchors the cut edge and ticks on white.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the green lime wedge and crimson bent straw read immediately on white and near-black.",
+    "distinctiveness": "The monochrome silhouette recalls a bowl, and larger views reveal a draining lime segment feeding bubbly juice up the straw.",
+    "balance": "The mark clears the safe circle comfortably across crops, with lower mass leaving the upper-left open.",
+    "color": "Emerald, chartreuse, and crimson pop on both grounds, with pale pith by the ticks fading on white.",
+    "scalability": "The lime wedge and straw hold across sizes, adding juice bubbles, gauge ticks, and pleats at scale.",
+    "craft": "Magnified rind arcs, membranes, elbow pleats, bubbles, and the seamless straw juice join look crisp."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T12:17:53+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "353ea15499f9f1c16e58dd8c917129ee103e5f23cb3d737134ab5d5f30ab87c8",
+    "ladder_sha256": "fbf978abf6d7948dfc92409e33ad8151359e93e15a1d9a7761986f786ac7872a",
+    "targets_sha256": "1c5f2c28c4ed8be606b69f6c56ed7b9158747f548a282f9f30165df67ec1452c"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "b9815091fcb941654a0d50ca9946692d03f382651e0af34196de0e346d5a9faa",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for music"
 user_job = "mark where a phrase should expand and contract"
 essence = "breathe"
-personality = ["specific", "clear", "crafted"]
+personality = ["festive", "rhythmic", "expansive"]
 
 [design]
-palette = ["#191A20", "#7894F2"]
+palette = ["#D91832", "#42DED0", "#042542", "#FFF0CF", "#161436"]
 cliches = ["note", "lungs", "waveform", "volume speaker"]
-signature_device = "one off-axis bellows fold opens twice as wide as the rest"
-device_family = "object-silhouette"
-device_detail = "one off-axis bellows fold opens twice as wide as the rest"
-concept_lens = "specific-object"
+signature_device = "Three paper dancers take each other by the hand when the bellows of an accordion open"
+device_family = "dual-reading"
+device_detail = "A bank of buttons and a short keyboard pull apart to reveal three deep pleats"
+concept_lens = "gesture"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#7894F2"
+theme_color = "#D91832"
+background_color = "#FFF5DB"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.782
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

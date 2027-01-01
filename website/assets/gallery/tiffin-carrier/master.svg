@@ -1,5 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Tiffin carrier</title><desc>A stacked lunch carrier with one full-height locking latch.</desc>
-  <path d="M314 148h396l40 92-18 82v500c0 55-45 100-100 100H392c-55 0-100-45-100-100V322l-18-82 40-92Zm62 126v150h272V274H376Zm0 222v150h272V496H376Zm0 222v118h272V718H376Z" fill="#25243A"/>
-  <path d="M676 228h168v638H676Z" fill="#F05D52"/><path d="M724 302h72v490h-72z" fill="#25243A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Tiffin Carrier</title>
+  <desc>Two enamel tiffin tins swing in a rigid steel frame. Rice topped with an egg and a red pepper rides in a folded banana leaf.</desc>
+  <g data-lod="glyph mark plate" transform="translate(12 11) scale(.975) rotate(4 512 512)">
+    <path fill="none" stroke="#3F607F" stroke-width="101" d="M222 838V198Q222 84 392 84H622Q802 84 802 195V838Q802 927 512 927Q222 927 222 838Z"/>
+    <path fill="none" stroke="#C78338" stroke-width="119" stroke-linecap="round" d="M408 86Q512 86 616 86"/>
+    <ellipse cx="512" cy="470" rx="222" ry="44" fill="#1d3339"/>
+    <path fill="#58A336" d="M385 501Q256 487 204 466L211 419L171 457Q101 441 43 334Q126 306 219 304L249 334L241 303Q331 296 405 342Q654 217 782 306L770 330L805 315Q1012 332 927 490L831 466Z"/>
+    <path fill="#2B601E" d="M77 347Q222 320 422 428Q642 287 906 358Q807 359 812 421L753 431Q703 451 608 472Q400 522 287 413Z"/>
+    <path fill="#FFDC87" d="M306 492Q293 385 363 370Q389 331 467 339Q497 295 567 332Q619 302 644 368Q705 354 707 478Q535 528 306 492Z"/>
+    <path data-lod="mark plate" fill="#FFFFFF" d="M371 405Q359 379 383 366Q392 340 445 345Q482 315 535 330Q608 324 608 390Q586 468 462 448Q387 458 371 405Z"/>
+    <path data-lod="mark plate" fill="#F0951A" d="M436 379Q456 329 510 344Q570 351 561 396Q550 421 508 424Q436 428 436 379Z"/>
+    <path d="M802 220V525" stroke="#3F607F" stroke-width="101" fill="none"/>
+    <path data-lod="mark plate" fill="#DC3224" d="M597 371Q599 332 640 333Q819 343 872 435Q782 410 641 410Q608 408 597 371Z"/>
+    <path fill="#FFB827" d="M263 650H762V850A250 44 0 0 1 263 850Z"/>
+    <path fill="#0BA68A" d="M263 461A252 56 0 0 0 762 461V658A253 52 0 0 1 263 658Z"/>
+    <path fill="none" stroke="#16355A" stroke-width="52" stroke-linecap="round" d="M263 658A254 51 0 0 0 762 658"/>
+  </g>
+  <g data-lod="mark plate" transform="translate(12 11) scale(.975) rotate(4 512 512)" fill="none" stroke-linecap="round">
+    <path d="M130 330L160 351L127 384M198 326L218 365L199 396M675 303L710 318L731 306" stroke-width="12" stroke="#B2DB4B"/>
+    <path d="M348 435L362 417M415 468L427 474M639 433L643 448M458 465L472 474M602 461L612 467" stroke-width="14" stroke="#D8993C"/>
+    <path d="M487 374Q499 362 536 369" stroke="#FFC823" stroke-width="13"/>
+    <path d="M641 355Q749 359 817 399" stroke="#EB6746" stroke-width="13"/>
+    <path fill="#2D6238" d="M602 361Q587 339 620 330Q647 327 656 352Q625 340 602 361Q629 293 578 312L580 295Q651 280 602 361Z"/>
+    <path stroke="#8DE7DA" stroke-width="12" d="M299 633Q474 693 724 641"/>
+    <path d="M322 827Q349 842 422 849M690 757V800M351 553V597" stroke-width="18" stroke="#FFF5C2"/>
+    <path stroke="#c3d2d8" stroke-width="14" d="M219 539V802M812 495V804M812 241V338M229 194Q238 113 337 102"/>
+    <path stroke="#7C441A" stroke-width="10" d="M436 75Q512 67 588 75M452 110Q512 104 572 110"/>
+  </g>
 </svg>

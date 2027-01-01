@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "ec52c4a54d4b38c2021877c858e6362f758302f8ef78488acbe04af643a9459f",
-  "contract_sha256": "7fdcc5c2d9ad40f46ba00157e62adf0b8e3d4eaadf72a5458fec625b25962e03",
+  "source_sha256": "7b1a6e5f4bcaa8d874bf1c6f6c2527f44f07d4af122826711d9631c17f3d1eb8",
+  "contract_sha256": "b04e8e432d9474b80f8fdeac13d49055cefee2e197ddd3f641620921f81f8c6b",
   "project": "Familiar Saddle",
   "user_job": "prepare a small original creature companion for the next journey",
   "essence": "depart",
-  "personality": "specific, clear, crafted",
-  "signature_device": "an oversized horn and a full two-pixel girth counter make the saddle unmistakable",
+  "personality": "handmade, eager, nimble",
+  "signature_device": "A loop of thread leaves the seam to fasten a shirt button big enough to be the buckle on a tiny traveling saddle",
   "cliches": [
     "cute animal head",
     "paw",
@@ -19,22 +19,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#24B6A6",
+    "theme_color": "#F2472A",
+    "background_color": "#FFF1D9",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.704
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "b14d60af3c893b3d905a8c44a679956800498c87bd5fb0b78c94eeab61bd8b7b",
+    "artifact_digest": "500000d9ec5dde454cd2aa49b19428e0a4b595885fda439630615e3846c11218",
+    "provenance_digest": "9c694b19e4f39219082e4606c22f2d972aa77ea29c2b8839e048e5480a49963f",
+    "files": {
+      "favicon.svg": {
+        "content": "7b1a6e5f4bcaa8d874bf1c6f6c2527f44f07d4af122826711d9631c17f3d1eb8",
+        "sha256": "f5367a90457864ddfaa24f789a93e0086366a6fb55e5dc595dd4dd2225ec93d6"
+      },
+      "favicon.ico": {
+        "content": "8932e6219b91cf9f24c63545cca4d5a7cdcc25b6a4b15cee958f31d2d63f9b66",
+        "sha256": "77a0a64d72e82308f1bd8d5ba315aaf7aea6c6b8a4ef9cd7631e536cf9debf90"
+      },
+      "apple-touch-icon.png": {
+        "content": "dffad51d5a017be06c0e459dce198a63c4c3ca7e9a1c13b0eb6f8d8ab8666d34",
+        "sha256": "eb07c5230efdfdef0cb3739359efbe84cffea7be201748a7f1461c34617e0890"
+      },
+      "icon-192.png": {
+        "content": "11cc68228f57fef7c1bad34025481baea32285a180a6060fcf8dfad611c2c3ab",
+        "sha256": "a4b12c9233c812a59a0f0a8865db71ee60789ce5920a4759b090b25153e6ec22"
+      },
+      "icon-512.png": {
+        "content": "727370260fc00cb062d7221354fb91e1db644c37f674346e2e9d06defca0af06",
+        "sha256": "7075d339eae9e7f7a3bf6d8de478fcd9b85a7841104598bafce1fd213d8091e5"
+      },
+      "icon-512-maskable.png": {
+        "content": "5dc0c159b2b7ca18ae3627124593d836dca7ee4a7b5b0eb43b7d160960cbb96b",
+        "sha256": "c3479074e3e2207cf9b6bbbad2a77ebc6dc2b518268c47c6122d1d56d2b1a606"
+      },
+      "site.webmanifest": {
+        "content": "f525442acc6e7174a5116376136eee866dd8b32db34ee77821168180d0ff7b63",
+        "sha256": "7edfbfe76ea862c2635b46d0577848e83cfb43700a05c7d0be567cef1efb1e86"
+      },
+      "favicon-head.html": {
+        "content": "cd855d9894dcda8291214010387da48d6b0c986775d45be2bc600c07132dbbae",
+        "sha256": "5095787073c4e6122f1da7ca0d3b1d3d10ee2b8b22972f79027d7a8c038f7c57"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
-    "craft": 4
+    "scalability": 5,
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is 16px legibility, and a thicker, brighter small stirrup would sharpen light and dark favicons.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "Red seat, horn, cyan pad and open stirrup read as a saddle at 16px on white and dark, softening along the left bar.",
+    "distinctiveness": "The horned saddle silhouette stands out, revealing a sewn four-hole button and curling thread at larger sizes.",
+    "balance": "Tilted stirrup and horn balance the square, clearing the safe ring and round crops, closest upper right.",
+    "color": "Vermilion leather, cyan pad and orange strap pop on white and charcoal, with dimmer 16px stirrup contrast on dark.",
+    "scalability": "The same saddle, pad, disc and stirrup hold across sizes as buttonholes, curling thread and stitching appear.",
+    "craft": "Magnification shows smooth curves, a crisp stirrup void, clean joins, even stitch dashes and tidy thread shadows."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T12:08:30+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "0a9cd93ee2e2c42ac82bd4b7510ad799aeb5b6fc99c4a5e55f64bb70a09bcbd5",
+    "ladder_sha256": "41151c01a8993395a194f6a08c960f9202d56e78344852a7fd11170983565e84",
+    "targets_sha256": "7134d09d8a3ed0c11160e7fd2065fd0491ceaf6f22617c417fa244f80cd00fd1"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "169f85bc61bf49135e72aad5a216a58c4b5df056db9b168ea1996536817aafe5",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

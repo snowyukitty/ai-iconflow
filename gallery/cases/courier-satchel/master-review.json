@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "776f30ef0e4b3fb0e930a80c8f45c948fcae1d2c5a0ed4ffe33c3e65bc8c3728",
-  "contract_sha256": "f9c14b12d00ce65db7d4f9e81db1436416392169a5dd5a3d1eac67d718181985",
+  "source_sha256": "1d37c1fa632d01a0572a471f44fd70869642fb0cc4ce16158114c6d4c1d78f87",
+  "contract_sha256": "1385774db6cae80363a9113a9bc51c3de38a9a2213181b65600df33d899b1004",
   "project": "Courier Wing Satchel",
   "user_job": "follow a spoiler-free dispatch from an original serial world",
   "essence": "anticipate",
-  "personality": "specific, clear, crafted",
-  "signature_device": "the satchel flap becomes a swept wing with one broad dry cut",
+  "personality": "discreet, sealed, restless",
+  "signature_device": "The whole flap of a satchel beats upward like a wing but the red seal on the letter is still unbroken",
   "cliches": [
     "star",
     "magic wand",
@@ -19,22 +19,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#24B6A6",
+    "theme_color": "#32689A",
+    "background_color": "#FEF2DF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.746
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "70d6e110301482ca117c4d34f366f53f2d60a19285e175f79db85ecd515d5944",
+    "artifact_digest": "1589e04f40e2af5898ddcf05846a1a7fa1fc18aa46e164913649d49021ffaea6",
+    "provenance_digest": "4f852a4440facd07976fb7bd87322fe192255bfcdf1c9c35b824c257e67b44d5",
+    "files": {
+      "favicon.svg": {
+        "content": "1d37c1fa632d01a0572a471f44fd70869642fb0cc4ce16158114c6d4c1d78f87",
+        "sha256": "62f37cf6f700cb63e49ee29bf864c125df3da618ac2e7eb371a2c669d373e872"
+      },
+      "favicon.ico": {
+        "content": "0adce39d722fa515f84472c5864330117a01c58281b0833788ad9d2ba8b038e5",
+        "sha256": "ebfd73600a1191ab43fc2729205868dea03b5f0e7d8364d1e0d5d1c9a25c1ee9"
+      },
+      "apple-touch-icon.png": {
+        "content": "0bd2470f08d3017ff9a459345d77dd44e3082fc79ea93a7cb2ec370dcf7f2abd",
+        "sha256": "47a3d159132c0a858856a253f86c83b54e32a9e8d8c4acf9bcff4fdfa10c6fd8"
+      },
+      "icon-192.png": {
+        "content": "9664a44995908ca3e2e7e1dee956b5be3fb2db1095a978508ca9df314c4c6077",
+        "sha256": "0e949b29461ae4e8e85221ccb8e0f4661680960e83efd90f291587820d7c434f"
+      },
+      "icon-512.png": {
+        "content": "b988bb5ea6c2354c00ee65122ede0858b06276038f9fd71ac83fc640a433e03f",
+        "sha256": "297d711c1992f486233a37b74bc8d85566d72f29d54efc854be3597498b0299f"
+      },
+      "icon-512-maskable.png": {
+        "content": "c3ae3e3200f427bc11b60b1a7b06d767be94159d9b95de3120ca2efbde5973a4",
+        "sha256": "e6864d2f945435fa1268f9fa329dbd1909a2053b20d5c6e7e3f198de70bdce73"
+      },
+      "site.webmanifest": {
+        "content": "34467ededd747fbc626a3612ddb74ec1d09f436cd3208dc7e6353cccfc8effc0",
+        "sha256": "2a0767e5662a728857f942aac2652c9db853661f0b8c9a1c9e1a4d7966aea4a8"
+      },
+      "favicon-head.html": {
+        "content": "50b1c2d33d39e38b7f9d26b120dfa6aa53cfdbf6066d0aae97d1fa01e7cb076b",
+        "sha256": "1af166c1ff0d008ae25615cafba5e73f44e3f28b32a2673d79c0b14653bfa4f3"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Distinctiveness is the weakest axis because the filled silhouette is mostly an ordinary bag. The projecting wing tip already helps, and a deeper feather notch at the left edge would add character.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the open handle and broad orange body are instantly a bag on both grounds.",
+    "distinctiveness": "A blue wing forms the flap and lifts past the handle, with a sealed envelope discovered inside.",
+    "balance": "The wide body sits centrally, and the raised feather tip comes close to the ring without clipping.",
+    "color": "Blue against orange is strong on both grounds, while the maroon side panel fades on charcoal.",
+    "scalability": "Bag, wing, envelope and red seal remain at 16px, while stitching arrives on larger rungs.",
+    "craft": "Feather notches are sharp, the handle opening is clean and the stitching follows the pocket evenly."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T04:45:01+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "816f7863ff154aca3178b8b08e7651af1ee797a590310178acab6495abb70669",
+    "ladder_sha256": "5ea50643e9c63acf7491d4aefa01b2fc8e577f6c577f3a594487424464d9d0c2",
+    "targets_sha256": "d28812f98f8c2a2dc7efb586b751a083ccf0d71e9eb000994ca27e6b148994b0"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "5988cc7681405ad883891ee8fad1d8d001e07db488a784b6fe6b9323cabe2781",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

@@ -1,5 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <title>Mortar and pestle</title><desc>A deep household mortar with a broad diagonal pestle grip.</desc>
-  <path d="M132 414h604c-8 237-82 382-224 414v96H352v-96c-142-32-216-177-220-414Zm474-262c34-47 101-57 148-23l78 58c47 34 57 101 23 148L577 715l-179-132 208-431Z" fill="#25243A"/>
-  <path d="m603 157 136-27 121 90-22 156-188-139Z" fill="#F05D52"/><path d="m651 185 70-14 91 67-11 76-142-105Z" fill="#25243A"/>
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>First crack</title>
+  <desc>A stone pestle presses a red chile against a footed mortar. A few seeds slide out into the pulp.</desc>
+  <g data-lod="glyph mark plate">
+    <g transform="translate(0 170) scale(1 .835)">
+      <path fill="#455263" d="M59 476H965Q942 763 658 838L753 909C793 982 236 982 260 916L330 840Q97 759 59 476Z"/>
+      <path fill="#667D92" d="M59 476H331Q457 738 860 663Q706 818 356 808L426 957Q260 957 260 916L330 840Q97 759 59 476Z"/>
+      <ellipse fill="#ADB4BD" cx="512" cy="476" rx="453" ry="159"/>
+      <ellipse fill="#242333" cx="512" cy="476" rx="342" ry="95"/>
+    </g>
+    <g transform="translate(34 8) scale(1.01 1.16) rotate(-32 391 322)">
+      <path d="M238 80Q238 28 378 28Q518 28 518 80C529 157 489 251 491 380Q494 511 530 532Q462 610 358 635Q225 601 258 443C280 326 215 204 238 80Z" fill="#516884"/>
+      <path d="M238 80Q267 139 332 134Q310 243 352 366L346 584L274 571Q231 531 258 443C280 326 215 204 238 80Z" fill="#99ABBD"/>
+      <ellipse cx="378" cy="80" rx="140" ry="58" fill="#BAC4D0"/>
+    </g>
+    <g transform="translate(0 170) scale(1 .835)">
+      <path fill="#952415" d="M262 565C287 532 323 476 376 491Q420 477 478 522Q618 511 722 480L776 566Z"/>
+      <path fill="#EF4425" d="M310 561Q375 483 453 533Q489 489 524 508Q612 456 669 533L605 577Z"/>
+      <path fill="#D82316" d="M438 571C617 516 508 278 752 291C936 310 812 578 546 598Z"/>
+      <path fill="#FF4520" d="M525 502C570 396 595 268 773 301Q725 378 690 428Q602 512 525 502Z"/>
+      <path fill="#3A831A" d="M659 334Q669 265 756 265Q800 215 807 159L891 183Q879 233 809 296Q860 359 809 416L779 350Q742 379 714 412L710 331Q683 338 659 334Z"/>
+      <path fill="#87B538" d="M768 306Q841 201 847 168L891 183Q879 233 809 296Q860 359 809 416L779 350Z"/>
+      <path d="M170 476C170 607 854 607 854 476H965C965 688 59 688 59 476Z" fill="#ADB4BD"/>
+    </g>
+  </g>
+  <g data-lod="mark plate" transform="translate(0 170) scale(1 .835)">
+    <g fill="#2B313F">
+      <path d="M305 753L339 725L364 737L355 767L322 773Z M220 688L232 654L255 659L272 681L247 704Z M638 708L656 699L661 718L631 725Z M355 83L380 110L362 130L355 121Z M633 916L612 903L591 922Z M183 637L215 622L208 643Z M364 266L339 233L367 227L386 234L392 266Z M207 41L231 15L249 38Z M381 729L403 703L414 728Z M730 682L770 669L775 684L744 697Z M389 389L379 360L413 339L424 368L407 402Z M257 741L271 738L277 752Z"/>
+    </g>
+    <path d="M272 137L313 217M351 873L329 901M449 669L468 689M620 862L658 890" stroke="#BBC6CD" stroke-linecap="round" stroke-width="20" fill="none"/>
+    <path fill="#A4AEB9" d="M334 669L346 648L364 658L351 674Z M465 302L486 285L500 318Z M326 794L351 792L349 805Z M514 845L530 866L538 832Z M611 697L613 677L635 685Z"/>
+    <path fill="#FFE195" d="M430 524Q475 497 486 537Q458 564 430 524ZM527 520Q528 462 564 470Q585 514 527 520ZM573 542Q598 505 625 535Q595 566 573 542Z"/>
+    <path d="M596 409Q618 361 650 352" stroke="#FF8E5C" stroke-width="17" fill="none" stroke-linecap="round"/>
+  </g>
 </svg>

@@ -1,9 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="ink-brush">
-  <title>Tempo Wedge</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" fill-rule="evenodd" d="m342 160 340 46 162 650H168l174-696Zm126 174-72 354h132l118-310-178-44Z"/>
-    <path fill="#E96391" d="m350 204 272 38-54 140-100-48-72 354H226Z"/>
-    <path fill="#FF5A4F" d="M528 688h178l52 116H494Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>The other half of the beat</title>
+  <desc>A brass rider swings out of a pyramid metronome on a long steel arm. On the case the same weight keeps time in shadow.</desc>
+  <g transform="translate(20 15) scale(.958)">
+    <g data-lod="glyph mark plate">
+      <path fill="#376A68" d="M483 66H641L839 785H206Z"/>
+      <path fill="#69C2AF" d="M483 66H591L729 785H177Z"/>
+      <path fill="#F9F0CD" d="M510 132H562L636 708H312Z"/>
+      <path fill="#275055" d="M475 764L546 227L591 232L538 768ZM490 421L505 318L639 337L644 441Z" opacity=".46"/>
+      <path fill="#295A5E" d="M172 780H747V906L726 911H153Z"/>
+      <path fill="#3D5369" d="M726 780H851L876 867L726 911Z"/>
+      <path fill="#DA3346" d="M540 768L475 790L137 246L202 190Z"/>
+      <path fill="#712646" d="M475 790L137 246L163 224L499 781Z"/>
+      <path fill="#F29928" d="M95 355L270 241L334 347L173 457Z"/>
+      <path fill="#FFDB70" d="M95 355L270 241L290 274L120 388Z"/>
+      <circle cx="504" cy="776" r="80" fill="#152737"/>
+      <circle cx="504" cy="776" r="45" fill="#F5B440"/>
+    </g>
+    <g data-lod="mark plate">
+      <path fill="none" stroke="#406B65" stroke-width="12" d="M505 196H550M489 239H523M474 282H525M456 325H484M440 368H481M424 411H454M415 454H492M428 497H456M446 540H488"/>
+      <path d="M179 415L273 354L272 378L205 423ZM120 364L266 269L275 282L132 379Z" fill="#994627"/>
+      <path d="M537 769A34 34 0 0 0 484 749L497 769Z" fill="#FCE899"/>
+      <path fill="#77AFA6" d="M200 825H394V844H200ZM599 825H691V844H599Z"/>
+    </g>
   </g>
 </svg>

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "222c33064ffc6edf6b9433ab9678f82f9d35bf390f6512e7a796319bad2fd8c9",
-  "contract_sha256": "e246694ceea20d9cdf44e53ee463afa6457804f63e2f430b2a34fa9e4089dea8",
+  "source_sha256": "19bf248b86e9d970c2703546505dfb0155697881c5ac987ade1a56ed9c6d5a27",
+  "contract_sha256": "b64d30e5ba0051ef038eeef121f9336b0d55947c59ea1012fc81c09ec5cf64fb",
   "project": "Co-op Camp Stove",
   "user_job": "see whether every expedition role is ready to leave camp",
   "essence": "ready",
-  "personality": "specific, clear, crafted",
-  "signature_device": "three translucent wind guards close around one opaque burner skeleton",
+  "personality": "playful, toasty, compact",
+  "signature_device": "The team can leave after breakfast but one of the four pancakes is still in the air",
   "cliches": [
     "party avatars",
     "checkmarks",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#24B6A6",
+    "theme_color": "#C72834",
+    "background_color": "#FCF4E2",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.705
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "529f944d4d23b58063b2f55e4f509384a8b255c0af2bc00d4a8b442912dd426d",
+    "artifact_digest": "145f7a22089228fdf582a70ecb9a5745a739c29f7190df68e002dd3cf4c97e31",
+    "provenance_digest": "af23977eae5b81454c598c161242606938530df3b372a9b3bee875a43544dc93",
+    "files": {
+      "favicon.svg": {
+        "content": "19bf248b86e9d970c2703546505dfb0155697881c5ac987ade1a56ed9c6d5a27",
+        "sha256": "4a2eb7e6ff6f378e3c9ae6fad54814636c97630724bbb389f07ee2818505e6d0"
+      },
+      "favicon.ico": {
+        "content": "db7d7dc53a71bbf0ea5c9b51a1a8400d0095f10571b11b4203832f85f8dcf13f",
+        "sha256": "f218350399566c4e128c463c24233a8c1f4604d2b7db533ddc3d4f85aae03b60"
+      },
+      "apple-touch-icon.png": {
+        "content": "82fcb3a7529bf656c28368ac223d2af0b3086a2899cd59f448ebe661bcb11c50",
+        "sha256": "46225ff65bfd52894e9df842343d04a15b4a5db4b08402065539b537b309cedd"
+      },
+      "icon-192.png": {
+        "content": "57ae161e150a5196ef5cc2c9d71ff86abb65caab26b5b3ef0b46e1fec0e04824",
+        "sha256": "931cae2ed7ccc505c31f1cd5f47801af0d7699b16abe488241b85c20d1cd66d0"
+      },
+      "icon-512.png": {
+        "content": "5f5c7db08f0c0bf950a6c973a84f6ab75db7726e1d9f9d1423b816f10140c091",
+        "sha256": "2e27ee118082f19059f1e1d7c3361c02dae9a72af8288aab309166f494e68090"
+      },
+      "icon-512-maskable.png": {
+        "content": "a522681bc224ce9f09a1d5d9ff33a555439b6a8a465708d540230183af4e008d",
+        "sha256": "6220209a9ada074421dba54ed1a1c688144bb941b91478658cd2f40dadf4efb0"
+      },
+      "site.webmanifest": {
+        "content": "f26dbda9f9d126ad090d623385e17cf6a8fc72c38c7e70303412abcbce30c197",
+        "sha256": "c99ccfbfc864092dffbd97b6f3f1b4630dbeb02e3125ecad124572d4a53c6745"
+      },
+      "favicon-head.html": {
+        "content": "91bba0315bf818f4a162ec98bef18a7ff60b29886394ecec5a7369cef8825c5f",
+        "sha256": "0e9da621ec04d81b7b41551156eeedba6681ee8386afac3e77da8d0e8a52cf8e"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
-    "distinctiveness": 4,
+    "distinctiveness": 5,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Scalability is the weakest axis because the supports and flame nearly join in blue at 16px. The cyan flame centre already separates them, and one wider gap on each side would help.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the red base, blue flame and green pan read as a cooking stove on both grounds.",
+    "distinctiveness": "Raised pan supports resemble lifted arms beneath a tossed golden piece, giving a lively and unusual silhouette.",
+    "balance": "The pan handle and airborne food pull right, while the heavy red base steadies the stack.",
+    "color": "Red, cyan and gold separate strongly on both grounds, while the brown handle dims on charcoal.",
+    "scalability": "Base, flame, pan and tossed food persist, while the dial needle and burner slots appear later.",
+    "craft": "The flame points, pan rim and support corners are crisp, with clean gaps beside the burner."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T04:45:08+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "7bdaf1ef1cca21ad025cab5f20a58f5938c08ab0c3b70e3bbe57c66c99042ec9",
+    "ladder_sha256": "eb73aff5d036131bdda7f0fd0f9cddea432d697ae153317c5d3fd9e11cf9bc4a",
+    "targets_sha256": "9e6406dd2f523d0308e36415147bde5b40140239690f992eed2668423d7cb621"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "024cff3ebeb71af642cb5021811441645bf9648aecdf975932ef5a20d030e8a7",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

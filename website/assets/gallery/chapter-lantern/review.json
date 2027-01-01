@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "81d03defa0c56b7023f0698dc1aaa5be7b69d7cbab8035976521598ebceaf579",
-  "contract_sha256": "b907d9d857a255934192d16ef3cbdfeb38164e36677620b2276e12a3d9c3f4e2",
+  "source_sha256": "2efc1a00bf51d52bfbf6b99ca2c4de08e8fe6a4ada1a38e32fe1889170728103",
+  "contract_sha256": "839faafa2fc435822eac96e3e8a50fdcaf28bb7264a37574f38973625e684b2d",
   "project": "Chapter Lantern",
   "user_job": "resume an episodic story at the exact active thread",
   "essence": "continue",
-  "personality": "specific, clear, crafted",
-  "signature_device": "a page-shaped missing corner changes the lantern's outer contour",
+  "personality": "luminous, steady, intimate",
+  "signature_device": "The base of a storm lantern is the book you fell asleep reading, and its red bookmark keeps the flame going",
   "cliches": [
     "manga eye",
     "chibi head",
@@ -19,14 +19,61 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#F2B84B",
+    "theme_color": "#126070",
+    "background_color": "#F4F5DE",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.795
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "c097dc38ab60c6d417347b55fa5e3b4254e8ed815ffc5cccf02ee64902f3249c",
+    "artifact_digest": "ddc38e9855534116fe45c38577754650a8bb305073ea74b4fc7707deda06abb9",
+    "provenance_digest": "9f4b3f370b898098996748769006acd3ce94b68f9db2dabe2af1aae8f039991f",
+    "files": {
+      "favicon.svg": {
+        "content": "2efc1a00bf51d52bfbf6b99ca2c4de08e8fe6a4ada1a38e32fe1889170728103",
+        "sha256": "f50489d214418ce3ca654db1d457249f6eae51e03d2161f4a58b3813e87f271b"
+      },
+      "favicon.ico": {
+        "content": "e12c2bf298d524dd2ff9c7a64f36cd3d8de47f25c813bc1bffacbab8379017ee",
+        "sha256": "d6544ce6d099163261a58d73c7c6ced015a6f6853f160deb9ca437afee987b0a"
+      },
+      "apple-touch-icon.png": {
+        "content": "585c5a725c6f286625fd08a2ec25e663e39f9b14518a5698c6d030e621f32b36",
+        "sha256": "a202c9b6b82fd9cd72ca74fb6bd27a48a92c12e5cafd79cdbc7be607b890e096"
+      },
+      "icon-192.png": {
+        "content": "15056aca70c85747f6fc0e182bf6aafc87fd5cb0573e0bfd47a71597cb137283",
+        "sha256": "e5a19c44c8a7d48f00747d5e226258d4cff30b2fcc7e2f841f05653bf6cc5340"
+      },
+      "icon-512.png": {
+        "content": "264a5c3e8f00c739a497ddd6781acd108ef758bd752a377b3d5c4a8253eb5fce",
+        "sha256": "91fe4457438dc4aa6397d28eb1251872fc1ddefe88748702fd2dfead3b9a18b3"
+      },
+      "icon-512-maskable.png": {
+        "content": "4e05b038d0c7cead9b204f001840837d4b6c924444ab05b1897452790de273a0",
+        "sha256": "9926b4eaa3b107b4d17f67bf0fc0aed0861f0071a1e3b17b87cca2d34fd54b38"
+      },
+      "site.webmanifest": {
+        "content": "2723e84adeb301fc4bda88165cb5383d2d5708b8fed4edd6abd7b87d87b2f71b",
+        "sha256": "8f95ea62f828f2fba5e9fc9795409785e548475bf920b34d6c5f8e986fe56c6a"
+      },
+      "favicon-head.html": {
+        "content": "06b41d405937ee513ec9e225d5a9b3eab898f11d4951034f9279c2e63dbbd045",
+        "sha256": "4ec95ba771cf1c28cf5f4ff8060501275ba539c9c714b67444aff20827cea323"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
@@ -35,6 +82,36 @@
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "A lit lantern reads first and the bookmarked book second. Weakest area is the 16 pixel base, where flame and ribbon merge into one red stripe. A shorter ribbon there would free the flame, as an optional refinement.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At native 16 the glowing amber chamber, dark cap and looped frame read as a lantern on both grounds.",
+    "distinctiveness": "The lantern stands on a closed book whose red ribbon drops from beneath the flame.",
+    "balance": "The upright frame is centred and the tall brass handle fits closely inside the ring without round-crop clipping.",
+    "color": "Orange glow and red ribbon carry both grounds, while the brass handle turns pale on white and dim brown on charcoal at 16.",
+    "scalability": "Lantern, book and ribbon persist on every rung, and the book becomes clear at 32.",
+    "craft": "Even frame curves, a smooth glass glow and crisp page lines hold at 512."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T09:01:56+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "09932b067be7fb268266f02d3ac1c359953ee819eba4225c12a48a151c99ed5b",
+    "ladder_sha256": "cf9064e081f75f3c533ea05fcbe6b62017aaeb06035db9f184529a727387530e",
+    "targets_sha256": "1d5ca1a64a0c6a6ab6fe35371e347d25159ce4308fd1e497b598b884a6982609"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "8b9a9d6aa9440bee81d29fbd19312137272cb0a2fb1fc1edba5c1bdc88dba2fd",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

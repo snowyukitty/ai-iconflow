@@ -1,4 +1,6 @@
-# Generated gallery case. Edit the batch manifest and rebuild.
+# Generated from gallery/third-sitting.json by scripts/build_retakes.py.
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
 schema_version = 1
 
 [project]
@@ -11,30 +13,34 @@ casebook = "../../../casebook"
 app_intent = "provide a proofed visual reference for technology"
 user_job = "compare how a portable antenna behaves in folded and deployed states"
 essence = "deploy"
-personality = ["specific", "clear", "crafted"]
+personality = ["wry", "mechanical", "light"]
 
 [design]
-palette = ["#191A20", "#72D7CC"]
+palette = ["#1083AC", "#23B699", "#FF4859"]
 cliches = ["wifi bars", "satellite dish", "radio waves", "status dot"]
-signature_device = "two translucent panels share one opaque off-axis hinge spine"
-device_family = "object-silhouette"
-device_detail = "two translucent panels share one opaque off-axis hinge spine"
-concept_lens = "specific-object"
+signature_device = "A robin lands on one arm of a tabletop aerial and folds it down"
+device_family = "physical-contrast"
+device_detail = "The two rods open in a V and one red tip dips below its hinge"
+concept_lens = "encounter"
 
 [build]
 targets = ["web"]
-theme_color = "#191A20"
-background_color = "#72D7CC"
+theme_color = "#1083AC"
+background_color = "#FFFFFF"
 electron_radius = 0
 tray_ts = false
 tray_svg = ""
 tray_template_mode = "auto"
 color_scheme = "light"
 optimize_png = true
+maskable_scale = 0.755
 
 [review]
 status = "pending"
 source_sha256 = ""
 contract_sha256 = ""
+# Review Lab receipt is preferred. For this manual fallback, set status to
+# "approved" and copy both hashes from the exported receipt; `ship` requires every
+# score >= 4 and rejects any changed source, target, or visual transform.
 scores = {}
 notes = ""

@@ -1,10 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" data-technique="ink-brush">
-  <title>Courier Wing Satchel</title>
-
-  <g stroke-linejoin="round" stroke-linecap="round">
-    <path fill="#191A20" d="M154 656q66-346 332-452 210-84 390 42-220 42-320 172 174-50 298 20-168 38-258 176 116-18 204 54-144 6-236 128H236q-88 0-82-140Z"/>
-    <path fill="#24B6A6" d="M236 598q54-160 220-236 82 66 124 168l-96 246H278q-74 0-42-178Z"/>
-    <path fill="#FFF4E8" d="M478 322q180-110 318-64-202 82-270 210Z"/>
-    <path fill="#FF5A4F" d="M354 620h148v128H354Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>A satchel takes flight</title>
+  <desc>The flap of a courier's bag beats upward. The letter is still sealed.</desc>
+  <g data-lod="glyph mark plate">
+    <path transform="translate(20 -14) scale(.96 .96)" d="M263 376L294 158Q304 100 374 100H622Q685 100 703 149L749 353" stroke="#BF5326" stroke-width="119" stroke-linejoin="round" fill="none"/>
+    <path fill="#712B31" d="M75 449Q75 292 207 292H886Q954 292 954 367L937 741Q933 895 789 895H207Q72 895 72 767Z"/>
+    <g transform="translate(14 12) rotate(-9 535 515)">
+      <path fill="#E8A25B" d="M227 385H836V737H227Z"/>
+      <path fill="#FFD790" d="M245 704L538 497L836 729H227Z"/>
+      <path fill="#FDF6CE" d="M227 385H836L541 600Z"/>
+      <circle fill="#AC1948" cx="540" cy="586" r="74"/>
+      <path data-lod="mark plate" d="M500 590C489 552 562 517 581 563" stroke="#FF996C" stroke-width="17" fill="none" stroke-linecap="round"/>
+    </g>
+    <path fill="#C86529" d="M105 593Q413 833 905 589V742Q905 881 770 881H226Q105 881 105 761Z"/>
+    <path fill="#183A65" d="M66 475Q60 290 201 290H446Q686 292 879 142Q884 319 599 352L702 393Q603 462 465 409L512 489Q425 518 260 477L352 604Q162 585 66 471Z"/>
+    <path fill="#32689A" d="M66 475Q60 290 201 290H446Q686 292 879 142Q860 287 557 334L631 388Q552 415 404 397L445 473Q327 458 192 397L286 542Q171 528 66 471Z"/>
+  </g>
+  <g data-lod="mark plate">
+    <path d="M151 699V733Q151 825 261 825H758Q859 825 859 736V713" stroke-width="20" stroke="#FFCE7F" stroke-dasharray="30 34" stroke-linecap="round" fill="none"/>
+    <path d="M371 84H608" stroke-width="21" stroke-dasharray="31 30" stroke-linecap="round" stroke="#FFAB6B"/>
+    <path fill="#7ED7DC" d="M796 231Q626 326 149 326Q208 371 447 359Q670 340 796 231Z"/>
   </g>
 </svg>

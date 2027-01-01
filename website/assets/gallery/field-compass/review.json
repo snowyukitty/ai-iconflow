@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "bec5ab5e8ec29291139248454b8b3904b02cda3b0f961b2c9ffad6caed3b9dc3",
-  "contract_sha256": "0fdc3f14819a13cb70771a3a41c124ab95b57dca7e66c5069258ab3cb73835b0",
+  "source_sha256": "d2a4f373be5377357d7a3e15a2a0dd95844eaf4f7d4c1b65816278aa42121605",
+  "contract_sha256": "eae50f84882d41ee29178ccf1c237aa9f410c1d3aba76211eac5ed89977a7a03",
   "project": "Field compass",
   "user_job": "orient",
   "essence": "bearing",
-  "personality": "specific, clear, crafted",
-  "signature_device": "off-axis needle",
+  "personality": "intrepid, exact, outdoorsy",
+  "signature_device": "The needle points to a little bridge, taking a shortcut over two bends in a river the hiker can see through the dial",
   "cliches": [
     "generic target"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#334C58",
-    "background_color": "#E6B547",
+    "theme_color": "#639C51",
+    "background_color": "#123548",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.664
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "bb21f650dcf77de4f2a3b4ecfdbda2fba65d9ace5b533946849bd8e13464463c",
+    "artifact_digest": "44c60043162848a2b487770f53744c6786525eb327830b9d3c6251aacdcf4431",
+    "provenance_digest": "ccecc3fef81491bd365ebebb169e4936c048249c1b7756182833e89e3a1c58b7",
+    "files": {
+      "favicon.svg": {
+        "content": "d2a4f373be5377357d7a3e15a2a0dd95844eaf4f7d4c1b65816278aa42121605",
+        "sha256": "9edf07d78c31c0a419cdc832f7a2f8c08219803c065892a1129ac48d2ff77ee5"
+      },
+      "favicon.ico": {
+        "content": "e6b8fe4742caff83a411d21e95296486656e83eadfc9c8c923c655cd82b496c4",
+        "sha256": "cd03d3735e90931d4cef72ef98eb0684d0302271feefde6430364199fa23bd0e"
+      },
+      "apple-touch-icon.png": {
+        "content": "590a45051dddfe8ad4d075223445c36e66c158091985c024f66d6df6238c498f",
+        "sha256": "26422bcc6bde8c6673bc74b02de75e5c72851208e49f1de7b9252475e74eeff6"
+      },
+      "icon-192.png": {
+        "content": "248a48fbf91d03e93a3062f2b35417d82c56c40573777d09dc77800ef208347c",
+        "sha256": "8b4147822ac8b6202a9381961c1f8b8601c0ac609e9514ee3996405fd6c7ea96"
+      },
+      "icon-512.png": {
+        "content": "2aa0b82c4444243f3905854495853ac5b24f63b6146700fd2392aef6621bbe0d",
+        "sha256": "2892b4505c6dc4718d82e5ffd304507488aec7fec17fffdc2c9175756c648641"
+      },
+      "icon-512-maskable.png": {
+        "content": "389222fdb966c2d62bc67b9271309c3065ba125117015724e50bca9281750343",
+        "sha256": "26c22f322bff3cf27740660ea9285b024021446f92d6ea83b2c7fcce412e7072"
+      },
+      "site.webmanifest": {
+        "content": "eba282bca3fb87d1200a863bad5297082716b3c151200bf753f9505655a02587",
+        "sha256": "510fd3d0f7d4f966e2a5de52bd5108ddc0f0413d5f5755c57d4cd5f64445951d"
+      },
+      "favicon-head.html": {
+        "content": "514c7f84637995843444d2e22df794e1f7b1477d08bf7d09653e79939ed7d5e9",
+        "sha256": "c5101b180a4be7f4dd6b76c32a0ab90ba34cf95af2603886e5419f132d088b85"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Distinctiveness is the weakest axis because the map fills out a blocky outline. Deepening the fold notches along the map edge would sharpen it. The red needle and map already replace the old plain ring convincingly.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "At 16px the cream dial, dark ring and red diagonal needle read at once as a compass on both grounds.",
+    "distinctiveness": "The map river flows through the dial as a second discovery, though the solid footprint is mostly a square sheet.",
+    "balance": "The dial sits near center and the map corners stay inside the ring, close at upper right.",
+    "color": "Red on cream is strong everywhere, while the teal hanging loop recedes on the dark teal backing.",
+    "scalability": "Dial, needle, loop and map persist, and the ticks, inner river and bridge appear at larger sizes.",
+    "craft": "The bezel and faceted needle are crisp, with the small bridge the densest patch."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T12:17:47+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "c5888ca19685e37e30a356a94163ce427cf80008ec88508155f49e3be12b6048",
+    "ladder_sha256": "8b24d283a4e9a7b9bce090d06453a8dccac9f0ebe5197f4dc0c39368de889311",
+    "targets_sha256": "b1906f28396c6b2afc0028ca6ea1a8128ef502ee74f1de33771ba25b881c17aa"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "b4e373fa4bf47678457f3adb11b1aead00998e2e91d78fea6fd9ec3f69daef10",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

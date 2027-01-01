@@ -31,6 +31,12 @@
 
 /* The camera's screen is the control. */
 .shutter { position: absolute; top: 26.6%; left: 15%; width: 57%; height: 34%; padding: 6px 10px; border: 0; border-radius: 12px; color: var(--ink); background: var(--sun); font-family: var(--display); font-size: clamp(1.15rem, 1.75vw, 1.7rem); font-weight: 400; line-height: 1.08; text-wrap: balance; cursor: pointer; transition: background .15s, transform .15s; }
+/* Preview one native PNG until the countdown takes over the camera screen. */
+.studio:not(.has-print) .shutter:not(.is-counting)::before {
+  display: flex; width: max-content; height: 26px; margin: 0 auto 5px; padding: 0 6px 0 26px;
+  align-items: center; border-radius: 4px; color: #fff; font: 700 12px/1 system-ui;
+  background: #141822 var(--viewfinder) 5px center no-repeat; content: "16 × 16" / "";
+}
 .shutter:hover { background: #ffdc7c; }
 .shutter:active { transform: scale(.96); }
 .shutter:focus-visible { outline: 4px solid var(--ink); outline-offset: 3px; }
@@ -193,8 +199,8 @@
 .questions details[open] summary::after { transform: translateY(-30%) rotate(225deg); }
 .questions details p { max-width: 44em; margin: 0; padding: 0 0 22px; }
 
-:lang(ja) :is(.opening, main > section) :is(h1, h2), :lang(zh-Hant) :is(.opening, main > section) :is(h1, h2), :lang(zh-Hans) :is(.opening, main > section) :is(h1, h2) { line-height: 1.22; word-break: auto-phrase; }
-html:lang(ja) .opening h1, html:lang(zh-Hant) .opening h1, html:lang(zh-Hans) .opening h1 { font-size: clamp(2.3rem, 4.5vw, 4.3rem); }
+:lang(ja) :is(.opening, main > section) :is(h1, h2), :lang(zh-Hant) :is(.opening, main > section) :is(h1, h2) { line-height: 1.22; word-break: auto-phrase; }
+html:lang(ja) .opening h1, html:lang(zh-Hant) .opening h1 { font-size: clamp(2.3rem, 4.5vw, 4.3rem); }
 
 /* Phones may hide the brand bar's extras and the browser tab, not the act. */
 @media (max-width: 1000px) {
@@ -226,8 +232,10 @@ html:lang(ja) .opening h1, html:lang(zh-Hant) .opening h1, html:lang(zh-Hans) .o
 @media (scripting: none) { .shutter { display: none; } }
 @media (max-width: 460px) {
   .opening { padding-top: 94px; }
+  .opening h1:lang(fr) { font-size: clamp(1.75rem, 9vw, 2.6rem); }
   .opening-copy { row-gap: 14px; }
-  .opening-actions { margin-top: 14px; }
+  .opening-actions { margin-top: 14px; gap: 8px; }
+  .opening-actions .button { padding-inline: clamp(8px, 3vw, 14px); font-size: clamp(.9rem, 4vw, 1rem); }
 }
 @media (prefers-reduced-motion: reduce) {
   .sheet, .sitter.is-called img { transition: none; }
@@ -241,6 +249,7 @@ html:lang(ja) .opening h1, html:lang(zh-Hant) .opening h1, html:lang(zh-Hans) .o
   .studio { max-width: clamp(930px, calc(242svh - 627px), 1620px); margin-top: 18px; }
 }
 @media (max-width: 360px) {
+  .studio:not(.has-print) .shutter:not(.is-counting)::before { margin-bottom: 1px; height: 21px; font-size: 11px; }
   .opening-actions { gap: 6px; }
   .opening-actions .button { font-size: .89rem; padding-inline: 8px; min-width: 0; }
   .opening h1 { font-size: 2.26rem; }
@@ -257,6 +266,7 @@ html:lang(ja) .opening h1, html:lang(zh-Hant) .opening h1, html:lang(zh-Hans) .o
 /* On a laptop the print takes the lamp's place beside the cast. Scaling the
    set keeps all five subjects visible without resampling the proof strip. */
 @media (min-width: 901px) {
+  .opening h1:lang(fr) { font-size: min(4.2vw, 3.8rem); }
   .studio { container-type: inline-size; }
   .stage { transform-origin: 0 66%; }
   .studio.has-print .stage { scale: .8; translate: 18% 0; }

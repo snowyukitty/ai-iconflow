@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "68dd34f8ac79cdfc98a4e3da161eb36f23af428bb14d7eef8a82e6b23aebc8d4",
-  "contract_sha256": "8888f6b1a5c00f1d55db8ded1c0ab6887928f9f13714cab8924b57f6d50fba74",
+  "source_sha256": "cb8e71cf59d50155c8531fcca0e10735b8235532969abc082badf1671f00fa71",
+  "contract_sha256": "2a9745ad0f700e2dcf76495dd3e3eda85d31af424e3f5a37d7095cf6619b1439",
   "project": "Save Relay Cartridge",
   "user_job": "hand cooperative progress from one player or session to the next",
   "essence": "continue",
-  "personality": "specific, clear, crafted",
-  "signature_device": "a forked handoff rail is punched through a tapered cartridge plate",
+  "personality": "cooperative, tactile, spirited",
+  "signature_device": "Two players pass a gold block up a staircase made from the very circuit that saves their progress",
   "cliches": [
     "controller",
     "cloud save",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#24B6A6",
-    "background_color": "#191A20",
+    "theme_color": "#715CE4",
+    "background_color": "#F9F4FF",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.748
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "3991c15c2febf2f0ac244562c9e42debbd38501fd1145414c86681ea2457a423",
+    "artifact_digest": "62f94ba6be053134fa0dd5bf6c5fdccb3727a48d377f535828855d76bd9c2a33",
+    "provenance_digest": "b9cc646aecb713c4e6938d1e2f8d59fe545ea1d07e2d731f08ba9faa143718e3",
+    "files": {
+      "favicon.svg": {
+        "content": "cb8e71cf59d50155c8531fcca0e10735b8235532969abc082badf1671f00fa71",
+        "sha256": "329c74e9a49a3b6384e152bb29bf414b39aadd1bd6b81afb6739e8aaaefc2211"
+      },
+      "favicon.ico": {
+        "content": "2a6817853cdb929caa44cfa0e5cb587c20b391f0496a3c1b2ad8adf12cdf8b2f",
+        "sha256": "d3ac2c68c4a9aa4a84c359937fed84f1eb4c6e3767c6bb0feab6c477fbad15e3"
+      },
+      "apple-touch-icon.png": {
+        "content": "3c0c7b57e1f3cfa97d26062f9f83208562953e1978c9400e8fe21a83c4304a9c",
+        "sha256": "e4a4373651621598fbe1dd28e9d00a57f7c52e8c975ace4e664e5ab67247ca19"
+      },
+      "icon-192.png": {
+        "content": "6512a4714ff88da1b1bba5537247733bdf401ccaf38f8422a3ae6fffcba848a6",
+        "sha256": "f27046523aa1e4738db296926a9262c1c86f4f8ca3c57dee20d1939c47259a5c"
+      },
+      "icon-512.png": {
+        "content": "c7af62c31f56d6439d7dd1174b5ff0c353197bd1d0a1c1640b00a8f11b7de0a8",
+        "sha256": "2dc9e303c530fb461f95f9d9ce8b98dbe29a72083e15a2168613242768dfc963"
+      },
+      "icon-512-maskable.png": {
+        "content": "169939ccf094b4f8c2b6644c1103aaa88178d6f0a7c0a027c7ecfe2aee413f1b",
+        "sha256": "b6b789318063bcbde0862998f162956c3805084d939eb309b50dfcdbaae14481"
+      },
+      "site.webmanifest": {
+        "content": "ae3a4392437b39f6ab748a7dd0a15352fc8984063ee607cb9e00ad5fad113cdd",
+        "sha256": "08c7d57c86dc833f421207c7472cc703ddf81bbc5e5f1036f6896e6c4c53f728"
+      },
+      "favicon-head.html": {
+        "content": "5d3a324f279032c3ef4b3ca61d3df55d77386cb53c8fdfec44fbccafdc82fa53",
+        "sha256": "ab616c174e8865d876915c8b710a16d82c27ce440ac1521242f9e5beb5e78d2c"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
     "scalability": 4,
-    "craft": 4
+    "craft": 5
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Distinctiveness is weakest in silhouette. Replacing the bare letter badge added story, and cutting exterior grip notches will distinguish the outline.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The chamfered shell, mint steps, and four separate gold pins read as a cartridge on white and charcoal.",
+    "distinctiveness": "Two pixel figures passing a gold block up circuit stairs add specific character, inside a familiar chamfered card silhouette.",
+    "balance": "The cartridge centers in square frames and clears the round safe ring without clipping, with tight corners.",
+    "color": "Violet, mint, and gold contrast cleanly on white and charcoal, with the dark teal base dimming on charcoal.",
+    "scalability": "The notched cartridge and four pins span every size, with lower stairs before climbers and traces appear.",
+    "craft": "Corner curves, chamfer bevel, even pins, angled traces, and pixel figures stay crisp and aligned under magnification."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T10:19:39+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "98d616fbfbb26750f7c35bc794857f1ceca8cfcf2fe15851f6a24cbe741039c6",
+    "ladder_sha256": "ebd382c7de6bef2273c9caa9236f1ec7b37e8da66eb092192c0978405c5513f3",
+    "targets_sha256": "43bc72b43823ac256d6432f9cf96beccc803afba336c4cb27aed15bb6fde45e7"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "e1e8a2c5ddcc3db21a0d127aabbe3e8cabc80e6c27a96e273f8cddcb272fd665",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

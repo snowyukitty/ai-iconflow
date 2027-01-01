@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "095fee53b3e3006672d54285ab04b00aefdde9d36c55df546618c9796e03b61d",
-  "contract_sha256": "ddf44bf1767772183a5ae2e377ba051e7b072e6b7dc7da59295a778455016b92",
+  "source_sha256": "6b47ad00ba95aa2791ef9da0f6a665f164cea413655ebcf05ba53ea96e6e7d80",
+  "contract_sha256": "5392184362180c27f376a15af2ee6777bc7e56424069e9d45ff2e3d86ef993d5",
   "project": "Sandpiper probing shore",
   "user_job": "sample",
   "essence": "probe",
-  "personality": "specific, clear, crafted",
-  "signature_device": "long offset probing bill",
+  "personality": "intent, brisk, briny",
+  "signature_device": "One toe of a sandpiper tests a retreating wave while its bill waits just above the crest",
   "cliches": [
     "generic shorebird"
   ],
@@ -15,22 +15,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#3F4B58",
-    "background_color": "#E4B54D",
+    "theme_color": "#AC542F",
+    "background_color": "#FDF8E5",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.782
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "8d9321b6ebe1c7547063b98b3960eb20ad6a8e9973723d8e7ffe2a76b33cc732",
+    "artifact_digest": "e1c5538df88464c32da21fe9b38ece78058721e92d2724f0e4ad2a67006f98b5",
+    "provenance_digest": "9f7ad0b140071c397b75661d20252ad71cccab3ba592d2c2bd49e79e7d58b2cf",
+    "files": {
+      "favicon.svg": {
+        "content": "6b47ad00ba95aa2791ef9da0f6a665f164cea413655ebcf05ba53ea96e6e7d80",
+        "sha256": "c78bd0a1509266a7d2b04969e6fd6b8cf5499526c958774592d215c35dbaf7fe"
+      },
+      "favicon.ico": {
+        "content": "cd350eba69c97c15e27aaea1b2144bfcdc84ddcfbb6fcd3df7afbcad3fcd02bd",
+        "sha256": "a94162d6055dae7958b13d48b85baf027d526a40d1a3765498b2fd532cd7d6fb"
+      },
+      "apple-touch-icon.png": {
+        "content": "fc7c72b13dbd4aa264da1a4fc0edf533926435238e3732d3408eb241b6767282",
+        "sha256": "932240d97a0c680f30e2b1da284f8ce8be37c6e2d06a8de476679306fa4d7f13"
+      },
+      "icon-192.png": {
+        "content": "dff3ec7d8226a9f3fbc4763e07604cef20e3e43650806d1e6a4de14ec436b669",
+        "sha256": "f800428f5a638fa499abb0493214fdff4e09094aa7ec299e646812faa0682003"
+      },
+      "icon-512.png": {
+        "content": "1bbf77e1f6a37afe5d9173dd463f0660917c7f265bab7323633320bab25598ec",
+        "sha256": "c7601be1773325a1bcf831fe9abd6f3a68c7f9f47b2aa9828700f3748491159e"
+      },
+      "icon-512-maskable.png": {
+        "content": "e8671bdd8c3116dca71de5208f86cfc671fc9fa977b1d3bc63d0157d1ad667db",
+        "sha256": "6281ae39e933ff8a77a581f65191d8de0f5ec562f59d88fadf586b40941966d6"
+      },
+      "site.webmanifest": {
+        "content": "a6862861e88e096d53d7d9e2bbb0532666c5e4a8ebc30abdfb5f7cee4809134e",
+        "sha256": "930bbbea7607d9fa7681fdee7f9817297ce0e401f243b76b17102b94c705fdcf"
+      },
+      "favicon-head.html": {
+        "content": "c731a4f4f4f64dd6d012d36ec6b1018300f75f00ce2e99cf4ff967981ae51a2d",
+        "sha256": "c0821cabdd24107da1bac537923c3ce14b1dab083d465ba667663f41b5daf39d"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
     "legibility": 4,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Color is weakest, and a lighter bill tip would strengthen the dark 16 view.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "A wading bird reads at native 16 from its drooping bill, teal wing and orange legs on both grounds.",
+    "distinctiveness": "The long curved bill and a foot lifted over a curling wave describe a specific wader, with wing strokes discovered second.",
+    "balance": "The body sits near center, the round crop clips nothing, and the wave's left edge nearly touches the grey ring.",
+    "color": "Cream belly and teal wing hold on both grounds, while the rust bill tip dims on charcoal at 16.",
+    "scalability": "Bill, eye, wing, stride and wave persist from 16 to 512, and feather strokes join at larger sizes.",
+    "craft": "Bill and wing curves stay clean enlarged, though the raised foot is a blunt stub behind the crest."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (Opus)",
+    "declared_at": "2027-01-01T05:03:17+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "97b23ef0db271f958ef913bf932d3122dd31b167baccc592069ee6d1c3be14b9",
+    "ladder_sha256": "e2a852c3bc1cbd2f4b5f13518e904a200e0bf3e2e501344c6af471f9a9d87f51",
+    "targets_sha256": "f74392580b58dfcc0b116ddcfd6b6822ec9c20fec23b436fcf2d56be5587e05b"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "ac54f23a211e4d8b4d0d709071208a7052492db451c6ee5d239d2dd520c1ded7",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

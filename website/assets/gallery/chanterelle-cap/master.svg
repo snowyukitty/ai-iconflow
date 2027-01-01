@@ -1,1 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Chanterelle mushroom</title><path fill="#C07A2F" d="M177 546c29-171 157-270 335-270s306 99 335 270c-109 34-216 45-335 45s-226-11-335-45Zm276 34h118l35 236H412l41-236Z"/><path fill="#F0C15B" d="M270 490c67-103 154-155 242-155s175 52 242 155c-168 30-317 30-484 0Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Room for two</title>
+  <desc>A young chanterelle presses upward under a neighboring cap, bending one fold around its own.</desc>
+  <path id="lip" fill="#ce4e1b" d="M69 336C-1 229 99 157 193 163C322 173 328 31 455 67C567 91 585 157 703 125C935 65 947 277 868 434Q833 496 765 499Q645 475 412 438Z"/>
+  <path id="elder" data-lod="glyph mark plate" fill="#fb9423" d="M69 336C150 368 270 298 319 219C424 93 543 344 735 232Q883 154 909 269Q933 444 808 538Q717 444 617 557C489 671 609 953 436 947Q258 941 317 811C442 487 122 555 69 336Z"/>
+  <path id="folds" fill="#ffde85" d="M96 349Q323 376 379 605Q352 396 228 309Q423 375 431 596Q481 335 352 208Q538 304 474 590Q550 315 679 269Q554 418 534 541Q673 351 855 245Q782 349 710 425Q473 611 491 854Q414 906 330 862Q394 486 96 349Z"/>
+  <path id="forks" data-lod="mark plate" fill="#ffde85" d="M342 422Q317 346 293 279Q335 326 370 434Z M444 355Q400 303 354 273Q425 296 447 351Q434 309 433 233Q476 354 478 396Z M510 527Q538 422 531 269Q566 367 545 459Q587 392 658 330Q623 390 569 465Z M671 441Q754 409 856 373Q754 453 623 483Z"/>
+  <path id="button" fill="#be3f1e" d="M572 582C546 520 620 425 711 434Q773 433 825 517Q872 568 937 532C985 542 977 614 942 638L735 712Z"/>
+  <path id="young" fill="#f28827" d="M572 582Q637 647 725 545Q763 495 834 569Q892 647 966 577Q978 667 884 704Q776 779 815 892Q758 919 675 919Q745 717 572 582Z"/>
+  <path fill="#ffdd8f" d="M595 604Q707 640 751 777Q750 651 695 583Q788 628 786 735Q825 630 936 607C799 710 759 822 795 898L719 914Q760 691 595 604Z"/>
+  <path data-lod="mark plate" fill="#ffdd8f" d="M739 678Q749 624 738 554Q761 592 766 674Z M813 716Q857 676 921 670Q855 694 788 772Z"/>
+  <path id="moss" fill="#28755d" d="M143 854Q241 835 296 896L243 781Q345 805 388 904Q409 851 512 822L474 887L604 841Q596 888 573 911Q662 842 724 891Q809 878 901 841Q784 987 617 955L434 967Q207 966 143 854Z"/>
+</svg>

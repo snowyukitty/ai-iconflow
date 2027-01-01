@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "c691c472d48509211a01baf83d1b315eeba9be09e779df7f8fb71cc834a0ceb5",
-  "contract_sha256": "9c4aa1b09427867ab247a55c517556efc6bded57cfa70a5c482d820f78528fc8",
+  "source_sha256": "9bb5349a9efa82db889b5e43df2fc4c90c87bcd7f9a1d491b1cfa3658259f874",
+  "contract_sha256": "af2a8471c1101ea6d24fcf74308c925c98836477c69b631322b62cac8ade337d",
   "project": "Storm Parasol",
   "user_job": "track a weather-bound journey in an original fantasy serial",
   "essence": "shelter",
-  "personality": "specific, clear, crafted",
-  "signature_device": "one missing canopy pane opens toward the direction of travel",
+  "personality": "tilted, breathless, wintry",
+  "signature_device": "A drift on one side of a parasol is just high enough for one skier to climb up and ski back down",
   "cliches": [
     "cloud",
     "lightning bolt",
@@ -18,22 +18,99 @@
     "web"
   ],
   "build": {
-    "theme_color": "#191A20",
-    "background_color": "#7658D8",
+    "theme_color": "#6251FE",
+    "background_color": "#FFF5DE",
     "electron_radius": 0.0,
     "tray_template_mode": "auto",
     "color_scheme": "light",
-    "tray_source_sha256": null
+    "tray_source_sha256": null,
+    "maskable_scale": 0.797
   },
   "warnings": [],
+  "plan": {
+    "schema": 1,
+    "digest": "8544de7f7bbfd99dae4dcac37f2015a8d88d43221d313ceba797e53692eb11b6",
+    "artifact_digest": "d8f4d7286fb72e51ecb3be8ea381aea366fdf18c29e0e231c1540d6395f7aa6a",
+    "provenance_digest": "9909cfd4c412536890135acc7b26d08761b6db6351d19b3b6e73f57377002013",
+    "files": {
+      "favicon.svg": {
+        "content": "9bb5349a9efa82db889b5e43df2fc4c90c87bcd7f9a1d491b1cfa3658259f874",
+        "sha256": "d30e1a39ab87f66bacc51e218b514ed630e542ba2fc8187530dacf0061a11c1b"
+      },
+      "favicon.ico": {
+        "content": "3ac4dc9bcfb5988166cd2956a7a661b87fd77f5d5f33fc1d3add9d80880b5e2f",
+        "sha256": "7263d67235c4b7f0a3a01e075c2c0ae0fd421b744316baab0e87dd1942ca756a"
+      },
+      "apple-touch-icon.png": {
+        "content": "f9912feb6c022fb489f62cbcf0857a3e1a603c5547c72a51389b2e2162aa8f2b",
+        "sha256": "9ccc78fac76bd00452e94826fa4cffba7e91391cd48564b6cb252c5257b31419"
+      },
+      "icon-192.png": {
+        "content": "3d9684925243c60159eb3c99a3634ef2dac15d293545b6d5622cf2d91b334a71",
+        "sha256": "4f7fa30240dcf3c091a8f8b73cbc76b5c9c03541b123cd55a7ad60bd768ae3be"
+      },
+      "icon-512.png": {
+        "content": "186214350d8e30286e10057ff9481a19e26c54c2f9938f945aa373603227721a",
+        "sha256": "2d58893ae123753440ac1defbe13bfde35303c3f7a986d4391548de506229148"
+      },
+      "icon-512-maskable.png": {
+        "content": "15ddd7ca0a5dfed0b4a0aa9d2e5f9a5f5c3ad29ac72e8ea5a1804349ca8fa5ca",
+        "sha256": "917d2c4308d37399e193ff959fdb473277ba75064b1aab39519db62cca94558d"
+      },
+      "site.webmanifest": {
+        "content": "5a24ca0117a7f0af63968057df2ebc6244bd64352eb385fdef9db621b382fb94",
+        "sha256": "373cbd06382d65e82e29c351446d97714f8439f88d99f2575616a585175b5845"
+      },
+      "favicon-head.html": {
+        "content": "a43acc91582b83769d4a13eccc6a8540576ba389791a5fbc125a266c829c7f4a",
+        "sha256": "8dcf1fa11e764469aeaaa248f7c73f5214080a4e459531f25767e8d2e3501135"
+      }
+    },
+    "toolchain": {
+      "iconflow": "0.10.2",
+      "chromium": "149.0.7827.55",
+      "pillow": "12.3.0",
+      "platform": "Windows"
+    }
+  },
   "scores": {
-    "legibility": 4,
-    "distinctiveness": 4,
-    "balance": 4,
+    "legibility": 5,
+    "distinctiveness": 5,
+    "balance": 5,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Accepted after exact 16px, 128px, silhouette, and batch contact-sheet review.",
-  "status": "ready"
+  "notes": "Weakest axis is craft, and nudging the skier inward from the right rim refines the mountain canopy.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "The blue-violet dome and orange hook read immediately as an umbrella at 16px on light and dark.",
+    "distinctiveness": "The tilted mountain peak turns the scalloped canopy into a snowy slope with footprints and a skier.",
+    "balance": "The leftward handle balances the rightward peak inside the safe ring with even margins and no clipping.",
+    "color": "Violet canopy and orange hook pop on white and near-black, with the pale peak softening slightly on white.",
+    "scalability": "The same umbrella holds across every size, cleanly revealing the footprints and skier on larger views.",
+    "craft": "Scallops, snow facets, and the handle join look crisp magnified, with the skier tucked near the right rim."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Antigravity (Neon)",
+    "declared_at": "2027-01-01T12:53:42+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.10.2",
+    "chromium": "149.0.7827.55",
+    "pillow": "12.3.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "8e793009ac6620b19fa7075b60e3294c9f33ca9eb75f4be8ee86408ca895181d",
+    "ladder_sha256": "4ee15674b6a7430ddbe28fab7cf1106cdb1ab09f5dbc38d0f4da64107c2290f5",
+    "targets_sha256": "576d726a3dc9329bd66977f8d676e74a52fdf8b1a0cfbb61c6504189df380d4f"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "5450020f49ed4659063fa91dbfcd4d4c890620677464a6d0997c8afe08efd334",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
 }

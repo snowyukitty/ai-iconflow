@@ -1,19 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Co-op Lock — shared keycaps</title>
-  <desc id="desc">Two unequal translucent keycaps dock around one shared opaque square counter.</desc>
-  <defs>
-    <linearGradient id="cyanPane" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#86EFE4" stop-opacity=".88"/>
-      <stop offset="1" stop-color="#4FA7D8" stop-opacity=".58"/>
-    </linearGradient>
-    <linearGradient id="coralPane" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFC36E" stop-opacity=".84"/>
-      <stop offset="1" stop-color="#F35D7A" stop-opacity=".62"/>
-    </linearGradient>
-  </defs>
-  <rect x="40" y="40" width="944" height="944" rx="212" fill="#151927"/>
-  <path d="M156 284Q156 220 220 220H568Q632 220 632 284V592Q632 656 568 656H220Q156 656 156 592Z" fill="url(#cyanPane)" stroke="#C9FFFA" stroke-width="28"/>
-  <path d="M392 408Q392 344 456 344H804Q868 344 868 408V716Q868 780 804 780H456Q392 780 392 716Z" fill="url(#coralPane)" stroke="#FFE0B8" stroke-width="28"/>
-  <path d="M236 316H552V566H472V482H316V566H236ZM472 482H788V708H708V562H552V708H472Z" fill="#F7FBFF"/>
-  <rect x="472" y="482" width="160" height="160" rx="30" fill="#151927" stroke="#F7FBFF" stroke-width="30"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style data-iconflow="detail-ladder">
+/* IconFlow detail ladder - generated; see docs/DETAIL_LADDER.md */
+[data-lod]:not([data-lod~="plate"]){display:none}
+@media (max-width:256px){
+[data-lod][data-lod~="mark"]{display:inline}
+[data-lod]:not([data-lod~="mark"]){display:none}
+}
+@media (max-width:48px){
+[data-lod][data-lod~="glyph"]{display:inline}
+[data-lod]:not([data-lod~="glyph"]){display:none}
+}
+</style>
+  <title>Second player ready</title>
+  <desc>The first key is down and the second is on its way. Two players shake hands to close a lock.</desc>
+  <g>
+    <g data-lod="glyph mark plate">
+      <path fill="#197FB8" d="M845 432V326C845 190 727 73 623 66L527 71L450 129L343 161L433 253L514 278L585 238L641 209Q702 242 702 335V432Z"/>
+      <path fill="#E43C58" d="M166 497V325C166 195 287 72 407 67L489 61Q508 58 542 81L639 162C665 188 641 219 616 207C647 238 609 264 583 242C602 270 565 293 544 271Q542 302 505 293L378 207Q318 236 318 333V497Z"/>
+      <path fill="#159AD2" d="M704 86L590 54Q533 31 482 67L430 115C394 147 434 182 472 157L527 119Q563 151 610 141L656 178Z"/>
+      <g data-lod="mark plate" fill="none" stroke="#AD1A39" stroke-width="12" stroke-linecap="round">
+        <path d="M616 207L554 158M583 242L523 193M544 271L492 227"/>
+      </g>
+      <path fill="#2099C7" d="M380 210C367 184 402 156 421 198L425 207C438 190 456 199 461 229C477 216 511 253 484 276Q465 290 453 257Q428 267 419 233Q392 248 380 210Z"/>
+    </g>
+    <g data-lod="glyph mark plate">
+      <g data-lod="glyph mark plate">
+        <path fill="#B81E43" d="M268 101L309 58Q322 47 333 61L384 226L339 264Q329 269 321 260Z"/>
+        <path fill="#1659A4" d="M768 104L722 60Q707 46 692 59L649 218L694 263Q710 268 713 250Z"/>
+      </g>
+      <path fill="none" stroke="#FFAC87" stroke-width="35" stroke-linecap="round" d="M223 339Q222 258 266 189"/>
+      <path fill="none" stroke="#8DDCEC" stroke-width="30" stroke-linecap="round" d="M764 193Q799 245 799 296"/>
+    </g>
+    <g data-lod="glyph mark plate">
+      <g transform="translate(0 106) scale(1 0.88)">
+        <path fill="#C62C44" d="M513 924H127Q58 924 65 756L104 467L460 434L470 577L512 721Z"/>
+        <path fill="#F4464B" d="M67 728L104 467Q112 382 183 382H388Q457 382 465 459L513 728Z"/>
+        <path fill="#FFA080" d="M68 725L104 467Q112 382 183 382H256L167 636Z"/>
+        <path fill="#FFE3B3" d="M132 472Q138 391 205 391H391Q442 391 446 457L458 580Q460 638 414 638H176Q111 638 123 568Z"/>
+        <path fill="#D41E3E" transform="translate(-30)" d="M229 466L278 430H325V601H268V496L229 521Z"/>
+      </g>
+      <g transform="translate(0 69) scale(1 .925)">
+        <path fill="#2961B3" d="M513 919V733L600 409L892 403L958 728Q970 919 891 919Z"/>
+        <path fill="#1389C3" d="M513 738L579 416Q588 345 637 345H824Q893 345 904 422L959 738Z"/>
+        <path fill="#27C4DE" d="M513 738L579 416Q588 345 637 345H699L601 607Z"/>
+        <path fill="#B6FFF7" d="M604 415Q615 354 649 354H819Q871 354 881 415L900 529Q906 590 859 590H638Q573 590 586 536Z"/>
+        <path fill="#144C9F" transform="translate(33)" d="M674 435C685 360 816 363 816 431Q816 465 759 505H819V550H675V515Q759 445 759 438C762 419 737 413 724 447Z"/>
+      </g>
+    </g>
+    <g data-lod="glyph mark plate">
+      <path data-lod="mark plate" fill="#FFD442" d="M378 743A169 169 0 1 1 646 743L678 919H346Z"/>
+      <path data-lod="glyph" fill="#FFD442" d="M348 733A164 164 0 1 1 612 733L646 919H318Z"/>
+      <path fill="#FFF6A1" data-lod="mark plate" d="M365 620A148 148 0 0 1 490 498A11 11 0 0 1 493 521A125 125 0 0 0 389 624A12 12 0 0 1 365 620Z"/>
+      <path data-lod="mark plate" fill="#211133" d="M479 723A94 94 0 1 1 545 723L563 841H461Z"/>
+      <path data-lod="glyph" fill="#211133" d="M448 699A96 96 0 1 1 512 699L519 835H441Z"/>
+    </g>
+  </g>
 </svg>
