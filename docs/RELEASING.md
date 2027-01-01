@@ -118,6 +118,10 @@ Review the workflow artifact and CI results before any publication decision.
 
 ## 5. Verify the publication destination
 
+PyPI has no way to reserve a name. A pending publisher does not claim one.
+Keep two-factor authentication enabled on the publishing account and verify
+project ownership before starting a release.
+
 The project is `iconflow` on both indexes. The GitHub repository is
 `snowyukitty/ai-iconflow`. Check that the release commit is the green
 `main` head and inspect the Publish workflow before dispatch. A version
