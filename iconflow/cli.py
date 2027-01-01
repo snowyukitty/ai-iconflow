@@ -1951,6 +1951,7 @@ def _cmd_new(a) -> int:
     print(f"Copied {a.preset} preset -> {destination}")
     print("It is a public-domain (CC0) scaffold: this file and whatever you make")
     print("from it are yours — no attribution, no conditions. `iconflow license`.")
+    print("Look for Job, Keep and Swap in the SVG. Change the subject and update the title and description.")
     print("Now edit it following `iconflow docs DESIGN_PLAYBOOK`, then `review` and `ship`.")
     return 0
 

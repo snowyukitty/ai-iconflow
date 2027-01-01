@@ -60,6 +60,30 @@ make the empty seat with reduced motion as well as with the timer.
 heading changes in any language, run `scripts/build_site_fonts.py`: the display
 fonts hold only the characters in use, and a test fails when one is missing.
 
+## Technique selector
+
+The selector in `how-icons-are-made/index.html` shares the CC0 SVGs that
+`iconflow new` reads. Native radio buttons work with a pointer and the arrow
+keys, including without JavaScript. Change a drawing in `templates/presets/`
+and its advice in `iconflow/styles.py`. Then run the following from the root.
+
+```bash
+python scripts/build_starters.py
+python scripts/build_collision_index.py
+python scripts/build_i18n.py
+python scripts/build_starters.py --verify-only --pixels
+```
+
+The first command renders the contact sheet in both `docs/assets/` and
+`website/assets/`, the mark-size SVG previews and actual 16px PNGs under
+`website/assets/styles/`, and the markup between the two starter comments.
+It leaves the surrounding English prose in your hands. Write the translations
+in the catalogs and refresh the display fonts after changing a heading.
+Check all twenty choices on white and charcoal. Copy a command and confirm it
+fits on one line when pasted. Check a narrow phone with scripting disabled.
+The phrase about the next PyPI release belongs to this preview. Update it in
+the English source and the translations when the new wheel goes live.
+
 ## Languages
 
 `first-visit.js` runs on the English root only. A language picked from the menu

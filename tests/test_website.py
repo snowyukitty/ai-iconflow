@@ -118,6 +118,43 @@ class _SiteParser(HTMLParser):
 
 
 class WebsiteContractTests(unittest.TestCase):
+    def test_starter_selector_matches_packaged_drawings_and_native_proofs(self) -> None:
+        from iconflow.styles import PRESETS
+        from scripts.build_starters import END, START, build
+
+        build(verify=True, pixels=False)
+        for prefix in ("", *LANGUAGE_PREFIXES):
+            text = (SITE / prefix / "how-icons-are-made" / "index.html").read_text(encoding="utf-8")
+            self.assertEqual((text.count(START), text.count(END)), (1, 1), prefix)
+            body = text.split(START)[1].split(END)[0]
+            self.assertNotIn("<script", body)
+            self.assertEqual(body.count('type="radio"'), 20)
+            self.assertEqual(body.count(' checked>'), 1)
+            self.assertIn('value="line-mark" checked>', body)
+            self.assertEqual(body.count('width="16" height="16"'), 40)
+            for slug in PRESETS:
+                self.assertEqual(body.count(f'for="starter-{slug}"'), 1)
+                self.assertEqual(body.count(f'id="starter-{slug}"'), 1)
+                self.assertEqual(body.count(f'/assets/styles/{slug}.svg?v='), 2)
+                self.assertEqual(body.count(f'/assets/styles/{slug}-16.png?v='), 2)
+                self.assertIn(f'iconflow new <strong>{slug}</strong>', body)
+
+    def test_starter_sheet_contains_the_native_png_on_both_grounds(self) -> None:
+        from iconflow.styles import PRESETS
+
+        # Compare just the actual pixels. The sheet's text uses local fonts.
+        with Image.open(SITE / "assets/style-gallery.png") as sheet:
+            self.assertEqual(sheet.size, (1244, 1048))
+            for index, slug in enumerate(PRESETS):
+                row, col = divmod(index, 5)
+                with Image.open(SITE / f"assets/styles/{slug}-16.png") as icon:
+                    for offset, ground in enumerate(("#ffffff", "#141621")):
+                        native = Image.new("RGBA", (16, 16), ground)
+                        native.alpha_composite(icon.convert("RGBA"))
+                        x, y = 213 + col * 236, 144 + row * 225 + offset * 47
+                        actual = sheet.crop((x, y, x + 16, y + 16)).convert("RGB")
+                        self.assertEqual(native.convert("RGB").tobytes(), actual.tobytes(), slug)
+
     def test_readme_surfaces_the_reviewed_campaign_story(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         film = "docs/assets/marketing/film-poster-1280.jpg"     # the README cannot play video; the poster links to it

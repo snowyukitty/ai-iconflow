@@ -107,6 +107,39 @@ class WebsiteRefinementTests(unittest.TestCase):
             page.locator("[data-xray-results]").wait_for(state="visible")
             self.assertTrue(page.locator("[data-xray-tab]").is_visible())
 
+    def test_starters_work_by_keyboard_and_pointer_without_page_scripts(self):
+        from iconflow.styles import PRESETS
+
+        for width, locale in ((320, "/zh-hant"), (1280, "")):
+            with self.subTest(width=width), self.browser.new_page(
+                viewport={"width": width, "height": 844}, java_script_enabled=False, reduced_motion="reduce",
+            ) as page:
+                page.goto(self.base + locale + "/how-icons-are-made/#svg")
+                page.evaluate("() => document.fonts.ready")
+                panel = page.locator(".starter-preview")
+                panel.evaluate("node => node.scrollIntoView({block: 'center', behavior: 'instant'})")
+                selected = panel.locator(".starter-stage:visible")
+                self.assertEqual(selected.locator("strong").inner_text(), "line-mark")
+                initial_height = panel.bounding_box()["height"]
+                for slug in PRESETS:
+                    panel.locator(f'label[for="starter-{slug}"]').click()
+                    self.assertEqual(selected.count(), 1)
+                    # This is a single command even when the label wraps.
+                    self.assertEqual(selected.locator("code").inner_text(), f"iconflow new {slug}")
+                    page.wait_for_function("""() => {
+                        const images = document.querySelectorAll(".starter-radio:checked ~ div img");
+                        return images.length === 3 && [...images].every(i => i.complete && i.naturalWidth);
+                    }""")
+                    pixels = selected.locator(".starter-proofs img").evaluate_all("""
+                        images => images.map(i => [i.naturalWidth, i.naturalHeight, i.width, i.height])
+                    """)
+                    self.assertEqual(pixels, [[16, 16, 16, 16]] * 2)
+                    self.assertEqual(panel.bounding_box()["height"], initial_height)
+                panel.locator("input:checked").focus()
+                page.keyboard.press("ArrowRight")
+                self.assertEqual(selected.locator("strong").inner_text(), PRESETS[0])
+                self.assertTrue(panel.evaluate("el => el.scrollWidth <= el.clientWidth"))
+
     def test_shutter_prints_and_saves_the_actual_five_files(self):
         from urllib.parse import urlparse
 

@@ -125,7 +125,7 @@ python -m iconflow ship --config iconflow.toml \
 
 ## 2. Start from a technique family
 
-Presets demonstrate construction; they are not finished logos.
+Each preset starts with a different physical subject. Pick a technique for the job you have in mind.
 
 ```bash
 python -m iconflow new gradient-glow --out work/my-app/a.svg
@@ -154,9 +154,11 @@ for slug in picks[:3]:
 print(picks[:3])
 ```
 
-Replace the IconFlow house rail in every candidate with the consuming app's
-user job and one signature device. Do not select a preset merely because its
-style looks attractive at 128px; compare the resulting app-specific concepts.
+Open `line-mark` and follow the `Job`, `Keep` and `Swap` comments. The two
+uses of `sock` share one path for the cloth and its pale rim. Change that path
+to a mitten, move the cuff and update the title and description. For a laundry
+app, compare this scene with a different event, such as a peg slipping off a
+clothesline. Render both at 16px before choosing the stronger idea.
 
 ## 3. A static guide launched from Windows
 

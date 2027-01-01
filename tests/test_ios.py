@@ -1140,33 +1140,63 @@ class RealChromiumTests(unittest.TestCase):
         self.assertGreater(metrics["dark_legible_share"], 0.9)
         self.assertGreater(metrics["tinted_mean"], 150)
 
-    def test_C_F07_the_woodcut_scaffold_is_refused_on_the_dark_screen(self):
-        master = ROOT / "templates" / "presets" / "woodcut.svg"
+    def test_C_F07_black_ink_on_buff_fails_after_card_removal(self):
+        # Keep the original woodcut's failure independent of the current art.
+        paper = CARD.replace("#191A20", "#EBCB99")
+        ink = '<path fill="#1E2024" d="M160 196L832 284L600 540L872 808H172Z"/>'
+        proof = '<rect x="560" y="320" width="152" height="152" fill="#C94D43"/>'
+        master = write(self.dir, "black-on-buff.svg", svg(paper + ink + proof))
         result = run_audit(AuditInputs(master=master, targets=("ios",)))
         self.assertIn("ios-dark-contrast", {w.code for w in result.warnings},
                       (result.metrics.get("ios"), [a.code for a in result.advisories]))
 
-    def test_C_F03_tagged_presets_render_exactly_as_before(self):
+    def test_C_F03_the_original_ios_migration_changed_no_pixels(self):
         import subprocess
 
         from iconflow.rasterize import Rasterizer
 
-        tagged = subprocess.run(["git", "cat-file", "-e", "v0.9.0:templates/presets"],
-                                cwd=ROOT, capture_output=True)
-        if tagged.returncode != 0:
-            self.skipTest("needs the v0.9.0 tag (a shallow CI checkout has none)")
+        # Freeze both sides of the migration. Artwork after 0.10.2 deliberately
+        # changes the subject, so HEAD no longer represents the tagging change.
+        versions = ("v0.9.0", "v0.10.2")
+        for version in versions:
+            if subprocess.run(["git", "cat-file", "-e", f"{version}:templates/presets"],
+                              cwd=ROOT, capture_output=True).returncode:
+                self.skipTest(f"needs the {version} tag (a shallow CI checkout has none)")
+        paths = subprocess.run(
+            ["git", "ls-tree", "-r", "--name-only", versions[1], "--", "templates/presets"],
+            cwd=ROOT, capture_output=True, check=True).stdout.decode("utf-8").splitlines()
+        count = 0
+        with Rasterizer() as r:
+            for path in paths:
+                old, tagged = (
+                    subprocess.run(["git", "show", f"{version}:{path}"], cwd=ROOT,
+                                   capture_output=True, check=True).stdout.decode("utf-8")
+                    for version in versions
+                )
+                if 'id="iconflow-background"' not in tagged:
+                    continue
+                count += 1
+                with self.subTest(path):
+                    self.assertTrue(ios.resolve(tagged).declared)
+                    for size in (16, 64, 1024):
+                        self.assertEqual(r.render(old, size), r.render(tagged, size))
+        self.assertEqual(count, 14)
+
+    def test_C_F03_declaring_each_current_card_is_pixel_neutral(self):
+        from iconflow.ladder import RungSource
+        from iconflow.rasterize import Rasterizer
+
         with Rasterizer() as r:
             for path in sorted((ROOT / "templates" / "presets").glob("*.svg")):
                 text = path.read_text(encoding="utf-8")
                 if 'id="iconflow-background"' not in text:
                     continue
                 with self.subTest(path.name):
-                    old = subprocess.run(
-                        ["git", "show", f"v0.9.0:templates/presets/{path.name}"],
-                        cwd=ROOT, capture_output=True, check=True).stdout.decode("utf-8")
                     self.assertTrue(ios.resolve(text).declared)
+                    plain = RungSource(text.replace('id="iconflow-background"', ""))
+                    tagged = RungSource(text)
                     for size in (16, 64, 1024):
-                        self.assertEqual(r.render(old, size), r.render(text, size))
+                        self.assertEqual(plain.render(r, size), tagged.render(r, size))
 
     def test_Y02_Y03_a_mark_that_depends_on_its_card_is_refused_by_rendering(self):
         mark = '<circle class="m" cx="512" cy="512" r="200" fill="#ffffff"/>'

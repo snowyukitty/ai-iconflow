@@ -3,22 +3,24 @@
      Take it, change it, ship it. No attribution, no conditions: whatever
      you design from this is yours. See LICENSES.md section 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Enamel pin technique scaffold</title>
-  <desc id="desc">A metal contour and inset enamel turn IconFlow's house rail into a collectible pin-like mark.</desc>
-  <!-- TECHNIQUE SCAFFOLD. The outer contour is the material boundary, not a
-       second icon; replace all nested rail paths with the same object. -->
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        fill="none" stroke="#20232C" stroke-width="208"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        fill="none" stroke="#F4C05D" stroke-width="164"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        fill="none" stroke="#57C8C0" stroke-width="108"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M278 274H616" fill="none" stroke="#FFF3D0" stroke-width="36"
-        stroke-linecap="round" opacity=".9"/>
-  <rect x="508" y="316" width="264" height="264" rx="72" fill="#20232C"/>
-  <rect x="536" y="344" width="208" height="208" rx="52" fill="#F4C05D"/>
-  <rect x="600" y="408" width="80" height="80" rx="18" fill="#EF625A"/>
+  <title id="title">Both claws out</title>
+  <desc id="desc">A red crab throws both pincers up as it peeks over the brass rim of a tin.</desc>
+  <!-- Job: Find an open seafood stall. -->
+  <!-- Keep: Leave a deep fork in each raised red claw at 16px. -->
+  <!-- Swap: Replace #pincers with two broad leaves for a kitchen planter. -->
+  <g id="iconflow-mark">
+    <g id="brass" stroke="#48212d" stroke-linejoin="round" stroke-width="57">
+      <g id="pincers" fill="#f73825">
+        <path d="M206 580L173 483Q-3 392 104 108L196 240L318 67C409 260 385 381 316 429L378 508Z"/>
+        <path d="M742 586L761 483Q612 374 687 135L818 280L931 131C1019 354 963 465 881 504L869 607Z"/>
+      </g>
+      <path id="carapace" d="M218 692C195 255 808 218 807 671Z" fill="#fa5137"/>
+      <g id="eyes" fill="#3c1e2a" stroke="none">
+        <circle cx="410" cy="497" r="58"/><circle cx="621" cy="490" r="58"/>
+      </g>
+      <path id="can" d="M94 586Q509 707 930 586L893 870Q569 986 131 870Z" fill="#43b9b1"/>
+      <path id="rim" d="M95 583Q512 674 929 583L925 694Q510 810 99 694Z" fill="#ffdf81"/>
+    </g>
+    <path id="glint" d="M109 242Q152 351 221 381Q108 385 101 231Z" fill="#fff5c8"/>
+  </g>
 </svg>

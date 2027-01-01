@@ -3,13 +3,25 @@
      Take it, change it, ship it. No attribution, no conditions: whatever
      you design from this is yours. See LICENSES.md section 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc" shape-rendering="crispEdges">
-  <title id="title">Pixel grid technique scaffold</title>
-  <desc id="desc">IconFlow's house rail is reconstructed from integer-grid blocks with stepped corners.</desc>
-  <!-- TECHNIQUE SCAFFOLD. Redraw the consuming app's object on a 16-unit
-       logical grid first; do not imitate curves with arbitrary tiny steps. -->
-  <path d="M128 64H896L960 128V896L896 960H128L64 896V128Z" fill="#25243A"/>
-  <path d="M256 256H704V320H768V512H704V576H512V640H640V704H768V832H640V768H512V704H384V640H320V512H384V384H256Z"
-        fill="#FFF0D8"/>
-  <path d="M512 320H768V576H512Z" fill="#FF5E57"/>
-  <path d="M576 384H704V512H576Z" fill="#25243A"/>
+  <title id="title">Two for one</title>
+  <desc id="desc">A cyan arcade claw snags both stalks of a cherry pair. One cherry hangs a pixel lower.</desc>
+  <!-- Job: Pick two daily bonuses in a retro arcade. -->
+  <!-- Keep: Pinch the two-cell stem between the blue tips at 16px. -->
+  <!-- Swap: Draw two gold coins in #cherries and make #stalks a ribbon. -->
+  <path id="iconflow-background" fill="#1c113e" d="M128 0H896V64H960V128H1024V896H960V960H896V1024H128V960H64V896H0V128H64V64H128Z"/>
+  <g id="iconflow-mark">
+    <g id="grid" transform="scale(64)">
+      <g id="grabber">
+        <path fill="#63effb" d="M7 0H9V1H11V2H12V3H13V6H12V7H11V7H9V6H10V5H11V3H9V2H7V3H5V5H6V6H7V7H5V7H4V6H3V3H4V2H5V1H7Z"/>
+        <path fill="#4e73f5" d="M8 0H9V1H8ZM6 2H10V3H6ZM5 6H7V7H5ZM9 6H11V7H9Z"/>
+        <path fill="#f4fffd" d="M5 1H8V2H5Z"/>
+      </g>
+      <path id="stalks" fill="#85c731" d="M7 5H9V7H10V8H11V9H12V10H10V9H9V8H7V9H4V8H6V7H7Z"/>
+      <g id="cherries">
+        <path fill="#fa214a" d="M2 9H6V10H7V13H6V14H2V13H1V10H2ZM10 10H14V11H15V14H14V15H10V14H9V11H10Z"/>
+        <path fill="#aa124d" d="M6 11H7V13H6V14H2V13H5V12H6ZM14 12H15V14H14V15H10V14H13V13H14Z"/>
+        <path fill="#ffedbf" d="M2 10H4V11H3V12H2ZM10 11H12V12H11V13H10Z"/>
+      </g>
+    </g>
+  </g>
 </svg>

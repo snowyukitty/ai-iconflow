@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Room for one more</title>
+  <desc id="desc">A hamster with one cheek already full tucks in a last striped seed.</desc>
+  <g id="iconflow-mark">
+    <g id="ears" stroke="#713324" stroke-width="62" fill="#ffae90">
+      <circle cx="215" cy="209" r="153" />
+      <circle cx="810" cy="220" r="149" />
+    </g>
+    <path id="face" d="M137 415C152 132 794 38 892 428C1047 634 925 902 584 871C223 1032 45 836 53 633Q58 515 137 415Z" fill="#ffa340" stroke="#713324" stroke-width="70" />
+    <path id="cream" d="M124 578C187 471 334 476 426 550Q493 590 551 559Q785 464 894 610C952 763 742 849 577 816C378 918 43 875 124 578Z" fill="#fff1c7" />
+    <g id="eyes" fill="#351620">
+      <path d="M230 409Q321 298 409 396C469 459 405 496 369 454Q312 406 279 466C248 504 181 466 230 409Z" />
+      <circle cx="722" cy="445" r="81" />
+      <circle cx="751" cy="431" r="25" fill="#fffcda" />
+      <path d="M449 518C446 469 602 470 601 519Q535 639 449 518Z" />
+    </g>
+    <g id="seed">
+      <path d="M578 636C742 656 884 792 819 914C745 1047 576 937 577 794Z" fill="#413347" stroke="#58202b" stroke-width="42" stroke-linejoin="round" />
+      <path d="M619 699Q748 773 766 917Q655 827 619 699Z" fill="#ffe3a7" />
+      <path d="M410 863C373 829 390 762 439 751Q475 694 525 729Q600 692 617 761Q668 816 593 873Q469 965 410 863Z" fill="#ff9c83" stroke="#713324" stroke-width="61" stroke-linejoin="round" />
+    </g>
+    <g id="details">
+      <path d="M256 612L144 575M237 679L123 702" stroke="#ab5130" stroke-width="28" stroke-linecap="round" />
+      <path d="M440 762Q424 811 454 834Q442 780 473 752ZM519 761Q493 787 524 823Q519 776 545 754Z" fill="#ac4e37" />
+    </g>
+  </g>
+</svg>

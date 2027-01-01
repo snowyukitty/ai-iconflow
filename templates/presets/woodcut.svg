@@ -3,17 +3,21 @@
      Take it, change it, ship it. No attribution, no conditions: whatever
      you design from this is yours. See LICENSES.md section 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Woodcut technique scaffold</title>
-  <desc id="desc">An angular relief mass and broad carved ink breaks give IconFlow's house rail a woodblock grammar.</desc>
-  <!-- TECHNIQUE SCAFFOLD. Replace the rail with one product-specific relief
-       mass; carved texture may support it but must never carry the identity. -->
-  <rect id="iconflow-background" x="40" y="40" width="944" height="944" rx="212" fill="#EBCB99"/>
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        fill="none" stroke="#1E2024" stroke-width="232"
-        stroke-linecap="butt" stroke-linejoin="bevel"/>
-  <path d="M164 196L392 260L240 396Z M620 704L840 768L704 884Z"
-        fill="#EBCB99"/>
-  <rect x="492" y="300" width="296" height="296" fill="#1E2024"/>
-  <path d="M548 356H732V540H548Z M604 412V484H676V412Z"
-        fill="#C94D43" fill-rule="evenodd"/>
+  <title id="title">Last furrow</title>
+  <desc id="desc">The wind bends a fir and broad plough cuts follow its lean across the hill.</desc>
+  <!-- Job: Mark a field ready for sowing. -->
+  <!-- Keep: Leave two pale cuts climbing the hill at 16px. -->
+  <!-- Swap: Replace #fir with a barn and keep the slope of the field. -->
+  <g id="iconflow-mark">
+    <g id="fir">
+      <path id="crown" fill="#168066" d="M333 675L396 431L82 539L334 294L195 316L634 32L757 252L651 235L833 437L557 399L481 655Z"/>
+      <path id="bark" data-lod="mark plate" fill="#fff0c1" d="M381 541L524 319L474 497Z"/>
+      <path id="needles" fill="#fff0c1" d="M252 408L489 236L421 329L352 373L361 357Z M384 247L531 135L479 198Z M600 284L726 394L660 367Z"/>
+    </g>
+    <path id="field" fill="#c9451d" d="M64 801L172 702L450 610L638 569L870 508L935 795L896 919L520 901L126 927Z"/>
+    <path id="furrows" data-lod="glyph mark plate" fill="#fff0c1" d="M125 827Q297 699 569 629L448 702L465 701Q333 762 252 870Z M418 858Q489 759 752 616L704 680L661 717L679 714L588 866Z"/>
+    <g id="knife" data-lod="mark plate" fill="#fff0c1">
+      <path d="M707 871L729 787L836 594L772 829Z M355 829L413 763L380 834Z"/>
+    </g>
+  </g>
 </svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">First bite</title>
+  <desc id="desc">A bite takes out the corner just as the coating begins to drip.</desc>
+  <defs>
+    <path id="ice" d="M226 330C226 137 388 24 598 92Q474 235 638 240Q573 366 798 336V673Q798 720 739 720H576V888A64 64 0 0 1 448 888V720H285Q226 720 226 673Z" />
+    <clipPath id="edge"><use href="#ice" /></clipPath>
+  </defs>
+  <g id="iconflow-mark" transform="rotate(11 512 512)">
+    <use href="#ice" fill="#FFAC42" />
+    <path id="dip" fill="#C02F5F" clip-path="url(#edge)" d="M191 437C349 481 401 381 441 522C466 686 626 602 584 454C547 390 682 477 842 440V27H191Z" />
+    <path id="filling" clip-path="url(#edge)" fill="#FFAC42" d="M574 68Q428 238 574 295Q547 396 829 369V45Z" />
+  </g>
+</svg>

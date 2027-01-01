@@ -3,23 +3,20 @@
      Take it, change it, ship it. No attribution, no conditions: whatever
      you design from this is yours. See LICENSES.md section 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Risograph technique scaffold</title>
-  <desc id="desc">Two deliberately offset spot-color plates create a stable shared core around IconFlow's house rail.</desc>
-  <!-- TECHNIQUE SCAFFOLD. Registration error is controlled structure, not
-       random noise; the shared core must remain the readable semantic mark. -->
-  <rect x="40" y="40" width="944" height="944" rx="212" fill="#F4EAD8"/>
-  <g style="mix-blend-mode:multiply">
-    <path d="M256 288H640V448H448V640H576V704H704V768"
-          transform="translate(-36 20)" fill="none" stroke="#18A7A3" stroke-width="152"
-          stroke-linecap="square" stroke-linejoin="round" opacity=".78"/>
-    <path d="M256 288H640V448H448V640H576V704H704V768"
-          transform="translate(36 -20)" fill="none" stroke="#F24E62" stroke-width="152"
-          stroke-linecap="square" stroke-linejoin="round" opacity=".78"/>
+  <title id="title">Two passes</title>
+  <desc id="desc">A blue ridge falls across a sunlit red peak. Their overlap becomes a deep purple shadow.</desc>
+  <!-- Job: Choose a trail before the pass falls into shade. -->
+  <!-- Keep: Leave two unequal summits above one shared slope at 16px. -->
+  <!-- Swap: Trade #ridge for a stand of pines in front of #mountain. -->
+  <defs>
+    <path id="mountain" d="M61 780L259 434L304 406L413 130L487 55L675 429L797 547L889 742L486 891Z"/>
+    <path id="ridge" d="M487 55L725 406L808 240L966 636L937 826L361 951L127 881L528 752L369 545L541 422L477 277Z"/>
+    <clipPath id="overprint"><use href="#mountain"/></clipPath>
+  </defs>
+  <g id="iconflow-mark">
+    <use href="#mountain" fill="#ff6d75"/>
+    <use href="#ridge" fill="#648cff"/>
+    <!-- To change inks, multiply the two RGB values channel by channel and divide each result by 255. -->
+    <use href="#ridge" fill="#643c75" clip-path="url(#overprint)"/>
   </g>
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        fill="none" stroke="#493B69" stroke-width="64"
-        stroke-linecap="square" stroke-linejoin="round"/>
-  <rect x="492" y="336" width="256" height="256" rx="32" fill="#18A7A3" opacity=".8"/>
-  <rect x="540" y="304" width="256" height="256" rx="32" fill="#F24E62" opacity=".8"/>
-  <rect x="608" y="392" width="80" height="80" rx="8" fill="#493B69"/>
 </svg>

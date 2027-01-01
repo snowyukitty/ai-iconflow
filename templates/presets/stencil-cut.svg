@@ -3,22 +3,22 @@
      Take it, change it, ship it. No attribution, no conditions: whatever
      you design from this is yours. See LICENSES.md section 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Stencil cut technique scaffold</title>
-  <desc id="desc">A single warm plate carries IconFlow's house rail as bold transparent cuts.</desc>
-  <!-- TECHNIQUE SCAFFOLD. Replace the cut with one product-specific object;
-       keep every bridge and counter at least two output pixels wide. -->
+  <title id="title">One for the neighbour</title>
+  <desc id="desc">A spare key is cut from the handle of the original. Both teeth repeat inside the cut.</desc>
+  <!-- Job: Cut a spare key for a neighbour. -->
+  <!-- Keep: At 16px preserve both teeth and a clear hole through the bow. -->
+  <!-- Swap: Cut a new tooth into #blade. The cutout in #spare will match. -->
   <defs>
-    <mask id="stencil">
-      <rect width="1024" height="1024" fill="#000"/>
-      <rect x="112" y="112" width="800" height="800" rx="180" fill="#fff"/>
-      <path d="M256 288H640V448H448V640H576V704H704V768"
-            fill="none" stroke="#000" stroke-width="112"
-            stroke-linecap="square" stroke-linejoin="round"/>
-      <rect x="552" y="360" width="176" height="176" rx="24" fill="#000"/>
-      <rect x="608" y="416" width="64" height="64" rx="8" fill="#fff"/>
+    <g id="pattern">
+      <circle id="bow" cx="340" cy="318" r="269"/>
+      <path id="blade" d="M251 318H429V1031H105V890H251V786H101V670H251Z"/>
+    </g>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#FFF"/>
+      <use id="spare" href="#pattern" fill="#000" transform="translate(340 243) scale(0.31) translate(-340 -318)"/>
     </mask>
   </defs>
-  <rect x="112" y="112" width="800" height="800" rx="180"
-        fill="none" stroke="#24262E" stroke-width="40"/>
-  <rect width="1024" height="1024" fill="#FF6B5B" mask="url(#stencil)"/>
+  <g id="iconflow-mark" fill="#EA9006" transform="rotate(-45 340 318)" mask="url(#cut)">
+    <use href="#pattern"/>
+  </g>
 </svg>

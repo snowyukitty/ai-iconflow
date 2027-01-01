@@ -214,8 +214,11 @@ shape stays distinctive, the device is working.
 For deterministic working examples of duotone planes, stencil cuts, integer
 pixels, isometric faces, hard paper layers, enamel inlays, blueprint guides,
 stained-glass leading, registered ink plates, and explicit clay volume, inspect
-`templates/presets/` and [`STYLE_CATALOG.md`](STYLE_CATALOG.md). These are
-technique scaffolds around IconFlow's house rail, not object concepts to ship.
+`templates/presets/` and [`STYLE_CATALOG.md`](STYLE_CATALOG.md). Each starter has a
+concrete subject. In `stencil-cut`, the outer key and the spare key cut into
+its handle refer to the same `pattern`. Change the blade once and the hole
+changes too. To borrow the construction for another product, choose a shape
+that makes sense both as material and as the space left by a cut.
 
 ## 11. Semantic master layers and target variants
 
@@ -241,8 +244,9 @@ referring to it. That is what lets the build extend or remove it without
 changing anything else; a declaration outside that subset fails the iOS build
 with the rule it broke, and the build then proves by rendering that removing
 or extending the card changes nothing else — a mark that blends with its card
-(`mix-blend-mode`) cannot be separated from it. 14 of the card scaffolds
-`iconflow new` writes declare it.
+(`mix-blend-mode`) cannot be separated from it. The card examples from `iconflow new`, such as
+`gradient-glow` and `blueprint`, declare this layer. Open silhouettes like
+`line-mark` leave the canvas clear.
 
 - `background` may fill an app tile but should not become the macOS template
   silhouette. Paint cuts that must read on any ground (an eye, a slot) in the

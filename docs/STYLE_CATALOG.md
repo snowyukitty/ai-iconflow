@@ -5,16 +5,15 @@
      with IconFlow are entirely yours. See LICENSES.md section 1. -->
 # Style catalog
 
-IconFlow includes twenty small-size-first **technique scaffolds**. They are
-execution grammars around the same house rail, not finished logos and not a
-substitute for product concepting. Replace the rail with one specific object
-whose silhouette names the consuming product's job, add one signature device,
-then complete the normal bake-off, check, review, receipt, and casebook loop.
+IconFlow has twenty CC0 SVG starters. Pick the one that does something
+your subject needs. The frame of a model plane shows through its unfinished
+wing. A lamp lights up between the seams of its glass shade. A book makes a
+dent in a chair. Each of these teaches a different way to draw.
 
-![Twenty IconFlow technique scaffolds rendered at 128px and 16px](assets/style-gallery.png)
+![Twenty editable subjects at 128px with their own 16px files on white and charcoal](assets/style-gallery.png)
 
-List the same source-of-truth metadata from any installed wheel, or regenerate
-the gallery from the packaged SVGs:
+[Try the selector](https://ai-iconflow.com/how-icons-are-made/#svg) or
+generate the sheet for the version you have installed.
 
 ```bash
 iconflow styles
@@ -23,69 +22,68 @@ iconflow styles --gallery style-gallery.png
 iconflow new stencil-cut --out master.svg
 ```
 
-`styles --gallery` uses the same network-isolated Chromium renderer as the
-build. Every tile contains a large render plus native 16px proof on light and
-dark surfaces. It does not synthesize or download artwork.
+`styles --gallery` uses the build's network-isolated renderer. It selects the
+appropriate detail level for each size. Each pair at the right of a tile shows
+identical native 16px pixels on two backgrounds.
 
-## Choose by structure, not decoration
+## Take one apart
 
-| Family | Preset | Structural move | 16px survival rule | Tray / monochrome strategy |
-|---|---|---|---|---|
-| Flat geometric | `flat-geometric` | solid primitives and negative space | merge tiny booleans; keep cuts two pixels wide | extract or author a mark-only silhouette |
-| Gradient glow | `gradient-glow` | restrained light clipped inside one opaque core | the core must read with every glow removed | dedicated solid tray source |
-| Line mark | `line-mark` | one uniform contour and contrast halo | optically expand one weight; never cross strokes | review the same contour at exact tray sizes |
-| Soft mascot | `mascot` | identity-owned character silhouette | two expression details and one identity trait at most | simplified face or mark-only tray source |
-| Duotone cut | `duotone-cut` | primary mass split by one large plane | primary plane must identify the object alone | primary plane becomes the mono source |
-| Stencil cut | `stencil-cut` | one plate whose holes carry the object | holes and bridges stay two pixels wide | invert and test the same plate on every tray surface |
-| Pixel grid | `pixel-grid` | integer blocks and stepped corners | design on the 16px grid first; preserve pixel parity | grid-snapped one-color sprite |
-| Isometric | `isometric` | two or three explicit projected faces | drop micro-edges; retain two essential faces | separate front-facing silhouette |
-| Cut paper | `cut-paper` | broad hard-edged offset layers | remove offsets smaller than one deliberate pixel | collapse layers to the outer silhouette |
-| Enamel pin | `enamel-pin` | metal boundary plus inset color | protect a two-pixel boundary; omit micro-shine | outer metal contour becomes the tray silhouette |
-| Blueprint | `blueprint` | technical contour, sparse guides, explicit nodes | construction lines remain subordinate to the core | ship the primary contour without guides |
-| Stained glass | `stained-glass` | large panes separated by heavy leading | use at most four panes; every separator must resolve | dedicated leading-and-outer mono source |
-| Risograph | `risograph` | two controlled spot-color plates and shared core | registration offset resolves as one pixel, not blur | shared core only, never the offset plates |
-| Clay | `clay` | chunky volume with explicit shadow and highlight shapes | one shadow edge and one highlight at most | flat base-volume silhouette |
-| Cel shaded | `cel-shaded` | ink contour plus one hard-edged value plane | the contour names the object without the shadow plane | closed ink contour without the interior plane |
-| Chrome | `chrome` | solid contour containing six explicit specular value bands | each band stays at least two output pixels wide; the contour reads alone | outer contour without reflective bands |
-| Ink brush | `ink-brush` | tapered calligraphic mass and one edge-open dry cut | the filled mass reads without texture; the broad cut owns two pixels | filled calligraphic mass without dry texture |
-| Woodcut | `woodcut` | closed relief mass with a few hard carved recesses | the uncarved object reads alone; keep at most two broad cuts | untextured raised-ink silhouette |
-| Glass stack | `glass-stack` | crisp translucent panes around an opaque semantic skeleton | the skeleton identifies the object after transparency disappears | dedicated opaque skeleton |
-| Woven | `woven` | broad bands alternating through explicit underpass knockouts | bands stay two pixels wide and every underpass keeps a full-pixel gap | simplified interlock with deliberate gaps |
+Open the new SVG. Its first three comments are a brief.
 
-The catalog treats weight, fill, and color as **axes inside a family**, not
-independent art styles. A thin outline and a bold outline do not count twice.
-Likewise, a recolor is not a new preset.
+- **Job** gives the user a reason to reach for this object. A locksmith needs a spare key.
+- **Keep** names the smallest useful clue. Look for the teeth and the open hole at 16px.
+- **Swap** points to a part you can edit. Cut a different tooth in `blade`.
+  The spare inside the handle changes at the same time, since both use `pattern`.
 
-A proposed family must also pass a **nearest-family test** at native 16px: hide
-or discount color, name the structural move, and compare it with the most similar
-existing scaffold. If the defining seam, texture, or highlight disappears and
-the remainder uses the same construction model, replace the proposal instead of
-polishing the 128px treatment or inflating the catalog count.
+Now give the drawing another job. Suppose a print shop cuts guitar picks from
+old records. Start with the stencil, replace the key with a disc, and try the
+pick in place of the centre hole. Draw one alternative in which a pick-shaped
+bite interrupts the rim. Compare both at 16px. Where a viewer sees only a
+record, change the cut before adding grooves.
 
-## Fast routing
+For a comparison that holds the *subject* constant, follow one row of the
+[Emoji Matrix](https://ai-iconflow.com/gallery/emoji-matrix/all/) across
+twenty techniques. You can compare treatments there without giving every
+project the same starting silhouette.
 
-- Start with `flat-geometric`, `line-mark`, or `blueprint` when precision and
-  restraint are product traits.
-- Start with `mascot`, `cut-paper`, `enamel-pin`, or `clay` when warmth and
-  tactility are part of the identity.
-- Start with `pixel-grid`, `risograph`, or `stained-glass` only when that visual
-  language belongs to the product—not because it makes a gallery look varied.
-- Use `gradient-glow`, `duotone-cut`, or `isometric` for depth, but prove that
-  the unlit primary silhouette still names the right object.
-- Prefer `stencil-cut` for a mark that must travel between color app surfaces
-  and strong monochrome contexts.
-- Use `cel-shaded`, `chrome`, or `glass-stack` when material or depth is part of
-  the product personality; strip that material away during the silhouette test.
-- Use `ink-brush` or `woodcut` when the product genuinely owns an organic,
-  cultural, or print-led voice. One pressure gesture and one carved relief field
-  are different structures; neither is a texture filter to apply casually.
-- Use `woven` when connection is the product model. Draw the over/under topology
-  first and reject any crossing whose knockout collapses at 16px.
+## Choose the construction
 
-An app-card style and a tray mark may share geometry without sharing a literal
-composition. If color planes, material effects, a full-card alpha shape, or
-character details carry meaning, author a linked `tray.svg`; do not ask an
-automatic monochrome conversion to invent semantics.
+| Preset | What happens | Protect at 16px | First swap to try |
+|---|---|---|---|
+| `flat-geometric` | A quarter of a disc becomes a ball in flight | Air between ball and plank | Balance a semicircle against a square of equal area |
+| `gradient-glow` | A burner lights a balloon from inside | Basket below the glowing canopy | Put an arched hearth around the flame |
+| `line-mark` | A sock interrupts the wire of a hanger | The open hook | Draw a mitten on the shared path |
+| `mascot` | A seed fills one cheek until an eye shuts | Unequal cheeks and two ears | Give a squirrel pointed ears and an acorn |
+| `duotone-cut` | A bite breaks the coating on an ice pop | The stepped bite and drip | Dip a brush into wet paint |
+| `stencil-cut` | A spare key is cut from the first one | The outer teeth and open bow | Cut a new notch and watch both keys change |
+| `pixel-grid` | A claw picks up a pair of cherries | Joined stems and staggered fruit | Tie two coins together with a ribbon |
+| `isometric` | A berry slips towards the point of a cake slice | The cream layer between its faces | Replace the berry with an olive for a sandwich |
+| `cut-paper` | Wings lift from the fold of a book | The valley at the spine | Fold a fern for a field guide |
+| `enamel-pin` | Two claws rise over a brass rim | The forks in both claws | Grow leaves from a planter |
+| `blueprint` | The plan shows a plane with one wing still bare | Separate wings and tail | Replace the ribs with a truss |
+| `stained-glass` | A lamp pull swings under its lit shade | The gap beside the stem | Fit the shade to a parasol handle |
+| `risograph` | Two inks meet in the shadow of a mountain | Unequal summits and a broad overlap | Print pines across the slope |
+| `clay` | An open book presses down one arm of a chair | The hollow between the arms | Let a cat sleep on the arm |
+| `cel-shaded` | A roller skate tips onto its brake | The space between the wheels | Trade the wheels for an ice skate blade |
+| `chrome` | A visor catches the desert horizon | The stripe of sky above the ridge | Reflect rooftops on a city ride |
+| `ink-brush` | A diving bird touches its reflection | The dark eye and pointed bill | Fork the tail of a swallow |
+| `woodcut` | The tree and the cuts in the field lean with the wind | Two broad furrows | Put a barn on the same hill |
+| `glass-stack` | The glasses tilt but the drinks stay level | Both stems and feet | Widen the bowls into teacups |
+| `woven` | Ribbons pass over and under to tie a heart | Alternating light and shadow at the crossings | Stretch the tails into straps for a luggage tag |
+
+## Change the destination
+
+Run `iconflow styles --json` to see each preset's `tray_strategy`,
+`small_size_rule` and `structural_model`. The solid shape may have to change
+for a monochrome tray. Keep the key's hole. Cut a slot in the open wing of the
+plane. Draw the kingfisher alone if its reflection merges into a single mass.
+When the colour source has a card or depends on light passing through a
+material, draw a linked `tray.svg` and inspect the actual tray outputs.
+
+If you add a technique, try the same subject in its nearest existing family.
+Hide the colour. Can someone still point to a difference in how the shape is
+built? A heavier line belongs inside the line family. A hole repeated at two
+scales belongs to a stencil, even when the finished print looks like gold.
 
 ## Shared small-size contract
 

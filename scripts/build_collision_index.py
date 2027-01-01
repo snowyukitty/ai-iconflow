@@ -49,7 +49,7 @@ SOURCES: tuple[tuple[str, str, str], ...] = (
     ("house", "social-signals", "website/assets/gallery/social-signals/*/master.svg"),
     ("house", "archive", "website/assets/archive/*/*.svg"),
     ("house", "worlds", "website/assets/worlds/*.svg"),
-    ("house", "styles", "website/assets/styles/*.svg"),
+    # The technique selector shows the presets indexed below at their 128px rung.
     ("house", "site", "website/assets/*.svg"),
     ("house", "showcase", "showcase/*/master.svg"),
     ("house", "brand", "brand/master.svg"),

@@ -1047,81 +1047,57 @@ def compare_sheet(candidates: list[tuple[str, str | Path]], out: str | Path) -> 
 
 
 def style_gallery(sources: list[tuple[StyleSpec, str]], out: str | Path) -> Path:
-    """Render packaged technique scaffolds as a compact small-size proof matrix.
-
-    Each tile includes a 128px reading plus native 16px renders on light and
-    dark surfaces. The shared house rail makes execution differences comparable;
-    the footer states that it must be replaced before a real icon is reviewed.
-    """
-    columns = 7
-    tile_w, tile_h = 210, 238
-    header_h, footer_h = 70, 52
-    rows = (len(sources) + columns - 1) // columns
-    width = _PAD * 2 + columns * tile_w
-    height = header_h + rows * tile_h + footer_h
-    sheet = Image.new("RGBA", (width, height), _SHEET_BG)
-    draw = ImageDraw.Draw(sheet)
-    title_font = _font(25)
-    label_font = _font(16)
-    meta_font = _font(12)
-
-    draw.text((_PAD, 18), "IconFlow technique scaffolds", font=title_font, fill=_TXT)
-    draw.text(
-        (_PAD, 47),
-        f"One semantic house rail, {len(sources)} structurally different execution grammars",
-        font=meta_font,
-        fill=_LABEL,
-    )
-
-    rendered = []
-    with Rasterizer() as rasterizer:
-        for style, svg in sources:
-            rendered.append((style, {
-                128: rasterizer.render(svg, 128),
-                16: rasterizer.render(svg, 16),
-            }))
-
-    for index, (style, renders) in enumerate(rendered):
-        row, column = divmod(index, columns)
-        x = _PAD + column * tile_w
-        y = header_h + row * tile_h
-        tile = [x + 6, y + 5, x + tile_w - 8, y + tile_h - 7]
-        draw.rounded_rectangle(tile, radius=18, fill=(31, 32, 38, 255), outline=(61, 63, 72, 255))
-
-        preview_x, preview_y = x + 35, y + 20
-        draw.rounded_rectangle(
-            [preview_x - 8, preview_y - 8, preview_x + 136, preview_y + 136],
-            radius=16,
-            fill=(247, 244, 238, 255),
-        )
-        sheet.alpha_composite(_img(renders[128]), (preview_x, preview_y))
-
-        draw.text((x + 16, y + 166), style.name, font=label_font, fill=_TXT)
-        draw.text((x + 16, y + 189), style.slug, font=meta_font, fill=_LABEL)
-
-        for small_index, background in enumerate(("#ffffff", "#0b0d12")):
-            cell_x = x + 146 + small_index * 28
-            cell_y = y + 173
-            cell = Image.new("RGBA", (24, 24), background)
-            cell.alpha_composite(_img(renders[16]), (4, 4))
-            sheet.alpha_composite(cell, (cell_x, cell_y))
-            draw.rectangle(
-                [cell_x, cell_y, cell_x + 23, cell_y + 23],
-                outline=(88, 90, 100, 255),
-            )
-        draw.text((x + 148, y + 200), "16 px", font=meta_font, fill=_LABEL)
-
-    footer_y = header_h + rows * tile_h
-    draw.text(
-        (_PAD + 6, footer_y + 14),
-        "Technique scaffolds only — replace the house rail with one product-specific object, then check and review at 16 px.",
-        font=meta_font,
-        fill=_LABEL,
-    )
-
+    """Set the editable starters beside their native light and dark proofs."""
     out = Path(out)
     if out.is_symlink():
         raise ValueError(f"style gallery destination must not be a symlink: {out}")
+    columns = 5
+    tile_w, tile_h = 236, 225
+    margin, header, footer = 32, 96, 52
+    rows = (len(sources) + columns - 1) // columns
+    width = margin * 2 + columns * tile_w
+    height = header + rows * tile_h + footer
+    ink, muted, rule = "#191a20", "#53565e", "#cecac1"
+    sheet = Image.new("RGBA", (width, height), "#fffdf7")
+    draw = ImageDraw.Draw(sheet)
+    title_font, label_font, meta_font = _font(33), _font(18), _font(14)
+    draw.text((margin, 19), "IconFlow", font=title_font, fill=ink, stroke_width=1)
+    draw.text((margin, 61), "Choose the technique. Change the subject.", font=label_font, fill=muted)
+    draw.text((width - margin, 23), f"{len(sources)} editable SVG starters",
+              anchor="ra", font=label_font, fill=ink)
+    draw.text((width - margin, 58), "128 px     /     16 px on light and dark",
+              anchor="ra", font=meta_font, fill=muted)
+    draw.line((margin, header, width - margin, header), fill=ink, width=2)
+
+    with Rasterizer() as rasterizer:
+        for index, (style, svg) in enumerate(sources):
+            row, column = divmod(index, columns)
+            x = margin + column * tile_w
+            y = header + row * tile_h
+            if column:
+                draw.line((x, y + 15, x, y + tile_h - 15), fill=rule)
+            if not column and row:
+                draw.line((margin, y, width - margin, y), fill=rule)
+
+            # The large example and the two proofs may use different rungs.
+            source = ladder.RungSource(svg)
+            sheet.alpha_composite(_img(source.render(rasterizer, 128)), (x + 23, y + 17))
+            native = _img(source.render(rasterizer, 16))
+            for i, ground in enumerate(("#ffffff", "#141621")):
+                left, top = x + 169, y + 36 + i * 47
+                draw.rectangle((left, top, left + 39, top + 39), fill=ground, outline=rule)
+                sheet.alpha_composite(native, (left + 12, top + 12))
+            name = neighbours.svg_title(svg, style.name)
+            if draw.textlength(name, font=label_font) > tile_w - 36:
+                name = style.name
+            draw.text((x + 19, y + 156), name, font=label_font, fill=ink)
+            draw.text((x + 19, y + 182), style.slug, font=meta_font, fill=muted)
+
+    y = header + rows * tile_h
+    draw.line((margin, y, width - margin, y), fill=ink, width=2)
+    draw.text((margin, y + 15), "iconflow new <preset> --out master.svg", font=meta_font, fill=ink)
+    draw.text((width - margin, y + 15), "Each SVG includes a job, a cue to keep and a swap to try.",
+              anchor="ra", font=meta_font, fill=muted)
     out.parent.mkdir(parents=True, exist_ok=True)
     sheet.convert("RGB").save(out, format="PNG", optimize=True)
     return out

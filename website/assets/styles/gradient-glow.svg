@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">First flight</title>
+  <desc id="desc">A hot air balloon catches its first burst of flame in the dark.</desc>
+  <!-- Job: Choose a dawn launch window. -->
+  <!-- Keep: Leave a strip of sky between the bright mouth and the basket at 16 px. -->
+  <!-- Swap: Turn envelope and gores into an arched hearth around the flame. Trade ropes and basket for two logs. -->
+  <defs>
+    <radialGradient id="burner" cx=".45" cy=".90" r=".95">
+      <stop stop-color="#FFFECA"/>
+      <stop offset=".32" stop-color="#FFBC44"/>
+      <stop offset=".66" stop-color="#FF4F54"/>
+      <stop offset="1" stop-color="#BD4BC7"/>
+    </radialGradient>
+  </defs>
+  <rect id="iconflow-background" x="40" y="40" width="944" height="944" rx="212" fill="#211441"/>
+  <g id="iconflow-mark">
+    <path id="ropes" stroke="#F59373" stroke-width="30" d="M421 634L440 812M603 634L584 812"/>
+    <path id="envelope" fill="url(#burner)"
+          d="M392 644C317 573 144 523 144 323C144 194 246 116 364 141Q512 53 660 141C778 116 880 194 880 323C880 523 707 573 632 644Z"/>
+    <path id="gores" fill="#842367" fill-opacity=".65" d="M364 141C144 365 447 584 455 644H481C456 557 331 374 364 141ZM660 141C880 365 577 584 569 644H543C568 557 693 374 660 141Z"/>
+    <path id="flame" fill="#FFF4A7" d="M450 644Q403 567 527 407Q503 506 558 532Q611 583 574 644Z"/>
+    <g id="basket">
+      <path fill="#F48243" d="M392 798H632L612 878Q607 912 575 912H449Q417 912 412 878Z"/>
+      <rect x="382" y="782" width="260" height="52" rx="18" fill="#FFDE83"/>
+    </g>
+  </g>
+</svg>

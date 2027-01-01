@@ -3,21 +3,26 @@
      Take it, change it, ship it. No attribution, no conditions: whatever
      you design from this is yours. See LICENSES.md section 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Cut paper technique scaffold</title>
-  <desc id="desc">Broad hard-edged paper layers give IconFlow's house rail tactile depth without blur filters.</desc>
-  <!-- TECHNIQUE SCAFFOLD. Replace every aligned rail layer together and drop
-       offsets that do not resolve as at least one deliberate output pixel. -->
-  <rect id="iconflow-background" x="40" y="40" width="944" height="944" rx="212" fill="#F6E7CF"/>
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        transform="translate(40 48)" fill="none" stroke="#27344A" stroke-width="208"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        transform="translate(20 24)" fill="none" stroke="#F2B84B" stroke-width="188"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        fill="none" stroke="#EF655D" stroke-width="168"
-        stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="540" y="348" width="224" height="224" rx="52" fill="#27344A"/>
-  <rect x="516" y="324" width="224" height="224" rx="52" fill="#F9F2E7"/>
-  <rect x="580" y="388" width="96" height="96" rx="20" fill="#EF655D"/>
+  <title id="title">Over the spine</title>
+  <desc id="desc">Turning a page lifts two wings out of their own paper shadows.</desc>
+  <!-- Job: Preview a pop-up book before cutting the paper. -->
+  <!-- Keep: At 16px give the raised page a full pixel of violet shadow. -->
+  <!-- Swap: For a field guide, replace butterfly with a folded fern. -->
+  <g id="iconflow-mark">
+    <g id="book">
+      <path fill="#491F87" d="M64 559Q288 469 512 609Q734 469 960 559V822Q667 759 512 950Q357 759 64 822Z"/>
+      <path fill="#9955DC" d="M64 469Q288 379 512 519Q734 379 960 469V735Q665 685 512 867Q359 685 64 735Z"/>
+      <path fill="#F2DCFB" d="M155 360Q393 280 512 525Q630 280 869 360L923 643Q688 594 512 777Q336 594 101 643Z"/>
+      <path fill="#C8ADF4" d="M512 525Q630 280 869 360L923 643Q688 594 512 777Z"/>
+    </g>
+    <g id="butterfly">
+      <path fill="#7932A8" d="M211 422Q365 339 512 541Q612 375 855 451Q829 522 708 512C776 576 716 669 622 642Q554 624 512 575Q470 624 402 642C308 669 248 576 316 512Q231 496 211 422Z"/>
+      <path fill="#EE481D" d="M512 361Q386 179 174 127Q148 378 362 429C208 462 280 602 387 589Q467 580 512 487Q552 601 661 593C746 572 802 477 678 447Q814 430 879 281Q668 213 512 361Z"/>
+      <path fill="#FFDA36" d="M512 370Q386 87 107 65Q127 286 362 347C208 383 293 538 393 513Q463 496 512 398Q552 531 661 518C746 497 802 402 678 358Q841 341 906 195Q668 131 512 370Z"/>
+      <path fill="#F99126" d="M107 65Q386 87 512 370V398Z"/>
+      <path fill="#FFB323" d="M512 398L906 195Q841 341 678 358Z"/>
+      <path id="fold" fill="#87246C" d="M512 293L554 391L512 668L470 391Z"/>
+      <path fill="#D3315D" d="M512 293V668L470 391Z"/>
+    </g>
+  </g>
 </svg>

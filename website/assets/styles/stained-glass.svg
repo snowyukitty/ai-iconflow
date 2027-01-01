@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Pull for light</title>
+  <desc id="desc">The reading light comes on as a teardrop pull swings to the right.</desc>
+  <!-- Job: Turn on a bedside reading light. -->
+  <!-- Keep: At 16px hang the amber pull clear of the stem. -->
+  <!-- Swap: For a parasol, replace stand with a curved handle and remove pull. -->
+  <defs>
+    <radialGradient id="heat" gradientUnits="userSpaceOnUse" cx="512" cy="449" r="327">
+      <stop stop-color="#FFFBD3"/>
+      <stop offset=".47" stop-color="#FFDC45"/>
+      <stop offset="1" stop-color="#FC6A26"/>
+    </radialGradient>
+    <linearGradient id="brass" x2="0" y2="1">
+      <stop stop-color="#E88C42"/>
+      <stop offset="1" stop-color="#653354"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#2B77F1"/>
+      <stop offset=".58" stop-color="#23DDC3"/>
+      <stop offset="1" stop-color="#8BFAC4"/>
+    </linearGradient>
+    <linearGradient id="gem" x2="0" y2="1">
+      <stop stop-color="#FFFFAB"/>
+      <stop offset="1" stop-color="#FFAB1F"/>
+    </linearGradient>
+  </defs>
+  <g id="iconflow-mark" fill="#382548" stroke="#EBA76B" stroke-width="43" stroke-linejoin="round" paint-order="stroke">
+    <path id="stand" fill="url(#brass)" d="M451 510H573V711C573 862 734 789 734 936H290C290 789 451 862 451 711Z"/>
+    <g id="pull" transform="rotate(-27 768 532)">
+      <path d="M742 512H794V644C907 748 822 842 768 842C714 842 629 748 742 644Z"/>
+      <path id="bead" fill="url(#gem)" stroke="none" d="M768 656C953 849 583 849 768 656Z"/>
+    </g>
+    <path id="shade" d="M444 123Q444 50 512 50Q580 50 580 123Q889 157 955 499Q939 579 722 561Q512 648 302 561Q85 579 69 499Q135 157 444 123Z"/>
+    <g id="glass" stroke="none">
+      <path id="wings" fill="url(#sky)" d="M150 479Q197 252 395 197Q294 312 275 486Q208 501 150 479Z M874 479Q827 252 629 197Q730 312 749 486Q816 501 874 479Z"/>
+      <path id="flame" fill="url(#heat)" d="M512 198Q371 311 343 491Q512 560 681 491Q653 311 512 198Z"/>
+    </g>
+  </g>
+</svg>

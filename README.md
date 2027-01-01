@@ -107,15 +107,15 @@ silhouette-driven bake-off, target previews, hard quality gate, and casebook
 loop needed to make an icon specific to what an app actually does — and prove
 that it still works at 16px before shipping it everywhere.
 
-Twenty structurally different technique scaffolds help designers choose an
-execution language without pretending a stock shape is a finished identity:
+A wire hanger needs a line you can bend. A spare key needs a hole you can cut.
+Each of the twenty SVG starters pairs a technique with a subject that uses it.
 
 ![Twenty IconFlow technique scaffolds with native 16px proof](docs/assets/style-gallery.png)
 
-The same packaged sources generate this proof locally with
-`iconflow styles --gallery style-gallery.png`; see the
-[style catalog](docs/STYLE_CATALOG.md) for selection rules, tray strategies, and
-clean-room research provenance.
+[Try the starters](https://ai-iconflow.com/how-icons-are-made/#svg) or run
+`iconflow styles --gallery style-gallery.png` to see the drawings in your
+installed version. The [style catalog](docs/STYLE_CATALOG.md) includes swap
+ideas, tray strategies and clean-room research provenance.
 
 ## Why IconFlow
 
@@ -478,10 +478,7 @@ Read [`docs/NEIGHBOURHOOD.md`](docs/NEIGHBOURHOOD.md) and the worked example in
 [`examples/neighbourhood/`](examples/neighbourhood/), whose first draft measured
 0.07 from a bar chart and was redesigned rather than re-thresholded.
 
-## Technique scaffolds, not stock logos
-
-`new` offers twenty execution families. Discover them from an installed wheel
-instead of memorizing a list:
+## Start with a technique
 
 ```bash
 iconflow styles
@@ -489,17 +486,15 @@ iconflow styles --gallery style-gallery.png
 iconflow new cut-paper --out work/my-app/cut-paper.svg
 ```
 
-The families span flat geometry, glow, uniform line, mascot, duotone plane,
-stencil, pixel, isometric, cut paper, enamel, blueprint, stained glass,
-risograph, clay, cel shading, chrome, ink brush, woodcut, glass stacking, and
-weaving. Each has its own structural model, 16px rule, and
-tray/monochrome strategy in [`docs/STYLE_CATALOG.md`](docs/STYLE_CATALOG.md).
+Open the SVG. Three short comments tell you what the user is doing
+(`Job`), which shape has to read at 16px (`Keep`) and where to start
+drawing (`Swap`). In `cut-paper`, the centre fold of a book lifts a pair of
+butterfly wings. For a field guide, try cutting a fern from the pages.
 
-Each preset renders IconFlow's house structure only to demonstrate the
-technique. Every file explicitly tells the designer to replace the geometry with
-the consuming app's user job and one signature device. All twenty pass `check`
-cleanly; none is intended to ship unchanged. `new` preserves an existing output
-unless replacement is explicit with `--force`.
+Each drawing is CC0. Change the subject to fit your product, add one
+recognisable detail and review the result on its actual surfaces.
+`new` keeps existing files unless you pass `--force`.
+See the [twenty techniques](docs/STYLE_CATALOG.md) for examples.
 
 ## The casebook closes the loop
 

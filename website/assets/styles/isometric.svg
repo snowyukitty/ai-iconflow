@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Shortcake in motion</title>
+  <desc id="desc">A strawberry slides down a wedge of sponge and leaves one streak in the cream.</desc>
+  <!-- Job: Preview one serving before slicing a cake. -->
+  <!-- Keep: At 16px keep a bright seam of cream between the cut layers. -->
+  <!-- Swap: For a club sandwich, replace berry with an olive and turn filling green. -->
+  <g id="iconflow-mark" transform="translate(15 -20) rotate(-14 512 512)">
+    <g id="cut-face" transform="translate(126 134) scale(.884 .815)">
+      <path fill="#883242" d="M72 471L946 362V714Q942 796 804 835L72 941Z"/>
+      <path fill="#A64A2A" d="M72 471L804 334V835L72 941Z"/>
+      <path id="cream-side" fill="#DE8058" d="M803 579Q947 526 946 459V585Q945 651 803 705Z"/>
+      <path id="filling" fill="#FFF2BE" d="M71 685L804 579V705L71 811Z"/>
+    </g>
+    <g id="icing" transform="translate(126 134) scale(.884 .815)">
+      <path fill="#E44758" d="M72 482L946 323V459Q947 526 804 589L72 695Z"/>
+      <path fill="#FFC098" d="M72 495L804 364V493L72 599Z"/>
+      <path fill="#FFD681" d="M72 442L611 131Q937 185 946 323Q947 390 804 452L72 558Z"/>
+      <path id="trail" fill="#E53251" d="M116 410C380 299 581 408 672 252C733 168 849 256 792 321C703 433 314 353 99 472Z"/>
+    </g>
+    <g id="berry" transform="translate(-145 47) rotate(-13 389 330) scale(1.01 1.05)">
+      <path fill="#CC0E43" d="M211 355C256 205 411 74 529 153C685 256 573 424 371 452Q186 478 211 355Z"/>
+      <path fill="#FF3040" d="M210 365C235 216 390 95 522 146Q541 334 210 365Z"/>
+      <path fill="#178756" d="M502 145Q542 56 695 64L614 157Q703 179 722 253L588 239Q575 322 491 337L493 220L360 239Q408 139 502 145Z"/>
+      <path stroke="#FFE993" stroke-width="37" stroke-linecap="round" d="M314 281L327 294M337 384L348 399M416 308L432 322"/>
+    </g>
+  </g>
+</svg>

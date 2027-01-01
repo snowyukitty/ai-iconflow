@@ -9558,281 +9558,281 @@
   {
    "id": "house/presets/blueprint",
    "set": "house",
-   "title": "Blueprint technique scaffold",
+   "title": "Before the skin goes on",
    "source": "templates/presets/blueprint.svg",
-   "source_sha256": "780a014e13c6ced681079fc8ec7f1ea19d5a5c90cd02ae48672a2a78e13d446b",
+   "source_sha256": "7ef40665e206054e9562dcfe34c43009ec3a38c2080f3b090b5c576c98a8cc87",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000014444420000000066gggggc0000000000444ggge000000000033gccg000000000044gccg0000000000ccegge0000000000cfc80000000000008c76c8000000000000347400000000000000330000000000000000000000000000000000000000000000000000",
-    "components": 2,
+    "grid": "0000000000000000000000000000000000009600004a81000000gga06b9469000000egge39096b0000006ggg52bb60000001dgggfa600000001dggggg300000002dgggfgga0000000bgggd26gg3000000cggb1008ggggd0005g900002gggb20000200000aggc000000000001gc24000000000000600000000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.1306,
-    "aspect": 0.971
+    "coverage": 0.2607,
+    "aspect": 1.041
    }
   },
   {
    "id": "house/presets/cel-shaded",
    "set": "house",
-   "title": "Cel shaded technique scaffold",
+   "title": "The brake bites",
    "source": "templates/presets/cel-shaded.svg",
-   "source_sha256": "dce34f081dd00d27c097cd254260d32f20c7b5356643731ed01f2624c4b1d0cd",
+   "source_sha256": "9ffa743f706a14ad1970626526c785a4998d025ce8e9e5f54cf8cb3b14590f3e",
    "field": {
-    "grid": "000000000000000000000000000000000006888888600000009644444469000000c00000344d000000a54413c8gg200000068d0488gg400000000cgg88gg400000000cggc8gg200000000cgggggf300000000cgggggge000000004egggggg00000000004eggge0000000000004ee300000000000000000000000000000000000",
-    "components": 1,
-    "holes": 1,
-    "coverage": 0.2366,
-    "aspect": 0.957
+    "grid": "0000000000000000000004100000000000003egd9500000000005438dc0000000008ggfa6000000000004gggg0000000002004dgg600000002f8a208fg91000008808700199ea10002f8f20000118b0000282006d60000000000000f33d017000000000e44e04g2000000003dd309g4000000000000034100000000000000000",
+    "components": 5,
+    "holes": 0,
+    "coverage": 0.1797,
+    "aspect": 1.02
    }
   },
   {
    "id": "house/presets/chrome",
    "set": "house",
-   "title": "Chrome technique scaffold",
+   "title": "Desert in the visor",
    "source": "templates/presets/chrome.svg",
-   "source_sha256": "9606defd6b188e75eec61491bfc0264c426e833c899433b8a07c2f3e3b8b73b9",
+   "source_sha256": "20b38e06f3c78fb23708c01290289610af3565aa45456e8a7d1b15810deb99b6",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000001cggggggc10000006gggggecc50000001egggg58840000000006gc8gg80000000008gc8gg80000000008gg48830000000004ggec630000000003gggggg300000000037gggg40000000000037gg3000000000000033000000000000000000000000000000000000",
+    "grid": "00000000000000000000068b871000000004egggggf60000004ggggggggg800000egggggggedg400004ggggge60cg600002e8egge85a2800003904a91013dg000001000002aggf0000000003agggd200000049eggge6000000dggggfb500000002ggc85000000000014100000000000000000000000000000000000000000000",
     "components": 2,
     "holes": 0,
-    "coverage": 0.2163,
-    "aspect": 0.951
+    "coverage": 0.2971,
+    "aspect": 1.021
    }
   },
   {
    "id": "house/presets/clay",
    "set": "house",
-   "title": "Clay technique scaffold",
+   "title": "Still warm",
    "source": "templates/presets/clay.svg",
-   "source_sha256": "92552da7ce8791252010bea84cbc295785bb6f496fb1b4e4e9d5d711634dd463",
+   "source_sha256": "7fa7282bc15846220794e1b248455eb0e51aa4cceccfffb153bb281328fe8d54",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000003dccccccf40000008b888882gg2000003ggggg801b40000008fggg09654000000008gg16464000000008ggb56c1000000008ggggf80000000006ggggggc000000001fgggggg40000000017fgggg4000000000017fgf10000000000001610000000000000000000",
-    "components": 2,
+    "grid": "0000000000000000000000210000000000006ea3000000000002d100000000000001100000000000004000000008f1001dgd0000009d10004ggg6100009100001fgg8c0006ga005408gg8ga44egd69e204gg5gggggg8gg2001bb059ccc83gf000000000000002200000000000000000000000000000000000000000000000000",
+    "components": 4,
     "holes": 0,
-    "coverage": 0.2488,
-    "aspect": 0.935
+    "coverage": 0.1904,
+    "aspect": 1.405
    }
   },
   {
    "id": "house/presets/cut-paper",
    "set": "house",
-   "title": "Cut paper technique scaffold",
+   "title": "Over the spine",
    "source": "templates/presets/cut-paper.svg",
-   "source_sha256": "6c1da18d0e6121db21f03021ac4633b1359b8695e5e9fc71e3d9b0db87b79d7f",
+   "source_sha256": "83ebefc0799fa1e519ca91bb96ea956b78f9f58823d56bfcb49a65b2e116a8ca",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000acccccca20000004ggggggggd2000001fgggg300740000005bcgg0f884000000004gg08484000000004gg988c2000000004ggggf40000000003gggggg8000000000bdggggd40000000017bdgga4000000000017b9c20000000000001720000000000000000000",
-    "components": 2,
+    "grid": "000000000000000005gb60000000000001gggb1000024300009gggc002cggf10002gggg95fgggb00006fggggfgggg90000dgggggggggge000fggggggggggggf00gggggggggggggg00gggggggggggggg00gggggggggggggg00gggggggggggggg00eccdggggggdcce0000002bggb20000000000007700000000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.2427,
-    "aspect": 0.933
+    "coverage": 0.5227,
+    "aspect": 1.0
    }
   },
   {
    "id": "house/presets/duotone-cut",
    "set": "house",
-   "title": "Duotone cut technique scaffold",
+   "title": "First bite",
    "source": "templates/presets/duotone-cut.svg",
-   "source_sha256": "c1d785f7afb007e09b9d2312fd82ab84452c879abe9d49079b242d597c1493aa",
+   "source_sha256": "575c14fa19b02408f354b3b6cd4edea2b8490d3cccc8dc379a81f804f3eea102",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000003ccccccca00000004gggggggg40000003ccceggggg0000000002ggg11g0000000004ggg11g0000000004gggggg0000000004gggf520000000002gggggf200000000025fggg40000000000027gg4000000000000144100000000000000000000000000000000000",
+    "grid": "0000000000000000000004cggb40000000003fgggf2000000000bggggb1000000000gggggga000000003ggggggc300000006ggggggggf0000009ggggggggc000000cgggggggg8000000fgggggggg60000007cfgggggg3000000000cgbcfd0000000000gg40000000000003gg00000000000001b9000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.2212,
-    "aspect": 0.95
+    "coverage": 0.3301,
+    "aspect": 0.727
    }
   },
   {
    "id": "house/presets/enamel-pin",
    "set": "house",
-   "title": "Enamel pin technique scaffold",
+   "title": "Both claws out",
    "source": "templates/presets/enamel-pin.svg",
-   "source_sha256": "b07b1fae2b1cbe92b314c55aa5963dab41416dbdfb82d5abff9d97c324c0401d",
+   "source_sha256": "7d95eb17bc6e8633523767d4c0ab9967f2c5cd6d74383dc2ba7d18ddac239c76",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000acccccca00000004gggggggg40000000acceg7bb40000000002ggbggb0000000004ggcggc0000000004gg7bb40000000004gggf520000000002gggggg200000000025gggg40000000000025gg2000000000000022000000000000000000000000000000000000",
-    "components": 2,
+    "grid": "0000000000000000000000000000000000006000000000000643g4000006015008feg500002f3bc006ggg300000fggc000dg63bggb46gg700007390dd07599000000cd5ef8cd3300004324444442340000begggccgggeb00006523444432560000bggggcdggggb000028cegggggd930000000000000000000000000000000000",
+    "components": 5,
     "holes": 0,
-    "coverage": 0.2119,
-    "aspect": 0.95
+    "coverage": 0.2827,
+    "aspect": 1.128
    }
   },
   {
    "id": "house/presets/flat-geometric",
    "set": "house",
-   "title": "Flat geometric technique scaffold",
+   "title": "How big is a quarter?",
    "source": "templates/presets/flat-geometric.svg",
-   "source_sha256": "8a75c6cc368bc32466ea81b400a1440af5e68e76adf1d789356d68f936b6a32d",
+   "source_sha256": "1879980bdfd0d2347b90a6d1840ed026c151289c66c1872857a8a465f32b8345",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000008888888500000000gggggggg0000000088888gggd0000000000dgg00g0000000000ggg00g0000000000ggdggd0000000000gggd000000000000dggggd000000000000dggg00000000000000gg0000000000000000000000000000000000000000000000000000",
-    "components": 1,
-    "holes": 1,
-    "coverage": 0.1829,
-    "aspect": 0.947
+    "grid": "000000000000000000000000000000000000000002fe1000003dga1004gg300001fgggb00075000007ggggg00000000004gggge00015970000dggg649dgggc000019ffggggc8300003fgggdb7100000001fa620dd00000000000008gg8000000000004gggg400000000006888860000000000000000000000000000000000000",
+    "components": 2,
+    "holes": 0,
+    "coverage": 0.2427,
+    "aspect": 1.065
    }
   },
   {
    "id": "house/presets/glass-stack",
    "set": "house",
-   "title": "Glass stack technique scaffold",
+   "title": "To the next round",
    "source": "templates/presets/glass-stack.svg",
-   "source_sha256": "8e7942c5ae1d6503fc423e047a36bdd0eb109ef7f4147756a8e122d837d62d14",
+   "source_sha256": "8db9c89ffb3ded9bbb1552ba827221fd068b111cbd58db1391c71872753dd94d",
    "field": {
-    "grid": "000000000000000000000000000000000005888888100000006ggggggge0000000cgggggggga500000cgggggggggg60000cgggggg75ggc0000cgggggg51ggc0000cggggggggggc0000cgggggggggga00007ggggggggg58000005aggggggc080000001eggggb94700000001888888500000000000000000000000000000000000",
+    "grid": "000000000000000000000000000000000001fd61000000000006828eb69c0000000c2028fd5a5000000gggggg604a000000gggggf000f0000009ggggfcccf0000000bgdcgggga0000000e601aggd10000054g100009b000002dge400002g230000039d00002dff200000000001gb610000000000000000000000000000000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.4067,
-    "aspect": 1.045
+    "holes": 1,
+    "coverage": 0.2385,
+    "aspect": 1.042
    }
   },
   {
    "id": "house/presets/gradient-glow",
    "set": "house",
-   "title": "Gradient glow technique scaffold",
+   "title": "First flight",
    "source": "templates/presets/gradient-glow.svg",
-   "source_sha256": "48c31f701dafbbca3d89eca93b47b8693c9967f0c2fa5519bc5a8139a75e68ed",
+   "source_sha256": "1063aed1da84e00f21708f69ac9eb15768d44a3368850dde5631b07b1ca9bc5e",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000008888888500000000gggggggg0000000088888gggf0000000000dgg00g0000000000ggg00g0000000000ggfggf0000000000gggd000000000000dggggd000000000000dggg00000000000000gg0000000000000000000000000000000000000000000000000000",
+    "grid": "000000000000000000000026620000000005cbggggbc5000005ge8gggg8eg50000bgfeggggcbgb0000cggggggggggc00007gggggggggg700001fggggggggf1000003eggggggd300000001bgggga1000000000094490000000000008008000000000000ecce000000000000agga00000000000014410000000000000000000000",
     "components": 1,
     "holes": 1,
-    "coverage": 0.1843,
-    "aspect": 0.947
+    "coverage": 0.3286,
+    "aspect": 0.902
    }
   },
   {
    "id": "house/presets/ink-brush",
    "set": "house",
-   "title": "Ink brush technique scaffold",
+   "title": "First ripple",
    "source": "templates/presets/ink-brush.svg",
-   "source_sha256": "4a46ea7904337e43154fe9608c847c23509d95355b320a9de4922395c896ef7f",
+   "source_sha256": "089f48590a4bd411cf8020b92377f280269d525c655780f29e952d85c065951a",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000000488444400000000081347gg90000000068437dacf000000018eg4862e0000000008g4862d0000000008g3dccc0000000008ga72030000000008ggg90000000000038afgf900000000000018f60000000000000010000000000000000000000000000000000000",
-    "components": 2,
+    "grid": "00000000000000000000000006bff81000017b76eggd2000001dgdggggd10050005g70bggg203c40005g60agggegg600009ggfggggea300000eggfgggb10000003gf803420000000099100000000000006fc98844400000000aggdgggc842000003fgggggf8455100000343268c9300000000000000000000000000000000000",
+    "components": 1,
     "holes": 0,
-    "coverage": 0.147,
-    "aspect": 0.872
+    "coverage": 0.3035,
+    "aspect": 1.059
    }
   },
   {
    "id": "house/presets/isometric",
    "set": "house",
-   "title": "Isometric technique scaffold",
+   "title": "Shortcake in motion",
    "source": "templates/presets/isometric.svg",
-   "source_sha256": "08da41d727a59b42aa40bc53df61d17542e6956c1f316d48c459bbc4cd379096",
+   "source_sha256": "487a6351079c1b6fe7fda0494cda3199bb093fd5bef8ab6ef7127691aaca457e",
    "field": {
-    "grid": "000000000000000000000001100000000000006fe600000000003cggggc300000004gggggggg400000003cggf2b80000000000fgf84000000000007g8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "grid": "000001100000000000003f10000000000000fg7200340000003bggg93fggge3001fggg76fgggggd007ggggfgggggggg10bggggggggggggg50cggggggggggggg909gggggggggggggd01acgggggggggggf0006ggggggggggf50002gggggggge8200000egggggb500000000agge8200000000006a40000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.1086,
-    "aspect": 1.44
+    "coverage": 0.5017,
+    "aspect": 1.035
    }
   },
   {
    "id": "house/presets/line-mark",
    "set": "house",
-   "title": "Line mark technique scaffold",
+   "title": "The other sock",
    "source": "templates/presets/line-mark.svg",
-   "source_sha256": "ece8642780736f681ddb3d5d55e9c05f2fdb2f30af3e135f97784af1aca52820",
+   "source_sha256": "e2409d6c2b41583d1c17b56c3f1041948fd5c430e92a75f590083da0ec999a86",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000003cccccccb10000004gggggggg80000003cccfggggg6000000003gggggg8000000004gggggg8000000004gggggg6000000004ggggd90000000003gggggg300000000036gggg40000000000037gg4000000000000144100000000000000000000000000000000000",
+    "grid": "0000016cca40000000001dggggg6000000006gf64agg000000008gd100cf100000002fgf30000000000003dge0000000000006egge6000000004cggeeggc400001aggf8118fgga100cgga2006aaaggb00ggc8888ggg9cgg00agggggggggggga000688gggggga860000004gggggg4000000002fgggg9000000000028420000000",
     "components": 1,
-    "holes": 0,
-    "coverage": 0.2502,
-    "aspect": 0.975
+    "holes": 1,
+    "coverage": 0.3914,
+    "aspect": 0.918
    }
   },
   {
    "id": "house/presets/mascot",
    "set": "house",
-   "title": "Soft character technique scaffold",
+   "title": "Room for one more",
    "source": "templates/presets/mascot.svg",
-   "source_sha256": "66a1dd4d82bfef28fd16a0a5113fa97b01c10ef8f8d2b4174848ab6c69e83297",
+   "source_sha256": "9cc496b13f431fa82365f84cd2160064dc0c40cd869d0aca612b0cef80450acf",
    "field": {
-    "grid": "0000000000000000000000000000000000000000000000000004888888400000000fggggfcb000000005888810000000000000bc0ff00000000000gc0ff00000000000ge00000000000000ggea000000000000dggggb000000000000dggg00000000000000dd0000000000000000000000000000000000000000000000000000",
-    "components": 3,
-    "holes": 0,
-    "coverage": 0.1423,
-    "aspect": 0.947
+    "grid": "0000000000000000006830000001420005ggd000000bgg3008f716acca608g800253eggggggd1720001e67ggggecd000005a00cggg20950000de23f98f209c0005ggggg51dfdgg3008ggggggfcfggg8008ggggggc018gg4006ggggggc2606d0001dgggggc0b40000001aegda4019000000000000000100000000000000000000",
+    "components": 4,
+    "holes": 2,
+    "coverage": 0.385,
+    "aspect": 1.02
    }
   },
   {
    "id": "house/presets/pixel-grid",
    "set": "house",
-   "title": "Pixel grid technique scaffold",
+   "title": "Two for one",
    "source": "templates/presets/pixel-grid.svg",
-   "source_sha256": "3e5ee75dd254ca6cf2cbd988ee5935ed2b831d7c13d88e2324157cba3569faa0",
+   "source_sha256": "c5ebe5506848563d3ba5f2445abfe3e0f132e124d6a1b5ebfe0948206aff6eb9",
    "field": {
-    "grid": "00000000000000000000000000000000000000000000000000000000000000000000ggggggg000000000gggggggg0000000000ggg00g0000000000ggg00g000000000ggggggg000000000ggg00000000000000gggg00000000000000gggg00000000000000gg0000000000000000000000000000000000000000000000000000",
+    "grid": "0000000gg000000000000gggggg000000000gggggggg0000000gg000000gg000000gg000000gg000000ggg0gg0ggg0000000gggggggg0000000000gggg0000000000ggg00gg0000000gggg0000gg00000gggggg000gggg000ggggg000gggggg00gggg0000ggggg00000000000gggg00000000000000000000000000000000000",
     "components": 1,
     "holes": 1,
-    "coverage": 0.168,
-    "aspect": 0.889
+    "coverage": 0.3477,
+    "aspect": 1.0
    }
   },
   {
    "id": "house/presets/risograph",
    "set": "house",
-   "title": "Risograph technique scaffold",
+   "title": "Two passes",
    "source": "templates/presets/risograph.svg",
-   "source_sha256": "738b58b170cebe1f84b5b41d72a8460e2b5b3d231589affda6b1870d4dc42420",
+   "source_sha256": "5888cc47cd9bfc6ac2520f0d40fc577a1fafa82ba1dea42eaac1c652b1eac39a",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000003bggggggg6000000cggggggggd100000cggggggggg7000000005eggggg800000000cgggggg800000000cggggge400000000cggggfa100000000bggggggb0000000018dggggc000000000018egf9000000000000684000000000000000000000000000000000000",
+    "grid": "00000000000000000000000610000000000000088000000000000008f100000000000007g800000000000001ff10000000000000cg8000000000001cggg60000000001fggggg50000000008ggggge0000000000bggggg60000000002fgggga00000016bggge92000000026bda400000000000000000000000000000000000000",
     "components": 1,
     "holes": 0,
-    "coverage": 0.2883,
-    "aspect": 1.0
+    "coverage": 0.1809,
+    "aspect": 0.712
    }
   },
   {
    "id": "house/presets/stained-glass",
    "set": "house",
-   "title": "Stained glass technique scaffold",
+   "title": "Pull for light",
    "source": "templates/presets/stained-glass.svg",
-   "source_sha256": "add7a1a1b10ca75fa488d11d51e06a8c64d9df4a64628afd40116dd580727466",
+   "source_sha256": "beb847a485fb90fb0f0f49053fd515ad61c24be6544af5b6ee5d012a1e6a0855",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000001cg8118gb10000006ggf1024410000001cgg8086680000000004f16446000000000381644600000000024186680000000008g410230000000004g4824g4000000000418b0c80000000000039434000000000000010000000000000000000000000000000000000",
-    "components": 9,
-    "holes": 0,
-    "coverage": 0.1191,
-    "aspect": 0.976
+    "grid": "00000002200000000000000ff000000000006dggggd60000001beegaageeb100009d1eb00be1d90003g34g1001g43g300ab08b0000b80ba00eb4ca0000ac4be005cccggccggccc50000001477400d40000000003300075600000000ff00090800000009gg7003a6000002fgggge2000000004888888300000000000000000000",
+    "components": 3,
+    "holes": 1,
+    "coverage": 0.2764,
+    "aspect": 1.018
    }
   },
   {
    "id": "house/presets/stencil-cut",
    "set": "house",
-   "title": "Stencil cut technique scaffold",
+   "title": "One for the neighbour",
    "source": "templates/presets/stencil-cut.svg",
-   "source_sha256": "1a8fcf1f714abfe9317842a4cf6beac65658c7c651adbc1749e8c399beb4717c",
+   "source_sha256": "594373aa9f7744eb2fdde752635b5592839b9b2be96d37cf50664177a23796a2",
    "field": {
-    "grid": "00000000000000000001444444441000006fggggggggf60001f9888888dggf1004g00000002ggg4004g98888700fgg4004gggg700448gg4004gggg000448gg4004gggg00f88fgg4004gggg0007gggg4004gggg700007gg4004gggggg7000gg4001fggggggg11gf10006fggggggggf60000014444444410000000000000000000",
-    "components": 2,
-    "holes": 2,
-    "coverage": 0.4146,
-    "aspect": 1.0
+    "grid": "0000443000000000005fgggc1000000003ggggggd00000000bg90aggg50000000gg605ggg80000000ggfc4agg80000000bgggd4gg500000003fgggfggd100000003eggggggd1000000003423gggd10000000000aggggd1000000006gf9fggd000000000930bgg600000000000agg60000000000006g600000000000000200000",
+    "components": 1,
+    "holes": 0,
+    "coverage": 0.3147,
+    "aspect": 0.897
    }
   },
   {
    "id": "house/presets/woodcut",
    "set": "house",
-   "title": "Woodcut technique scaffold",
+   "title": "Last furrow",
    "source": "templates/presets/woodcut.svg",
-   "source_sha256": "0105f956c290c5b7c1d22bf93a6f1b901c1ce02407e7b416ffcb741dd145546f",
+   "source_sha256": "7738bbb8103ea9053d9f9431971314bb78811d1488aa3f7e6008970dabcf0ba5",
    "field": {
-    "grid": "0000000000000000000000000000000000004444441000000000aeggggd10000000006gggggc100000008ggggggg400000004agggggg400000000cgggggg400000000cgggggg400000000cggggga1000000006gggggg60000000006cge499000000000006c400000000000000000000000000000000000000000000000000000",
-    "components": 1,
+    "grid": "00000000000000000000000000000000000000030000000000000012000000000000007200000000000027300170000000000000000000000000000000000000000000000000000000000000000100000000017822a300000002af606f600000007gd20agd000000002720288300000000000000000000000000000000000000",
+    "components": 3,
     "holes": 0,
-    "coverage": 0.2419,
-    "aspect": 0.875
+    "coverage": 0.0581,
+    "aspect": 0.864
    }
   },
   {
    "id": "house/presets/woven",
    "set": "house",
-   "title": "Woven technique scaffold",
+   "title": "Tying the knot",
    "source": "templates/presets/woven.svg",
-   "source_sha256": "5e89c3fbab4f65ef74c8b099d099a1a2a08f207c9a27c605ff278a5656ecf73f",
+   "source_sha256": "c769371f4d1223e53d4e2be6ff754c75bd642df5df25656df62092bd215a220e",
    "field": {
-    "grid": "000000000000000000000000000000000000000000000000001bgga000000000006ggg078eggf000001cgf088eggg0000000040gg41gg0000000080gg41gg000000008088eggg000000008078eggf000000004a10000000000000049gggg80000000000049gg4000000000000044000000000000000000000000000000000000",
-    "components": 3,
-    "holes": 0,
-    "coverage": 0.1912,
-    "aspect": 1.0
+    "grid": "00000000000000000002783003872000006ggggbcgggg60005ggecggggcegg500cgb01egge10bgc00fg41dggggd14gf00dg9dgg66ggd9gd008gggg6006gggg8001ggga0000aggf101dgggg6006ggggd100c7dgg66ggd7c0000301dggggb10300000001dggc1000000000001dd000000000000001100000000000000000000000",
+    "components": 1,
+    "holes": 1,
+    "coverage": 0.3999,
+    "aspect": 1.137
    }
   },
   {
@@ -10253,90 +10253,6 @@
     "holes": 0,
     "coverage": 0.2195,
     "aspect": 1.077
-   }
-  },
-  {
-   "id": "house/styles/cel-shaded",
-   "set": "house",
-   "title": "Cel shaded technique scaffold",
-   "source": "website/assets/styles/cel-shaded.svg",
-   "source_sha256": "487a3d86d4b5eb3637e0f00c4729e665f17c92b96fbf8bd5b9c3f6a284774c31",
-   "field": {
-    "grid": "000000000000000000000000000000000006888888600000009644444469000000c00000344d000000a54413c8gg200000068d0488gg400000000cgg88gg400000000cggc8gg200000000cgggggf300000000cgggggge000000004egggggg00000000004eggge0000000000004ee300000000000000000000000000000000000",
-    "components": 1,
-    "holes": 1,
-    "coverage": 0.2366,
-    "aspect": 0.957
-   }
-  },
-  {
-   "id": "house/styles/chrome",
-   "set": "house",
-   "title": "Chrome technique scaffold",
-   "source": "website/assets/styles/chrome.svg",
-   "source_sha256": "e3ff791588822c1cea6749b34483687eddd8fd27929c4c2003c8e63a3c1db1e8",
-   "field": {
-    "grid": "000000000000000000000000000000000000000000000000001cggggggc10000006gggggecc50000001egggg58840000000006gc8gg80000000008gc8gg80000000008gg48830000000004ggec630000000003gggggg300000000037gggg40000000000037gg3000000000000033000000000000000000000000000000000000",
-    "components": 2,
-    "holes": 0,
-    "coverage": 0.2163,
-    "aspect": 0.951
-   }
-  },
-  {
-   "id": "house/styles/glass-stack",
-   "set": "house",
-   "title": "Glass stack technique scaffold",
-   "source": "website/assets/styles/glass-stack.svg",
-   "source_sha256": "ccaaf391937f5f6518d76a948201299e5c21af1442ace29a0a47bb6fb121533f",
-   "field": {
-    "grid": "000000000000000000000000000000000005888888100000006ggggggge0000000cgggggggga500000cgggggggggg60000cgggggg75ggc0000cgggggg51ggc0000cggggggggggc0000cgggggggggga00007ggggggggg58000005aggggggc080000001eggggb94700000001888888500000000000000000000000000000000000",
-    "components": 1,
-    "holes": 0,
-    "coverage": 0.4067,
-    "aspect": 1.045
-   }
-  },
-  {
-   "id": "house/styles/ink-brush",
-   "set": "house",
-   "title": "Ink brush technique scaffold",
-   "source": "website/assets/styles/ink-brush.svg",
-   "source_sha256": "54e93df90d9c0b73371fc5b22ca4396df074a28d8555aacebce5c687ff0ad5ca",
-   "field": {
-    "grid": "000000000000000000000000000000000000000000000000000488444400000000081347gg90000000068437dacf000000018eg4862e0000000008g4862d0000000008g3dccc0000000008ga72030000000008ggg90000000000038afgf900000000000018f60000000000000010000000000000000000000000000000000000",
-    "components": 2,
-    "holes": 0,
-    "coverage": 0.147,
-    "aspect": 0.872
-   }
-  },
-  {
-   "id": "house/styles/woodcut",
-   "set": "house",
-   "title": "Woodcut technique scaffold",
-   "source": "website/assets/styles/woodcut.svg",
-   "source_sha256": "35899e0a33c81f279b75908689bff5ccb83f4336b012a2cae45d89f03ad7b78d",
-   "field": {
-    "grid": "0000000000000000000000000000000000004444441000000000aeggggd10000000006gggggc100000008ggggggg400000004agggggg400000000cgggggg400000000cgggggg400000000cggggga1000000006gggggg60000000006cge499000000000006c400000000000000000000000000000000000000000000000000000",
-    "components": 1,
-    "holes": 0,
-    "coverage": 0.2419,
-    "aspect": 0.875
-   }
-  },
-  {
-   "id": "house/styles/woven",
-   "set": "house",
-   "title": "Woven technique scaffold",
-   "source": "website/assets/styles/woven.svg",
-   "source_sha256": "c12e4701d781ec395a5692382c4f5740a9aba0e73902beed3f5df737cb70964e",
-   "field": {
-    "grid": "000000000000000000000000000000000000000000000000001bgga000000000006ggg078eggf000001cgf088eggg0000000040gg41gg0000000080gg41gg000000008088eggg000000008078eggf000000004a10000000000000049gggg80000000000049gg4000000000000044000000000000000000000000000000000000",
-    "components": 3,
-    "holes": 0,
-    "coverage": 0.1912,
-    "aspect": 1.0
    }
   },
   {

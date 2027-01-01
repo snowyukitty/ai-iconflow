@@ -3,24 +3,20 @@
      Take it, change it, ship it. No attribution, no conditions: whatever
      you design from this is yours. See LICENSES.md section 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Duotone cut technique scaffold</title>
-  <desc id="desc">IconFlow's house rail demonstrates one primary mass split by a large secondary color plane.</desc>
-  <!-- TECHNIQUE SCAFFOLD. Replace the rail geometry with the consuming app's
-       exact object; the primary plane must still identify it without color. -->
+  <title id="title">First bite</title>
+  <desc id="desc">A bite takes out the corner just as the coating begins to drip.</desc>
+  <!-- Job: Pick a flavour pairing for a frozen dessert. -->
+  <!-- Keep: The bite cuts all the way to the edge. The long drip stays clear of the stick at 16 px. -->
+  <!-- Swap: Turn ice into a paintbrush and dip into wet paint. The same falling edge works below the bristles. -->
   <defs>
-    <mask id="rail">
-      <rect width="1024" height="1024" fill="#000"/>
-      <path d="M256 288H640V448H448V640H576V704H704V768"
-            fill="none" stroke="#fff" stroke-width="160"
-            stroke-linecap="square" stroke-linejoin="round"/>
-    </mask>
+    <path id="ice" d="M226 330C226 137 388 24 598 92Q474 235 638 240Q573 366 798 336V673Q798 720 739 720H576V888A64 64 0 0 1 448 888V720H285Q226 720 226 673Z"/>
+    <clipPath id="edge"><use href="#ice"/></clipPath>
   </defs>
-  <rect id="iconflow-background" x="40" y="40" width="944" height="944" rx="212" fill="#191A20"/>
-  <g mask="url(#rail)">
-    <rect width="1024" height="1024" fill="#FFF0DF"/>
-    <path d="M392 240H856V856H520L392 728Z" fill="#55C7C2"/>
+  <g id="iconflow-mark" transform="rotate(11 512 512)">
+    <use href="#ice" fill="#FFAC42"/>
+    <path id="dip" data-lod="glyph mark plate" fill="#C02F5F" clip-path="url(#edge)"
+          d="M191 437C349 481 401 381 441 522C466 686 626 602 584 454C547 390 682 477 842 440V27H191Z"/>
+    <path id="filling" data-lod="mark plate" clip-path="url(#edge)" fill="#FFAC42"
+          d="M574 68Q428 238 574 295Q547 396 829 369V45Z"/>
   </g>
-  <rect x="512" y="320" width="256" height="256" rx="32" fill="#FF6B5B"/>
-  <path d="M640 320H768V576H640Z" fill="#E84648"/>
-  <rect x="584" y="392" width="112" height="112" rx="12" fill="#191A20"/>
 </svg>

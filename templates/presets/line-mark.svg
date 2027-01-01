@@ -3,17 +3,19 @@
      Take it, change it, ship it. No attribution, no conditions: whatever
      you design from this is yours. See LICENSES.md section 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Line mark technique scaffold</title>
-  <desc id="desc">IconFlow's house rail demonstrates uniform line weight, a contrast halo, and one square accent on transparency.</desc>
-  <!-- TECHNIQUE SCAFFOLD, not a bookmark or location glyph. Replace the rail
-       with one app-specific contour; keep one weight and one semantic accent. -->
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        fill="none" stroke="#FFF4E8" stroke-width="160"
-        stroke-linecap="square" stroke-linejoin="round"/>
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        fill="none" stroke="#24262E" stroke-width="88"
-        stroke-linecap="square" stroke-linejoin="round"/>
-  <rect x="528" y="336" width="224" height="224" rx="28"
-        fill="#FFF4E8" stroke="#FF5A4F" stroke-width="72"/>
-  <rect x="600" y="408" width="80" height="80" rx="8" fill="#24262E"/>
+  <title id="title">The other sock</title>
+  <desc id="desc">One red sock is still on the hanger. Its partner is missing.</desc>
+  <!-- Job: Find the missing half of a pair. -->
+  <!-- Keep: Let the wire reach the shoulders in one stroke with an open hook at 16 px. -->
+  <!-- Swap: Replace the sock path with a mitten. Its outline and fill share one stroke. -->
+  <defs>
+    <path id="sock" d="M612 709V844L412 874"/>
+  </defs>
+  <g id="iconflow-mark" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path id="wire" stroke="#4073BE" stroke-width="120"
+          d="M711 195C687 39 353 37 353 208C353 320 512 285 512 412L184 598C96 648 129 736 222 736H802C895 736 928 648 840 598L512 412"/>
+    <use href="#sock" stroke="#FFF9DD" stroke-width="214"/>
+    <use href="#sock" stroke="#E83F3C" stroke-width="160"/>
+    <path stroke="#FFA632" stroke-width="64" d="M555 645H669"/>
+  </g>
 </svg>

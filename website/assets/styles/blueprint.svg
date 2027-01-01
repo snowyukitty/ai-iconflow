@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Before the skin goes on</title>
+  <desc id="desc">One wing of a model plane has its fabric cover. The other still shows its ribs on the plan.</desc>
+  <rect id="iconflow-background" x="32" y="32" width="960" height="960" rx="155" fill="#173D71" />
+  <g id="iconflow-mark" transform="rotate(-34 512 512)">
+    <g id="plan" stroke="#5CB5F6" stroke-width="12" fill="none">
+      <path d="M512 48V954M249 847H775" />
+      <path d="M49 495V649M975 495V649M25 611H999" />
+      <path stroke-width="18" d="M69 591L29 631M995 591L955 631" />
+    </g>
+    <path id="tail" fill="#FFD453" d="M470 706H554L714 795Q733 811 732 880L512 858L292 880Q291 811 310 795Z" />
+    <g id="wings">
+      <path id="covered" fill="#FFFCDF" d="M516 262L516 502L88 543Q34 541 54 420L85 363Q94 342 148 329Z" />
+      <path id="frame" fill="#69E4FF" d="M508 262L508 502L936 543Q990 541 970 420L939 363Q930 342 876 329Z" />
+      <path id="ribs" fill="#173D71" d="M623 322L700 336V478L623 471Z M735 342L812 356V488L735 481Z M847 362Q925 375 926 498L847 491Z" />
+    </g>
+    <path id="fuselage" fill="#FFFCDF" d="M512 86Q566 92 589 187Q604 221 604 285L597 453L549 894Q512 952 475 894L427 453L420 285Q420 221 435 187Q458 92 512 86Z" />
+    <path id="nose" fill="#FFD453" d="M435 187Q458 92 512 86Q566 92 589 187Z" />
+    <path id="canopy" fill="#173D71" d="M512 247C452 247 448 394 512 458C576 394 572 247 512 247Z" />
+  </g>
+</svg>

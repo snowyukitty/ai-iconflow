@@ -78,6 +78,64 @@ class CliTests(unittest.TestCase):
             self.assertTrue(source.is_file(), style.slug)
             self.assertEqual(ET.parse(source).getroot().tag, "{http://www.w3.org/2000/svg}svg")
 
+    def test_every_new_file_keeps_a_specific_brief_and_editable_parts(self):
+        descriptions = set()
+        shapes = set()
+        with tempfile.TemporaryDirectory() as directory:
+            for style in STYLE_CATALOG:
+                with self.subTest(preset=style.slug):
+                    dst = Path(directory) / f"{style.slug}.svg"
+                    with contextlib.redirect_stdout(io.StringIO()) as out:
+                        self.assertEqual(0, main(["new", style.slug, "--out", str(dst)]))
+                    text = dst.read_text(encoding="utf-8")
+                    self.assertIn("CC0", out.getvalue())
+                    self.assertNotIn("SPDX-", text)
+                    self.assertNotIn("ai-iconflow.com", text)
+                    for cue in ("Job", "Keep", "Swap"):
+                        self.assertRegex(text, rf"<!-- {cue}: [^\n]+ -->")
+                    tree = ET.fromstring(text)
+                    self.assertEqual(tree.get("aria-labelledby"), "title desc")
+                    self.assertTrue(tree.findtext("{*}title[@id='title']"))
+                    desc = tree.findtext("{*}desc[@id='desc']")
+                    self.assertTrue(desc)
+                    self.assertNotIn(desc, descriptions)
+                    descriptions.add(desc)
+                    ids = [e.get("id") for e in tree.iter() if "id" in e.attrib]
+                    self.assertEqual(len(set(ids)), len(ids))
+                    self.assertIn("iconflow-mark", ids)
+                    self.assertTrue(set(ids) - {"title", "desc", "iconflow-background", "iconflow-mark"})
+                    # A colour change and a new title do not make a new subject.
+                    geometry = tuple(p.get("d") for p in tree.iter("{http://www.w3.org/2000/svg}path"))
+                    self.assertNotIn(geometry, shapes)
+                    shapes.add(geometry)
+
+    def test_gallery_uses_the_right_detail_for_each_size(self):
+        from PIL import Image
+        from iconflow.review import style_gallery
+
+        artwork = (
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">'
+            '<path id="base" data-lod="glyph mark plate" d="M0 0H512V512Z"/>'
+            '<path id="detail" data-lod="mark plate" d="M256 0H512V512Z"/></svg>'
+        )
+        calls = {}
+
+        def render(svg, size):
+            calls[size] = svg
+            stream = io.BytesIO()
+            Image.new("RGBA", (size, size), "red").save(stream, "PNG")
+            return stream.getvalue()
+
+        with tempfile.TemporaryDirectory() as directory, mock.patch("iconflow.review.Rasterizer") as browser:
+            browser.return_value.__enter__.return_value.render.side_effect = render
+            path = style_gallery([(STYLE_CATALOG[0], artwork)], Path(directory) / "proof.png")
+            with Image.open(path) as image:
+                counts = {rgb: n for n, rgb in image.getcolors(65536)}
+                self.assertEqual(counts[(255, 0, 0)], 128**2 + 2 * 16**2)
+        self.assertIn('id="base"', calls[16])
+        self.assertNotIn('id="detail"', calls[16])
+        self.assertIn('id="detail"', calls[128])
+
     def test_styles_json_is_machine_readable(self):
         out = io.StringIO()
         with contextlib.redirect_stdout(out):

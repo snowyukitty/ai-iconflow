@@ -3,29 +3,31 @@
      Take it, change it, ship it. No attribution, no conditions: whatever
      you design from this is yours. See LICENSES.md section 1. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">Glass stack technique scaffold</title>
-  <desc id="desc">Crisp translucent panes overlap around an opaque IconFlow house-rail skeleton.</desc>
-  <!-- TECHNIQUE SCAFFOLD. Replace every pane and the skeleton together;
-       translucency may add depth but cannot carry the product's identity. -->
+  <title id="title">To the next round</title>
+  <desc id="desc">Two glasses tilt towards a toast. The rims cross but both drinks stay level.</desc>
+  <!-- Job: Mark a milestone with a friend. -->
+  <!-- Keep: The stems splay out under a single overlap. Keep the liquid horizontal inside each bowl. -->
+  <!-- Swap: For two teacups, widen bowl and shorten stem to a foot. The second cup follows. -->
   <defs>
-    <linearGradient id="paneA" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8CE4E2" stop-opacity=".82"/>
-      <stop offset="1" stop-color="#55A9D8" stop-opacity=".56"/>
-    </linearGradient>
-    <linearGradient id="paneB" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFB46B" stop-opacity=".8"/>
-      <stop offset="1" stop-color="#F46482" stop-opacity=".58"/>
-    </linearGradient>
+    <path id="bowl" d="M239 149L578 272L509 461A180 180 0 0 1 170 338Z"/>
+    <path id="stem" d="M288 565L204 802M92 761L315 843"/>
+    <clipPath id="inside"><use href="#bowl"/></clipPath>
   </defs>
-  <rect id="iconflow-background" x="40" y="40" width="944" height="944" rx="212" fill="#151927"/>
-  <rect x="152" y="168" width="560" height="560" rx="136"
-        fill="url(#paneA)" stroke="#C9FFFC" stroke-width="24"/>
-  <rect x="312" y="296" width="560" height="560" rx="136"
-        fill="url(#paneB)" stroke="#FFD6B4" stroke-width="24"/>
-  <path d="M256 288H640V448H448V640H576V704H704V768"
-        fill="none" stroke="#F6FAFF" stroke-width="80"
-        stroke-linecap="square" stroke-linejoin="round"/>
-  <rect x="504" y="312" width="272" height="272" rx="64"
-        fill="#FFFFFF" fill-opacity=".2" stroke="#F6FAFF" stroke-width="40"/>
-  <rect x="584" y="392" width="112" height="112" rx="20" fill="#151927"/>
+  <rect id="iconflow-background" x="40" y="40" width="944" height="944" rx="212" fill="#162544"/>
+  <g id="iconflow-mark" transform="translate(38 42) scale(.925)" stroke-linejoin="round" stroke-linecap="round">
+    <g id="left" transform="translate(30 -36)">
+      <use href="#stem" fill="none" stroke="#8AEAFF" stroke-width="78"/>
+      <use href="#bowl" fill="#3EC6FF" fill-opacity=".42"/>
+      <path d="M102 332H633V634H102Z" fill="#2AD9C7" clip-path="url(#inside)"/>
+      <circle cx="280" cy="391" r="33" fill="#BEFFF8"/>
+      <circle cx="342" cy="469" r="19" fill="#BEFFF8"/>
+      <use href="#bowl" fill="none" stroke="#CEFCFF" stroke-width="52"/>
+    </g>
+    <g id="right" transform="translate(994 47) scale(-1 1)">
+      <use href="#stem" fill="none" stroke="#FFB18B" stroke-width="78"/>
+      <use href="#bowl" fill="#FF8F85" fill-opacity=".5"/>
+      <path d="M102 420H633V634H102Z" fill="#FB546A" clip-path="url(#inside)"/>
+      <use href="#bowl" fill="none" stroke="#FFE7C3" stroke-width="52"/>
+    </g>
+  </g>
 </svg>

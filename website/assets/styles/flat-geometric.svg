@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">How big is a quarter?</title>
+  <desc id="desc">The big disc launches a little one. Its pink slice has exactly the same area as the flying disc.</desc>
+  <!-- Job: Teach fractions by balancing different shapes. -->
+  <!-- Keep: The big weight touches the plank. Leave two pixels of air under the little one. -->
+  <!-- Swap: Replace quarter and rider with a semicircle and an equal-area square. Keep the load tangent to the plank. -->
+  <rect id="iconflow-background" x="40" y="40" width="944" height="944" rx="212" fill="#00494B"/>
+  <g id="iconflow-mark">
+    <path id="pivot" fill="#84C8C4" d="M512 598L703 863H321Z"/>
+    <g id="beam" transform="rotate(-15 512 602)">
+      <rect id="plank" x="121" y="492" width="782" height="110" fill="#FFF1CA"/>
+      <circle id="weight" cx="343" cy="318" r="174" fill="#FFC946"/>
+      <path id="quarter" d="M343 144A174 174 0 0 1 517 318H343Z" fill="#FF5C8A"/>
+    </g>
+    <circle id="rider" cx="698" cy="206" r="87" fill="#FF5C8A"/>
+  </g>
+</svg>

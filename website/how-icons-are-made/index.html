@@ -31,7 +31,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/styles.css?v=20261231a">
-  <link rel="stylesheet" href="/how-icons-are-made/how-icons-are-made.css?v=20261231a">
+  <link rel="stylesheet" href="/how-icons-are-made/how-icons-are-made.css?v=20270101s">
   <script type="application/ld+json">
   {
    "@context": "https://schema.org",
@@ -195,17 +195,18 @@
   <section id="svg" class="method-section section-shell">
    <div class="method-heading reveal">
     <p class="section-kicker">Stage 03 · SVG</p>
-    <h2>Geometry is authored,<br><span>not generated from noise.</span></h2>
-    <p>The source of truth is a small, editable SVG. It can be read, diffed, hashed, and rebuilt into every target at any time.</p>
+    <h2>One bent wire.<br><span>One missing sock.</span></h2>
+    <p>A single blue stroke draws the hanger. A red sock interrupts the bottom bar. Take it off and the hanger still reads, but now there’s no laundry to finish.</p>
    </div>
    <div class="method-columns">
     <div class="method-prose reveal">
-     <h3>Direct authoring on the 1024 grid</h3>
-     <p>Every master is drawn at <code>viewBox="0 0 1024 1024"</code>. At 16 pixels, 64 grid units are roughly one output pixel, so the budget is explicit: every idea-carrying accent gets about two pixels (≈128 units), every required separation at least one, and strokes thinner than about 2.3% of the side are expected to vanish. Essential content stays in the central ~80% safe area; anything that must survive an adaptive crop stays inside the central safe circle. A 16px icon has room for exactly one idea, and two opaque foreground elements must never cross.</p>
-     <h3>Twenty technique scaffolds, zero finished logos</h3>
-     <p><code>iconflow new &lt;preset&gt;</code> starts from one of twenty structurally different execution grammars — flat-geometric, line-mark, duotone-cut, pixel-grid, stained-glass, woodcut and so on — each with a 16px survival rule and a monochrome tray strategy. They share the same house rail on purpose; a real icon still replaces it with a product-specific object, then runs the whole gate.</p>
-     <h3>Deterministic Python where a collection needs scale</h3>
-     <p>Collections do not change the method; they script the repeatable parts. The 20-study Social Signals set assigns styles with a seeded <code>random.Random(seed).shuffle</code> checked against the catalog before any render, and keeps each study’s path geometry inside its build script. The 400-cell Emoji Matrix is built by <code>scripts/build_emoji_matrix.py</code>, which re-runs <code>check</code> on every cell, fingerprints every proof, and fails closed if one receipt, digest or review decision is missing. Scale buys repeatability and auditability — never a pass.</p>
+     <h3>Start with the hook</h3>
+     <p>On a 1024-unit grid, 64 units become one pixel at 16px. Give the hook room to stay open. The first wire had a pale outline that filled the gap on dark screens. A wider bend and a single blue line fixed it. Check the result inside the safe circle for adaptive icons too.</p>
+     <h3>Try another load</h3>
+     <p>Run <code>iconflow new line-mark</code>. In the SVG, find <code>sock</code> and replace its stroke with a mitten. The same path draws the fabric and its pale edge. Move the cuff to match. Change the title and description, then check the hook on light and dark.</p>
+     <p>Every starter has a small brief. <code>Job</code> tells you what the user is doing. <code>Keep</code> names the cue to protect at 16px. <code>Swap</code> points to a part you can redraw. Choose a subject that fits your product and put the new drawing through review.</p>
+     <h3>Compare the same subject</h3>
+     <p>In the Emoji Matrix, each subject gets all twenty treatments. Follow one row to see how the same gesture changes when you build it with pixels, glass or ink.</p>
      <ul class="doc-links" aria-label="Related documents">
       <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/STYLE_CATALOG.md">docs/STYLE_CATALOG.md</a></li>
       <li><a href="https://github.com/snowyukitty/ai-iconflow/blob/main/docs/SVG_TECHNIQUES.md">docs/SVG_TECHNIQUES.md</a></li>
@@ -214,9 +215,316 @@
      </ul>
     </div>
     <div class="reveal is-side">
-     <figure class="figure-wide">
-      <div class="figure-art"><img src="/assets/style-gallery.png" width="1518" height="836" alt="All twenty IconFlow technique scaffolds on one sheet, each with its native 16 pixel proof" loading="lazy"></div>
-      <figcaption><strong>The twenty-technique sheet.</strong> Rendered by the same network-isolated Chromium as the build; each tile carries its own native 16px proof.</figcaption>
+     <figure class="figure-wide starter-preview">
+      <fieldset>
+       <legend>Choose a starter</legend>
+       <div class="starter-grid" data-i18n="skip">
+        <!-- starters:begin -->
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-flat-geometric" name="starter" value="flat-geometric">
+         <label for="starter-flat-geometric"><img src="/assets/styles/flat-geometric.svg?v=e6d3d4f88849" alt="flat-geometric" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/flat-geometric.svg?v=e6d3d4f88849" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>flat-geometric</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/flat-geometric-16.png?v=ebdb02503981" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/flat-geometric-16.png?v=ebdb02503981" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-gradient-glow" name="starter" value="gradient-glow">
+         <label for="starter-gradient-glow"><img src="/assets/styles/gradient-glow.svg?v=a8efb28a3e33" alt="gradient-glow" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/gradient-glow.svg?v=a8efb28a3e33" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>gradient-glow</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/gradient-glow-16.png?v=53fb763a313f" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/gradient-glow-16.png?v=53fb763a313f" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-line-mark" name="starter" value="line-mark" checked>
+         <label for="starter-line-mark"><img src="/assets/styles/line-mark.svg?v=81b008ffbf0d" alt="line-mark" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/line-mark.svg?v=81b008ffbf0d" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>line-mark</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/line-mark-16.png?v=d6d5914b60eb" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/line-mark-16.png?v=d6d5914b60eb" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-mascot" name="starter" value="mascot">
+         <label for="starter-mascot"><img src="/assets/styles/mascot.svg?v=290690a9ce17" alt="mascot" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/mascot.svg?v=290690a9ce17" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>mascot</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/mascot-16.png?v=499d13e87424" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/mascot-16.png?v=499d13e87424" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-duotone-cut" name="starter" value="duotone-cut">
+         <label for="starter-duotone-cut"><img src="/assets/styles/duotone-cut.svg?v=21774e8eda7f" alt="duotone-cut" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/duotone-cut.svg?v=21774e8eda7f" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>duotone-cut</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/duotone-cut-16.png?v=37975987f085" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/duotone-cut-16.png?v=37975987f085" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-stencil-cut" name="starter" value="stencil-cut">
+         <label for="starter-stencil-cut"><img src="/assets/styles/stencil-cut.svg?v=9b375a8e5963" alt="stencil-cut" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/stencil-cut.svg?v=9b375a8e5963" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>stencil-cut</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/stencil-cut-16.png?v=e966b67ebe71" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/stencil-cut-16.png?v=e966b67ebe71" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-pixel-grid" name="starter" value="pixel-grid">
+         <label for="starter-pixel-grid"><img src="/assets/styles/pixel-grid.svg?v=3d8c0e971548" alt="pixel-grid" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/pixel-grid.svg?v=3d8c0e971548" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>pixel-grid</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/pixel-grid-16.png?v=23b24b605792" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/pixel-grid-16.png?v=23b24b605792" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-isometric" name="starter" value="isometric">
+         <label for="starter-isometric"><img src="/assets/styles/isometric.svg?v=cb18eeb80a34" alt="isometric" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/isometric.svg?v=cb18eeb80a34" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>isometric</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/isometric-16.png?v=344f189cb19d" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/isometric-16.png?v=344f189cb19d" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-cut-paper" name="starter" value="cut-paper">
+         <label for="starter-cut-paper"><img src="/assets/styles/cut-paper.svg?v=34413325ff3c" alt="cut-paper" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/cut-paper.svg?v=34413325ff3c" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>cut-paper</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/cut-paper-16.png?v=72a2c9f0278a" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/cut-paper-16.png?v=72a2c9f0278a" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-enamel-pin" name="starter" value="enamel-pin">
+         <label for="starter-enamel-pin"><img src="/assets/styles/enamel-pin.svg?v=c3a266be2d97" alt="enamel-pin" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/enamel-pin.svg?v=c3a266be2d97" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>enamel-pin</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/enamel-pin-16.png?v=46856af6b833" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/enamel-pin-16.png?v=46856af6b833" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-blueprint" name="starter" value="blueprint">
+         <label for="starter-blueprint"><img src="/assets/styles/blueprint.svg?v=bf4e2d5e5bb1" alt="blueprint" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/blueprint.svg?v=bf4e2d5e5bb1" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>blueprint</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/blueprint-16.png?v=0ebab5c91670" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/blueprint-16.png?v=0ebab5c91670" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-stained-glass" name="starter" value="stained-glass">
+         <label for="starter-stained-glass"><img src="/assets/styles/stained-glass.svg?v=a9c5116f3b15" alt="stained-glass" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/stained-glass.svg?v=a9c5116f3b15" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>stained-glass</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/stained-glass-16.png?v=1f013f70a1ce" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/stained-glass-16.png?v=1f013f70a1ce" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-risograph" name="starter" value="risograph">
+         <label for="starter-risograph"><img src="/assets/styles/risograph.svg?v=ee5d5245623f" alt="risograph" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/risograph.svg?v=ee5d5245623f" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>risograph</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/risograph-16.png?v=de2b12ecb11d" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/risograph-16.png?v=de2b12ecb11d" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-clay" name="starter" value="clay">
+         <label for="starter-clay"><img src="/assets/styles/clay.svg?v=fe6dc1b9ade3" alt="clay" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/clay.svg?v=fe6dc1b9ade3" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>clay</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/clay-16.png?v=eab6057287b0" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/clay-16.png?v=eab6057287b0" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-cel-shaded" name="starter" value="cel-shaded">
+         <label for="starter-cel-shaded"><img src="/assets/styles/cel-shaded.svg?v=712ae4c37f7f" alt="cel-shaded" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/cel-shaded.svg?v=712ae4c37f7f" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>cel-shaded</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/cel-shaded-16.png?v=996fa89956ea" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/cel-shaded-16.png?v=996fa89956ea" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-chrome" name="starter" value="chrome">
+         <label for="starter-chrome"><img src="/assets/styles/chrome.svg?v=092c42193349" alt="chrome" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/chrome.svg?v=092c42193349" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>chrome</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/chrome-16.png?v=46cae1dea2b2" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/chrome-16.png?v=46cae1dea2b2" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-ink-brush" name="starter" value="ink-brush">
+         <label for="starter-ink-brush"><img src="/assets/styles/ink-brush.svg?v=12b93b99f438" alt="ink-brush" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/ink-brush.svg?v=12b93b99f438" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>ink-brush</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/ink-brush-16.png?v=fe67e52317a1" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/ink-brush-16.png?v=fe67e52317a1" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-woodcut" name="starter" value="woodcut">
+         <label for="starter-woodcut"><img src="/assets/styles/woodcut.svg?v=9d1f574a825a" alt="woodcut" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/woodcut.svg?v=9d1f574a825a" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>woodcut</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/woodcut-16.png?v=fe3e17b4f62e" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/woodcut-16.png?v=fe3e17b4f62e" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-glass-stack" name="starter" value="glass-stack">
+         <label for="starter-glass-stack"><img src="/assets/styles/glass-stack.svg?v=1e4a3127bba1" alt="glass-stack" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/glass-stack.svg?v=1e4a3127bba1" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>glass-stack</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/glass-stack-16.png?v=ce7efacfd148" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/glass-stack-16.png?v=ce7efacfd148" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="starter-cell">
+         <input class="starter-radio" type="radio" id="starter-woven" name="starter" value="woven">
+         <label for="starter-woven"><img src="/assets/styles/woven.svg?v=777fc69c3094" alt="woven" loading="lazy" width="64" height="64"></label>
+         <div class="starter-stage">
+          <img class="starter-large" src="/assets/styles/woven.svg?v=777fc69c3094" width="128" height="128" alt="" loading="lazy">
+          <div class="starter-detail">
+           <code>iconflow new <strong>woven</strong></code>
+           <div class="starter-proofs">
+            <span><img src="/assets/styles/woven-16.png?v=075ff73046f3" width="16" height="16" alt="" loading="lazy"></span>
+            <span><img src="/assets/styles/woven-16.png?v=075ff73046f3" width="16" height="16" alt="" loading="lazy"></span>
+            <small>16 px</small>
+           </div>
+          </div>
+         </div>
+        </div>
+        <!-- starters:end -->
+       </div>
+      </fieldset>
+      <figcaption>The two small images show the same 16px file on white and charcoal. These drawings are a preview of the next PyPI release.</figcaption>
+      <a class="starter-sheet" href="/assets/style-gallery.png?v=a076fa45f72e">Open the full comparison sheet</a>
      </figure>
     </div>
    </div>
@@ -400,7 +708,7 @@ OK — no automated warnings. Still do the visual review.</code></pre>
     </div>
     <ol class="tier-list reveal" aria-label="Cost tiers">
      <li class="tier">
-      <div><h3>Quick practice specimen<small>one scaffold, one check</small></h3><p>Start from a technique preset, swap the house rail for one product object, run <code>check</code>. Proves the toolchain and a first idea.</p></div>
+      <div><h3>Quick practice specimen<small>one scaffold, one check</small></h3><p>Pick a starter, draw an object your users handle and run <code>check</code> on the result.</p></div>
       <div><span class="tier-label">Artifacts</span><p>One SVG, a clean warnings list, native 16px and 128px renders.</p></div>
       <div><span class="tier-label">Review depth</span><p>Self-check on the contact sheet; no receipt exported.</p></div>
       <div><span class="tier-label">Iteration drivers</span><p>Stroke-floor and contrast warnings; a noun that fails at 16px.</p></div>

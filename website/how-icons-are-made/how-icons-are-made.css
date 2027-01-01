@@ -107,6 +107,43 @@
 .figure-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: .84rem; }
 .figure-links a { font-size: .72rem; }
 
+/* The selected radio supplies both the artwork and the real 16px file. */
+.starter-preview { container-type: inline-size; color: var(--ink); }
+.starter-preview fieldset { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+.starter-preview legend { width: 100%; padding: 0 0 10px; border-bottom: 1px solid var(--line); font-weight: var(--weight-ui); font-size: .94rem; }
+.starter-grid { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(4px, 2cqi, 10px); }
+.starter-cell { display: contents; }
+.starter-radio { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+.starter-grid label { display: grid; place-items: center; min-height: 44px; padding: clamp(4px, 1.6cqi, 10px); cursor: pointer; background: var(--ground); border-radius: var(--radius-md); border: 1px solid transparent; }
+.starter-grid label img { width: min(100%, 60px); height: auto; }
+.starter-grid label:hover { border-color: var(--signal-text); }
+.starter-radio:checked + label { background: #ffe5a3; border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.starter-radio:focus-visible + label { outline: 2px solid var(--signal-text); outline-offset: 2px; }
+.starter-stage { display: none; grid-area: 1 / 1 / 2 / -1; min-width: 0; min-height: 156px; align-items: center; justify-content: center; gap: clamp(10px, 6cqi, 34px); }
+.starter-radio:checked ~ .starter-stage { display: flex; }
+.starter-large { flex: none; width: min(41%, 128px); height: auto; }
+.starter-detail { width: 15ch; min-width: 114px; font: 1rem/1.4 var(--mono); }
+.starter-detail code { color: var(--ink); background: none; padding: 0; font: inherit; user-select: all; white-space: normal; overflow-wrap: anywhere; }
+.starter-detail strong { white-space: nowrap; color: var(--signal-text); }
+.starter-proofs { display: flex; align-items: center; gap: 6px; margin-top: 10px; }
+.starter-proofs span { display: grid; flex: none; place-items: center; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: white; }
+.starter-proofs span + span { background: #171923; }
+.starter-proofs img { width: 16px; height: 16px; }
+.starter-proofs small { color: var(--text-secondary); white-space: nowrap; font-size: .75rem; }
+.starter-preview figcaption { font-size: .875rem; line-height: 1.5; }
+.starter-sheet { display: inline-block; margin-top: 6px; color: var(--signal-text); font-size: .875rem; }
+@container (max-width: 345px) {
+  .starter-stage { min-height: 138px; gap: 10px; }
+  .starter-detail { font-size: clamp(.78rem, 5cqi, .94rem); }
+  .starter-proofs span { width: 32px; height: 32px; }
+}
+@media (max-width: 410px) {
+  .starter-preview { padding: 12px; }
+}
+@media (forced-colors: active) {
+  .starter-radio:checked + label { outline: 3px solid Highlight; }
+}
+
 /* Comparison table */
 .compare-table { width: 100%; overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
 .compare-table table { width: 100%; min-width: 640px; border-collapse: collapse; }
@@ -179,6 +216,7 @@
 
   .method-columns { grid-template-columns: 1fr; }
   .method-columns > .is-side { position: static; }
+  #svg .method-columns > .is-side { order: -1; }
   .cost-facts { grid-template-columns: 1fr; }
 }
 

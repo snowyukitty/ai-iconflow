@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 653,
+  "count": 654,
   "strings": {
     "iconflow-free-app-icon-and-favicon-toolkit-o.2f4787a6": {
       "text": "IconFlow: free app icon and favicon toolkit, one SVG to every size",
@@ -3674,72 +3674,72 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "geometry-is-authored-0-1-not-generated-from.c212b2ef": {
-      "text": "Geometry is authored,<0/><1>not generated from noise.</1>",
+    "one-bent-wire-0-1-one-missing-sock-1.4a368d48": {
+      "text": "One bent wire.<0/><1>One missing sock.</1>",
       "kind": "text",
       "where": "main#main section#svg div.method-heading",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "the-source-of-truth-is-a-small-editable-svg.b3518bb7": {
-      "text": "The source of truth is a small, editable SVG. It can be read, diffed, hashed, and rebuilt into every target at any time.",
+    "a-single-blue-stroke-draws-the-hanger-a-red.c40e59ef": {
+      "text": "A single blue stroke draws the hanger. A red sock interrupts the bottom bar. Take it off and the hanger still reads, but now there’s no laundry to finish.",
       "kind": "text",
       "where": "main#main section#svg div.method-heading",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "direct-authoring-on-the-1024-grid.7a47b227": {
-      "text": "Direct authoring on the 1024 grid",
+    "start-with-the-hook.bc1e4790": {
+      "text": "Start with the hook",
       "kind": "text",
       "where": "section#svg div.method-columns div.method-prose",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "every-master-is-drawn-at-0-at-16-pixels-64-g.4d5dc8b3": {
-      "text": "Every master is drawn at <0/>. At 16 pixels, 64 grid units are roughly one output pixel, so the budget is explicit: every idea-carrying accent gets about two pixels (≈128 units), every required separation at least one, and strokes thinner than about 2.3% of the side are expected to vanish. Essential content stays in the central ~80% safe area; anything that must survive an adaptive crop stays inside the central safe circle. A 16px icon has room for exactly one idea, and two opaque foreground elements must never cross.",
+    "on-a-1024-unit-grid-64-units-become-one-pixe.2af228f3": {
+      "text": "On a 1024-unit grid, 64 units become one pixel at 16px. Give the hook room to stay open. The first wire had a pale outline that filled the gap on dark screens. A wider bend and a single blue line fixed it. Check the result inside the safe circle for adaptive icons too.",
       "kind": "text",
       "where": "section#svg div.method-columns div.method-prose",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "twenty-technique-scaffolds-zero-finished-log.a221716e": {
-      "text": "Twenty technique scaffolds, zero finished logos",
+    "try-another-load.50cbcb0c": {
+      "text": "Try another load",
       "kind": "text",
       "where": "section#svg div.method-columns div.method-prose",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "iconflow-new-preset.fa105b5a": {
-      "text": "iconflow new <preset>",
-      "kind": "text",
-      "where": "div.method-columns div.method-prose p",
-      "pages": [
-        "how-icons-are-made/index.html"
-      ]
-    },
-    "starts-from-one-of-twenty-structurally-diffe.cf646823": {
-      "text": "starts from one of twenty structurally different execution grammars — flat-geometric, line-mark, duotone-cut, pixel-grid, stained-glass, woodcut and so on — each with a 16px survival rule and a monochrome tray strategy. They share the same house rail on purpose; a real icon still replaces it with a product-specific object, then runs the whole gate.",
+    "run-0-in-the-svg-find-1-and-replace-its-stro.ba3f48aa": {
+      "text": "Run <0/>. In the SVG, find <1/> and replace its stroke with a mitten. The same path draws the fabric and its pale edge. Move the cuff to match. Change the title and description, then check the hook on light and dark.",
       "kind": "text",
       "where": "section#svg div.method-columns div.method-prose",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "deterministic-python-where-a-collection-need.d094b9f0": {
-      "text": "Deterministic Python where a collection needs scale",
+    "every-starter-has-a-small-brief-0-tells-you.a82ebf22": {
+      "text": "Every starter has a small brief. <0/> tells you what the user is doing. <1/> names the cue to protect at 16px. <2/> points to a part you can redraw. Choose a subject that fits your product and put the new drawing through review.",
       "kind": "text",
       "where": "section#svg div.method-columns div.method-prose",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "collections-do-not-change-the-method-they-sc.2eacb0fa": {
-      "text": "Collections do not change the method; they script the repeatable parts. The 20-study Social Signals set assigns styles with a seeded <0/> checked against the catalog before any render, and keeps each study’s path geometry inside its build script. The 400-cell Emoji Matrix is built by <1/>, which re-runs <2/> on every cell, fingerprints every proof, and fails closed if one receipt, digest or review decision is missing. Scale buys repeatability and auditability — never a pass.",
+    "compare-the-same-subject.d2bd36a1": {
+      "text": "Compare the same subject",
+      "kind": "text",
+      "where": "section#svg div.method-columns div.method-prose",
+      "pages": [
+        "how-icons-are-made/index.html"
+      ]
+    },
+    "in-the-emoji-matrix-each-subject-gets-all-tw.65dcfa65": {
+      "text": "In the Emoji Matrix, each subject gets all twenty treatments. Follow one row to see how the same gesture changes when you build it with pixels, glass or ink.",
       "kind": "text",
       "where": "section#svg div.method-columns div.method-prose",
       "pages": [
@@ -3778,16 +3778,24 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "all-twenty-iconflow-technique-scaffolds-on-o.6d185114": {
-      "text": "All twenty IconFlow technique scaffolds on one sheet, each with its native 16 pixel proof",
-      "kind": "attr:alt",
-      "where": "div.reveal figure.figure-wide div.figure-art",
+    "choose-a-starter.12111d7a": {
+      "text": "Choose a starter",
+      "kind": "text",
+      "where": "div.reveal figure.figure-wide fieldset",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "0-the-twenty-technique-sheet-0-rendered-by-t.30b68d82": {
-      "text": "<0>The twenty-technique sheet.</0> Rendered by the same network-isolated Chromium as the build; each tile carries its own native 16px proof.",
+    "the-two-small-images-show-the-same-16px-file.377dba6e": {
+      "text": "The two small images show the same 16px file on white and charcoal. These drawings are a preview of the next PyPI release.",
+      "kind": "text",
+      "where": "div.method-columns div.reveal figure.figure-wide",
+      "pages": [
+        "how-icons-are-made/index.html"
+      ]
+    },
+    "open-the-full-comparison-sheet.d24545c7": {
+      "text": "Open the full comparison sheet",
       "kind": "text",
       "where": "div.method-columns div.reveal figure.figure-wide",
       "pages": [
@@ -4578,8 +4586,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "start-from-a-technique-preset-swap-the-house.c297c86e": {
-      "text": "Start from a technique preset, swap the house rail for one product object, run <0/>. Proves the toolchain and a first idea.",
+    "pick-a-starter-draw-an-object-your-users-han.f8d02439": {
+      "text": "Pick a starter, draw an object your users handle and run <0/> on the result.",
       "kind": "text",
       "where": "ol.tier-list li.tier div",
       "pages": [
