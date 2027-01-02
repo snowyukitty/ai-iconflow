@@ -14,7 +14,7 @@ English under ``website/`` stays the source of truth. This script
   ``_headers`` revalidation stanzas in sync with the route table.
 
 Evidence is never translated: SVGs, PNG proofs, receipts, catalog JSON, code
-blocks, command lines, file names, and the archive's 148 entry readings stay
+blocks, command lines, file names, and the archive's 149 entry readings stay
 exactly as they ship. Only prose, labels, and metadata move.
 
 Run it from the repository root::
@@ -82,6 +82,7 @@ PAGES = (
     Page("/", "index.html", "weekly", "1.0"),
     Page("/getting-started/", "getting-started/index.html", "monthly", "0.9"),
     Page("/how-icons-are-made/", "how-icons-are-made/index.html", "monthly", "0.8"),
+    Page("/half-cat/", "half-cat/index.html", "monthly", "0.7"),
     Page("/gallery/", "gallery/index.html", "weekly", "0.9"),
     Page("/archive/", "archive/index.html", "monthly", "0.9"),
     Page("/404.html", "404.html", linked=False),
@@ -111,10 +112,10 @@ SKIP_CLASSES = frozenset({
     "signature-sizes",
     "signature-name",
     "signature-mail",
-    "archive-track",        # homepage marquee tiles (148 aria-labels)
+    "archive-track",        # homepage marquee tiles (149 aria-labels)
     "archive-hero-visual",  # archive mosaic tiles
     "finalist-strip",       # finalist cards, names and scores
-    "archive-card",         # the 148 entry readings
+    "archive-card",         # the 149 entry readings
 })
 SKIP_TAGS = frozenset({"script", "style", "pre", "textarea", "svg", "template"})
 INLINE_WRAPPER = frozenset({
@@ -790,7 +791,7 @@ def sync_page(route: str, document: str) -> str:
             data = (SITE / name).read_text(encoding="utf-8").encode("utf-8")
             return f'src="/{name}?v={hashlib.sha256(data).hexdigest()[:12]}"'
 
-        text = re.sub(r'src="/(app\.js|archive\.js|how-icons-are-made/starters\.js|picture-day\.js)\?v=\w+"',
+        text = re.sub(r'src="/(app\.js|archive\.js|how-icons-are-made/starters\.js|picture-day\.js|half-cat/toy\.js)\?v=\w+"',
                       version_script, text)
         if page.changefreq:
             text = replace_between(text, MARK_ALTERNATES, "\n" + alternates_block(route) + "\n  ")

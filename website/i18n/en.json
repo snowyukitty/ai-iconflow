@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 1285,
+  "count": 1305,
   "strings": {
     "iconflow-free-app-icon-and-favicon-toolkit-o.2f4787a6": {
       "text": "IconFlow: free app icon and favicon toolkit, one SVG to every size",
@@ -68,6 +68,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html"
       ]
@@ -80,6 +81,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -93,6 +95,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -106,6 +109,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -119,6 +123,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -132,6 +137,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -145,6 +151,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -158,6 +165,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -171,6 +179,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -184,6 +193,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -197,6 +207,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -210,6 +221,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -223,6 +235,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -236,6 +249,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -249,6 +263,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -670,8 +685,8 @@
         "index.html"
       ]
     },
-    "0-see-all-100-cases-0-1-see-all-148-marks-1.aa39e6bc": {
-      "text": "<0>See all 100 cases</0><1>See all 148 marks</1><2>How we redrew them</2>",
+    "0-see-all-100-cases-0-1-see-all-149-marks-1.86373a75": {
+      "text": "<0>See all 100 cases</0><1>See all 149 marks</1><2>Make our cat sneeze</2><3>How we redrew them</3>",
       "kind": "text",
       "where": "main#main section#works div.section-shell",
       "pages": [
@@ -1676,6 +1691,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html"
       ]
@@ -1687,7 +1703,8 @@
       "pages": [
         "index.html",
         "getting-started/index.html",
-        "how-icons-are-made/index.html"
+        "how-icons-are-made/index.html",
+        "half-cat/index.html"
       ]
     },
     "footer-navigation.a32d98c0": {
@@ -1698,6 +1715,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html"
       ]
@@ -1709,6 +1727,7 @@
       "pages": [
         "index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html"
       ]
     },
@@ -1720,6 +1739,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html"
       ]
@@ -1743,6 +1763,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "archive/index.html"
       ]
     },
@@ -1753,7 +1774,8 @@
       "pages": [
         "index.html",
         "getting-started/index.html",
-        "how-icons-are-made/index.html"
+        "how-icons-are-made/index.html",
+        "half-cat/index.html"
       ]
     },
     "trademark.a820a20b": {
@@ -1773,6 +1795,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -1786,6 +1809,7 @@
         "index.html",
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html",
         "404.html"
@@ -3023,6 +3047,7 @@
       "pages": [
         "getting-started/index.html",
         "how-icons-are-made/index.html",
+        "half-cat/index.html",
         "gallery/index.html",
         "archive/index.html"
       ]
@@ -3187,8 +3212,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "iconflow-mark-from-its-editable-svg-one-cat.9bde818c": {
-      "text": "IconFlow mark from its editable SVG: one cat face, smooth and orange on the left, violet pixels on the right",
+    "iconflow-mark-from-its-editable-svg-one-cat.037c7570": {
+      "text": "IconFlow mark from its editable SVG: one cat face, orange crayon on the left, blue pixels on the right",
       "kind": "attr:alt",
       "where": "div.specimen-card div.specimen-stage figure",
       "pages": [
@@ -4491,8 +4516,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "0-about-iconflow-s-own-mark-0-it-is-called-h.8413adaf": {
-      "text": "<0>About IconFlow’s own mark.</0> It is called Half Cat. The left half is smooth. The right half is its own 16px icon, drawn cell for cell. Petal Haypile, the pika before it, stays in the archive. The code is Apache-2.0; the IconFlow name and mark are subject to the project’s <1>trademark policy</1>. Documents: <2>SOCIAL_SIGNALS.md</2>, <3>EMOJI_MATRIX.md</3>, <4>GALLERY.md</4>.",
+    "0-about-iconflow-s-own-mark-0-it-is-called-h.bc838f80": {
+      "text": "<0>About IconFlow’s own mark.</0> It is called Half Cat. The left half is crayon. The right half is its own 16px icon, drawn cell for cell. Petal Haypile, the pika before it, stays in the archive. The code is Apache-2.0; the IconFlow name and mark are subject to the project’s <1>trademark policy</1>. Documents: <2>SOCIAL_SIGNALS.md</2>, <3>EMOJI_MATRIX.md</3>, <4>GALLERY.md</4>.",
       "kind": "text",
       "where": "body.method-body main#main section#clean-room",
       "pages": [
@@ -4962,6 +4987,166 @@
       "where": "section.method-cta div div.start-actions",
       "pages": [
         "how-icons-are-made/index.html"
+      ]
+    },
+    "mind-the-nose-iconflow-s-half-cat.aa333e18": {
+      "text": "Mind the nose — IconFlow’s Half Cat",
+      "kind": "text",
+      "where": "html head",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "iconflow-s-mark-is-a-cat-in-two-halves-crayo.ae647521": {
+      "text": "IconFlow’s mark is a cat in two halves: crayon on the left, its own 16px icon on the right. Drag the crayon across its face. Mind the nose.",
+      "kind": "meta:description",
+      "where": "html head",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "mind-the-nose.7c458276": {
+      "text": "Mind the nose",
+      "kind": "meta:og:title",
+      "where": "html head",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "a-cat-s-face-on-a-browser-tab-crayon-on-the.b45373c0": {
+      "text": "A cat’s face on a browser tab, crayon on the left and pixels on the right, with a crayon standing on the line between them.",
+      "kind": "meta:og:image:alt",
+      "where": "html head",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "achoo.4d23ed0c": {
+      "text": "Achoo!",
+      "kind": "attr:data-label-achoo",
+      "where": "body.cat-body main#main section.toy",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "bless-you.12ceeaff": {
+      "text": "Bless you.",
+      "kind": "attr:data-label-bless",
+      "where": "body.cat-body main#main section.toy",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "all-home.ac4f0c63": {
+      "text": "All home.",
+      "kind": "attr:data-label-home",
+      "where": "body.cat-body main#main section.toy",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "mind-the-nose.9347bfa2": {
+      "text": "Mind the nose.",
+      "kind": "text",
+      "where": "body.cat-body main#main section.toy",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "drag-the-crayon-tap-the-nose-or-run-a-finger.1de8d24a": {
+      "text": "Drag the crayon, tap the nose, or run a finger through the pixels. Keep an eye on the tab.",
+      "kind": "text",
+      "where": "main#main section.toy div.shelf",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "how-much-of-the-cat-is-crayon-press-enter-to.0a445b8e": {
+      "text": "How much of the cat is crayon. Press Enter to make it sneeze.",
+      "kind": "attr:aria-label",
+      "where": "body.cat-body main#main section.toy",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "it-took-three-cats.b46027b1": {
+      "text": "It took three cats.",
+      "kind": "text",
+      "where": "main#main section.three div.three-intro",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "iconflow-promises-that-an-icon-is-still-itse.84b9bd05": {
+      "text": "IconFlow promises that an icon is still itself at 16 pixels, so its own mark is a cat and the 16px icon of that cat, sharing one face.",
+      "kind": "text",
+      "where": "main#main section.three div.three-intro",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "all-orange.71bdc0da": {
+      "text": "All orange",
+      "kind": "text",
+      "where": "section.three ol.cats li",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "the-joke-was-there-from-the-start-at-16px-it.442f8d94": {
+      "text": "The joke was there from the start. At 16px it was one more orange cat.",
+      "kind": "text",
+      "where": "section.three ol.cats li",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "orange-and-violet.482478ca": {
+      "text": "Orange and violet",
+      "kind": "text",
+      "where": "section.three ol.cats li",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "two-colours-carried-the-split-down-to-16px-i.15702871": {
+      "text": "Two colours carried the split down to 16px. In grey it was gone again, and both halves were drawn the same way.",
+      "kind": "text",
+      "where": "section.three ol.cats li",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "crayon-and-pixels.1a891883": {
+      "text": "Crayon and pixels",
+      "kind": "text",
+      "where": "section.three ol.cats li",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "tangerine-is-much-lighter-than-cobalt-so-the.0e599858": {
+      "text": "Tangerine is much lighter than cobalt, so the split stays in grey. One side is scribbled, the other is exact. One eye is shut, so it still works in a single colour.",
+      "kind": "text",
+      "where": "section.three ol.cats li",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "under-each-cat-the-real-16px-file-the-same-f.91d66555": {
+      "text": "Under each cat: the real 16px file, the same file four times larger, and the same again without colour.",
+      "kind": "text",
+      "where": "body.cat-body main#main section.three",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "0-see-the-drawings-that-did-not-win-0-1-how.1e304fe6": {
+      "text": "<0>See the drawings that did not win</0><1>How icons are made</1>",
+      "kind": "text",
+      "where": "body.cat-body main#main section.three",
+      "pages": [
+        "half-cat/index.html"
       ]
     },
     "app-icon-design-gallery-100-svg-16px-example.3e4fd0fd": {
@@ -9997,16 +10182,16 @@
         "gallery/index.html"
       ]
     },
-    "iconflow-living-archive-148-identity-directi.ab60d043": {
-      "text": "IconFlow Living Archive — 148 identity directions",
+    "iconflow-living-archive-149-identity-directi.edf34186": {
+      "text": "IconFlow Living Archive — 149 identity directions",
       "kind": "text",
       "where": "html head",
       "pages": [
         "archive/index.html"
       ]
     },
-    "every-identity-direction-iconflow-drew-while.a64bd24e": {
-      "text": "Every identity direction IconFlow drew while searching for its own mark: 148 original SVG studies across 8 rounds, with exact 16px proofs, gated finalists, and the temporary product mark.",
+    "every-identity-direction-iconflow-drew-while.e7147f7f": {
+      "text": "Every identity direction IconFlow drew while searching for its own mark: 149 original SVG studies across 8 rounds, with exact 16px proofs, gated finalists, and the temporary product mark.",
       "kind": "meta:description",
       "where": "html head",
       "pages": [
@@ -10021,8 +10206,8 @@
         "archive/index.html"
       ]
     },
-    "148-original-identity-directions-20-gated-on.e1fc7865": {
-      "text": "148 original identity directions, 20 gated, one former product mark — all drawn, rendered, and compared with the IconFlow method.",
+    "149-original-identity-directions-21-gated-on.10566ab2": {
+      "text": "149 original identity directions, 21 gated, one former product mark — all drawn, rendered, and compared with the IconFlow method.",
       "kind": "meta:og:description",
       "where": "html head",
       "pages": [
@@ -10069,16 +10254,16 @@
         "archive/index.html"
       ]
     },
-    "148-marks-0-one-method-1-2-every-pixel-kept.3e033c62": {
-      "text": "148 marks.<0/>One method.<1/><2>Every pixel kept.</2>",
+    "149-marks-0-one-method-1-2-every-pixel-kept.0b230cad": {
+      "text": "149 marks.<0/>One method.<1/><2>Every pixel kept.</2>",
       "kind": "text",
       "where": "main#main section.archive-hero div.archive-hero-copy",
       "pages": [
         "archive/index.html"
       ]
     },
-    "while-iconflow-looked-for-its-own-logo-it-dr.f0831d4e": {
-      "text": "While IconFlow looked for its own logo it drew 148 original directions across 8 rounds — machines, companions, hidden-brand anatomy, an orchard, a canopy, a cat, and a shelf of animals on one browser tab. Each one was rendered by the same engine, compared at native size, and either passed review or was kept as an honest study. Nothing here is a stock asset; nothing here claims trademark clearance.",
+    "while-iconflow-looked-for-its-own-logo-it-dr.ac046195": {
+      "text": "While IconFlow looked for its own logo it drew 149 original directions across 8 rounds — machines, companions, hidden-brand anatomy, an orchard, a canopy, a cat, and a shelf of animals on one browser tab. Each one was rendered by the same engine, compared at native size, and either passed review or was kept as an honest study. Nothing here is a stock asset; nothing here claims trademark clearance.",
       "kind": "text",
       "where": "main#main section.archive-hero div.archive-hero-copy",
       "pages": [
@@ -10205,8 +10390,8 @@
         "archive/index.html"
       ]
     },
-    "148-shown.a3388ecb": {
-      "text": "148 shown",
+    "149-shown.14196fd3": {
+      "text": "149 shown",
       "kind": "text",
       "where": "body.archive-body main#main section.archive-hero",
       "pages": [
@@ -10229,8 +10414,8 @@
         "archive/index.html"
       ]
     },
-    "148-directions-8-rounds-20-passed-review-or.08c745d9": {
-      "text": "148 directions · 8 rounds · 20 passed review or were promoted, including the former product mark",
+    "149-directions-8-rounds-21-passed-review-or.416f645c": {
+      "text": "149 directions · 8 rounds · 21 passed review or were promoted, including the former product mark",
       "kind": "text",
       "where": "body.archive-body main#main section#finalists",
       "pages": [
@@ -10333,8 +10518,8 @@
         "archive/index.html"
       ]
     },
-    "11-directions.e4fad51a": {
-      "text": "11 directions",
+    "12-directions.6e765376": {
+      "text": "12 directions",
       "kind": "text",
       "where": "main#main div#rounds section.archive-round",
       "pages": [

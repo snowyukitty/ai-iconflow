@@ -341,9 +341,11 @@ def to_template(png: bytes, mode: str = "auto") -> bytes:
     contrast, avoiding the former featureless black-square failure. Supply a
     dedicated tray SVG whenever possible; ``mode='alpha'`` remains available
     for callers that intentionally want the exact legacy alpha silhouette.
+    ``mode='knockout'`` keeps the silhouette and opens the dark ink inside it, so
+    one source gives a coloured icon with dark eyes and a template with open ones.
     """
-    if mode not in {"auto", "alpha", "contrast"}:
-        raise ValueError("template mode must be 'auto', 'alpha', or 'contrast'")
+    if mode not in {"auto", "alpha", "contrast", "knockout"}:
+        raise ValueError("template mode must be 'auto', 'alpha', 'contrast', or 'knockout'")
     im = _open(png)
     _square(im, "template conversion")
     source_alpha = im.getchannel("A")
@@ -357,6 +359,12 @@ def to_template(png: bytes, mode: str = "auto") -> bytes:
                 "could not isolate a semantic tray mark from the full-card icon; "
                 "provide a dedicated tray SVG (tray_svg)"
             )
+    if mode == "knockout":
+        # Gone up to luma 40, whole from 70: ink opens, a deep red or blue body stays.
+        keep = im.convert("L").point(lambda v: max(0, min(255, round((v - 40) * 255 / 30))))
+        alpha = ImageChops.multiply(source_alpha, keep)
+        if _alpha_coverage(alpha) < 0.003:
+            raise ValueError("nothing is left of the tray mark without its dark ink; use 'alpha'")
     out = Image.new("RGBA", im.size, (0, 0, 0, 0))
     out.putalpha(alpha)  # rgb already (0,0,0)
     return _dump(out)
@@ -380,6 +388,16 @@ def pad(png: bytes, factor: float) -> bytes:
     canvas = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     canvas.alpha_composite(art, ((w - inner) // 2, (h - inner) // 2))
     return _dump(canvas)
+
+
+def centre_crop(png: bytes, size: int, out: int) -> bytes:
+    """The middle ``size`` pixels of a square image, drawn at ``out`` pixels."""
+    im = _open(png)
+    _square(im, "cropping")
+    edge = (im.width - size) // 2
+    if size < 1 or edge < 0:
+        raise ValueError("crop must fit inside the image")
+    return _dump(_resize_rgba(im.crop((edge, edge, edge + size, edge + size)), (out, out)))
 
 
 def maskable_asset(png: bytes, bg: str = "#ffffff", padding: float = 0.10) -> bytes:

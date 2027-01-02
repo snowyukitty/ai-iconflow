@@ -2672,7 +2672,7 @@ def build_parser() -> argparse.ArgumentParser:
     init.add_argument("--bg", default="#ffffff", help="flattening/background color")
     init.add_argument("--tray-svg", default="", help="optional semantic foreground SVG for tray output")
     init.add_argument("--tray-template-mode", default="auto",
-                      choices=["auto", "alpha", "contrast"],
+                      choices=["auto", "alpha", "contrast", "knockout"],
                       help="macOS tray template extraction mode")
     init.set_defaults(func=_cmd_init)
 
@@ -2735,7 +2735,7 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--tray-ts", action="store_true", help="also emit trayIcon.ts data-url module")
     b.add_argument("--tray-svg", help="semantic foreground SVG for tray/menu-bar output")
     b.add_argument("--tray-template-mode", default="auto",
-                   choices=["auto", "alpha", "contrast"],
+                   choices=["auto", "alpha", "contrast", "knockout"],
                    help="macOS template extraction mode")
     b.add_argument("--maskable-scale", type=float,
                    help="artwork share of the maskable/adaptive canvas, 0.5-1.0 "
@@ -2765,7 +2765,7 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument("--bg", help="maskable and flattened background color override")
     r.add_argument("--electron-radius", type=float, help="Electron corner radius override")
     r.add_argument("--tray-svg", help="semantic tray/menu-bar SVG override")
-    r.add_argument("--tray-template-mode", choices=["auto", "alpha", "contrast"],
+    r.add_argument("--tray-template-mode", choices=["auto", "alpha", "contrast", "knockout"],
                    help="macOS template extraction override")
     r.add_argument("--color-scheme", choices=["light", "dark"],
                    help="static review sheet SVG color scheme")
@@ -2868,7 +2868,7 @@ def build_parser() -> argparse.ArgumentParser:
                    help="render scheme override (default: the config's, else light)")
     c.add_argument("--tray-svg",
                    help="also audit the macOS template derived from this tray source")
-    c.add_argument("--tray-template-mode", choices=["auto", "alpha", "contrast"],
+    c.add_argument("--tray-template-mode", choices=["auto", "alpha", "contrast", "knockout"],
                    help="extraction mode used by the tray audit (default: the config's, else auto)")
     c.add_argument("--config",
                    help="iconflow.toml: audit with its targets, background, scheme, linked "

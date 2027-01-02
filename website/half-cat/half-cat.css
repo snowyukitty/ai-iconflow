@@ -1,0 +1,41 @@
+/* Half Cat: the product mark as a toy, then the three cats it took. */
+.cat-body { --butter: #fff2c6; --cat-ink: #1a1f4d; --cobalt: #2f5fe8; background: var(--butter); color: var(--cat-ink); }
+.toy { position: relative; height: clamp(600px, 100svh, 940px); overflow: hidden; background: var(--butter); }
+.toy canvas[data-stage] { position: absolute; inset: 0; display: block; width: 100%; height: 100%; touch-action: pan-y; }
+body.cat-body .toy h1 { position: absolute; top: 104px; right: 16px; left: 16px; margin: 0; color: var(--cat-ink); font-size: clamp(2.2rem, 7.4svh, 4.3rem); text-align: center; pointer-events: none; }
+.seam { position: absolute; width: 64px; height: 150px; padding: 0; border: 0; border-radius: 20px; background: none; cursor: ew-resize; touch-action: none; }
+.seam:focus-visible { outline: 4px solid var(--cat-ink); outline-offset: 2px; }
+.shelf { position: absolute; right: 0; bottom: 0; left: 0; border-top: 5px solid var(--cat-ink); background: var(--cobalt); pointer-events: none; }
+.shelf-tabs { display: flex; align-items: end; gap: 8px; padding: 14px max(16px, calc(50vw - 430px)) 0; }
+.shelf-tab { display: flex; min-width: 190px; height: 42px; align-items: center; gap: 10px; padding: 0 20px; border-radius: 14px 14px 0 0; background: #fff9ee; font-weight: 700; white-space: nowrap; }
+.shelf-tab canvas { width: 16px; height: 16px; image-rendering: pixelated; }
+.shelf-tab.is-off { min-width: 0; height: 36px; flex: 0 1 130px; background: #8fb0ff; }
+.shelf-tab.is-off i { width: 16px; height: 16px; border-radius: 5px; background: #5c8cff; }
+.shelf-tab.is-off b { height: 8px; flex: 1; border-radius: 4px; background: #5c8cff; }
+.shelf p { margin: 0; padding: 16px 20px; background: #fff9ee; font-weight: 600; text-align: center; text-wrap: balance; }
+.toy noscript img { position: absolute; top: 220px; left: 50%; width: min(320px, 70vw); height: auto; transform: translateX(-50%); }
+
+.three { padding-block: clamp(64px, 9vw, 120px); }
+.three-intro { max-width: 46rem; }
+.three-intro h2 { margin: 0 0 18px; }
+.three-intro p { margin: 0; font-size: 1.125rem; }
+.cats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 44px); margin: clamp(36px, 5vw, 64px) 0 0; padding: 0; list-style: none; }
+.cats > li { display: flex; flex-direction: column; }
+.cats .large { width: 100%; height: auto; }
+.cats .small { display: flex; align-items: center; gap: 16px; margin: 22px 0 20px; padding: 14px 16px; border-radius: 14px; background: #fff; }
+.cats .small img { image-rendering: pixelated; }
+.cats .small .zoom { width: 64px; height: 64px; }
+.cats .grey { filter: grayscale(1); }
+.cats h3 { margin: 0 0 8px; font-size: 1.25rem; }
+.cats li > p { margin: 0; }
+.cats-key { margin: 28px 0 0; color: #3f4470; font-size: .9375rem; }
+.cat-next { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+
+@media (max-width: 760px) {
+  .toy { height: clamp(540px, 82svh, 700px); }
+  body.cat-body .toy h1 { top: 92px; font-size: clamp(1.9rem, 10vw, 3rem); }
+  .shelf-tab { min-width: 150px; }
+  .shelf-tab.is-off:nth-of-type(n + 3) { display: none; }
+  .cats { grid-template-columns: minmax(0, 1fr); gap: 56px; }
+  .cats .large { max-width: 300px; }
+}

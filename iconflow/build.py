@@ -135,6 +135,20 @@ def maskable_png(cache: PngCache, bg_color: str, *, scale: float | None = None,
     return assemble.maskable_asset(source.png(512), bg_color, padding=(1 - effective) / 2)
 
 
+def apple_touch_png(cache: PngCache, bg_color: str, *, scale: float | None = None,
+                    maskable_cache: PngCache | None = None) -> bytes:
+    """The iOS home-screen tile, which iOS rounds itself.
+
+    A free-standing master fills its canvas, and flattened onto a tile its corners
+    sit where iOS cuts. With a linked maskable source the tile is the middle 86% of
+    that composition, from the same 512px frame: the whole safe circle and a little air.
+    """
+    if maskable_cache is None:
+        return assemble.flatten(cache.png(180), bg_color)
+    whole = maskable_png(cache, bg_color, scale=scale, maskable_cache=maskable_cache)
+    return assemble.centre_crop(whole, 440, 180)
+
+
 def normalize_targets(targets) -> list[str]:
     """Validate and normalize target names while preserving canonical order."""
     requested = [str(t).strip().lower() for t in targets if str(t).strip()]
@@ -499,7 +513,9 @@ def preview_assets(
     if target == "web":
         assemble.opaque_color(bg_color, "background color")
         assets = {
-            "apple-touch-icon.png": assemble.flatten(cache.png(180), bg_color),
+            "apple-touch-icon.png": apple_touch_png(
+                cache, bg_color, scale=maskable_scale, maskable_cache=maskable_cache,
+            ),
             "icon-192.png": cache.png(192),
             "icon-512.png": cache.png(512),
             "icon-512-maskable.png": maskable_png(
@@ -631,8 +647,8 @@ def android_assets(
     ship a featureless disc.
     """
     bg = assemble.opaque_color(bg_color, "background color")
-    if template_mode not in {"auto", "alpha", "contrast"}:
-        raise ValueError("template mode must be 'auto', 'alpha', or 'contrast'")
+    if template_mode not in {"auto", "alpha", "contrast", "knockout"}:
+        raise ValueError("template mode must be 'auto', 'alpha', 'contrast', or 'knockout'")
     source = maskable_cache or cache
     scale = resolve_maskable_scale(maskable_scale, linked=maskable_cache is not None)
     mono_source = monochrome_cache or source

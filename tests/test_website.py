@@ -36,6 +36,7 @@ TRANSLATED_ROUTES = (
     "404.html",
     "getting-started/index.html",
     "how-icons-are-made/index.html",
+    "half-cat/index.html",
     "archive/index.html",
     "gallery/index.html",
 )
@@ -50,6 +51,7 @@ HTML_PAGES = (
     "404.html",
     "getting-started/index.html",
     "how-icons-are-made/index.html",
+    "half-cat/index.html",
     "archive/index.html",
     "gallery/index.html",
     "gallery/social-signals/index.html",
@@ -328,6 +330,11 @@ class WebsiteContractTests(unittest.TestCase):
             "getting-started/getting-started.css",
             "how-icons-are-made/index.html",
             "how-icons-are-made/how-icons-are-made.css",
+            "half-cat/index.html",
+            "half-cat/half-cat.css",
+            "half-cat/toy.js",
+            "half-cat/crayon-0.svg",
+            "half-cat/card-1200x630.png",
             "playground.js",
             "playground.css",
             "archive/index.html",
@@ -1528,7 +1535,7 @@ class InternationalisationContractTests(unittest.TestCase):
                 self.assertIn("iconflow review", guide)
                 self.assertIn("favicon.ico", home)
                 self.assertIn("/assets/proof/icon-16.png", home)
-                # The 148 archive readings stay English until a later phase.
+                # The 149 archive readings stay English until a later phase.
                 self.assertIn('id="expanded-living-petal-haypile"', archive)
                 # The hedge itself is translated; what must survive verbatim is
                 # the command it warns about and the registry it names.

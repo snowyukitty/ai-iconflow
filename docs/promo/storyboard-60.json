@@ -32,49 +32,49 @@
       "slide": "slide-01",
       "source": "brand/master.svg",
       "target": "assets/images/slide-01-master.svg",
-      "sha256": "58d7d169fa7fbfd5834d4436bec9bc3cc6367a8a402a8c3a4860dbf108897b25"
+      "sha256": "6143121d2166de3dd0f0eb152a295cac456b31a7a3c415a2e791631eb0780335"
     },
     {
       "slide": "slide-02",
       "source": "website/assets/proof/icon-16.png",
       "target": "assets/images/slide-02-native-16.png",
-      "sha256": "a5783468065545a3bb8d9fdc210ffa0d2ff52ac611c5c89e31d11064d504b606"
+      "sha256": "81ade21fbf30c27a03e505e41a56baa170871c10869d1efde9f11cd3d3cd121d"
     },
     {
       "slide": "slide-03",
       "source": "brand/master.svg",
       "target": "assets/images/slide-03-master.svg",
-      "sha256": "58d7d169fa7fbfd5834d4436bec9bc3cc6367a8a402a8c3a4860dbf108897b25"
+      "sha256": "6143121d2166de3dd0f0eb152a295cac456b31a7a3c415a2e791631eb0780335"
     },
     {
       "slide": "slide-04",
       "source": "docs/assets/concept-bake.png",
       "target": "assets/images/slide-04-concept-bake.png",
-      "sha256": "e7660b0c468e4aeef0f68cbaf413f59fbd87ba17c658284fa6a458eb3de01cbd"
+      "sha256": "2f91371a3ed6d0fc40a472413261ccc380c00498134c0a69e1e09d586b872632"
     },
     {
       "slide": "slide-05",
       "source": "docs/assets/review-proof.png",
       "target": "assets/images/slide-05-review-proof.png",
-      "sha256": "89defea6580987bfc72d443a9223719336450081be0eb43e3ef80843565080b3"
+      "sha256": "c6963682e5afaca8e6d59955294cf3499568bea08896e4c9129cb8c8e143ec5d"
     },
     {
       "slide": "slide-08",
       "source": "docs/assets/marketing/workflow-1200x630.png",
       "target": "assets/images/slide-08-outputs.png",
-      "sha256": "7aec8ac040912db28f11a5f2403c572fa64feea040d2a1800d6d446ca16d5eec"
+      "sha256": "8a8ec0c0fd6c78d7e1c2c030ad50135e7cdeca65c94f47462c2f77de623c2d70"
     },
     {
       "slide": "slide-09",
       "source": "docs/assets/marketing/many-worlds-1200x630.png",
       "target": "assets/images/slide-09-many-worlds.png",
-      "sha256": "2327ddfb50a8eb4561c88b6efc2db38821af84d05300e4119d7307b8ac551d76"
+      "sha256": "d8a60ed5eb55b006b2f81b7367bb7b20c7691b142c2ebee86ffe3a49c0c1bc8c"
     },
     {
       "slide": "slide-10",
       "source": "docs/assets/marketing/proof-at-16-1200x630.png",
       "target": "assets/images/slide-10-proof-at-16.png",
-      "sha256": "71465be15fc0108de8bdcb8be0e98bdc87d41a5ae8dbd2949aa8b45fd64018b1"
+      "sha256": "9d66ff7b13ba43254574e820d489147b2d84ae80d3d4f4b91b8c8a16f75dd4ca"
     }
   ],
   "slides": [
@@ -154,7 +154,7 @@
       "narration": "",
       "speakerNotes": "A current receipt binds approval to the source.",
       "sourceData": "brand/master-review.json",
-      "sourceSha256": "794847226018197ef6c85d15bb56c94b21b990c4ca8f96089ba24b33f301863b",
+      "sourceSha256": "eeada9c1e80bf6c8f41e476b725fad4c3e30fa6292d0023334eb34ef5e6ffa36",
       "capture": {
         "mode": "same-session-real-terminal",
         "requiredEvent": "passing iconflow ship",

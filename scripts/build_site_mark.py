@@ -33,11 +33,8 @@ BUILD = BRAND / "build"
 SITE = ROOT / "website"
 DEMO = ROOT / "demo"
 PROOF_SIZES = (16, 24, 32, 48, 64, 128, 256)
-COPIES = ("favicon.svg", "favicon.ico", "icon-192.png", "icon-512.png", "icon-512-maskable.png")
+COPIES = ("favicon.svg", "favicon.ico", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-512-maskable.png")
 DEMO_COPIES = ("master.svg", "tray.svg", "maskable.svg")
-#: The mark fills its canvas for 16px weight. iOS rounds the tile itself, so the
-#: home-screen icon is this much of the maskable composition, not the bare mark.
-APPLE_CROP = 0.86
 
 
 def demo_config() -> bytes:
@@ -90,10 +87,6 @@ def copies() -> dict[Path, bytes]:
     files.update({DEMO / name: (BRAND / name).read_bytes() for name in DEMO_COPIES})
     files[DEMO / "iconflow.toml"] = demo_config()
     files[DEMO / "master-review.json"] = (BRAND / "master-review.json").read_bytes()
-    with Image.open(BUILD / "icon-512-maskable.png") as source:
-        edge = round(source.width * (1 - APPLE_CROP) / 2)
-        tile = source.convert("RGB").crop((edge, edge, source.width - edge, source.height - edge))
-        files[SITE / "apple-touch-icon.png"] = png(tile.resize((180, 180), Image.LANCZOS))
     return files
 
 

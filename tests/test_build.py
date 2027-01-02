@@ -178,6 +178,45 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(maskable.size, (512, 512))
         self.assertEqual(maskable.getpixel((0, 0)), (18, 52, 86, 255))
 
+    def test_a_linked_maskable_source_gives_the_home_screen_tile_its_air(self):
+        class Flush:
+            def png(self, size):
+                return png(size, (220, 40, 60, 255))
+
+        class Padded:
+            def png(self, size):
+                from PIL import Image, ImageDraw
+                image = Image.new("RGBA", (size, size), (255, 224, 138, 255))
+                inner = round(size * .2)
+                ImageDraw.Draw(image).rectangle([inner, inner, size - inner - 1, size - inner - 1], fill=(220, 40, 60, 255))
+                out = io.BytesIO()
+                image.save(out, "PNG")
+                return out.getvalue()
+
+        alone = build_module.preview_assets(Flush(), "web", bg_color="#ffe08a")
+        linked = build_module.preview_assets(Flush(), "web", bg_color="#ffe08a", maskable_cache=Padded())
+        before, after = (png_image(files["apple-touch-icon.png"]) for files in (alone, linked))
+        self.assertEqual((before.size, after.size), ((180, 180), (180, 180)))
+        self.assertEqual(before.getpixel((0, 90))[:3], (220, 40, 60))
+        self.assertEqual(after.getpixel((0, 90))[:3], (255, 224, 138))
+        self.assertEqual(after.getpixel((90, 90))[:3], (220, 40, 60))
+        self.assertEqual(alone["icon-192.png"], linked["icon-192.png"])
+
+    def test_knockout_opens_dark_ink_and_keeps_the_silhouette(self):
+        from PIL import Image
+        from iconflow import assemble
+        image = Image.new("RGBA", (32, 32), (47, 95, 232, 255))
+        image.paste((26, 31, 77, 255), (8, 8, 16, 16))
+        image.paste((0, 0, 0, 0), (0, 0, 32, 4))
+        out = io.BytesIO()
+        image.save(out, "PNG")
+        alpha = png_image(assemble.to_template(out.getvalue(), "knockout")).getchannel("A")
+        self.assertEqual([alpha.getpixel(at) for at in ((24, 24), (12, 12), (12, 2))], [255, 0, 0])
+        with self.assertRaisesRegex(ValueError, "without its dark ink"):
+            dark = io.BytesIO()
+            Image.new("RGBA", (16, 16), (20, 20, 30, 255)).save(dark, "PNG")
+            assemble.to_template(dark.getvalue(), "knockout")
+
     def test_tray_uses_explicit_semantic_cache_for_all_outputs_and_ts(self):
         class FullCardCache:
             def png(self, size):

@@ -511,8 +511,8 @@ def compute_plan(master_svg: str | Path, targets=("web",), *,
     assemble.opaque_color(theme_color, "theme color")
     assemble.opaque_color(bg_color, "background color")
     electron_radius = assemble.validate_radius(electron_radius)
-    if tray_template_mode not in {"auto", "alpha", "contrast"}:
-        raise ValueError("tray_template_mode must be 'auto', 'alpha', or 'contrast'")
+    if tray_template_mode not in {"auto", "alpha", "contrast", "knockout"}:
+        raise ValueError("tray_template_mode must be 'auto', 'alpha', 'contrast', or 'knockout'")
     if web_options and web_options.tile_color:
         assemble.opaque_color(web_options.tile_color, "tile color")
     if maskable_scale is not None:

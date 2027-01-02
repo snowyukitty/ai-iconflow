@@ -3,39 +3,39 @@
   "inputs": {
     "brand/build/icon-192.png": {
       "mode": "raw-bytes",
-      "sha256": "74f24dc748935445f0f6ef899b72db72386d2af0ea120278067bc27055cf77ad"
+      "sha256": "4ef420f1b07b74c62b210dec1c5038401aeab7e8a056b81c975191a523694430"
     },
     "brand/build/icons/128x128.png": {
       "mode": "raw-bytes",
-      "sha256": "2c2a28f83726af9f06eee6e64ac80b271eb34592869e13a2ef081550718bd2ce"
+      "sha256": "b97f92d27718dd7bfa6e865ac0d1b45ee590622a8a4d4657605fabe6e263a054"
     },
     "brand/build/tray/tray.png": {
       "mode": "raw-bytes",
-      "sha256": "2c2372b5985ca983480139b204cfffc5e02c58130ffbbf98c14e57d2e68108dc"
+      "sha256": "cdede297a0e413542e3f89091004fe09b767761be1bb7233f3f4623ca21d1c72"
     },
     "brand/master-review.json": {
       "mode": "utf8-lf",
-      "sha256": "794847226018197ef6c85d15bb56c94b21b990c4ca8f96089ba24b33f301863b"
+      "sha256": "eeada9c1e80bf6c8f41e476b725fad4c3e30fa6292d0023334eb34ef5e6ffa36"
     },
     "brand/master.svg": {
       "mode": "utf8-lf",
-      "sha256": "58d7d169fa7fbfd5834d4436bec9bc3cc6367a8a402a8c3a4860dbf108897b25"
+      "sha256": "6143121d2166de3dd0f0eb152a295cac456b31a7a3c415a2e791631eb0780335"
     },
     "scripts/render_marketing_assets.py": {
       "mode": "utf8-lf",
-      "sha256": "953b1bee4338201889ec8c500c558c3432c60e2c5ca1571268457bbca3754983"
+      "sha256": "5b462137311eda9772dad23ef747d28d7411c10d80448af8dc5a7edb8e723638"
     },
     "website/assets/proof/icon-128.png": {
       "mode": "raw-bytes",
-      "sha256": "2c2a28f83726af9f06eee6e64ac80b271eb34592869e13a2ef081550718bd2ce"
+      "sha256": "b97f92d27718dd7bfa6e865ac0d1b45ee590622a8a4d4657605fabe6e263a054"
     },
     "website/assets/proof/icon-16.png": {
       "mode": "raw-bytes",
-      "sha256": "a5783468065545a3bb8d9fdc210ffa0d2ff52ac611c5c89e31d11064d504b606"
+      "sha256": "81ade21fbf30c27a03e505e41a56baa170871c10869d1efde9f11cd3d3cd121d"
     },
     "website/assets/proof/icon-32.png": {
       "mode": "raw-bytes",
-      "sha256": "de44314996bcc44476c5041706a84cc5298bcfead527d83a6045e0fdcdd37cc4"
+      "sha256": "58bc71222a26b83414ea797229cbeedf210d0502db30752e419a56597ef88a00"
     },
     "website/assets/reference/tray-icons/full-card-alpha-template.png": {
       "mode": "raw-bytes",
@@ -101,22 +101,22 @@
   "outputs": {
     "many-worlds-1200x630.png": {
       "height": 630,
-      "sha256": "2327ddfb50a8eb4561c88b6efc2db38821af84d05300e4119d7307b8ac551d76",
+      "sha256": "d8a60ed5eb55b006b2f81b7367bb7b20c7691b142c2ebee86ffe3a49c0c1bc8c",
       "width": 1200
     },
     "proof-at-16-1080x1080.png": {
       "height": 1080,
-      "sha256": "136b729313232084e3cea689d05fccf78e4cf590d76accec0f5649d79b7a380c",
+      "sha256": "30224e4a58400762b06eb547baca649d1c3e80702dfa3c464a3aeb35ccf9a67c",
       "width": 1080
     },
     "proof-at-16-1080x1920.png": {
       "height": 1920,
-      "sha256": "9de9dcf161aee1d6aaeb61e7384d25e0bc09721565927b627af42acfbaa401a2",
+      "sha256": "34193fea574c6264811934151c01be98289b45a734fc63485c98e53bbf9d0400",
       "width": 1080
     },
     "proof-at-16-1200x630.png": {
       "height": 630,
-      "sha256": "71465be15fc0108de8bdcb8be0e98bdc87d41a5ae8dbd2949aa8b45fd64018b1",
+      "sha256": "9d66ff7b13ba43254574e820d489147b2d84ae80d3d4f4b91b8c8a16f75dd4ca",
       "width": 1200
     },
     "tray-template-1200x630.png": {
@@ -126,7 +126,7 @@
     },
     "workflow-1200x630.png": {
       "height": 630,
-      "sha256": "7aec8ac040912db28f11a5f2403c572fa64feea040d2a1800d6d446ca16d5eec",
+      "sha256": "8a8ec0c0fd6c78d7e1c2c030ad50135e7cdeca65c94f47462c2f77de623c2d70",
       "width": 1200
     }
   },

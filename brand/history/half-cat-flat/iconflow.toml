@@ -1,0 +1,57 @@
+# IconFlow project brief and deterministic build contract.
+# Relative paths are resolved from this file.
+schema_version = 1
+
+[project]
+name = "IconFlow"
+master = "master.svg"
+output = "build"
+casebook = "../casebook"
+
+[brief]
+app_intent = "turn app intent and one semantic SVG into a reviewed, platform-ready icon family"
+user_job = "turn app intent into a proven, target-ready icon family"
+essence = "proof"
+personality = ["curious", "warm", "exact", "a little unexpected"]
+
+[design]
+palette = ["tabby orange #F4620B", "stripe rust #BF3F00", "pixel violet #7B4DF0", "deep violet #5527C4", "night #24123F", "ear pink #FF9DB8", "tongue #FF3D77", "milk #FFF3E0"]
+cliches = ["generic flow arrow", "AI sparkles", "robot or brain", "magnifying glass", "stack of export sizes"]
+signature_device = "one cat in two halves: the left is smooth, the right is its own 16px icon drawn cell for cell"
+device_family = "dual-reading"
+device_detail = "cat face split down the middle in two colours; smooth curves on one side, sixteen-cell stairs on the other, one grin and one tongue across the seam"
+concept_lens = "story"
+
+[build]
+targets = ["web", "tauri", "electron", "tray"]
+theme_color = "#191A20"
+background_color = "#24123F"
+electron_radius = 0
+tray_ts = true
+tray_svg = "tray.svg"
+tray_template_mode = "alpha"
+# The mark on a full-bleed night field, for launchers that cut their own shape.
+maskable_svg = "maskable.svg"
+color_scheme = "light"
+optimize_png = true
+
+[brand]
+# Inter Bold 4.001 (SIL OFL 1.1), outlined at -0.02em by `iconflow brand outline`;
+# the font's source and hash are in brand/README.md.
+wordmark = "wordmark.svg"
+tagline = "tagline.svg"   # Inter Medium 4.001, outlined at 0em
+dark = "#191A20"
+light = "#FFF4E8"
+output = "../work/brand-kit"
+
+[neighbours]
+# Generic forms this mark must never be mistaken for.
+avoid = ["@collision"]
+
+[review]
+status = "approved"
+source_sha256 = "7649c2398e07eb19caff548728ddd391680d952edeb834809be44cb51c722b5e"
+contract_sha256 = "97a55c8a34779868459723db361359a2c5965a4e4d26f8429695052fcab831de"
+# Written by scripts/build_site_mark.py --bind from master-review.json.
+scores = {legibility = 5, distinctiveness = 4, balance = 4, color = 4, scalability = 5, craft = 4}
+notes = "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement. The owner chose this direction on 2027-01-02. Weakest axis: distinctiveness in one colour. Not bound to one machine's render plan, because this receipt also ships in the packaged demo."

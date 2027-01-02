@@ -310,7 +310,7 @@ python -m iconflow case stats
 
 ## The proof is visible
 
-IconFlow's own mark is **Half Cat**: one cat in two halves. The left is smooth.
+IconFlow's own mark is **Half Cat**: one cat in two halves. The left is crayon.
 The right is its own 16px icon, drawn cell for cell, and it is the same drawing
 at every size. At 16px the two sides match. Its editable master, linked tray and
 launcher sources, receipt and built files live in [`brand/`](brand/).
@@ -727,7 +727,7 @@ Run `iconflow license` any time for the authoritative summary, or
 GitHub's sidebar shows "Apache-2.0" because that is what the root `LICENSE`
 file says; it is reporting the tool tier. The written methodology stays open but
 carries ShareAlike, so a work reusing that prose must credit IconFlow and stay
-open too. The 148 Living Archive studies and the rest of IconFlow's finished
+open too. The 149 Living Archive studies and the rest of IconFlow's finished
 artwork are published as evidence, not as a free icon pack.
 
 One thing IconFlow deliberately copies out is its **own** identity:

@@ -138,7 +138,7 @@ That protection is unchanged.
 
 ### Tier 3b — the published corpus, `CC-BY-NC-ND-4.0`
 
-The 148 Living Archive studies, the gallery, the showcase, and the worked
+The 149 Living Archive studies, the gallery, the showcase, and the worked
 example families are **finished artwork**, published as evidence of what the
 method produces. They are not stock assets and not a free icon pack: no
 commercial use, no derivatives, attribution required. None of this ships in the

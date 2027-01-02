@@ -528,8 +528,8 @@ def tray_template_warnings(
     the master, and it is a heuristic about a linked variant, so it advises the
     designer instead of gating ``ship``.
     """
-    if template_mode not in {"auto", "alpha", "contrast"}:
-        raise ValueError("template mode must be 'auto', 'alpha', or 'contrast'")
+    if template_mode not in {"auto", "alpha", "contrast", "knockout"}:
+        raise ValueError("template mode must be 'auto', 'alpha', 'contrast', or 'knockout'")
     if text is None:
         text = load_svg(tray_svg)
 

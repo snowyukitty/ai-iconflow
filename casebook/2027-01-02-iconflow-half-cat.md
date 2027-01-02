@@ -32,6 +32,9 @@ orange cat face" (0.90). The two-colour drawing was "a cat face split vertically
 into two colors" (0.92), and both times it was the one the reader would draw from
 memory. They stand in for a test with people and are not one.
 
+This flat orange and violet version was replaced the same day, before it was
+published, by [crayon and pixels](2027-01-02-iconflow-half-cat-crayon.md).
+
 ## What failed first
 - **All orange.** The joke was there from the start, but at 16px it was simply an
   orange cat, among many. Two colours carried the split down to 16px. Real cats
@@ -71,6 +74,6 @@ half-pixel cat mark is not a clearance search.
      flip to `- [x]` after promoting it (see docs/EVOLUTION.md). -->
 - [ ] When a mark contains its own small version, set the small one by hand first and draw the large one to meet it.
 - [ ] A pixel drawing inside a mark uses one cell size. A finer square for a hard detail turns it into decoration.
-- [ ] If the idea is a contrast between two halves, check that the contrast is still there at 16px. Shape alone may vanish; a second colour may carry it.
+- [x] If the idea is a contrast between two halves, check that the contrast is still there at 16px. Shape alone may vanish; a second colour may carry it.
 - [ ] Shapes that meet on one line need an overlap, or a hairline shows at odd scales. Check every linked source after adding it.
 - [ ] Ask the owner which distractor they looked at. A test sheet can find a better idea than the finalists on it.

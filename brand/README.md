@@ -7,25 +7,29 @@ target-ready icon family.
 
 ## The mark: Half Cat
 
-One cat in two halves. The left is smooth. The right is its own 16px icon, drawn
-cell for cell. At 16px the two sides match.
+One cat in two halves. The left is scribbled crayon. The right is its own 16px
+icon, drawn cell for cell. The crayon side winks, at every size.
 
 Drawn on 2027-01-02, after the owner picked this idea over a finished flamingo
-(`history/sixteen/`). It becomes the product mark when the owner publishes it.
+(`history/sixteen/`). The first version was flat orange and violet
+(`history/half-cat-flat/`); the owner asked whether the colours and the two
+drawing styles were different enough, and they were not. It becomes the product
+mark when the owner publishes it.
 
 | Element | Product reading |
 |---|---|
 | One face, two halves | one drawing, every size |
-| Violet half, 16-cell grid | the proof: these are the real pixels |
+| Cobalt half, 16-cell grid | the proof: these are the real pixels |
+| Crayon half | a hand drew it |
 | One grin across the seam | it is still itself |
 
 ## Source files
 
-- `master.svg` is the canonical source. It is a detail ladder: up to 48px it is
-  pixels on both sides; above that the left half gets its curves back. The right
-  half is in every rung and never changes.
-- `tray.svg` is the same outline with the eyes and the grin cut out, for system
-  bars, so the face survives when a menu bar throws the colour away.
+- `master.svg` is the canonical source. It is a detail ladder: up to 48px the
+  left half is flat colour with a pixel face; above that it is crayon. The ink
+  outline and the right half are in every rung and never change.
+- `tray.svg` is the same face in flat colour, for system bars. The `knockout` template
+  opens its ink, so the wink survives when a menu bar throws the colour away.
 - `iconflow.toml` is the complete brief and target build contract.
 - `master-review.json` is the source/target-bound review receipt.
 - `build/` contains deterministic web, Tauri, Electron, and tray outputs.
@@ -60,9 +64,9 @@ the kit's `social/github-social-1280x640.png`, committed as
 `docs/assets/github-social-preview.png`. The website's link-preview image is
 a separate, richer card (`scripts/render_social_preview.py`).
 
-`maskable.svg` is the same drawing on a full-bleed night field, inside the
-safe circle, for Android and PWA launchers. The website's `apple-touch-icon.png`
-is cropped from it, because the bare mark fills its canvas to the edge.
+`maskable.svg` is the same drawing on a full-bleed butter field, inside the
+safe circle, for Android and PWA launchers. `apple-touch-icon.png` is
+cropped from it, because the bare mark fills its canvas to the edge.
 
 `python scripts/build_site_mark.py` copies the built files to the website and to
 the packaged `demo/` family; `--check` reports any copy left behind. The marks
@@ -72,12 +76,13 @@ before this one are in `history/`.
 
 | Token | Value | Role |
 |---|---:|---|
-| Tabby Orange | `#F4620B` | the smooth half |
-| Rust | `#BF3F00` | its stripes |
-| Pixel Violet | `#7B4DF0` | the pixel half |
-| Deep Violet | `#5527C4` | its stripes |
-| Night | `#24123F` | eyes, nose, grin, launcher field |
-| Ear Pink, Tongue, Milk | `#FF9DB8` `#FF3D77` `#FFF3E0` | ears, tongue, muzzle |
+| Tangerine | `#FF8420` | the crayon half; strokes run from `#F26A0C` to `#FFBC7C` |
+| Rust | `#DB5A00` | its stripes |
+| Pixel Cobalt | `#2F5FE8` | the pixel half; light edge `#5C8CFF`, shaded edge `#2650CC` |
+| Deep Cobalt | `#1C3FB5` | its stripes |
+| Ink | `#1A1F4D` | outline, eyes, nose, grin |
+| Butter | `#FFE08A` | launcher field |
+| Ear Pink, Tongue, Milk | `#FF9DB8` `#FF3D6E` `#FFF3E0` | ears, tongue, muzzle |
 | Graphite, Warm Paper | `#191A20` `#FFF4E8` | grounds for the lockups |
 
 Keep the source geometry editable and rebuild outputs rather than hand-editing

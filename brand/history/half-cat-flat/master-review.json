@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "source": "master.svg",
+  "source_sha256": "7649c2398e07eb19caff548728ddd391680d952edeb834809be44cb51c722b5e",
+  "contract_sha256": "97a55c8a34779868459723db361359a2c5965a4e4d26f8429695052fcab831de",
+  "project": "IconFlow",
+  "user_job": "turn app intent into a proven, target-ready icon family",
+  "essence": "proof",
+  "personality": "curious, warm, exact, a little unexpected",
+  "signature_device": "one cat in two halves: the left is smooth, the right is its own 16px icon drawn cell for cell",
+  "cliches": [
+    "generic flow arrow",
+    "AI sparkles",
+    "robot or brain",
+    "magnifying glass",
+    "stack of export sizes"
+  ],
+  "targets": [
+    "web",
+    "tauri",
+    "electron",
+    "tray"
+  ],
+  "build": {
+    "theme_color": "#191A20",
+    "background_color": "#24123F",
+    "electron_radius": 0.0,
+    "tray_template_mode": "alpha",
+    "color_scheme": "light",
+    "tray_source_sha256": "345ed3b7f968b1f1532dfdafcc57d02d42f7798bc225c2151daaf3a6eca7cff8",
+    "maskable_scale": 1.0,
+    "maskable_source_sha256": "d1a86048ce2a821225fa3233f32b07dd9188645bbf3af3781c5c3ca30edee0c9"
+  },
+  "warnings": [],
+  "scores": {
+    "legibility": 5,
+    "distinctiveness": 4,
+    "balance": 4,
+    "color": 4,
+    "scalability": 5,
+    "craft": 4
+  },
+  "notes": "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement. The owner chose this direction on 2027-01-02. Weakest axis: distinctiveness in one colour. Not bound to one machine's render plan, because this receipt also ships in the packaged demo.",
+  "status": "ready",
+  "rationale": {
+    "legibility": "contact sheet, 16px on white, black and grey: ears, two eyes, grin and tongue are whole pixels; an outside blind reader named a split orange and purple cat at 0.92 from the 16px file, before the seam patch, which changes no pixel at 16px",
+    "distinctiveness": "the split face is the idea and it shows at 16px, but a cat head is a common subject and the one-colour silhouette strip shows only a cat; neighbours sheet: two house marks sit inside the radius as blocky outlines and look nothing like it, the other two inside it are this mark and its own first drawing",
+    "balance": "targets sheet: the face sits level across the seam; the mark is wider than tall, so it leaves one empty row at the bottom of the favicon",
+    "color": "two mid tones hold on white, black and grey; on the night launcher field orange is 5.4:1 and violet 3.4:1; orange on a yellow page is only 2.4:1",
+    "scalability": "ladder sheet: the violet half is the same drawing at every size and the orange half keeps the same face; the joke is present at 16px and explained at 64px",
+    "craft": "nose, tongue and forehead stripe meet at the seam, and the hairline that showed there at odd scales is closed; the smooth lip is heavier than the line it answers"
+  },
+  "reviewer": {
+    "kind": "agent",
+    "name": "Claude Code (agent, also the designer)",
+    "declared_at": "2027-01-02T04:06:54+00:00"
+  },
+  "toolchain": {
+    "iconflow": "0.11.0",
+    "chromium": "161.0.8219.4",
+    "pillow": "13.0.0"
+  },
+  "artifacts": {
+    "contact_sheet_sha256": "89defea6580987bfc72d443a9223719336450081be0eb43e3ef80843565080b3",
+    "ladder_sha256": "6ced40b2c2701d86132fa85be6d7a6dd435c83ae9084b8fa9a71516e43be816d",
+    "neighbours_sha256": "fe09bb22db98139447a96b42e45f9065047ddd3932bf76e09c22e13f882d80e7",
+    "targets_sha256": "d4210adf15237521d9c67f90b2759b3534f9a3bf60176393104cf6a7f78a96af"
+  },
+  "review_surface": {
+    "kind": "headless-evidence",
+    "interactive_lab": false,
+    "findings_sha256": "052bddddde5d15fdf92b2258910b3fe716a6a2dea6c16c8ef2e60095a958bdb6",
+    "audited_plan": true,
+    "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
+  }
+}

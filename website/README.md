@@ -159,7 +159,7 @@ draft (completeness, placeholders, runtime tokens) without writing anything.
 
 The route table controls alternate links, the menu, `sitemap.xml` and
 the generated revalidation rules in `_headers`. Keep mark names, commands,
-file names, hashes, scores and the 148 archive readings intact. Localize
+file names, hashes, scores and the 149 archive readings intact. Localize
 the gallery's subject names, short descriptions, controls and dialogs.
 A search can match the local subject or the English name. Keep the
 additional collections, tools and reference pages at their English URLs.

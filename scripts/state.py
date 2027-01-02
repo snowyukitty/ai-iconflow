@@ -171,7 +171,7 @@ def check_generators() -> list[Check]:
     def archive():
         module = load_script("build_archive")
         code = module.verify()
-        return code == 0, ("148 directions, catalog and page agree"
+        return code == 0, ("149 directions, catalog and page agree"
                            if code == 0 else "run python scripts/build_archive.py")
 
     def reference():

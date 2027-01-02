@@ -3,8 +3,8 @@
  "title": "IconFlow living archive",
  "note": "Identity-exploration directions authored with IconFlow. 'gated' passed the complete draft-local target gate; 'study' directions were drawn, rendered, and compared but not promoted. None of this is a claim of trademark clearance.",
  "counts": {
-  "directions": 148,
-  "gated": 20,
+  "directions": 149,
+  "gated": 21,
   "rounds": 8
  },
  "rounds": [
@@ -54,7 +54,7 @@
    "id": "one-tab",
    "label": "One browser tab",
    "lede": "The sitting that found Half Cat. Ten animals and a stick of candy each tried to live on a 16px tab, most of them with one loose pixel for company.",
-   "count": 11
+   "count": 12
   }
  ],
  "entries": [
@@ -2004,6 +2004,26 @@
    "scores": null,
    "svg": "/assets/archive/one-tab/first-half-cat.svg",
    "proof16": "/assets/archive/one-tab/first-half-cat-16.png"
+  },
+  {
+   "id": "one-tab-flat-half-cat",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "flat-half-cat",
+   "name": "Flat Half Cat",
+   "story": "Orange and violet, both halves painted flat, both eyes open. It passed review; then the owner asked if the two sides were different enough. Crayon was the answer.",
+   "status": "gated",
+   "scores": [
+    5,
+    4,
+    4,
+    4,
+    5,
+    4
+   ],
+   "svg": "/assets/archive/one-tab/flat-half-cat.svg",
+   "proof16": "/assets/archive/one-tab/flat-half-cat-16.png"
   },
   {
    "id": "one-tab-off-the-desk",

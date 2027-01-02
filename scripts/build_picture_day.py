@@ -24,6 +24,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from iconflow.ladder import reduce_svg  # noqa: E402
+from scripts.build_half_cat import scribble  # noqa: E402
 from scripts.site_chrome import write_text  # noqa: E402
 
 SITE = ROOT / "website"
@@ -99,11 +100,11 @@ def entries() -> dict[str, dict]:
 
 
 
-#: The cat sits up for the picture. Same rule as the mark: smooth on the left,
+#: The cat sits up for the picture, one eye shut. Same rule as the mark: crayon on the left,
 #: whole 64-unit cells on the right, one drawing across the seam at x = 512.
 BODY = "M524 940H262C196 1010 132 1110 120 1236C84 1262 58 1306 58 1360C58 1424 84 1472 130 1472H524Z"
 BODY_CELLS = ("ddddo...", "ooooo...", "mooooo..", "mmoooooo", "mmooddoo", "mooooooo", "ooooooo.", "oodoodo.")
-INK, ORANGE, RUST, VIOLET, DEEP, MILK = "#1B1C22", "#F4620B", "#BF3F00", "#7B4DF0", "#5527C4", "#FFF3E0"
+INK, CREAM, RUST, COBALT, SHADE, DEEP, MILK = "#1A1F4D", "#FFBC7C", "#DB5A00", "#2F5FE8", "#2650CC", "#1C3FB5", "#FFF3E0"
 
 
 def cells(letters: str, rows: tuple[str, ...] = BODY_CELLS, top: int = 15) -> str:
@@ -117,20 +118,27 @@ def cells(letters: str, rows: tuple[str, ...] = BODY_CELLS, top: int = 15) -> st
 def photographer() -> str:
     """The brand mark as a cast member: a body to sit on, and the cast's dark outline."""
     source = reduce_svg(BRAND.read_text(encoding="utf-8"), "mark")
-    smooth = re.search(r'id="iconflow-smooth"[^>]* d="([^"]+)"', source)
-    pixels = re.search(r'id="iconflow-pixels".*?<path fill="#7B4DF0" d="([^"]+)"', source, flags=re.S)
+    outline = re.search(r'id="iconflow-outline"[^>]* d="([^"]+)"', source)
+    pixels = re.search(r'id="iconflow-pixels".*?<path fill="#2F5FE8" d="([^"]+)"', source, flags=re.S)
     face = re.search(r'</desc>(.*)</svg>', source, flags=re.S)
-    if not (smooth and pixels and face and 'd="M524 192' in source):
+    if not (outline and pixels and face and 'd="M524 192' in source):
         raise ValueError("brand/master.svg changed shape: redraw the photographer")
-    rim = "".join(f'<path d="{shape}"/>' for shape in (smooth[1], pixels[1], BODY, cells("omd")))
+    rim = "".join(f'<path d="{shape}"/>' for shape in (outline[1], pixels[1], BODY, cells("omd")))
+    fur = (scribble(301, 30, "#FF9A3D", 30, (40, 540), (940, 1480), 300, 2.1)
+           + scribble(302, 40, "#FF8420", 24, (40, 540), (940, 1480), 240, 2.0)
+           + scribble(303, 14, "#F2690A", 17, (40, 540), (1000, 1480), 190, 1.9))
+    collar = scribble(304, 9, RUST, 22, (350, 500), (965, 1005), 120, .25)
+    bib = scribble(305, 13, "#FFFAF0", 20, (420, 520), (1110, 1330), 120, 1.9)
+    edges = tuple("".join("s" if ch == "o" and (x == 7 or row[x + 1] == ".") else ch for x, ch in enumerate(row))
+                  for row in BODY_CELLS)
     body = (
-        f'<path fill="{ORANGE}" d="{BODY}"/>'
-        f'<path fill="{RUST}" d="M512 960C430 960 340 940 262 890V948C340 1000 430 1024 512 1024Z"/>'
-        f'<path fill="{MILK}" d="M512 1088C440 1088 392 1140 396 1216C400 1296 450 1344 512 1344Z"/>'
-        f'<path fill="none" stroke="{RUST}" stroke-width="26" stroke-linecap="round" '
-        'd="M352 1414V1456M160 1414V1456M170 1226Q200 1248 246 1246"/>'
-        f'<path fill="{VIOLET}" d="{cells("omd")}"/><path fill="{DEEP}" d="{cells("d")}"/>'
-        f'<path fill="{MILK}" d="{cells("m")}M500 1088h24v256h-24z"/>')
+        f'<clipPath id="coat"><path d="{BODY}"/></clipPath>'
+        f'<g clip-path="url(#coat)"><path fill="{CREAM}" d="{BODY}"/>{fur}{collar}'
+        f'<path fill="{MILK}" d="M524 1088C440 1088 392 1140 396 1216C400 1296 450 1344 524 1344Z"/>{bib}'
+        f'<path fill="none" stroke="{INK}" stroke-width="52" d="{BODY[:-1]}"/></g>'
+        f'<path fill="none" stroke="{INK}" stroke-width="24" stroke-linecap="round" d="M352 1414V1456M160 1414V1456"/>'
+        f'<path fill="{COBALT}" d="{cells("omd")}"/><path fill="{SHADE}" d="{cells("s", edges)}"/>'
+        f'<path fill="{DEEP}" d="{cells("d")}"/><path fill="{MILK}" d="{cells("m")}"/>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="1064" height="1512" viewBox="-20 -20 1064 1512">\n'
             f'  <g fill="{INK}" stroke="{INK}" stroke-width="40" stroke-linejoin="round">{rim}</g>\n'
             f'  <g>{body}</g>\n  <g>{face[1].rstrip()}\n  </g>\n</svg>\n')

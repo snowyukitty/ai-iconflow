@@ -91,7 +91,7 @@ opens the product. They are not customers and the copy must not suggest it.
 ## Where it comes from
 
 The photographer is IconFlow's own mark with a body drawn by the same rule,
-smooth on the left and whole cells on the right. It and the four gallery vectors appear at very
+crayon on the left and whole cells on the right. It and the four gallery vectors appear at very
 different sizes, then meet on one strip of film. The proof files come from
 the same two collections. `scripts/build_picture_day.py` records their
 hashes. `docs/promo/picture-day/backdrop.html` paints the paper. The tear,

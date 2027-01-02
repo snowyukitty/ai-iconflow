@@ -337,8 +337,8 @@ def load_config(path: str | Path = CONFIG_FILENAME) -> IconFlowConfig:
     if not 0.0 <= radius <= 0.5:
         raise ConfigError("build.electron_radius must be between 0 and 0.5")
     tray_template_mode = _string(build, "tray_template_mode", "auto").lower()
-    if tray_template_mode not in ("auto", "alpha", "contrast"):
-        raise ConfigError("build.tray_template_mode must be 'auto', 'alpha', or 'contrast'")
+    if tray_template_mode not in ("auto", "alpha", "contrast", "knockout"):
+        raise ConfigError("build.tray_template_mode must be 'auto', 'alpha', 'contrast', or 'knockout'")
     ios_variants = _string(build, "ios_variants", "auto").lower()
     if ios_variants not in ("auto", "system"):
         raise ConfigError("build.ios_variants must be 'auto' or 'system'")
@@ -704,8 +704,8 @@ def review_build_contract(
         radius = assemble.validate_radius(electron_radius)
     except ValueError as exc:
         raise ConfigError(str(exc)) from exc
-    if tray_template_mode not in {"auto", "alpha", "contrast"}:
-        raise ConfigError("tray template mode must be 'auto', 'alpha', or 'contrast'")
+    if tray_template_mode not in {"auto", "alpha", "contrast", "knockout"}:
+        raise ConfigError("tray template mode must be 'auto', 'alpha', 'contrast', or 'knockout'")
     if color_scheme not in {"light", "dark"}:
         raise ConfigError("color scheme must be 'light' or 'dark'")
     for label, digest in (

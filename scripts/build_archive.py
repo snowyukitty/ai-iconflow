@@ -70,6 +70,7 @@ PROMOTED = {
     "organic-neko/taildraft-pounce": {"status": "promoted", "scores": [4, 5, 4, 5, 4, 4],
                                       "name": "Tailwind Chomp", "note": "Promoted locally from the organic-neko round."},
     "one-tab/sixteen": {"status": "gated", "scores": [4, 4, 4, 4, 4, 4], "note": ""},
+    "one-tab/flat-half-cat": {"status": "gated", "scores": [5, 4, 4, 4, 5, 4], "note": ""},
     "expanded-living/petal-haypile": {"status": "former", "scores": [4, 5, 4, 5, 4, 4],
                                       "source": ROOT / "brand" / "history" / "petal-haypile" / "master.svg",
                                       "note": "IconFlow's previous product mark, from 2026-08-14: a low-eared pika returns to its hay store carrying three oversized petals. It still sits for the darkroom on the homepage."},
@@ -79,6 +80,7 @@ PROMOTED = {
 ONE_TAB = {
     "sixteen": ("Sixteen", "A flamingo stands on one small block and bends to look at it: inside is its own 16px icon. It held the place until the cat arrived."),
     "first-half-cat": ("First Half Cat", "Smooth on the left, its own pixels on the right, and orange all over. The joke was already here; two colours let it reach 16px."),
+    "flat-half-cat": ("Flat Half Cat", "Orange and violet, both halves painted flat, both eyes open. It passed review; then the owner asked if the two sides were different enough. Crayon was the answer."),
     "off-the-desk": ("Off the Desk", "A cat looks you in the eye and pushes one blue pixel off the edge. The funniest drawing of the sitting; too many small parts for a tab."),
     "fits-the-square": ("Fits the Square", "A cat is a liquid, so it pours itself into a blue square. Clear at every size, and it would suit any product at all."),
     "tail-dot": ("Tail Dot", "Seen from behind, a striped tail stands up as the letter i and a loose pixel makes the dot."),
@@ -557,7 +559,7 @@ def archive_page(catalog: dict) -> str:
         <h2 data-dialog-name></h2>
         <p data-dialog-story></p>
         <p class="dialog-meta"><span data-dialog-status></span> <span data-dialog-scores data-label-axes="(legibility / distinctiveness / balance / color / scalability / craft)"></span></p>
-        <p class="dialog-native"><img data-dialog-proof src="/assets/proof/icon-16.png?v=half-cat" width="16" height="16" alt="">exact 16px · <a data-dialog-source href="/assets/iconflow-mark.svg">download the SVG</a></p>
+        <p class="dialog-native"><img data-dialog-proof src="/assets/proof/icon-16.png?v=crayon" width="16" height="16" alt="">exact 16px · <a data-dialog-source href="/assets/iconflow-mark.svg">download the SVG</a></p>
       </div>
     </div>
   </dialog>

@@ -23,7 +23,7 @@ Produces, in the out dir:
 |---|---|---|
 | `favicon.svg` | vector | primary favicon, modern browsers, scales + dark-mode |
 | `favicon.ico` | 16, 32, 48 | legacy fallback (multi-size, PNG-packed) |
-| `apple-touch-icon.png` | 180 | iOS home screen (flattened onto bg — never transparent) |
+| `apple-touch-icon.png` | 180 | iOS home screen, never transparent: the middle of a linked `maskable_svg`, or the master flattened onto bg |
 | `icon-192.png` | 192 | PWA manifest, home screen |
 | `icon-512.png` | 512 | PWA manifest, splash |
 | `icon-512-maskable.png` | 512 | Android adaptive (the maskable composition below on a solid bg; the exact bytes audited by `check`) |
@@ -218,7 +218,9 @@ Without `--tray-svg`, `--tray-template-mode auto` preserves the alpha of a
 sparse mark or attempts to isolate a contrasting mark from a full card. It
 fails clearly when separation is unreliable instead of shipping a featureless
 black square. `alpha` and `contrast` are explicit modes for callers that know
-their source semantics. Verify the exact Windows and macOS outputs in the
+their source semantics. `knockout` is for a face: draw the tray source in flat
+colour with dark ink eyes, and the template keeps the silhouette and opens the
+ink. Cutting the eyes out of the source instead turns them white on a light bar. Verify the exact Windows and macOS outputs in the
 target-aware Review Lab on both light and dark bars.
 
 Audit the two reductions before you trust them. The colour asset and the macOS

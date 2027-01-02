@@ -9,7 +9,6 @@ the plate; a different mark still fails.
 """
 import io
 import os
-import re
 import unittest
 from pathlib import Path
 
@@ -161,17 +160,17 @@ class SamePictureTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("ICONFLOW_BROWSER_TESTS") == "1", "needs Chromium")
 class OwnMarkTests(unittest.TestCase):
-    def test_iconflows_launcher_source_is_its_mark_and_needs_both_eyes(self):
+    def test_iconflows_launcher_source_is_its_mark_and_needs_its_open_eye(self):
         from iconflow import ladder
         from iconflow.rasterize import Rasterizer
 
         brand = Path(__file__).resolve().parents[1] / "brand"
         master = (brand / "master.svg").read_text(encoding="utf-8")
         linked = (brand / "maskable.svg").read_text(encoding="utf-8")
-        blind = re.sub(r'<(ellipse cx="256"|circle cx="2(30|84)")[^>]*/>', "", linked)
+        blind = linked.replace("M768 448h64v64h-64zM704 512h128v64h-128zM704 576h128v64h-128z", "")
         self.assertNotEqual(blind, linked)
         with Rasterizer() as rasterizer:
-            whole, same, other = (rasterizer.render(ladder.reduce_svg(svg, "plate"), SIZE, bg="#24123F")
+            whole, same, other = (rasterizer.render(ladder.reduce_svg(svg, "plate"), SIZE, bg="#FFE08A")
                                   for svg in (master, linked, blind))
         self.assertTrue(qa._same_picture(whole, same))
         self.assertFalse(qa._same_picture(whole, other))

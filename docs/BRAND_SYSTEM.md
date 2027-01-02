@@ -6,7 +6,7 @@
 # IconFlow brand system
 
 > **Product mark:** `brand/master.svg`, `brand/tray.svg` and `brand/maskable.svg`
-> draw **Half Cat**, smooth on the left and its own 16px icon on the right. Petal Haypile,
+> draw **Half Cat**, crayon on the left and its own 16px icon on the right. Petal Haypile,
 > the mark before it, is frozen in `brand/history/petal-haypile/`, and the
 > website darkroom still bends it. The Flow Gate material below remains historical
 > design rationale and a controlled technique specimen.
@@ -33,26 +33,31 @@ One face with a straight seam down the middle, at x = 512.
 
 | Part | Product reading |
 |---|---|
-| Smooth orange half | the editable drawing |
-| Violet half, whole 64-unit cells | the 16px icon, one cell per pixel |
-| Nose, tongue and forehead stripe meet at the seam | one animal, not two |
-| Two colours | the split still shows at 16px, where both halves are pixels |
+| Crayon half, tangerine, with an ink outline | the editable drawing |
+| Cobalt half, whole 64-unit cells | the 16px icon, one cell per pixel |
+| Nose, muzzle and tongue meet at the seam | one animal, not two |
+| Two colours, far apart in lightness | the split shows at 16px and in greyscale |
+| A wink on the crayon side | the halves still differ in one colour |
 
 Source anatomy in `brand/master.svg`, a detail ladder (`docs/DETAIL_LADDER.md`):
 
 ```text
-iconflow-smooth   every size: the left outline
-  glyph group     to 48px: the other half's face, mirrored
-  mark group      from 49px: the smooth face
-  plate group     from 257px: a second glint and three whisker dots
+iconflow-outline  every size: the ink shape of the left half
+  glyph group     to 48px: flat tangerine, a pixel face with one eye shut
+  iconflow-crayon from 49px: the scribble, clipped inside the ink
+  iconflow-wink   from 49px: the closed eye, then the smile and muzzle
 iconflow-pixels   every size, unchanged
-  mark group      from 49px: closes the nose, muzzle and tongue over the seam
 ```
 
 `tests/test_brand_mark.py` holds the rule: the right half of every shipped size
-is the right half of the 16px icon, colour for colour. `tray.svg` cuts the eyes
-and the grin out. `maskable.svg` puts the mark on a night field for launchers,
-the one field where both colours pass 3:1.
+is the right half of the 16px icon, colour for colour. `tray.svg` keeps the
+wink, the eye and the grin in ink; the one-colour template opens them. `maskable.svg` puts the mark on a butter field for
+launchers, where the ink outline and the cobalt both stand clear.
+
+The outline is a filled shape under a smaller one. A stroke that is thinner than
+one pixel at 16px is spread over two by the browser, and left a grey row above
+the head. It thins towards the seam, so on a dark tab, where ink cannot be seen,
+both halves are still one height.
 
 ## Historical mark anatomy: Flow Gate
 
@@ -89,10 +94,11 @@ case evidence remains in `casebook/2026-07-13-iconflow-brand.md`.
 | Graphite | `#191A20` | primary field, text on light surfaces |
 | Signal Coral | `#FF5A4F` | proof gate, active selection, primary action |
 | Warm Paper | `#FFF4E8` | master rail, light proof surfaces |
-| Tabby Orange, Rust | `#F4620B` `#BF3F00` | the smooth half and its stripes |
-| Pixel Violet, Deep Violet | `#7B4DF0` `#5527C4` | the pixel half and its stripes |
-| Night | `#24123F` | eyes, nose and grin; launcher and home-screen field |
-| Ear Pink, Tongue, Milk | `#FF9DB8` `#FF3D77` `#FFF3E0` | ears, tongue, muzzle |
+| Tangerine, Rust | `#FF8420` `#DB5A00` | the crayon half and its stripes |
+| Pixel Cobalt, Deep Cobalt | `#2F5FE8` `#1C3FB5` | the pixel half and its stripes |
+| Ink | `#1A1F4D` | outline, eyes, nose and grin |
+| Butter | `#FFE08A` | launcher and home-screen field |
+| Ear Pink, Tongue, Milk | `#FF9DB8` `#FF3D6E` `#FFF3E0` | ears, tongue, muzzle |
 | Lagoon, Petal Gold, Petal Violet | `#59C7C1` `#F2B84B` `#845EC2` | the pika and its petals, in illustrations |
 
 QA colors (`pass`, `warning`, `failure`) are semantic interface states, not

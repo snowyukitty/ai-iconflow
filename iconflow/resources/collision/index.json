@@ -2038,6 +2038,20 @@
    }
   },
   {
+   "id": "house/archive/one-tab/flat-half-cat",
+   "set": "house",
+   "title": "IconFlow — Half Cat",
+   "source": "website/assets/archive/one-tab/flat-half-cat.svg",
+   "source_sha256": "d1b7c38084dd47d9dc180dac85b3b8071601785dd7dd2abe79862fbdf5efe862",
+   "field": {
+    "grid": "0df3000000000gg00gge10000000ggg01gggc000000gggg04ggggfggggggggg04gggggggggggggg06gggggggggggggggcgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggdggggggggggggggg6ggggggggggggggg0cgggggggggggggg01aggggggggggg000003aeggggggg0000000000000000000",
+    "components": 1,
+    "holes": 0,
+    "coverage": 0.7483,
+    "aspect": 1.067
+   }
+  },
+  {
    "id": "house/archive/one-tab/folded-to-fit",
    "set": "house",
    "title": "Folded to Fit",
@@ -2630,7 +2644,7 @@
    "set": "house",
    "title": "IconFlow — Half Cat",
    "source": "brand/master.svg",
-   "source_sha256": "7649c2398e07eb19caff548728ddd391680d952edeb834809be44cb51c722b5e",
+   "source_sha256": "3918b69f1031a4f4bcd07154780d6e7884df2319dde5aa65f9123b8700ffaa43",
    "field": {
     "grid": "0df3000000000gg00gge10000000ggg01gggc000000gggg04ggggfggggggggg04gggggggggggggg06gggggggggggggggcgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggdggggggggggggggg6ggggggggggggggg0cgggggggggggggg01aggggggggggg000003aeggggggg0000000000000000000",
     "components": 1,
@@ -10120,7 +10134,7 @@
    "set": "house",
    "title": "IconFlow — Half Cat",
    "source": "website/assets/iconflow-mark.svg",
-   "source_sha256": "f1c2585afeb063d3c6f2464955252588a5eee72bb001de5e7f8c56bf5a84fe9a",
+   "source_sha256": "9397c2a99310a0d55f44539d3372941dee48d945618eeb0e6c3a20bf07c047fc",
    "field": {
     "grid": "0df3000000000gg00gge10000000ggg01gggc000000gggg04ggggfggggggggg04gggggggggggggg06gggggggggggggggcgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggdggggggggggggggg6ggggggggggggggg0cgggggggggggggg01aggggggggggg000003aeggggggg0000000000000000000",
     "components": 1,

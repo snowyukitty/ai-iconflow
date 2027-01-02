@@ -1099,3 +1099,26 @@ character (L10).
 lost the snow and gained a response to a keypress. The
 [planning site](../casebook/2026-06-19-tgs-planning-site.md) likewise got
 its folded map from the task of finding a route.
+
+## L71 — A contrast needs to survive without its colour
+When a mark is two things side by side, make them differ three ways: in
+lightness, in the hand that drew them, and in one shape. Then look at the pair
+in grey and in one colour. Two strong hues of the same lightness merge.
+*Evidence:* IconFlow's own mark passed every gate in
+[orange and violet](../casebook/2027-01-02-iconflow-half-cat.md) and lost its
+split in grey. The owner asked whether the colours were the best choice;
+[crayon and pixels](../casebook/2027-01-02-iconflow-half-cat-crayon.md) replaced it.
+
+## L72 — Draw a hairline contour as two filled shapes
+A stroke thinner than one output pixel is spread over two and turns grey. Fill
+the outer contour with ink, then lay a slightly smaller body on top. Both edges
+can sit on the grid, and the colour behind never shows outside the line.
+*Evidence:* the crayon Half Cat had a grey row above its head at 16px until its
+outline stopped being a stroke.
+
+## L73 — A tray face is ink, and only the template opens it
+Eyes cut out of a coloured tray icon take the colour of the bar: dark on a dark
+bar, white on a light one. Draw them in ink and use `tray_template_mode =
+"knockout"`, which keeps the silhouette and opens the ink.
+*Evidence:* an outside reviewer refused the crayon Half Cat for white eyes on a
+light bar. *Mechanized:* `assemble.to_template`, `tests/test_build.py`.

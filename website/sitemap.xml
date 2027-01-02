@@ -166,6 +166,61 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://ai-iconflow.com/half-cat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-iconflow.com/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ai-iconflow.com/ja/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ai-iconflow.com/zh-hant/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ai-iconflow.com/es/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ai-iconflow.com/fr/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-iconflow.com/half-cat/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ai-iconflow.com/ja/half-cat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-iconflow.com/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ai-iconflow.com/ja/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ai-iconflow.com/zh-hant/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ai-iconflow.com/es/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ai-iconflow.com/fr/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-iconflow.com/half-cat/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ai-iconflow.com/zh-hant/half-cat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-iconflow.com/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ai-iconflow.com/ja/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ai-iconflow.com/zh-hant/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ai-iconflow.com/es/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ai-iconflow.com/fr/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-iconflow.com/half-cat/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ai-iconflow.com/es/half-cat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-iconflow.com/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ai-iconflow.com/ja/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ai-iconflow.com/zh-hant/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ai-iconflow.com/es/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ai-iconflow.com/fr/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-iconflow.com/half-cat/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://ai-iconflow.com/fr/half-cat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-iconflow.com/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ai-iconflow.com/ja/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://ai-iconflow.com/zh-hant/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ai-iconflow.com/es/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ai-iconflow.com/fr/half-cat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-iconflow.com/half-cat/"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://ai-iconflow.com/gallery/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://ai-iconflow.com/gallery/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://ai-iconflow.com/ja/gallery/"/>

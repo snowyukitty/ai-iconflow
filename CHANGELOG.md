@@ -6,15 +6,24 @@ first published release remains under `Unreleased`.
 
 ## Unreleased
 
-- IconFlow has a new mark of its own. Half Cat is smooth on the left and its own
-  16px icon on the right, drawn cell for cell. `iconflow demo` now carries this
+- IconFlow has a new mark of its own. Half Cat is crayon on the left and its own
+  16px icon on the right, drawn cell for cell, and the crayon side winks. `iconflow demo` now carries this
   family. On the homepage the cat sits on the camera and jumps into the photo.
   The earlier pika stays in `brand/history/` and the archive.
-- The Living Archive has an eighth round: eleven drawings from the search for
+- The Living Archive has an eighth round: twelve drawings from the search for
   this mark, among them a flamingo, a cat that pushes a pixel off a desk and a
-  giraffe folded into a square. There are 148 studies now.
+  giraffe folded into a square. There are 149 studies now.
+- A new page, `/half-cat/`, makes the mark a toy. Drag the crayon across the face
+  and it turns from pixels to crayon. Mind the nose: the cat sneezes its pixels
+  off, in the browser tab too, and one of them is always late coming home.
 - `brand build` draws a laddered master from the one rung each size calls for.
   Lockups, tiles and social cards used to paint every rung on top of each other.
+- `apple-touch-icon.png` is cropped from the linked `maskable_svg` when there is
+  one. A free-standing mark that fills its canvas used to be flattened edge to
+  edge, and iOS cut its corners. Projects without a linked source get the same
+  bytes as before; with one, review again before you ship.
+- New tray template mode `knockout`: one source gives a coloured icon with dark
+  eyes and a menu-bar template with open ones.
 - `check`, `review` and `ship` no longer report `maskable-drift` for an exact
   copy of a free-standing mark drawn in two mid tones. The old reading split the
   picture by light and dark and lost the outline. A linked source now also passes

@@ -58,14 +58,26 @@ class PixelHalfTests(unittest.TestCase):
         for size in (16, 32, 48, 64, 128, 256):
             self.assertEqual(right_half((PROOF / f"icon-{size}.png").read_bytes()), cells, size)
 
-    def test_both_halves_match_at_16px(self):
-        """Left of the seam the face is the same cells, apart from the light and the soft edge."""
+    def test_the_crayon_side_winks_at_16px(self):
+        """Left of the seam: the same ears, nose and grin, and one eye shut."""
         image = Image.open(PROOF / "icon-16.png").convert("RGB")
-        face = {"#24123F", "#FFF3E0", "#FF3D77", "#FF9DB8"}
+        left = {(x, y): "#%02X%02X%02X" % image.getpixel((x, y)) for x in range(SEAM) for y in range(16)}
+        face = {"#1A1F4D", "#FFF3E0", "#FF3D6E", "#FF9DB8"}
+        eye = {(x, y) for x in range(2, 6) for y in range(7, 10)}
         for (x, y), colour in drawn_cells().items():
-            if colour in face and (15 - x, y) != (3, 7):
-                self.assertEqual("#%02X%02X%02X" % image.getpixel((15 - x, y)), colour, (x, y))
-        self.assertEqual(image.getpixel((3, 7)), (255, 255, 255))
+            if colour in face and (15 - x, y) not in eye:
+                self.assertEqual(left[15 - x, y], colour, (x, y))
+        self.assertEqual({cell for cell in eye if left[cell] == "#1A1F4D"}, {(3, 7), (4, 7), (2, 8), (5, 8)})
+
+    def test_the_halves_stay_apart_without_colour(self):
+        """Orange and violet merged in grey. The body tones now stay far apart."""
+        grey = Image.open(PROOF / "icon-16.png").convert("RGB").convert("L")
+        self.assertGreater(grey.getpixel((5, 6)) - grey.getpixel((10, 6)), 55)
+
+    def test_the_toy_and_the_photographer_use_this_drawing(self):
+        from scripts import build_half_cat
+        for path, text in build_half_cat.files().items():
+            self.assertEqual(path.read_text(encoding="utf-8"), text, path.name)
 
     @unittest.skipUnless(os.environ.get("ICONFLOW_BROWSER_TESTS") == "1", "needs Chromium")
     def test_a_fresh_render_agrees(self):

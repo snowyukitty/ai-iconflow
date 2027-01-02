@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "7649c2398e07eb19caff548728ddd391680d952edeb834809be44cb51c722b5e",
-  "contract_sha256": "97a55c8a34779868459723db361359a2c5965a4e4d26f8429695052fcab831de",
+  "source_sha256": "3918b69f1031a4f4bcd07154780d6e7884df2319dde5aa65f9123b8700ffaa43",
+  "contract_sha256": "e4426930feb3e6d08079d01a5441e24c1cc0561356091e457c9ef459920b38ac",
   "project": "IconFlow",
   "user_job": "turn app intent into a proven, target-ready icon family",
   "essence": "proof",
   "personality": "curious, warm, exact, a little unexpected",
-  "signature_device": "one cat in two halves: the left is smooth, the right is its own 16px icon drawn cell for cell",
+  "signature_device": "one cat in two halves: the left is crayon and winks, the right is its own 16px icon drawn cell for cell",
   "cliches": [
     "generic flow arrow",
     "AI sparkles",
@@ -23,13 +23,13 @@
   ],
   "build": {
     "theme_color": "#191A20",
-    "background_color": "#24123F",
+    "background_color": "#FFE08A",
     "electron_radius": 0.0,
-    "tray_template_mode": "alpha",
+    "tray_template_mode": "knockout",
     "color_scheme": "light",
-    "tray_source_sha256": "345ed3b7f968b1f1532dfdafcc57d02d42f7798bc225c2151daaf3a6eca7cff8",
+    "tray_source_sha256": "83876bfc33514ad49045bbc0b16da0d1ac4fd22369e92cedf33b12b7231beb75",
     "maskable_scale": 1.0,
-    "maskable_source_sha256": "d1a86048ce2a821225fa3233f32b07dd9188645bbf3af3781c5c3ca30edee0c9"
+    "maskable_source_sha256": "313e0d7ef783e7de4d9afb84f954a33a305ba54e9160b0cb6f88f3fc1d96a7ba"
   },
   "warnings": [],
   "scores": {
@@ -37,23 +37,23 @@
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 5,
-    "craft": 4
+    "scalability": 4,
+    "craft": 5
   },
-  "notes": "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement. The owner chose this direction on 2027-01-02. Weakest axis: distinctiveness in one colour. Not bound to one machine's render plan, because this receipt also ships in the packaged demo.",
+  "notes": "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement. An outside reviewer refused the previous drawing for a clipped home-screen icon and white tray eyes; both are fixed here. The owner chose crayon against pixels, tangerine against cobalt, on 2027-01-02. Weakest axis: distinctiveness of the outline alone.",
   "status": "ready",
   "rationale": {
-    "legibility": "contact sheet, 16px on white, black and grey: ears, two eyes, grin and tongue are whole pixels; an outside blind reader named a split orange and purple cat at 0.92 from the 16px file, before the seam patch, which changes no pixel at 16px",
-    "distinctiveness": "the split face is the idea and it shows at 16px, but a cat head is a common subject and the one-colour silhouette strip shows only a cat; neighbours sheet: two house marks sit inside the radius as blocky outlines and look nothing like it, the other two inside it are this mark and its own first drawing",
-    "balance": "targets sheet: the face sits level across the seam; the mark is wider than tall, so it leaves one empty row at the bottom of the favicon",
-    "color": "two mid tones hold on white, black and grey; on the night launcher field orange is 5.4:1 and violet 3.4:1; orange on a yellow page is only 2.4:1",
-    "scalability": "ladder sheet: the violet half is the same drawing at every size and the orange half keeps the same face; the joke is present at 16px and explained at 64px",
-    "craft": "nose, tongue and forehead stripe meet at the seam, and the hairline that showed there at odd scales is closed; the smooth lip is heavier than the line it answers"
+    "legibility": "contact sheet, 16 and 32px zoom: a cat, one eye shut, tongue out, on white and near-black; the face is whole cells, so nothing blurs",
+    "distinctiveness": "half scribbled crayon, half pixels is a joke of its own, and the wink keeps the halves apart in the one-colour tray; the bare outline is still a cat's head like many others",
+    "balance": "face fills the square and the seam is centred; the crown is now one height on both sides of it; the pixel half still reaches further right than the soft cheek does left",
+    "color": "targets sheet: tangerine and cobalt split clearly by lightness on white, black, grey and butter; on near-black the ink outline cannot be seen and the soft half looks slightly smaller",
+    "scalability": "ladder sheet: pose, outline, wink and grin hold at every size; the crayon arrives between 48 and 64px, a visible change of material, now close in brightness",
+    "craft": "outer edge lands on the pixel grid, no stray row above the head, no orange fringe; the home-screen tile has air on all sides and the tray face is dark ink on light and dark bars"
   },
   "reviewer": {
     "kind": "agent",
-    "name": "Claude Code (agent, also the designer)",
-    "declared_at": "2027-01-02T04:06:54+00:00"
+    "name": "Claude (designer of this mark)",
+    "declared_at": "2027-01-02T05:29:18+00:00"
   },
   "toolchain": {
     "iconflow": "0.11.0",
@@ -61,15 +61,15 @@
     "pillow": "13.0.0"
   },
   "artifacts": {
-    "contact_sheet_sha256": "89defea6580987bfc72d443a9223719336450081be0eb43e3ef80843565080b3",
-    "ladder_sha256": "6ced40b2c2701d86132fa85be6d7a6dd435c83ae9084b8fa9a71516e43be816d",
-    "neighbours_sha256": "fe09bb22db98139447a96b42e45f9065047ddd3932bf76e09c22e13f882d80e7",
-    "targets_sha256": "d4210adf15237521d9c67f90b2759b3534f9a3bf60176393104cf6a7f78a96af"
+    "contact_sheet_sha256": "c6963682e5afaca8e6d59955294cf3499568bea08896e4c9129cb8c8e143ec5d",
+    "ladder_sha256": "2db936f96d9669435dc0a4e20470a625e5e5c3034a62a8582b7e1e0cacbd3335",
+    "neighbours_sha256": "af3d977ffe6eb86faca1916fb0d00b18e13bf67c1dab74721f0d6667c80186e8",
+    "targets_sha256": "c5513165cd179575f6672e04daedc4d6f9596655ba4f16ed5e2b4578707f3601"
   },
   "review_surface": {
     "kind": "headless-evidence",
     "interactive_lab": false,
-    "findings_sha256": "052bddddde5d15fdf92b2258910b3fe716a6a2dea6c16c8ef2e60095a958bdb6",
+    "findings_sha256": "4d0337478de2a7cb9e2347b5f2796692d72e9b80f7d585eae26d22005550cd12",
     "audited_plan": true,
     "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
   }

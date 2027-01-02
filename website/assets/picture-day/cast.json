@@ -40,11 +40,11 @@
     },
     "iconflow-half-cat": {
       "source": "/assets/iconflow-mark.svg",
-      "source_sha256": "f1c2585afeb063d3c6f2464955252588a5eee72bb001de5e7f8c56bf5a84fe9a",
+      "source_sha256": "9397c2a99310a0d55f44539d3372941dee48d945618eeb0e6c3a20bf07c047fc",
       "proof16": "/assets/proof/icon-16.png",
-      "proof16_sha256": "a5783468065545a3bb8d9fdc210ffa0d2ff52ac611c5c89e31d11064d504b606",
+      "proof16_sha256": "81ade21fbf30c27a03e505e41a56baa170871c10869d1efde9f11cd3d3cd121d",
       "sprite": "/assets/picture-day/photographer.svg",
-      "sprite_sha256": "27896ca86a61fee841573a2362991dffe78b5a9dbfa98db50af4a7f605a36152"
+      "sprite_sha256": "96866b1a6632c6743cd904daa07950109e9ef5462d41f6efd45f68a291aee32d"
     }
   }
 }

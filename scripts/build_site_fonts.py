@@ -40,7 +40,9 @@ class Headings(HTMLParser):
             self.depth += 1
         elif tag in ("h1", "h2", "strong") or "shutter" in (attrs.get("class") or "").split():
             self.depth = 1
-        self.text.append(attrs.get("data-label-again") or "")
+        # Words a script puts into a heading later need the same face.
+        later = "data-label-" if tag in ("h1", "h2") else "data-label-again"
+        self.text += [value or "" for name, value in attrs.items() if name.startswith(later)]
 
     def handle_endtag(self, tag):
         self.depth = max(0, self.depth - 1)

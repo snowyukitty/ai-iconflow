@@ -27,6 +27,9 @@
 /how-icons-are-made/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
+/half-cat/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
 /reference/icon-sizes/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -34,6 +37,9 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /
+  Cache-Control: public, max-age=0, must-revalidate
+
+/half-cat/
   Cache-Control: public, max-age=0, must-revalidate
 
 /gallery/
@@ -88,6 +94,12 @@
 /ja/how-icons-are-made/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
+/ja/half-cat/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ja/half-cat/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ja/gallery/
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -119,6 +131,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /zh-hant/how-icons-are-made/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/zh-hant/half-cat/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/zh-hant/half-cat/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
 /zh-hant/gallery/
@@ -154,6 +172,12 @@
 /es/how-icons-are-made/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
+/es/half-cat/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/es/half-cat/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
 /es/gallery/
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -185,6 +209,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /fr/how-icons-are-made/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/half-cat/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/fr/half-cat/index.html
   Cache-Control: public, max-age=0, must-revalidate
 
 /fr/gallery/

@@ -20,14 +20,15 @@ DESTINATIONS = (
 )
 
 
-# Choose a closing proof for the topic of each page. The archive and emote
-# pages use the existing product proof, keeping their licence notes unambiguous.
+# Choose a closing proof for the topic of each page. The archive, emote
+# and Half Cat pages use the existing product proof, keeping their licence notes unambiguous.
 PROOFS = {
     "/": "whale-breach",
     "/getting-started/": "corgi-bound",
     "/how-icons-are-made/": "printmaking-brayer",
     "/gallery/": "folding-ruler",
     "/archive/": None,
+    "/half-cat/": None,
     "/404.html": "forest-familiar",
     "/forge/": "block-plane",
     "/xray/": "dragonfly-side",
