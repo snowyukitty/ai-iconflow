@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://ai-iconflow.com/half-cat/">
+  <img src="website/half-cat/media/half-cat-loop.svg" width="260" height="260" alt="Half Cat, IconFlow's mark. Crayon on the left, its own 16px icon on the right. It sneezes its pixels off and winks when the last one is home.">
+</a>
+
 # IconFlow
 
 **Still itself at 16 pixels.**<br>
@@ -11,6 +15,7 @@ and builds the favicon, PWA, Tauri, Electron, Android, iOS and tray files after 
   <img src="docs/assets/marketing/picture-day-1200x630.png" width="1200" alt="A whale bursts through the paper during IconFlow's class photo. Still itself at 16 pixels.">
 </a>
 
+[Meet the cat](https://ai-iconflow.com/half-cat/): drag its crayon, or find a hundred icons inside its pixels.<br>
 [Take the photo](https://ai-iconflow.com/). Pick a frame to try the icon in your tab or save its 16px PNG.
 
 [![PyPI](https://img.shields.io/pypi/v/iconflow?logo=pypi&logoColor=white&label=PyPI)](https://pypi.org/project/iconflow/)

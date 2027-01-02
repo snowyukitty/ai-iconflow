@@ -32,6 +32,10 @@ The shut eye makes the halves differ in one colour too. The owner chose it:
 The mark also became a toy. On its page the crayon is a handle on the seam. Drag
 it over the nose and the pixels sneeze off; one always comes home late.
 
+The owner made it the product mark the same day and asked for a larger version and
+a moving one. The print puts a whole gallery icon in every pixel of the cat. The
+loop explains the wink: it is what the cat does when its last pixel is home.
+
 The scores are the designer's own reading of the evidence sheets.
 
 ## What failed first
@@ -68,4 +72,7 @@ The bare outline is still a cat's head like many others.
 - [x] Draw a tray face in ink on a coloured body and let the template open it. Cut-out eyes take the colour of the bar.
 - [ ] A mark that fills its canvas needs a launcher drawing, and the home-screen tile should come from it.
 - [ ] If a mark has a seam, a hinge or a lid, try making that part the handle of a toy. Playing with it shows which part people think is alive.
+- [x] A moving mark rests on the exact still mark, and the motion explains something the still one already shows.
+- [x] A much larger version needs something only that size can hold. Sharper edges alone are not a reason to look closer.
+- [ ] Clips and edges that share one line show what lies under them at odd scales. Show one clip at a time, or stop the lower shape short.
 - [ ] Words a script writes into a heading need the heading's font. Check the labels as well as the page.

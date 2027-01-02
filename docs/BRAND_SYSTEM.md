@@ -59,6 +59,20 @@ one pixel at 16px is spread over two by the browser, and left a grey row above
 the head. It thins towards the seam, so on a dark tab, where ink cannot be seen,
 both halves are still one height.
 
+### Past 512 pixels
+
+The ladder ends where an icon ends. Above it there are two editions of the same
+drawing, and each gives the larger size something to do.
+
+- **The print.** At 4096px one cell is 192px wide, room for a whole 16px icon.
+  The pixel half has 98 cells. The white of the eye holds the cat; the other 97
+  and three late pixels hold the gallery's hundred. The crayon follows the mark's
+  own strokes, laid as wax on paper.
+- **The loop.** The wink is the end of a story: the cat sneezes its pixels off and
+  winks when the last one is home. The loop rests on the mark, pixel for pixel.
+
+`tests/test_half_cat_page.py` holds both to `brand/master.svg` and the gallery.
+
 ## Historical mark anatomy: Flow Gate
 
 The mark is one controlled transformation:

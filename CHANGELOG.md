@@ -16,6 +16,11 @@ first published release remains under `Unreleased`.
 - A new page, `/half-cat/`, makes the mark a toy. Drag the crayon across the face
   and it turns from pixels to crayon. Mind the nose: the cat sneezes its pixels
   off, in the browser tab too, and one of them is always late coming home.
+- The same page has a print of the cat at 4096 pixels. One of its pixels is wide
+  enough there for a whole 16px icon, so each holds one: the gallery's hundred,
+  and the cat in its own eye. Move the glass to meet them.
+- Half Cat also moves. One 50 KB SVG without a script shows why it winks, and GIF,
+  WebP and MP4 copies are made from that file.
 - `brand build` draws a laddered master from the one rung each size calls for.
   Lockups, tiles and social cards used to paint every rung on top of each other.
 - `apple-touch-icon.png` is cropped from the linked `maskable_svg` when there is

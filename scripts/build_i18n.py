@@ -791,7 +791,7 @@ def sync_page(route: str, document: str) -> str:
             data = (SITE / name).read_text(encoding="utf-8").encode("utf-8")
             return f'src="/{name}?v={hashlib.sha256(data).hexdigest()[:12]}"'
 
-        text = re.sub(r'src="/(app\.js|archive\.js|how-icons-are-made/starters\.js|picture-day\.js|half-cat/toy\.js)\?v=\w+"',
+        text = re.sub(r'src="/(app\.js|archive\.js|how-icons-are-made/starters\.js|picture-day\.js|half-cat/toy\.js|half-cat/look\.js)\?v=\w+"',
                       version_script, text)
         if page.changefreq:
             text = replace_between(text, MARK_ALTERNATES, "\n" + alternates_block(route) + "\n  ")

@@ -1122,3 +1122,19 @@ bar, white on a light one. Draw them in ink and use `tray_template_mode =
 "knockout"`, which keeps the silhouette and opens the ink.
 *Evidence:* an outside reviewer refused the crayon Half Cat for white eyes on a
 light bar. *Mechanized:* `assemble.to_template`, `tests/test_build.py`.
+
+## L74 — A moving mark rests on the still one
+Start and end the loop on the exact mark, and let the motion explain something
+the still mark already shows. Draw it once as an SVG and film that file for the
+other formats, so a correction reaches all of them. With reduced motion it is
+simply the mark.
+*Evidence:* the [Half Cat](../casebook/2027-01-02-iconflow-half-cat-crayon.md) loop
+ends when the last pixel lands and the cat winks. A test compares its resting
+frame with the master, pixel by pixel.
+
+## L75 — Give a larger size something only it can hold
+More pixels make edges sharper and nothing else. Ask what the extra room is for.
+Keep the far view the same: the addition should disappear into the mark's own
+colours until someone comes close.
+*Evidence:* at 4096px one pixel of Half Cat is wide enough for a whole 16px icon,
+so each holds one in the cell's own colour. From across the room it is the mark.

@@ -272,3 +272,10 @@
 
 /media/film/*.vtt
   Content-Type: text/vtt; charset=utf-8
+
+# Half Cat's print and loop. The SVG carries its own styles and nothing else.
+/half-cat/media/*
+  Cache-Control: public, max-age=86400
+/half-cat/media/*.svg
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; style-src 'sha256-TP5s7SOLRjVwqWSudOlllMolGhdz0+u+vyJZdWE8q3E='

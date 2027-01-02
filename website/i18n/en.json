@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 1305,
+  "count": 1318,
   "strings": {
     "iconflow-free-app-icon-and-favicon-toolkit-o.2f4787a6": {
       "text": "IconFlow: free app icon and favicon toolkit, one SVG to every size",
@@ -5065,6 +5065,110 @@
       "text": "How much of the cat is crayon. Press Enter to make it sneeze.",
       "kind": "attr:aria-label",
       "where": "body.cat-body main#main section.toy",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "a-hundred-icons-live-in-this-cat.cc717888": {
+      "text": "A hundred icons live in this cat.",
+      "kind": "text",
+      "where": "main#main section.print div.print-words",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "at-4096-pixels-one-pixel-of-the-cat-is-wide.c86f7b84": {
+      "text": "At 4096 pixels, one pixel of the cat is wide enough to hold a whole 16px icon. So every one of them does. They are the hundred from our gallery, and three were late for the photo.",
+      "kind": "text",
+      "where": "main#main section.print div.print-words",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "move-the-glass-over-the-blue-half-one-of-the.9f82c5fd": {
+      "text": "Move the glass over the blue half. One of the hundred and one is the cat itself. Look where the light is.",
+      "kind": "text",
+      "where": "main#main section.print div.print-words",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "met-n-of-101.9da2ea5d": {
+      "text": "Met {n} of 101",
+      "kind": "attr:data-label-tally",
+      "where": "section.print div.print-words p.print-found",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "save-the-4096px-print.fc2aea83": {
+      "text": "Save the 4096px print",
+      "kind": "text",
+      "where": "main#main section.print div.print-words",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "the-half-cat-as-a-large-print-waxy-crayon-on.9b58cdba": {
+      "text": "The Half Cat as a large print: waxy crayon on paper on the left, and on the right blue pixels that each hold a tiny icon. Three pixels float away.",
+      "kind": "attr:alt",
+      "where": "main#main section.print div.glass-sheet",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "magnifying-glass-use-the-arrow-keys-to-step.ed8de8e1": {
+      "text": "Magnifying glass. Use the arrow keys to step from icon to icon.",
+      "kind": "attr:aria-label",
+      "where": "main#main section.print div.glass-sheet",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "pause.781961bc": {
+      "text": "Pause",
+      "kind": "attr:aria-label",
+      "where": "body.cat-body main#main section.loop",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "play.5d12bd53": {
+      "text": "Play",
+      "kind": "attr:data-label-play",
+      "where": "body.cat-body main#main section.loop",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "why-it-winks.a0627578": {
+      "text": "Why it winks.",
+      "kind": "text",
+      "where": "main#main section.loop div",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "its-nose-tickles-it-sneezes-and-everybody-fl.90424e25": {
+      "text": "Its nose tickles, it sneezes, and everybody flies off. They come home one column at a time. The cat keeps an eye on the last one. When it lands, the cat winks, and that is the mark.",
+      "kind": "text",
+      "where": "main#main section.loop div",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "the-moving-picture-is-one-50-kb-svg-without.d12817dd": {
+      "text": "The moving picture is one 50 KB SVG without a script. It rests if your device asks for less motion.",
+      "kind": "text",
+      "where": "main#main section.loop div",
+      "pages": [
+        "half-cat/index.html"
+      ]
+    },
+    "share-it-put-it-on-your-wall-or-in-your-chat.b9518d22": {
+      "text": "Share it, put it on your wall or in your chat. The cat is <0>IconFlow’s own mark</0>, so please do not make it yours.",
+      "kind": "text",
+      "where": "main#main section.loop div",
       "pages": [
         "half-cat/index.html"
       ]

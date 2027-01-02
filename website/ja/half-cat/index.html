@@ -31,7 +31,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/styles.css?v=20270102a">
-  <link rel="stylesheet" href="/half-cat/half-cat.css?v=20270102a">
+  <link rel="stylesheet" href="/half-cat/half-cat.css?v=20270102b">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,6 +50,7 @@
 </script>
   <script src="/app.js?v=43299e9da0c2" defer></script>
   <script src="/half-cat/toy.js?v=1e6adac1dba2" defer></script>
+  <script src="/half-cat/look.js?v=fcbf829eaf67" defer></script>
 </head>
 <body class="cat-body">
   <a class="skip-link" href="#main">本文へスキップ</a>
@@ -74,6 +75,37 @@
       <p>クレヨンを動かす、鼻をつつく、ピクセルを指でなでる。タブのほうもお見逃しなく。</p>
     </div>
     <button class="seam" type="button" data-seam role="slider" aria-label="猫のどこまでがクレヨンか。Enter キーでくしゃみをします。" aria-valuemin="0" aria-valuemax="16" aria-valuenow="16"></button>
+  </section>
+
+  <section class="print section-shell" aria-labelledby="print-title">
+    <div class="print-words">
+      <h2 id="print-title">この猫には、100 個のアイコンが住んでいます。</h2>
+      <p>4096 ピクセルまで大きくすると、猫の 1 ピクセルに 16px のアイコンがまるごと入ります。だから全部に入れました。ギャラリーの 100 個です。そのうち 3 個は、撮影に遅刻しました。</p>
+      <p>虫めがねを青い半分の上で動かしてみてください。101 個のうちひとつは、この猫自身です。光っているところを探して。</p>
+      <p class="print-found" aria-live="polite"><a href="/ja/gallery/" data-found hidden translate="no"></a> <span data-tally data-label-tally="101 個中 {n} 個と対面"></span></p>
+      <p class="cat-next"><a class="button button-ink" href="/half-cat/media/print-4096.webp" download="iconflow-half-cat-4096.webp">4096px 版を保存</a></p>
+    </div>
+    <div class="glass-sheet" data-sheet>
+      <img src="/half-cat/media/print-1536.webp" width="1536" height="1536" alt="大判の Half Cat。左は紙に塗ったクレヨン、右は小さなアイコンが 1 つずつ入った青いピクセル。3 つのピクセルが離れて漂っている。" loading="lazy" decoding="async">
+      <button class="glass" type="button" data-glass aria-label="虫めがね。矢印キーで隣のアイコンへ移動します。" hidden><canvas width="520" height="520"></canvas></button>
+    </div>
+  </section>
+
+  <section class="loop section-shell" aria-labelledby="loop-title">
+    <button class="loop-stage" type="button" data-loop aria-label="一時停止" data-label-play="再生" data-label-pause="一時停止"><img src="/half-cat/media/half-cat-loop.svg#still" width="800" height="800" alt="" loading="lazy"><span aria-hidden="true"></span></button>
+    <div>
+      <h2 id="loop-title">ウインクの理由。</h2>
+      <p>鼻がむずむずして、くしゃみ。みんな飛んでいきます。1 列ずつ帰ってきて、猫は最後のひとつを目で追います。それが着地した瞬間にウインク。その顔がマークです。</p>
+      <p>この動く絵は 50 KB の SVG ひとつで、スクリプトはありません。端末で動きを減らす設定にしていれば、止まったままです。</p>
+      <ul class="loop-files" translate="no">
+        <li><a href="/half-cat/media/half-cat-loop.svg" download>SVG</a></li>
+        <li><a href="/half-cat/media/half-cat-loop.gif" download>GIF</a></li>
+        <li><a href="/half-cat/media/half-cat-loop.webp" download>WebP</a></li>
+        <li><a href="/half-cat/media/half-cat-loop.mp4" download>MP4</a></li>
+        <li><a href="/half-cat/media/half-cat-128.gif" download>GIF 128px</a></li>
+      </ul>
+      <p class="loop-terms">シェアしても、壁紙にしても、チャットで使ってもかまいません。この猫は <a href="https://github.com/snowyukitty/ai-iconflow/blob/main/TRADEMARKS.md">IconFlow のマーク</a>なので、ご自分のマークにはしないでください。</p>
+    </div>
   </section>
 
   <section class="three section-shell" aria-labelledby="three-title">

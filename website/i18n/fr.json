@@ -1305,6 +1305,19 @@
     "not-found-iconflow.49ab9da0": "Page introuvable — IconFlow",
     "absent-on-picture-day.268a2f50": "Elle a raté la photo.",
     "404-this-page-is-not-in-the-photo-everybody.df692e93": "404. Cette page manque à la photo de classe. Tout le monde vous attend à l’accueil.",
-    "back-to-iconflow.ea864577": "Retour à IconFlow →"
+    "back-to-iconflow.ea864577": "Retour à IconFlow →",
+    "a-hundred-icons-live-in-this-cat.cc717888": "Cent icônes vivent dans ce chat.",
+    "at-4096-pixels-one-pixel-of-the-cat-is-wide.c86f7b84": "À 4096 pixels, un seul pixel du chat est assez large pour contenir une icône de 16px entière. Alors chacun en contient une. Ce sont les cent de notre galerie, et trois sont arrivées en retard pour la photo.",
+    "move-the-glass-over-the-blue-half-one-of-the.9f82c5fd": "Passez la loupe sur la moitié bleue. L’une des cent une est le chat lui-même. Cherchez du côté de la lumière.",
+    "met-n-of-101.9da2ea5d": "{n} rencontrées sur 101",
+    "save-the-4096px-print.fc2aea83": "Enregistrer le tirage en 4096px",
+    "the-half-cat-as-a-large-print-waxy-crayon-on.9b58cdba": "Half Cat en grand format : à gauche, de la cire sur papier ; à droite, des pixels bleus qui contiennent chacun une petite icône. Trois pixels s’envolent.",
+    "magnifying-glass-use-the-arrow-keys-to-step.ed8de8e1": "Loupe. Utilisez les flèches du clavier pour passer d’une icône à l’autre.",
+    "pause.781961bc": "Mettre en pause",
+    "play.5d12bd53": "Lire",
+    "why-it-winks.a0627578": "Pourquoi il fait un clin d’œil.",
+    "its-nose-tickles-it-sneezes-and-everybody-fl.90424e25": "Son nez le chatouille, il éternue, et tout le monde s’envole. Ils rentrent colonne par colonne, et le chat ne quitte pas le dernier des yeux. Quand il se pose, le chat fait un clin d’œil : ce moment, c’est l’emblème.",
+    "share-it-put-it-on-your-wall-or-in-your-chat.b9518d22": "Partagez-le, mettez-le en fond d’écran ou dans vos discussions. Ce chat est <0>l’emblème d’IconFlow</0>, merci de ne pas en faire le vôtre.",
+    "the-moving-picture-is-one-50-kb-svg-without.d12817dd": "L’image animée est un seul SVG de 50 Ko, sans script. Elle reste immobile si votre appareil demande moins d’animations."
   }
 }

@@ -570,7 +570,11 @@ class WebsiteContractTests(unittest.TestCase):
         # securitypolicyviolation for them under script-src 'self' and their
         # text stays readable from the DOM, so pinning their hashes bought
         # nothing and broke the CSP every time their URLs changed.
-        self.assertNotIn("'sha256-", headers)
+        # One file has a hash: Half Cat's loop, an SVG with its own <style>. Its
+        # rule allows that style and no script; test_half_cat_page keeps it current.
+        loop = re.search(r"/half-cat/media/\*\.svg\n.*?Content-Security-Policy: ([^\n]+)", headers, re.S)
+        self.assertRegex(loop[1], r"^default-src 'none'; style-src 'sha256-[A-Za-z0-9+/=]+'$")
+        self.assertNotIn("'sha256-", headers.replace(loop[1], ""))
         self.assertNotIn("'nonce-", headers)
 
         inline = re.compile(r"<script(?![^>]*\bsrc=)([^>]*)>", re.I)

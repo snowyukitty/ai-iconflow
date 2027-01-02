@@ -31,7 +31,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="stylesheet" href="/styles.css?v=20270102a">
-  <link rel="stylesheet" href="/half-cat/half-cat.css?v=20270102a">
+  <link rel="stylesheet" href="/half-cat/half-cat.css?v=20270102b">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,6 +50,7 @@
 </script>
   <script src="/app.js?v=43299e9da0c2" defer></script>
   <script src="/half-cat/toy.js?v=1e6adac1dba2" defer></script>
+  <script src="/half-cat/look.js?v=fcbf829eaf67" defer></script>
 </head>
 <body class="cat-body">
   <a class="skip-link" href="#main">跳至內容</a>
@@ -74,6 +75,37 @@
       <p>拖動蠟筆、點點鼻子，或用手指撥過像素。也別忘了看看分頁。</p>
     </div>
     <button class="seam" type="button" data-seam role="slider" aria-label="這隻貓有多少是蠟筆畫的。按 Enter 讓牠打噴嚏。" aria-valuemin="0" aria-valuemax="16" aria-valuenow="16"></button>
+  </section>
+
+  <section class="print section-shell" aria-labelledby="print-title">
+    <div class="print-words">
+      <h2 id="print-title">這隻貓身上住著一百個圖示。</h2>
+      <p>放大到 4096 像素時，貓的一顆像素寬得能裝下一整個 16px 圖示，所以每一顆都裝了。它們就是圖庫裡的那一百個，其中三個拍照遲到了。</p>
+      <p>把放大鏡移到藍色那半邊。一百零一個當中，有一個是貓自己。往發亮的地方找。</p>
+      <p class="print-found" aria-live="polite"><a href="/zh-hant/gallery/" data-found hidden translate="no"></a> <span data-tally data-label-tally="見過 {n} / 101 個"></span></p>
+      <p class="cat-next"><a class="button button-ink" href="/half-cat/media/print-4096.webp" download="iconflow-half-cat-4096.webp">儲存 4096px 大圖</a></p>
+    </div>
+    <div class="glass-sheet" data-sheet>
+      <img src="/half-cat/media/print-1536.webp" width="1536" height="1536" alt="大幅的半貓：左邊是紙上的蠟筆，右邊的藍色像素每一顆都裝著一個小圖示。三顆像素飄在外面。" loading="lazy" decoding="async">
+      <button class="glass" type="button" data-glass aria-label="放大鏡。用方向鍵逐一移動到旁邊的圖示。" hidden><canvas width="520" height="520"></canvas></button>
+    </div>
+  </section>
+
+  <section class="loop section-shell" aria-labelledby="loop-title">
+    <button class="loop-stage" type="button" data-loop aria-label="暫停" data-label-play="播放" data-label-pause="暫停"><img src="/half-cat/media/half-cat-loop.svg#still" width="800" height="800" alt="" loading="lazy"><span aria-hidden="true"></span></button>
+    <div>
+      <h2 id="loop-title">牠為什麼眨眼。</h2>
+      <p>鼻子一癢，打個噴嚏，大家全飛了出去，再一欄一欄回家。貓盯著最後那一顆，等它落回原位，就眨了眼。那一刻就是這個標誌。</p>
+      <p>這張會動的圖是一個 50 KB 的 SVG，沒有用到程式碼。如果你的裝置設定為減少動態，它會靜靜待著。</p>
+      <ul class="loop-files" translate="no">
+        <li><a href="/half-cat/media/half-cat-loop.svg" download>SVG</a></li>
+        <li><a href="/half-cat/media/half-cat-loop.gif" download>GIF</a></li>
+        <li><a href="/half-cat/media/half-cat-loop.webp" download>WebP</a></li>
+        <li><a href="/half-cat/media/half-cat-loop.mp4" download>MP4</a></li>
+        <li><a href="/half-cat/media/half-cat-128.gif" download>GIF 128px</a></li>
+      </ul>
+      <p class="loop-terms">歡迎分享、當桌布、貼進聊天室。這隻貓是 <a href="https://github.com/snowyukitty/ai-iconflow/blob/main/TRADEMARKS.md">IconFlow 自己的標誌</a>，請別拿去當你的標誌。</p>
+    </div>
   </section>
 
   <section class="three section-shell" aria-labelledby="three-title">

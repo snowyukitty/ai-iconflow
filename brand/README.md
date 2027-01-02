@@ -13,8 +13,8 @@ icon, drawn cell for cell. The crayon side winks, at every size.
 Drawn on 2027-01-02, after the owner picked this idea over a finished flamingo
 (`history/sixteen/`). The first version was flat orange and violet
 (`history/half-cat-flat/`); the owner asked whether the colours and the two
-drawing styles were different enough, and they were not. It becomes the product
-mark when the owner publishes it.
+drawing styles were different enough, and they were not. The owner made
+it the product mark the same day.
 
 | Element | Product reading |
 |---|---|
@@ -71,6 +71,18 @@ cropped from it, because the bare mark fills its canvas to the edge.
 `python scripts/build_site_mark.py` copies the built files to the website and to
 the packaged `demo/` family; `--check` reports any copy left behind. The marks
 before this one are in `history/`.
+
+## Large and moving
+
+| File in `website/half-cat/media/` | What it is |
+|---|---|
+| `print-4096.webp` | the mark as real wax and a hundred gallery icons, one in each pixel |
+| `half-cat-loop.svg` | the sneeze, 50 KB, no script; `#still` or reduced motion shows the mark |
+| `half-cat-loop.gif`, `.webp`, `.mp4`, `half-cat-128.gif` | films of that SVG |
+
+Both are drawn from `master.svg` by `scripts/build_half_cat_print.py` and
+`scripts/build_half_cat_motion.py`. They are editions, not replacements: icons,
+lockups and anything under 512px use the files in `build/`.
 
 ## Palette
 

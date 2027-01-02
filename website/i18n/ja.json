@@ -1305,6 +1305,19 @@
     "not-found-iconflow.49ab9da0": "ページが見つかりません — IconFlow",
     "absent-on-picture-day.268a2f50": "写真の日に欠席。",
     "404-this-page-is-not-in-the-photo-everybody.df692e93": "404。このページは写真に写っていません。ほかのみんなはホームにいます。",
-    "back-to-iconflow.ea864577": "IconFlow に戻る →"
+    "back-to-iconflow.ea864577": "IconFlow に戻る →",
+    "a-hundred-icons-live-in-this-cat.cc717888": "この猫には、100 個のアイコンが住んでいます。",
+    "at-4096-pixels-one-pixel-of-the-cat-is-wide.c86f7b84": "4096 ピクセルまで大きくすると、猫の 1 ピクセルに 16px のアイコンがまるごと入ります。だから全部に入れました。ギャラリーの 100 個です。そのうち 3 個は、撮影に遅刻しました。",
+    "move-the-glass-over-the-blue-half-one-of-the.9f82c5fd": "虫めがねを青い半分の上で動かしてみてください。101 個のうちひとつは、この猫自身です。光っているところを探して。",
+    "met-n-of-101.9da2ea5d": "101 個中 {n} 個と対面",
+    "save-the-4096px-print.fc2aea83": "4096px 版を保存",
+    "the-half-cat-as-a-large-print-waxy-crayon-on.9b58cdba": "大判の Half Cat。左は紙に塗ったクレヨン、右は小さなアイコンが 1 つずつ入った青いピクセル。3 つのピクセルが離れて漂っている。",
+    "magnifying-glass-use-the-arrow-keys-to-step.ed8de8e1": "虫めがね。矢印キーで隣のアイコンへ移動します。",
+    "pause.781961bc": "一時停止",
+    "play.5d12bd53": "再生",
+    "why-it-winks.a0627578": "ウインクの理由。",
+    "its-nose-tickles-it-sneezes-and-everybody-fl.90424e25": "鼻がむずむずして、くしゃみ。みんな飛んでいきます。1 列ずつ帰ってきて、猫は最後のひとつを目で追います。それが着地した瞬間にウインク。その顔がマークです。",
+    "share-it-put-it-on-your-wall-or-in-your-chat.b9518d22": "シェアしても、壁紙にしても、チャットで使ってもかまいません。この猫は <0>IconFlow のマーク</0>なので、ご自分のマークにはしないでください。",
+    "the-moving-picture-is-one-50-kb-svg-without.d12817dd": "この動く絵は 50 KB の SVG ひとつで、スクリプトはありません。端末で動きを減らす設定にしていれば、止まったままです。"
   }
 }

@@ -164,6 +164,21 @@ the gallery's subject names, short descriptions, controls and dialogs.
 A search can match the local subject or the English name. Keep the
 additional collections, tools and reference pages at their English URLs.
 
+## Half Cat
+
+`/half-cat/` has three parts, and all of them come from `brand/master.svg`.
+
+```powershell
+.venv\Scripts\python.exe scripts/build_half_cat.py --card       # the toy's crayon and cells, the share card
+.venv\Scripts\python.exe scripts/build_half_cat_motion.py --films # the loop: SVG, then GIF, WebP and MP4 (ffmpeg)
+.venv\Scripts\python.exe scripts/build_half_cat_print.py --masks  # the print, in two steps
+uv run --no-project --with numpy --with pillow python scripts/build_half_cat_print.py
+```
+
+Run the print again when the mark or a gallery icon changes; a test compares the
+fingerprint in `print.json`. `_routes.json` keeps `/half-cat/media/*` away from
+Functions, so the large files never cost an invocation.
+
 ## Footer proofs
 
 The signature shows one drawing at 32 and 16 pixels on white and in
@@ -387,7 +402,7 @@ A manual deployment also needs `--cwd website`.
 
 ```powershell
 wrangler pages deploy . --cwd website --project-name iconflow --branch main
-wrangler pages deploy website-redirect --project-name iconflow --branch main
+wrangler pages deploy website-redirect --project-name ai-iconflow --branch main
 ```
 
 Pages resolves `functions/` relative to Wrangler's working directory, not to the

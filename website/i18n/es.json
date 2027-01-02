@@ -1305,6 +1305,19 @@
     "not-found-iconflow.49ab9da0": "No encontrado — IconFlow",
     "absent-on-picture-day.268a2f50": "Faltó el día de la foto.",
     "404-this-page-is-not-in-the-photo-everybody.df692e93": "404. Esta página no sale en la foto. Los demás están en la portada.",
-    "back-to-iconflow.ea864577": "Vuelve a IconFlow →"
+    "back-to-iconflow.ea864577": "Vuelve a IconFlow →",
+    "a-hundred-icons-live-in-this-cat.cc717888": "En este gato viven cien iconos.",
+    "at-4096-pixels-one-pixel-of-the-cat-is-wide.c86f7b84": "A 4096 píxeles, un solo píxel del gato es tan ancho que cabe un icono de 16px entero. Así que en todos hay uno. Son los cien de nuestra galería, y tres llegaron tarde a la foto.",
+    "move-the-glass-over-the-blue-half-one-of-the.9f82c5fd": "Pasa la lupa por la mitad azul. Uno de los ciento uno es el propio gato. Busca donde brilla la luz.",
+    "met-n-of-101.9da2ea5d": "Has visto {n} de 101",
+    "save-the-4096px-print.fc2aea83": "Guardar la lámina de 4096px",
+    "the-half-cat-as-a-large-print-waxy-crayon-on.9b58cdba": "Half Cat en gran formato: a la izquierda, cera sobre papel; a la derecha, píxeles azules con un icono diminuto en cada uno. Tres píxeles se alejan flotando.",
+    "magnifying-glass-use-the-arrow-keys-to-step.ed8de8e1": "Lupa. Usa las flechas del teclado para ir de icono en icono.",
+    "pause.781961bc": "Pausar",
+    "play.5d12bd53": "Reproducir",
+    "why-it-winks.a0627578": "Por qué guiña el ojo.",
+    "its-nose-tickles-it-sneezes-and-everybody-fl.90424e25": "Le pica la nariz, estornuda y todos salen volando. Vuelven a casa columna por columna, y el gato no pierde de vista al último. Cuando aterriza, guiña el ojo: ese momento es la marca.",
+    "share-it-put-it-on-your-wall-or-in-your-chat.b9518d22": "Compártelo, ponlo de fondo de pantalla o en tu chat. El gato es <0>la marca de IconFlow</0>, así que no lo conviertas en la tuya.",
+    "the-moving-picture-is-one-50-kb-svg-without.d12817dd": "La imagen animada es un solo SVG de 50 KB, sin scripts. Se queda quieta si tu dispositivo pide menos movimiento."
   }
 }

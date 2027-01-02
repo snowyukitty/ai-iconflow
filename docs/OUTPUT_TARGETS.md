@@ -218,7 +218,7 @@ Without `--tray-svg`, `--tray-template-mode auto` preserves the alpha of a
 sparse mark or attempts to isolate a contrasting mark from a full card. It
 fails clearly when separation is unreliable instead of shipping a featureless
 black square. `alpha` and `contrast` are explicit modes for callers that know
-their source semantics. `knockout` is for a face: draw the tray source in flat
+their source semantics. `knockout` (after 0.11.0; until the next release install from the repository) is for a face: draw the tray source in flat
 colour with dark ink eyes, and the template keeps the silhouette and opens the
 ink. Cutting the eyes out of the source instead turns them white on a light bar. Verify the exact Windows and macOS outputs in the
 target-aware Review Lab on both light and dark bars.
