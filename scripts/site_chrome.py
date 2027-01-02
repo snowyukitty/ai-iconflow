@@ -75,6 +75,22 @@ def signature(route: str) -> str:
             f'</div>{SIGNATURE[1]}')
 
 
+def stamp_mark(text: str) -> str:
+    """Give every address of the product mark the fingerprint of its file.
+
+    The edge keeps /assets/ for a day. When the mark changed, pages were new and the
+    picture beside the name was still the old one.
+    """
+    def stamped(match: re.Match) -> str:
+        path = Path(__file__).resolve().parents[1] / "website" / match[1].lstrip("/")
+        data = path.read_bytes()
+        if path.suffix == ".svg":
+            data = data.replace(b"\r\n", b"\n")
+        return f'"{match[1]}?v={hashlib.sha256(data).hexdigest()[:12]}"'
+
+    return re.sub(r'"(/assets/(?:iconflow-mark\.svg|proof/icon-\d+\.png))(?:\?v=\w+)?"', stamped, text)
+
+
 def primary_nav(route: str) -> str:
     links = []
     for href, label in DESTINATIONS:

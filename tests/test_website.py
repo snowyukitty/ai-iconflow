@@ -561,6 +561,15 @@ class WebsiteContractTests(unittest.TestCase):
         # the apex would redirect to itself. Keep the two trees distinguishable.
         self.assertFalse((SITE / "_redirects").read_text(encoding="utf-8").startswith("/*"))
 
+    def test_every_page_asks_for_the_current_mark(self) -> None:
+        # The edge keeps /assets/ for a day, so an address without a fingerprint
+        # shows the old mark beside the name after a change.
+        from scripts.site_chrome import stamp_mark
+        for page in sorted(SITE.rglob("*.html")):
+            document = page.read_text(encoding="utf-8")
+            with self.subTest(page=page.relative_to(SITE).as_posix()):
+                self.assertEqual(document, stamp_mark(document))
+
     def test_csp_needs_no_inline_script_allowance(self) -> None:
         headers = (SITE / "_headers").read_text(encoding="utf-8")
         self.assertNotIn("'unsafe-inline'", headers)
@@ -1057,7 +1066,7 @@ class WebsiteContractTests(unittest.TestCase):
                 self.assertTrue(module.same(path, payload))
         # The photographer is the product mark. The darkroom still bends the pika.
         home = (SITE / "index.html").read_text(encoding="utf-8")
-        self.assertIn('data-sheet-caller src="/assets/iconflow-mark.svg"', home)
+        self.assertIn('data-sheet-caller src="/assets/iconflow-mark.svg?v=', home)
         self.assertIn('data-remix-preview src="/assets/archive/expanded-living/petal-haypile.svg"', home)
 
     def test_collection_routes_are_in_sitemap_and_gallery_navigation(self) -> None:

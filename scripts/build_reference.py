@@ -33,7 +33,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.site_chrome import primary_nav, signature, write_text  # noqa: E402
+from scripts.site_chrome import primary_nav, signature, stamp_mark, write_text  # noqa: E402
 
 import iconflow  # noqa: E402
 from iconflow import htmlhead  # noqa: E402
@@ -540,7 +540,7 @@ def render() -> str:
     )
     targets = ", ".join(build.TARGETS)
 
-    return _refuse_bare_at(f"""<!doctype html>
+    return stamp_mark(_refuse_bare_at(f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -700,7 +700,7 @@ def render() -> str:
   </footer>
 </body>
 </html>
-""")
+"""))
 
 
 def main() -> int:

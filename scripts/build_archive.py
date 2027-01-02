@@ -559,7 +559,7 @@ def archive_page(catalog: dict) -> str:
         <h2 data-dialog-name></h2>
         <p data-dialog-story></p>
         <p class="dialog-meta"><span data-dialog-status></span> <span data-dialog-scores data-label-axes="(legibility / distinctiveness / balance / color / scalability / craft)"></span></p>
-        <p class="dialog-native"><img data-dialog-proof src="/assets/proof/icon-16.png?v=crayon" width="16" height="16" alt="">exact 16px · <a data-dialog-source href="/assets/iconflow-mark.svg">download the SVG</a></p>
+        <p class="dialog-native"><img data-dialog-proof src="/assets/proof/icon-16.png" width="16" height="16" alt="">exact 16px · <a data-dialog-source href="/assets/iconflow-mark.svg">download the SVG</a></p>
       </div>
     </div>
   </dialog>
@@ -634,7 +634,7 @@ def main() -> int:
         for entry in catalog["entries"]:
             decided = PROMOTED.get(f"{entry['round']}/{entry['slug']}")
             if decided:
-                entry.update(status=decided["status"], scores=decided["scores"], story=decided["note"])
+                entry.update(status=decided["status"], scores=decided["scores"], story=decided["note"] or entry["story"])
         CATALOG.write_text(json.dumps(catalog, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         write_html(catalog)
         return 0

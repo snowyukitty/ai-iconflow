@@ -39,7 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.site_chrome import PROOFS, SIGNATURE, product_metadata, signature, write_text  # noqa: E402
+from scripts.site_chrome import PROOFS, SIGNATURE, product_metadata, signature, stamp_mark, write_text  # noqa: E402
 
 SITE = ROOT / "website"
 I18N = SITE / "i18n"
@@ -783,7 +783,7 @@ def replace_between(text: str, markers: tuple[str, str], body: str) -> str:
 def sync_page(route: str, document: str) -> str:
     """Fill the shared blocks in hand-written and generated English pages."""
     page = next((page for page in PAGES if page.route == route), None)
-    text = product_metadata(document)
+    text = stamp_mark(product_metadata(document))
     if page:
         # Keep the one-use language handoff in sync across translated pages.
         def version_script(match: re.Match) -> str:

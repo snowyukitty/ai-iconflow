@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.site_chrome import primary_nav, signature, write_text  # noqa: E402
+from scripts.site_chrome import primary_nav, signature, stamp_mark, write_text  # noqa: E402
 
 SCRIPTS = ROOT / "scripts"
 for path in (ROOT, SCRIPTS):
@@ -218,7 +218,7 @@ def render(files: dict[str, bytes] | None = None) -> str:
     binding = evidence_hash(files)
     at_2x = text("trayTemplate@2x.png")
 
-    return _refuse_bare_at(f"""<!doctype html>
+    return stamp_mark(_refuse_bare_at(f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -397,7 +397,7 @@ def render(files: dict[str, bytes] | None = None) -> str:
   </footer>
 </body>
 </html>
-""")
+"""))
 
 
 def verify() -> int:

@@ -426,6 +426,7 @@ class ReviewEnvelopeTests(DemoFamilyFixture):
         with mock.patch("iconflow.qa.check", return_value=[]), \
              mock.patch("iconflow.qa.tray_template_warnings", return_value=[]), \
              mock.patch("iconflow.review.contact_sheet", return_value=sheet), \
+             mock.patch("iconflow.review.ladder_sheet", return_value=sheet), \
              mock.patch("iconflow.review.interactive_review", return_value=html):
             code, envelope, err = run_json([
                 "review", "--config", str(self.config), "--out", str(sheet),
@@ -478,6 +479,7 @@ class ReviewEnvelopeTests(DemoFamilyFixture):
         warning = Finding("contrast", "Low contrast on WHITE at 16px — mark may be invisible on light UI.")
         with mock.patch("iconflow.qa.check", return_value=[warning]), \
              mock.patch("iconflow.qa.tray_template_warnings", return_value=[]), \
+             mock.patch("iconflow.review.ladder_sheet", return_value=sheet), \
              mock.patch("iconflow.review.contact_sheet", return_value=sheet) as contact:
             code, envelope, _ = run_json([
                 "review", "--config", str(self.config), "--out", str(sheet), "--json",
