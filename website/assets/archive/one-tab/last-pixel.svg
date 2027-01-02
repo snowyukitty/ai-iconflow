@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <metadata id="iconflow:provenance">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="https://ai-iconflow.com/archive/#one-tab-last-pixel">
+        <dc:title>Last Pixel</dc:title>
+        <dc:creator><cc:Agent><dc:title>snowyukitty</dc:title></cc:Agent></dc:creator>
+        <dc:source>https://ai-iconflow.com/archive/</dc:source>
+        <dc:rights>Copyright 2026 snowyukitty. IconFlow Living Archive.</dc:rights>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/by-nc-nd/4.0/"/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+<path fill="#8A4FB0" d="M64 960V500C64 320 190 230 340 236C400 238 420 200 480 180C620 136 740 220 748 370V500C748 560 772 592 812 592C852 592 872 560 872 510V330C872 300 890 288 936 288C982 288 1000 300 1000 330V520C1000 660 920 740 800 740C740 740 690 720 656 690V960H448V768H256V960Z"/><rect x="832" y="48" width="192" height="192" fill="#FFB629"/><path fill="#C79BE0" d="M560 300C480 220 330 250 310 380C296 500 380 610 470 610C560 600 600 500 590 400C586 350 580 320 560 300Z"/><circle cx="664" cy="390" r="26" fill="#fff"/></svg>

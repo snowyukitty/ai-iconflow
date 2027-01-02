@@ -20,7 +20,7 @@ authors = [{ name = "snowyukitty" }]
 # no-derivatives term on anything inside the package would make the whole
 # distribution non-free. IconFlow's identity is protected by TRADEMARKS.md
 # instead, which is the right instrument for it. The restrictively licensed
-# corpus (the 137 archive studies, gallery, showcase, examples) is not
+# corpus (the 148 archive studies, gallery, showcase, examples) is not
 # packaged. Icons built with the tool are the user's own work and inherit
 # none of this — see LICENSES.md section 1.
 license = "Apache-2.0 AND CC0-1.0 AND CC-BY-SA-4.0 AND CC-BY-4.0"

@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 1282,
+  "count": 1285,
   "strings": {
     "iconflow-free-app-icon-and-favicon-toolkit-o.2f4787a6": {
       "text": "IconFlow: free app icon and favicon toolkit, one SVG to every size",
@@ -342,8 +342,8 @@
         "index.html"
       ]
     },
-    "iconflow-s-flamingo.468425bd": {
-      "text": "IconFlow’s flamingo",
+    "iconflow-s-half-cat.aaa5c1d6": {
+      "text": "IconFlow’s half cat",
       "kind": "attr:aria-label",
       "where": "div.studio div.sheet div.sheet-faces",
       "pages": [
@@ -670,8 +670,8 @@
         "index.html"
       ]
     },
-    "0-see-all-100-cases-0-1-see-all-137-marks-1.641367d7": {
-      "text": "<0>See all 100 cases</0><1>See all 137 marks</1><2>How we redrew them</2>",
+    "0-see-all-100-cases-0-1-see-all-148-marks-1.aa39e6bc": {
+      "text": "<0>See all 100 cases</0><1>See all 148 marks</1><2>How we redrew them</2>",
       "kind": "text",
       "where": "main#main section#works div.section-shell",
       "pages": [
@@ -1438,8 +1438,8 @@
         "index.html"
       ]
     },
-    "iconflow-bake-off-sheet-comparing-the-flamin.278a26a9": {
-      "text": "IconFlow bake-off sheet comparing the flamingo with the earlier pika, an elephant, a seal and a stick of candy across native sizes, silhouettes, and a dark surface",
+    "iconflow-bake-off-sheet-comparing-half-cat-w.8b9c5a07": {
+      "text": "IconFlow bake-off sheet comparing Half Cat with a flamingo, its own first drawing, a cat pushing a pixel off a desk and the earlier pika, across native sizes, silhouettes, and a dark surface",
       "kind": "attr:alt",
       "where": "div.section-shell div.review-grid figure.review-compare",
       "pages": [
@@ -1463,8 +1463,8 @@
         "index.html"
       ]
     },
-    "iconflow-review-sheet-for-its-own-flamingo-m.dc41fe28": {
-      "text": "IconFlow review sheet for its own flamingo mark showing native sizes on three surfaces, pixel zoom, alpha footprint, silhouettes, and adaptive crops",
+    "iconflow-review-sheet-for-its-own-half-cat-m.31c6d9d2": {
+      "text": "IconFlow review sheet for its own Half Cat mark showing native sizes on three surfaces, pixel zoom, alpha footprint, silhouettes, and adaptive crops",
       "kind": "attr:alt",
       "where": "div.review-grid figure.review-inspect div",
       "pages": [
@@ -3179,16 +3179,16 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "0-specimen-sixteen-0-1-our-own-mark-1.d6864127": {
-      "text": "<0>Specimen · Sixteen</0><1>our own mark</1>",
+    "0-specimen-half-cat-0-1-our-own-mark-1.e9a043be": {
+      "text": "<0>Specimen · Half Cat</0><1>our own mark</1>",
       "kind": "text",
       "where": "main#main section.method-hero div.specimen-card",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "iconflow-mark-from-its-editable-svg-a-flamin.9105875a": {
-      "text": "IconFlow mark from its editable SVG: a flamingo on a small blue block, bending to look at its own 16px icon",
+    "iconflow-mark-from-its-editable-svg-one-cat.9bde818c": {
+      "text": "IconFlow mark from its editable SVG: one cat face, smooth and orange on the left, violet pixels on the right",
       "kind": "attr:alt",
       "where": "div.specimen-card div.specimen-stage figure",
       "pages": [
@@ -4491,8 +4491,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "0-about-iconflow-s-own-mark-0-it-is-called-s.a597537f": {
-      "text": "<0>About IconFlow’s own mark.</0> It is called Sixteen: a flamingo that stands on one small block and bends to look at its own 16px icon. Petal Haypile, the pika before it, stays in the archive. The code is Apache-2.0; the IconFlow name and mark are subject to the project’s <1>trademark policy</1>. Documents: <2>SOCIAL_SIGNALS.md</2>, <3>EMOJI_MATRIX.md</3>, <4>GALLERY.md</4>.",
+    "0-about-iconflow-s-own-mark-0-it-is-called-h.8413adaf": {
+      "text": "<0>About IconFlow’s own mark.</0> It is called Half Cat. The left half is smooth. The right half is its own 16px icon, drawn cell for cell. Petal Haypile, the pika before it, stays in the archive. The code is Apache-2.0; the IconFlow name and mark are subject to the project’s <1>trademark policy</1>. Documents: <2>SOCIAL_SIGNALS.md</2>, <3>EMOJI_MATRIX.md</3>, <4>GALLERY.md</4>.",
       "kind": "text",
       "where": "body.method-body main#main section#clean-room",
       "pages": [
@@ -9997,16 +9997,16 @@
         "gallery/index.html"
       ]
     },
-    "iconflow-living-archive-137-identity-directi.fc0917fa": {
-      "text": "IconFlow Living Archive — 137 identity directions",
+    "iconflow-living-archive-148-identity-directi.ab60d043": {
+      "text": "IconFlow Living Archive — 148 identity directions",
       "kind": "text",
       "where": "html head",
       "pages": [
         "archive/index.html"
       ]
     },
-    "every-identity-direction-iconflow-drew-while.b8ff5591": {
-      "text": "Every identity direction IconFlow drew while searching for its own mark: 137 original SVG studies across 7 rounds, with exact 16px proofs, gated finalists, and the temporary product mark.",
+    "every-identity-direction-iconflow-drew-while.a64bd24e": {
+      "text": "Every identity direction IconFlow drew while searching for its own mark: 148 original SVG studies across 8 rounds, with exact 16px proofs, gated finalists, and the temporary product mark.",
       "kind": "meta:description",
       "where": "html head",
       "pages": [
@@ -10021,8 +10021,8 @@
         "archive/index.html"
       ]
     },
-    "137-original-identity-directions-19-gated-on.87fa88cb": {
-      "text": "137 original identity directions, 19 gated, one former product mark — all drawn, rendered, and compared with the IconFlow method.",
+    "148-original-identity-directions-20-gated-on.e1fc7865": {
+      "text": "148 original identity directions, 20 gated, one former product mark — all drawn, rendered, and compared with the IconFlow method.",
       "kind": "meta:og:description",
       "where": "html head",
       "pages": [
@@ -10069,16 +10069,16 @@
         "archive/index.html"
       ]
     },
-    "137-marks-0-one-method-1-2-every-pixel-kept.47b230ed": {
-      "text": "137 marks.<0/>One method.<1/><2>Every pixel kept.</2>",
+    "148-marks-0-one-method-1-2-every-pixel-kept.3e033c62": {
+      "text": "148 marks.<0/>One method.<1/><2>Every pixel kept.</2>",
       "kind": "text",
       "where": "main#main section.archive-hero div.archive-hero-copy",
       "pages": [
         "archive/index.html"
       ]
     },
-    "while-iconflow-looked-for-its-own-logo-it-dr.8c948d36": {
-      "text": "While IconFlow looked for its own logo it drew 137 original directions across 7 rounds — machines, companions, hidden-brand anatomy, an orchard, a canopy, a cat. Each one was rendered by the same engine, compared at native size, and either passed review or was kept as an honest study. Nothing here is a stock asset; nothing here claims trademark clearance.",
+    "while-iconflow-looked-for-its-own-logo-it-dr.f0831d4e": {
+      "text": "While IconFlow looked for its own logo it drew 148 original directions across 8 rounds — machines, companions, hidden-brand anatomy, an orchard, a canopy, a cat, and a shelf of animals on one browser tab. Each one was rendered by the same engine, compared at native size, and either passed review or was kept as an honest study. Nothing here is a stock asset; nothing here claims trademark clearance.",
       "kind": "text",
       "where": "main#main section.archive-hero div.archive-hero-copy",
       "pages": [
@@ -10189,6 +10189,14 @@
         "archive/index.html"
       ]
     },
+    "one-browser-tab.ce9ee062": {
+      "text": "One browser tab",
+      "kind": "text",
+      "where": "main#main section.archive-hero div.archive-filters",
+      "pages": [
+        "archive/index.html"
+      ]
+    },
     "count-shown.2f7c79ce": {
       "text": "{count} shown",
       "kind": "attr:data-label-shown",
@@ -10197,8 +10205,8 @@
         "archive/index.html"
       ]
     },
-    "137-shown.434fe6a4": {
-      "text": "137 shown",
+    "148-shown.a3388ecb": {
+      "text": "148 shown",
       "kind": "text",
       "where": "body.archive-body main#main section.archive-hero",
       "pages": [
@@ -10221,8 +10229,8 @@
         "archive/index.html"
       ]
     },
-    "137-directions-7-rounds-19-passed-review-or.c46d0b6c": {
-      "text": "137 directions · 7 rounds · 19 passed review or were promoted, including the former product mark",
+    "148-directions-8-rounds-20-passed-review-or.08c745d9": {
+      "text": "148 directions · 8 rounds · 20 passed review or were promoted, including the former product mark",
       "kind": "text",
       "where": "body.archive-body main#main section#finalists",
       "pages": [
@@ -10311,6 +10319,22 @@
     },
     "6-directions.084583fe": {
       "text": "6 directions",
+      "kind": "text",
+      "where": "main#main div#rounds section.archive-round",
+      "pages": [
+        "archive/index.html"
+      ]
+    },
+    "the-sitting-that-found-half-cat-ten-animals.3e6b566c": {
+      "text": "The sitting that found Half Cat. Ten animals and a stick of candy each tried to live on a 16px tab, most of them with one loose pixel for company.",
+      "kind": "text",
+      "where": "div#rounds section.archive-round div.round-head",
+      "pages": [
+        "archive/index.html"
+      ]
+    },
+    "11-directions.e4fad51a": {
+      "text": "11 directions",
       "kind": "text",
       "where": "main#main div#rounds section.archive-round",
       "pages": [

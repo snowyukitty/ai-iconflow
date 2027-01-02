@@ -23,8 +23,11 @@ pixels. A flamingo stands on one small block and bends down to look at it. Up to
 block shows what it is looking at: the flamingo's own 16px icon, one cell for
 each pixel.
 
-Judged by the designer, so the six scores are a technical gate. Adoption is the
-owner's decision and is recorded in `brand/README.md`.
+Judged by the designer, so the six scores are a technical gate. It was finished
+and approved by an outside reviewer, and never published: shown the sheets, the
+owner asked about a cat instead. See
+[Half Cat](2027-01-02-iconflow-half-cat.md). The final drawing, read blind after
+its last colour change, scored 0.45 and 0.55, well under the 0.7 to 0.9 below.
 
 Blind evidence came from fresh sessions of a model from another company, shown
 only unlabelled native 16px files in shuffled order on a light and a dark row.

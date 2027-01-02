@@ -553,7 +553,7 @@ def render() -> str:
   <meta property="og:title" content="Every icon file your platform actually needs">
   <meta property="og:description" content="Favicon, PWA, Tauri, Electron, Android and macOS tray sizes in one table — generated from the build code, so it cannot drift.">
   <meta property="og:url" content="{ORIGIN}{ROUTE}">
-  <meta property="og:image" content="{ORIGIN}/assets/social-preview.png?v=sixteen">
+  <meta property="og:image" content="{ORIGIN}/assets/social-preview.png?v=half-cat">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
   <meta property="og:image:alt" content="IconFlow: Design. Review. Ship. One semantic SVG becomes a proven icon family.">

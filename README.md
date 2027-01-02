@@ -310,27 +310,30 @@ python -m iconflow case stats
 
 ## The proof is visible
 
-IconFlow's own mark is **Sixteen**, a flamingo standing on one small block and
-bending down to look at it. From 64px up you can see what it is looking at: its
-own 16px icon, one cell for each pixel. Its editable master, linked tray and
+IconFlow's own mark is **Half Cat**: one cat in two halves. The left is smooth.
+The right is its own 16px icon, drawn cell for cell, and it is the same drawing
+at every size. At 16px the two sides match. Its editable master, linked tray and
 launcher sources, receipt and built files live in [`brand/`](brand/).
 
-The bake-off below puts it beside the pika it replaces and three other finished
-ideas, at every native size, in silhouette and on dark:
+The bake-off below puts it beside a finished flamingo, its own first drawing, a
+cat with other plans and the pika it replaces, at every native size, in
+silhouette and on dark:
 
-![IconFlow brand bake-off: the flamingo beside the earlier pika, an elephant, a seal and a stick of candy](docs/assets/concept-bake.png)
+![IconFlow brand bake-off: Half Cat beside a flamingo, its first drawing, a cat pushing a pixel off a desk and the earlier pika](docs/assets/concept-bake.png)
 
 Its review sheet is the same artifact every consuming project gets from
 `iconflow review`: actual-size renders on three surfaces, pixel zoom, alpha
 footprint, visual silhouette, and adaptive crops. What failed on the way is in
-[`casebook/2027-01-02-iconflow-sixteen.md`](casebook/2027-01-02-iconflow-sixteen.md).
+[`casebook/2027-01-02-iconflow-half-cat.md`](casebook/2027-01-02-iconflow-half-cat.md).
+The eleven drawings that did not become the mark are round eight of the
+[Living Archive](https://ai-iconflow.com/archive/).
 
-<img src="docs/assets/review-proof.png" width="760" alt="IconFlow review sheet for the flamingo mark with actual-size, pixel, alpha, silhouette, and adaptive-crop evidence">
+<img src="docs/assets/review-proof.png" width="760" alt="IconFlow review sheet for the Half Cat mark with actual-size, pixel, alpha, silhouette, and adaptive-crop evidence">
 
-Its rubric, scored by the designer: 4 on all six axes, `check` clean. The
+Its rubric, scored by the designer: 5 for legibility and scalability, 4 on the other four axes, `check` clean. The
 previous mark, **Petal Haypile**, is kept in
 [`brand/history/`](brand/history/petal-haypile/) and in the archive; the homepage
-photographer is now the flamingo, looking down at the camera. The earlier **Flow Gate /
+photographer is now the cat, sitting on the camera. The earlier **Flow Gate /
 Proofed Flow** identity remains historical evidence and the fixed specimen used
 for controlled technique comparisons; its case is
 [`casebook/2026-07-13-iconflow-brand.md`](casebook/2026-07-13-iconflow-brand.md)
@@ -724,11 +727,11 @@ Run `iconflow license` any time for the authoritative summary, or
 GitHub's sidebar shows "Apache-2.0" because that is what the root `LICENSE`
 file says; it is reporting the tool tier. The written methodology stays open but
 carries ShareAlike, so a work reusing that prose must credit IconFlow and stay
-open too. The 137 Living Archive studies and the rest of IconFlow's finished
+open too. The 148 Living Archive studies and the rest of IconFlow's finished
 artwork are published as evidence, not as a free icon pack.
 
 One thing IconFlow deliberately copies out is its **own** identity:
-`iconflow demo` materializes IconFlow's own flamingo family to prove the engine
+`iconflow demo` materializes IconFlow's own Half Cat family to prove the engine
 against a real receipt, and writes a `LICENSE-NOTICE.md` beside it saying so. To
 start your own design, use `iconflow init` and `iconflow new <preset>`.
 

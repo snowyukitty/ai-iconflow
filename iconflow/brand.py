@@ -355,14 +355,29 @@ def lockup_layout(kind: str, wordmark_aspect: float, *, mark: float = 512.0,
     raise BrandError(f"unknown lockup kind: {kind}")
 
 
+def _drawn_for(master_text: str, size: float) -> str:
+    """The one rung of a laddered master this many pixels call for.
+
+    A nested copy cannot use the favicon's media layer, which answers to the
+    outer document, so without this every rung would be painted at once. A flat
+    master comes back unchanged.
+    """
+    from . import ladder
+
+    return ladder.RungSource(master_text).for_size(max(1, round(size)))
+
+
 def lockup_svg(master_text: str, wordmark_text: str, *, kind: str, ink: str,
-               background: str | None, spec: BrandSpec) -> tuple[str, Layout]:
+               background: str | None, spec: BrandSpec,
+               height: int = LOCKUP_PNG_HEIGHT) -> tuple[str, Layout]:
+    """One lockup. ``height`` is the pixel height it is drawn for, which picks the rung."""
     layout = lockup_layout(kind, _aspect(wordmark_text, "wordmark"),
                            wordmark_scale=spec.wordmark_scale, clear_space=spec.clear_space)
     mx, my, ms = layout.mark
     wx, wy, ww, wh = layout.wordmark
     children = [
-        _nest(master_text, x=mx, y=my, width=ms, height=ms, prefix="mark-"),
+        _nest(_drawn_for(master_text, ms * height / layout.height),
+              x=mx, y=my, width=ms, height=ms, prefix="mark-"),
         _nest(wordmark_text, x=wx, y=wy, width=ww, height=wh, prefix="word-", color=ink),
     ]
     return _document(layout.width, layout.height, children, background=background,
@@ -384,8 +399,8 @@ def social_svg(master_text: str, wordmark_text: str, tagline_text: str | None, *
     mx, my, ms = layout.mark
     wx, wy, ww, wh = layout.wordmark
     children = [
-        _nest(master_text, x=left + mx * scale, y=top + my * scale, width=ms * scale,
-              height=ms * scale, prefix="mark-"),
+        _nest(_drawn_for(master_text, ms * scale), x=left + mx * scale, y=top + my * scale,
+              width=ms * scale, height=ms * scale, prefix="mark-"),
         _nest(wordmark_text, x=left + wx * scale, y=top + wy * scale, width=ww * scale,
               height=wh * scale, prefix="word-", color=spec.ink_on_dark),
     ]
@@ -441,16 +456,18 @@ def _contrast(a: str, b: str) -> float:
     return (high + 0.05) / (low + 0.05)
 
 
-def clear_space_sheet(rasterizer, master_text: str, horizontal_svg: str, layout: Layout,
-                      spec: BrandSpec) -> tuple[bytes, dict]:
+def clear_space_sheet(rasterizer, master_text: str, wordmark_text: str,
+                      layout: Layout, spec: BrandSpec) -> tuple[bytes, dict]:
     """The clear-space rule drawn on the lockup, plus the minimum sizes measured."""
     from . import ladder
     from .review import _font
 
     scale = 0.75
     lock_w, lock_h = int(round(layout.width * scale)), int(round(layout.height * scale))
+    drawn = {"kind": "horizontal", "ink": spec.ink_on_light, "background": None, "spec": spec}
     lock = Image.open(io.BytesIO(rasterizer.render_rect(
-        horizontal_svg, lock_w, lock_h, bg=spec.light))).convert("RGBA")
+        lockup_svg(master_text, wordmark_text, height=lock_h, **drawn)[0],
+        lock_w, lock_h, bg=spec.light))).convert("RGBA")
     pad = 40
     sheet_w = max(lock_w + 2 * pad, 900)
     sheet = Image.new("RGBA", (sheet_w, lock_h + 380), (245, 242, 236, 255))
@@ -486,7 +503,7 @@ def clear_space_sheet(rasterizer, master_text: str, horizontal_svg: str, layout:
         x += 70
     small_w = int(round(layout.width * min_lockup_h / layout.height))
     tiny = Image.open(io.BytesIO(rasterizer.render_rect(
-        horizontal_svg, max(1, small_w), max(1, min_lockup_h), bg=spec.light))).convert("RGBA")
+        lockup_svg(master_text, wordmark_text, height=min_lockup_h, **drawn)[0], max(1, small_w), max(1, min_lockup_h), bg=spec.light))).convert("RGBA")
     sheet.alpha_composite(tiny, (x + 20, y))
     draw.text((x + 20, y + 40), f"lockup at its minimum: {min_lockup_h}px tall "
               f"(wordmark {MIN_WORDMARK_PX}px)", font=small, fill=(90, 92, 98))
@@ -556,7 +573,6 @@ def build_kit(spec: BrandSpec, *, approval: dict, ship_output: Path | None = Non
         ))
 
     sheet_cells: list[tuple[str, Image.Image]] = []
-    horizontal_light = None
     horizontal_layout = None
     for scheme_ground in ("dark", "light"):
         scheme = "dark" if scheme_ground == "dark" else color_scheme
@@ -574,9 +590,10 @@ def build_kit(spec: BrandSpec, *, approval: dict, ship_output: Path | None = Non
                 write(f"{name}.png", png, "lockup-png", ground=background, size=[width, height])
                 sheet_cells.append((name, Image.open(io.BytesIO(png)).convert("RGBA")))
                 if kind == "horizontal" and scheme_ground == "light":
-                    horizontal_light, horizontal_layout = svg, layout
+                    horizontal_layout = layout
             for size in TILE_SIZES:
-                art = r.render(master_text, int(round(size * TILE_SCALE)))
+                art_size = int(round(size * TILE_SCALE))
+                art = r.render(_drawn_for(master_text, art_size), art_size)
                 tile = _tile(art, size, background)
                 write(f"tiles/tile-{scheme_ground}-{size}.png", tile, "app-tile",
                       ground=background, size=[size, size])
@@ -590,9 +607,9 @@ def build_kit(spec: BrandSpec, *, approval: dict, ship_output: Path | None = Non
                           size=[width, height])
                     sheet_cells.append((f"social/{slug}", Image.open(io.BytesIO(png)).convert("RGBA")))
     with Rasterizer(color_scheme=color_scheme) as r:
-        png, minimums = clear_space_sheet(r, master_text, horizontal_light, horizontal_layout, spec)
+        png, minimums = clear_space_sheet(r, master_text, wordmark_text, horizontal_layout, spec)
         write("guides/clear-space-and-minimum-size.png", png, "guide", minimums=minimums)
-        mark_raw = r.render(master_text, 1024)
+        mark_raw = r.render(_drawn_for(master_text, 1024), 1024)
         write("mark/mark-1024.png", mark_raw, "mark-png", size=[1024, 1024])
     write("mark/master.svg", master_text.encode("utf-8"), "mark-svg")
 

@@ -6,7 +6,7 @@ SPDX-License-Identifier: CC-BY-4.0
 Licensed under the Creative Commons Attribution 4.0 International License.
 Full text: ../licenses/CC-BY-4.0.txt · https://creativecommons.org/licenses/by/4.0/
 
-This directory holds IconFlow's own product mark (Sixteen, a flamingo), its
+This directory holds IconFlow's own product mark (Half Cat), its
 linked tray source, its source-bound review receipt, and its built family.
 
 WHY ATTRIBUTION-ONLY AND NOT NONCOMMERCIAL
@@ -19,11 +19,11 @@ blocked by many corporate legal reviews — which would cost IconFlow the
 adoption it is built for, in exchange for very little.
 
 Very little, because copyright is the wrong instrument for the thing actually
-being protected. What stops someone adopting Petal Haypile as their product's
+being protected. What stops someone adopting Half Cat as their product's
 identity is TRADEMARKS.md, and a trademark is not licensed by any Creative
 Commons license. That protection is unchanged and is the one that matters.
 
-The wider published corpus — the 137 Living Archive studies, the gallery, the
+The wider published corpus — the 148 Living Archive studies, the gallery, the
 showcase, and the worked examples — stays CC-BY-NC-ND-4.0. None of it ships in
 the package, and it is the material a "free icon pack" ripoff would target.
 
@@ -46,7 +46,7 @@ Anyone who wants a starting point with no conditions at all should use
 `iconflow new`, whose scaffolds are CC0 public domain.
 
 No copyright licence answers the trademark question. Adopting an unmodified
-Petal Haypile, or a mark confusingly similar to it, as your product's identity
+Half Cat, or a mark confusingly similar to it, as your product's identity
 is governed by ../TRADEMARKS.md however the copyright is licensed.
 
 See ../TRADEMARKS.md and ../LICENSES.md.

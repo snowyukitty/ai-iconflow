@@ -218,7 +218,7 @@ class WebsiteContractTests(unittest.TestCase):
     def test_paper_tear_is_scenery_and_every_sitter_keeps_its_own_pixels(self) -> None:
         photo = SITE / "assets/picture-day"
         data = json.loads((photo / "cast.json").read_text(encoding="utf-8"))
-        photographer = "iconflow-flamingo"
+        photographer = "iconflow-half-cat"
         actors = ("whale-breach", "shared-umbrella", "sourdough-score", "corgi-bound", photographer)
         self.assertEqual(actors, tuple(data["sitters"]))
         for who, sitter in data["sitters"].items():
@@ -1519,7 +1519,7 @@ class InternationalisationContractTests(unittest.TestCase):
             archive = (SITE / language.directory / "archive" / "index.html").read_text(encoding="utf-8")
             guide = (SITE / language.directory / "getting-started" / "index.html").read_text(encoding="utf-8")
             with self.subTest(language=language.code):
-                self.assertIn('data-face="iconflow-flamingo"', home)
+                self.assertIn('data-face="iconflow-half-cat"', home)
                 self.assertIn("<code>check</code>", archive)
                 self.assertIn("<code>ship</code>", archive)
                 self.assertIn("pip install iconflow", guide)
@@ -1528,7 +1528,7 @@ class InternationalisationContractTests(unittest.TestCase):
                 self.assertIn("iconflow review", guide)
                 self.assertIn("favicon.ico", home)
                 self.assertIn("/assets/proof/icon-16.png", home)
-                # The 137 archive readings stay English until a later phase.
+                # The 148 archive readings stay English until a later phase.
                 self.assertIn('id="expanded-living-petal-haypile"', archive)
                 # The hedge itself is translated; what must survive verbatim is
                 # the command it warns about and the registry it names.

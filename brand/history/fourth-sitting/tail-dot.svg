@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Tail Dot</title>
+  <desc id="desc">A cat from behind; its striped tail and a loose pixel make the letter i.</desc>
+  <path data-lod="glyph mark plate" fill="#FF7A1A" d="M128 1000C60 800 110 620 240 540L232 300C232 268 262 262 282 282L352 350C400 338 448 338 496 350L566 282C586 262 616 268 616 300L608 540C738 620 788 800 720 1000Z"/>
+  <path data-lod="glyph mark plate" fill="none" stroke="#FF7A1A" stroke-width="128" d="M660 936H832V320"/>
+  <path data-lod="glyph mark plate" fill="#2F62E8" d="M736 64h192v192h-192z"/>
+  <g data-lod="mark plate">
+  <path fill="none" stroke="#E2540A" stroke-width="40" stroke-linecap="round" d="M340 620Q424 660 508 620M310 730Q424 780 538 730M300 850Q424 900 548 850"/>
+  <path fill="#E2540A" d="M768 420h128v56h-128zM768 560h128v56h-128zM768 700h128v56h-128z"/></g>
+</svg>

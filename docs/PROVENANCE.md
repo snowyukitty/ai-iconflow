@@ -26,7 +26,7 @@ worse than one that admits the gap.
 |---|---|
 | Git history in this repository | Per-file authorship and dates from 2026-06-23 onward. Maintainer-controlled: commit dates can be rewritten, so this is weak on its own until a public mirror exists |
 | `casebook/` | Dated design decisions, scores, and failed passes per icon |
-| `website/assets/archive/catalog.json` | The 137 identity studies, their round, status, and reading |
+| `website/assets/archive/catalog.json` | The 148 identity studies, their round, status, and reading |
 | `ai-iconflow.com` | Published pages, dated by third-party crawls and archives |
 
 **Created at publication — not yet in place**
@@ -147,7 +147,7 @@ engine worth using:
 | The rendering and packing engine | Apache-2.0 | Yes — that is the deal |
 | `docs/` — playbook, concepting, rubric | CC-BY-SA-4.0 | Only by publishing their version under the same license, with credit |
 | `casebook/` — the accumulated evidence | CC-BY-SA-4.0 | Same |
-| The 137 archive studies, gallery, showcase | CC-BY-NC-ND-4.0 | No, not commercially |
+| The 148 archive studies, gallery, showcase | CC-BY-NC-ND-4.0 | No, not commercially |
 | The name IconFlow | trademark | No |
 
 A ripoff therefore ships the mechanism without the method: no playbook, no

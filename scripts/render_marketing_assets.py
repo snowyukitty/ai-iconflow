@@ -337,7 +337,7 @@ def frame_html(name: str) -> str:
 <main class="frame worlds-wide">
   <header>
     <div><div class="eyebrow">IconFlow · Reviewed case evidence</div><h1>One small-size contract.<br><em>Many worlds.</em></h1></div>
-    <dl class="counts mono"><div><dt>100</dt><dd>reviewed cases</dd></div><div><dt>20</dt><dd>technique scaffolds</dd></div><div><dt>137</dt><dd>archive marks</dd></div></dl>
+    <dl class="counts mono"><div><dt>100</dt><dd>reviewed cases</dd></div><div><dt>20</dt><dd>technique scaffolds</dd></div><div><dt>148</dt><dd>archive marks</dd></div></dl>
   </header>
   <section class="world-grid">{cards}</section>
   <footer><span>Every large specimen is source-linked.</span><b>Every tiny chip is the exact native 16×16 PNG.</b></footer>

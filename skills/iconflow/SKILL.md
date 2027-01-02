@@ -309,7 +309,7 @@ one inherits nothing, and applying the published method creates no obligation
 either — copyright covers the playbook's wording, not its design rules.
 
 Two things are **not** the user's to take: IconFlow's own finished artwork (the
-Living Archive studies, the gallery, and the flamingo family that
+Living Archive studies, the gallery, and the Half Cat family that
 `iconflow demo` materializes) and the IconFlow name and mark. If a user asks
 for "an icon like the IconFlow one", design them their own instead.
 

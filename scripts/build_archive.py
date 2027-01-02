@@ -8,6 +8,9 @@ assets (``website/assets/archive``), renders an exact 16px proof for each one,
 writes ``catalog.json`` and regenerates ``website/archive/index.html``. The class
 photo on the homepage draws on the same catalog through ``build_picture_day.py``.
 
+That folder is private. Without it the earlier rounds keep what they already
+published, and only the rounds drawn in ``brand/history`` are rebuilt.
+
 Run it from the repository root::
 
     .venv\\Scripts\\python.exe scripts/build_archive.py            # rebuild
@@ -57,6 +60,8 @@ ROUNDS = [
      "lede": "One approved leaf canopy, seven different payloads, and the question of what the cargo says about craft."},
     {"id": "organic-neko", "label": "Organic neko", "dir": "round-8-organic-neko", "docs": ["concepts.md"],
      "lede": "A cat, a tomato, and a leaf drawn as one gesture; motion from anatomy, never from cords."},
+    {"id": "one-tab", "label": "One browser tab", "source": ROOT / "brand" / "history" / "fourth-sitting",
+     "lede": "The sitting that found Half Cat. Ten animals and a stick of candy each tried to live on a 16px tab, most of them with one loose pixel for company."},
 ]
 
 # Directions that passed the complete draft-local target gate, or were promoted.
@@ -64,9 +69,25 @@ ROUNDS = [
 PROMOTED = {
     "organic-neko/taildraft-pounce": {"status": "promoted", "scores": [4, 5, 4, 5, 4, 4],
                                       "name": "Tailwind Chomp", "note": "Promoted locally from the organic-neko round."},
+    "one-tab/sixteen": {"status": "gated", "scores": [4, 4, 4, 4, 4, 4], "note": ""},
     "expanded-living/petal-haypile": {"status": "former", "scores": [4, 5, 4, 5, 4, 4],
                                       "source": ROOT / "brand" / "history" / "petal-haypile" / "master.svg",
-                                      "note": "IconFlow's previous product mark, from 2026-08-14: a low-eared pika returns to its hay store carrying three oversized petals. It still takes the photograph on the homepage."},
+                                      "note": "IconFlow's previous product mark, from 2026-08-14: a low-eared pika returns to its hay store carrying three oversized petals. It still sits for the darkroom on the homepage."},
+}
+
+# The tracked round: its drawings live in brand/history, so any clone can rebuild it.
+ONE_TAB = {
+    "sixteen": ("Sixteen", "A flamingo stands on one small block and bends to look at it: inside is its own 16px icon. It held the place until the cat arrived."),
+    "first-half-cat": ("First Half Cat", "Smooth on the left, its own pixels on the right, and orange all over. The joke was already here; two colours let it reach 16px."),
+    "off-the-desk": ("Off the Desk", "A cat looks you in the eye and pushes one blue pixel off the edge. The funniest drawing of the sitting; too many small parts for a tab."),
+    "fits-the-square": ("Fits the Square", "A cat is a liquid, so it pours itself into a blue square. Clear at every size, and it would suit any product at all."),
+    "tail-dot": ("Tail Dot", "Seen from behind, a striped tail stands up as the letter i and a loose pixel makes the dot."),
+    "last-pixel": ("Last Pixel", "An elephant tosses the square that is missing from between its own legs. The fastest of all to read."),
+    "nose-job": ("Nose Job", "A seal balances one coral pixel and takes it very seriously."),
+    "one-pixel-summit": ("One-Pixel Summit", "An ibex stands with all four feet on a single pixel. Sixteen rings on the horn; at 16px only the horn was left."),
+    "same-all-through": ("Same All Through", "Flower candy, pulled thin: the same picture at the thick end and the thin one. The exact metaphor, and nobody could name it."),
+    "folded-to-fit": ("Folded to Fit", "A giraffe folds itself up to fit the square and falls asleep there."),
+    "bigger-bouquet": ("Bigger Bouquet", "The pika from the earlier mark comes home with the whole bouquet in its mouth. Blind readers met a hamster."),
 }
 
 # Hand-written readings for redraws whose concept notes live elsewhere.
@@ -161,12 +182,45 @@ def load_selection() -> dict[str, dict]:
     return gated
 
 
+def tracked_round(spec: dict, round_index: int) -> list[dict]:
+    """Entries for a round whose drawings are committed, in the order written above."""
+    from iconflow.ladder import has_ladder, reduce_svg, with_media_layer
+    from iconflow.rasterize import load_svg
+
+    found = {path.stem for path in spec["source"].glob("*.svg")}
+    if found != set(ONE_TAB):
+        raise ValueError(f"{spec['id']}: drawings and readings disagree: {sorted(found ^ set(ONE_TAB))}")
+    rows = []
+    for slug, (name, story) in ONE_TAB.items():
+        key = f"{spec['id']}/{slug}"
+        decided = PROMOTED.get(key, {"status": "study", "scores": None})
+        source = load_svg(spec["source"] / f"{slug}.svg")
+        rows.append({
+            "id": key.replace("/", "-"), "round": spec["id"], "roundIndex": round_index,
+            "roundLabel": spec["label"], "slug": slug, "name": name, "story": story,
+            "status": decided["status"], "scores": decided["scores"],
+            "svg": f"/assets/archive/{key}.svg", "proof16": f"/assets/archive/{key}-16.png",
+            # A detail ladder ships as it does in a favicon: each size shows its own rung.
+            "_svg_text": with_media_layer(source) if has_ladder(source) else source,
+            "_proof_text": reduce_svg(source, "glyph") if has_ladder(source) else source,
+        })
+    return rows
+
+
 def collect() -> list[dict]:
     from iconflow.rasterize import load_svg
 
     gated = load_selection()
+    published = json.loads(CATALOG.read_text(encoding="utf-8"))["entries"] if CATALOG.is_file() else []
     entries: list[dict] = []
     for round_index, spec in enumerate(ROUNDS, start=1):
+        if "source" in spec:
+            entries += tracked_round(spec, round_index)
+            continue
+        if not WORK.is_dir():
+            # The exploration folder is private and may be gone. What it published stays as it is.
+            entries += [dict(e) for e in published if e["round"] == spec["id"]]
+            continue
         round_dir = WORK / spec["dir"]
         stories = parse_stories(round_dir, spec["docs"])
         sources = [(p, "", "") for p in sorted(round_dir.glob("*.svg")) if p.name not in ("master.svg", "tray.svg")]
@@ -294,6 +348,8 @@ def render_assets(entries: list[dict]) -> None:
 
     with Rasterizer() as rasterizer:
         for entry in entries:
+            if "_svg_text" not in entry:
+                continue  # published earlier; its source is not in this clone
             out_dir = ASSETS / entry["round"]
             out_dir.mkdir(parents=True, exist_ok=True)
             svg_out = out_dir / f"{entry['slug']}.svg"
@@ -301,7 +357,7 @@ def render_assets(entries: list[dict]) -> None:
                 entry["_svg_text"].replace("\r\n", "\n"), entry
             )
             svg_out.write_text(stamped, encoding="utf-8", newline="\n")
-            png = rasterizer.render(entry["_svg_text"], 16, bg="transparent")
+            png = rasterizer.render(entry.get("_proof_text", entry["_svg_text"]), 16, bg="transparent")
             (out_dir / f"{entry['slug']}-16.png").write_bytes(png)
 
 
@@ -353,8 +409,9 @@ def finalists_html(catalog: dict) -> str:
 HERO_PICKS = [
     "hidden-brand-leaf-ferry", "orchard-garden-pea-pod-parade", "living-care-koi-heart-refined", "expanded-living-mandarin-sail",
     "orchard-garden-citrus-peelway", "hidden-brand-beak-ledger", "living-care-mender-cat-refined", "organic-neko-taildraft-pounce",
-    "orchard-garden-mangosteen-keeper", "hidden-brand-otter-proof", "expanded-living-fairy-scoop", "canopy-cargo-neko-parachute-finalist",
-    "orchard-garden-radish-route", "expanded-living-deep-canopy", "living-care-frill-friend-refined", "expanded-living-petal-haypile",
+    "orchard-garden-mangosteen-keeper", "one-tab-off-the-desk", "expanded-living-fairy-scoop", "canopy-cargo-neko-parachute-finalist",
+    "one-tab-sixteen", "one-tab-folded-to-fit", "living-care-frill-friend-refined", "expanded-living-petal-haypile",
+    "one-tab-bigger-bouquet",
 ]
 
 
@@ -461,7 +518,7 @@ def archive_page(catalog: dict) -> str:
       <div class="archive-hero-copy reveal">
         <p class="eyebrow"><span class="status-dot"></span> The living archive · identity exploration</p>
         <h1>{counts["directions"]} marks.<br>One method.<br><em>Every pixel kept.</em></h1>
-        <p class="hero-lede">While IconFlow looked for its own logo it drew {counts["directions"]} original directions across {counts["rounds"]} rounds — machines, companions, hidden-brand anatomy, an orchard, a canopy, a cat. Each one was rendered by the same engine, compared at native size, and either passed review or was kept as an honest study. Nothing here is a stock asset; nothing here claims trademark clearance.</p>
+        <p class="hero-lede">While IconFlow looked for its own logo it drew {counts["directions"]} original directions across {counts["rounds"]} rounds — machines, companions, hidden-brand anatomy, an orchard, a canopy, a cat, and a shelf of animals on one browser tab. Each one was rendered by the same engine, compared at native size, and either passed review or was kept as an honest study. Nothing here is a stock asset; nothing here claims trademark clearance.</p>
         <dl class="hero-stats" aria-label="Archive facts">
           <div><dt>{counts["directions"]}</dt><dd>directions drawn</dd></div>
           <div><dt>{counts["gated"]}</dt><dd>passed review</dd></div>
@@ -500,7 +557,7 @@ def archive_page(catalog: dict) -> str:
         <h2 data-dialog-name></h2>
         <p data-dialog-story></p>
         <p class="dialog-meta"><span data-dialog-status></span> <span data-dialog-scores data-label-axes="(legibility / distinctiveness / balance / color / scalability / craft)"></span></p>
-        <p class="dialog-native"><img data-dialog-proof src="/assets/proof/icon-16.png?v=sixteen" width="16" height="16" alt="">exact 16px · <a data-dialog-source href="/assets/iconflow-mark.svg">download the SVG</a></p>
+        <p class="dialog-native"><img data-dialog-proof src="/assets/proof/icon-16.png?v=half-cat" width="16" height="16" alt="">exact 16px · <a data-dialog-source href="/assets/iconflow-mark.svg">download the SVG</a></p>
       </div>
     </div>
   </dialog>
@@ -581,9 +638,6 @@ def main() -> int:
         return 0
     if args.verify_only:
         return verify()
-    if not WORK.is_dir():
-        print(f"exploration archive not found at {WORK}", file=sys.stderr)
-        return 1
     entries = collect()
     render_assets(entries)
     catalog = write_catalog(entries)

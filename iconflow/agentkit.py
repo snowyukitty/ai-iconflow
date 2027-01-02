@@ -193,7 +193,7 @@ LICENSE_TIERS: tuple[dict[str, str], ...] = (
      "what": "IconFlow's product mark and packaged imagery, plus its trademark"},
     {"tier": "3b", "paths": "gallery/ showcase/ examples/ website/assets/",
      "license": "CC-BY-NC-ND-4.0",
-     "what": "the published corpus: 137 archive studies and finished works"},
+     "what": "the published corpus: 148 archive studies and finished works"},
 )
 
 OUTPUT_GUARANTEE: tuple[str, ...] = (

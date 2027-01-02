@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 # SPDX-FileCopyrightText: 2026 snowyukitty · https://ai-iconflow.com
-"""The block in IconFlow's own mark must hold the mark's real 16px icon."""
+"""The pixel half of IconFlow's own mark must be the mark's real 16px icon."""
 from __future__ import annotations
 
 import io
@@ -15,46 +15,65 @@ from iconflow import ladder
 
 ROOT = Path(__file__).resolve().parents[1]
 MASTER = (ROOT / "brand" / "master.svg").read_text(encoding="utf-8")
-CELL, LEFT, TOP = 16, 320, 752
+PROOF = ROOT / "website" / "assets" / "proof"
+CELL, SEAM = 64, 8
 
 
-def drawn_cells() -> set[tuple[int, int]]:
-    """Every 16-unit cell painted inside the block, as (column, row)."""
-    group = re.search(r'<g id="iconflow-signature">(.*?)</g>', MASTER, re.S).group(1)
-    cells = set()
-    for x, y, width, height in re.findall(r"M(\d+) (\d+)h(\d+)v(\d+)h-\d+z", group):
-        x, y, width, height = int(x), int(y), int(width), int(height)
-        assert height == CELL and not (x - LEFT) % CELL and not (y - TOP) % CELL
-        cells |= {((x - LEFT) // CELL + i, (y - TOP) // CELL) for i in range(width // CELL)}
-    return cells
+def drawn_cells() -> dict[tuple[int, int], str]:
+    """The colour of every cell painted in the pixel half, as (column, row)."""
+    group = re.search(r'<g id="iconflow-pixels"[^>]*>(.*?)</g>', MASTER, re.S).group(1)
+    painted = {}
+    for colour, path in re.findall(r'<path fill="(#[0-9A-F]{6})" d="([^"]+)"/>', group):
+        runs = re.findall(r"M(\d+) (\d+)h(\d+)v(\d+)h-\d+z", path)
+        assert "".join(f"M{x} {y}h{w}v{h}h-{w}z" for x, y, w, h in runs) == path
+        for x, y, width, height in (map(int, run) for run in runs):
+            assert height == CELL and not (x % CELL or y % CELL or width % CELL)
+            painted.update({(x // CELL + i, y // CELL): colour for i in range(width // CELL)})
+    return painted
 
 
-class BlockTests(unittest.TestCase):
-    def test_a_blue_frame_holds_every_pale_cell(self):
-        """Pale cells on the rim cut the block's edge on a white page."""
-        self.assertIn('fill="#2F62E8" d="M304 736H592V1024H304Z"', MASTER)
-        self.assertEqual((304 + CELL, 736 + CELL), (LEFT, TOP))
-        self.assertTrue(all(0 <= x < 16 and 0 <= y < 16 for x, y in drawn_cells()))
+def right_half(png: bytes) -> dict[tuple[int, int], str]:
+    """The same cells read from a render, at the middle of each one."""
+    image = Image.open(io.BytesIO(png)).convert("RGBA")
+    step = image.width / 16
+    seen = {}
+    for row in range(16):
+        for column in range(SEAM, 16):
+            red, green, blue, alpha = image.getpixel((int((column + .5) * step), int((row + .5) * step)))
+            if alpha:
+                assert alpha == 255
+                seen[column, row] = f"#{red:02X}{green:02X}{blue:02X}"
+    return seen
 
-    def test_the_block_is_whole_pixels_at_16_and_64(self):
-        self.assertIn('id="iconflow-block" data-lod="glyph mark plate" fill="#2F62E8" d="M320 768H576V1024H320Z"',
-                      MASTER)
+
+class PixelHalfTests(unittest.TestCase):
+    def test_the_pixel_half_is_whole_cells_right_of_the_seam(self):
+        cells = drawn_cells()
+        self.assertTrue(all(SEAM <= x < 16 and 0 <= y < 16 for x, y in cells))
+        self.assertIn('<g id="iconflow-pixels" data-lod="glyph mark plate">', MASTER)
         self.assertEqual(ladder.source_rungs(MASTER), frozenset(ladder.RUNGS))
 
-    def test_the_shipped_16px_icon_is_what_the_block_shows(self):
-        with Image.open(io.BytesIO((ROOT / "website/assets/proof/icon-16.png").read_bytes())) as image:
-            alpha = image.convert("RGBA").getchannel("A")
-            shipped = {(x, y) for y in range(16) for x in range(16) if alpha.getpixel((x, y)) >= 128}
-        self.assertEqual(drawn_cells(), shipped)
+    def test_every_shipped_size_keeps_the_16px_half(self):
+        cells = drawn_cells()
+        for size in (16, 32, 48, 64, 128, 256):
+            self.assertEqual(right_half((PROOF / f"icon-{size}.png").read_bytes()), cells, size)
+
+    def test_both_halves_match_at_16px(self):
+        """Left of the seam the face is the same cells, apart from the light and the soft edge."""
+        image = Image.open(PROOF / "icon-16.png").convert("RGB")
+        face = {"#24123F", "#FFF3E0", "#FF3D77", "#FF9DB8"}
+        for (x, y), colour in drawn_cells().items():
+            if colour in face and (15 - x, y) != (3, 7):
+                self.assertEqual("#%02X%02X%02X" % image.getpixel((15 - x, y)), colour, (x, y))
+        self.assertEqual(image.getpixel((3, 7)), (255, 255, 255))
 
     @unittest.skipUnless(os.environ.get("ICONFLOW_BROWSER_TESTS") == "1", "needs Chromium")
     def test_a_fresh_render_agrees(self):
         from iconflow.rasterize import Rasterizer
         with Rasterizer() as rasterizer:
-            png = rasterizer.render(ladder.reduce_svg(MASTER, "glyph"), 16)
-        alpha = Image.open(io.BytesIO(png)).convert("RGBA").getchannel("A")
-        self.assertEqual(drawn_cells(), {(x, y) for y in range(16) for x in range(16)
-                                         if alpha.getpixel((x, y)) >= 128})
+            for rung, size in (("glyph", 16), ("mark", 64), ("plate", 512)):
+                png = rasterizer.render(ladder.reduce_svg(MASTER, rung), size)
+                self.assertEqual(right_half(png), drawn_cells(), rung)
 
 
 if __name__ == "__main__":

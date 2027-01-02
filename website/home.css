@@ -16,7 +16,7 @@
 .prop { pointer-events: none; }
 .sitter { cursor: pointer; aspect-ratio: 1; }
 .sitter img { display: block; width: 100%; height: auto; transform-origin: 50% 85%; filter: drop-shadow(1px 3px 0 rgb(22 38 65 / .12)); }
-.sitter[data-photographer] { aspect-ratio: 1056 / 872; scale: -1 1; }
+.sitter[data-photographer] { aspect-ratio: 1064 / 1512; }
 #s-whale-breach img { filter: drop-shadow(.5vw .85vw 0 rgb(18 44 77 / .3)); transform-origin: 65% 45%; }
 #s-splash { filter: drop-shadow(2px 4px 0 rgb(15 58 110 / .36)); }
 .sitter.is-called { z-index: 5; }
@@ -215,8 +215,7 @@ html:lang(ja) .opening h1, html:lang(zh-Hant) .opening h1 { font-size: clamp(2.3
   .studio::before { top: min(397px, 62vw); height: auto; border-width: 4px; }
   .backdrop { top: 5%; left: 1%; width: 98%; height: 59%; object-fit: cover; }
   .studio-lamp { display: none; }
-  .stage:not(.is-shot) .sitter[data-photographer] { scale: none; }
-  .stage:not(.is-shot) .sitter[data-photographer]::before { position: absolute; bottom: -3%; left: 3%; width: 94%; height: 16%; border-radius: 50%; background: rgb(121 29 40 / .32); content: ""; }
+  .stage:not(.is-shot) .sitter[data-photographer]::before { position: absolute; bottom: -2%; left: 3%; width: 94%; height: 9%; border-radius: 50%; background: rgb(121 29 40 / .32); content: ""; }
   .camera { position: relative; right: auto; bottom: auto; left: min(96px, 15vw); width: min(333px, 52vw); margin: max(-179px, -28vw) auto 0; }
   .shutter { padding: 3px; font-size: clamp(.89rem, 4vw, 1.43rem); }
   .countdown { font-size: 3rem; }

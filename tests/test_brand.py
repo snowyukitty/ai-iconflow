@@ -85,6 +85,29 @@ class CompositionTests(unittest.TestCase):
         self.assertIn('color="#FFFFFF"', svg)
         self.assertNotIn('id="g"', svg)
 
+    def test_a_laddered_master_is_drawn_from_one_rung(self):
+        """Painting every rung at once gave IconFlow's own cat two left eyes."""
+        master = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">'
+                  '<rect id="all" width="1024" height="1024" data-lod="glyph mark plate"/>'
+                  '<rect id="small" width="64" height="64" data-lod="glyph"/>'
+                  '<rect id="middle" width="64" height="64" data-lod="mark"/>'
+                  '<rect id="large" width="64" height="64" data-lod="plate"/></svg>')
+        spec = brand.BrandSpec("X", Path("m.svg"), Path("w.svg"), None,
+                               "#000000", "#FFFFFF", "#FFFFFF", "#000000", Path("out"))
+        rungs = {"small", "middle", "large"}
+
+        def drawn(svg):
+            self.assertIn('id="mark-all"', svg)
+            return {name for name in rungs if f'id="mark-{name}"' in svg}
+
+        for height, expected in ((32, "small"), (200, "middle"), (1024, "large")):
+            svg, _ = brand.lockup_svg(master, WORDMARK, kind="horizontal", ink="#FFFFFF",
+                                      background=None, spec=spec, height=height)
+            self.assertEqual(drawn(svg), {expected}, height)
+        for width, height, expected in ((1200, 630, "plate"), (300, 158, "mark"), (120, 63, "glyph")):
+            card = brand.social_svg(master, WORDMARK, None, width=width, height=height, spec=spec)
+            self.assertEqual(drawn(card), {{"glyph": "small", "mark": "middle", "plate": "large"}[expected]})
+
     def test_contrast_ratio_matches_wcag(self):
         self.assertAlmostEqual(brand._contrast("#000000", "#FFFFFF"), 21.0, places=1)
 

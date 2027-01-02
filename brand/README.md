@@ -5,26 +5,27 @@ target-ready icon family.
 
 **One master. Every surface. Proven at 16px.**
 
-## The mark: Sixteen
+## The mark: Half Cat
 
-A flamingo stands on one small block and bends down to look at it. Inside the
-block is its own 16px icon, one cell for each pixel.
+One cat in two halves. The left is smooth. The right is its own 16px icon, drawn
+cell for cell. At 16px the two sides match.
 
-Drawn on 2027-01-02. It becomes the product mark when the owner says so.
+Drawn on 2027-01-02, after the owner picked this idea over a finished flamingo
+(`history/sixteen/`). It becomes the product mark when the owner publishes it.
 
 | Element | Product reading |
 |---|---|
-| Arched neck, lowered head | looking closely at something small |
-| One leg on one block | the whole family stands on its smallest file |
-| The pixel flamingo | the proof is the icon itself |
+| One face, two halves | one drawing, every size |
+| Violet half, 16-cell grid | the proof: these are the real pixels |
+| One grin across the seam | it is still itself |
 
 ## Source files
 
 - `master.svg` is the canonical source. It is a detail ladder: up to 48px it is
-  a bird, a block and a bill; above that it gains an eye, a wing, a foot and the
-  drawing in the block.
-- `tray.svg` is the small drawing alone, for system bars. Its alpha is already
-  the silhouette, so the macOS template needs no halo and no added cut.
+  pixels on both sides; above that the left half gets its curves back. The right
+  half is in every rung and never changes.
+- `tray.svg` is the same outline with the eyes and the grin cut out, for system
+  bars, so the face survives when a menu bar throws the colour away.
 - `iconflow.toml` is the complete brief and target build contract.
 - `master-review.json` is the source/target-bound review receipt.
 - `build/` contains deterministic web, Tauri, Electron, and tray outputs.
@@ -59,7 +60,7 @@ the kit's `social/github-social-1280x640.png`, committed as
 `docs/assets/github-social-preview.png`. The website's link-preview image is
 a separate, richer card (`scripts/render_social_preview.py`).
 
-`maskable.svg` is the same drawing on a full-bleed sun-yellow field, inside the
+`maskable.svg` is the same drawing on a full-bleed night field, inside the
 safe circle, for Android and PWA launchers. The website's `apple-touch-icon.png`
 is cropped from it, because the bare mark fills its canvas to the edge.
 
@@ -71,13 +72,12 @@ before this one are in `history/`.
 
 | Token | Value | Role |
 |---|---:|---|
-| Flamingo | `#F21A6C` | the bird |
-| Plume | `#B30F4E` | wing and foot |
-| Block Blue | `#2F62E8` | the block |
-| Bill Violet | `#7450EE` | the bill |
-| Eye Indigo | `#2A1A6E` | the eye |
-| Small Pink, Small Sky | `#FFB3CD` `#B8D4FF` | the 16px icon in the block |
-| Sun | `#FFDB61` | launcher field |
+| Tabby Orange | `#F4620B` | the smooth half |
+| Rust | `#BF3F00` | its stripes |
+| Pixel Violet | `#7B4DF0` | the pixel half |
+| Deep Violet | `#5527C4` | its stripes |
+| Night | `#24123F` | eyes, nose, grin, launcher field |
+| Ear Pink, Tongue, Milk | `#FF9DB8` `#FF3D77` `#FFF3E0` | ears, tongue, muzzle |
 | Graphite, Warm Paper | `#191A20` `#FFF4E8` | grounds for the lockups |
 
 Keep the source geometry editable and rebuild outputs rather than hand-editing

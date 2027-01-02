@@ -36,8 +36,8 @@ commands they qualify.
 ## Picture day
 
 The camera catches a whale breaking into a class photo. Four gallery SVGs play
-themselves. Petal Haypile, the photographer, runs in from the camera. Its cut-out
-and the absent tapir on the 404 still come from the archive. Both the wide and
+themselves. IconFlow's own cat, the photographer, sits on the camera and runs in. The
+absent tapir on the 404 still comes from the archive. Both the wide and
 the phone shot keep the whole cast.
 
 Edit `SCENE` and `SEAT` in `scripts/build_picture_day.py` to move the cast.
@@ -159,7 +159,7 @@ draft (completeness, placeholders, runtime tokens) without writing anything.
 
 The route table controls alternate links, the menu, `sitemap.xml` and
 the generated revalidation rules in `_headers`. Keep mark names, commands,
-file names, hashes, scores and the 137 archive readings intact. Localize
+file names, hashes, scores and the 148 archive readings intact. Localize
 the gallery's subject names, short descriptions, controls and dialogs.
 A search can match the local subject or the English name. Keep the
 additional collections, tools and reference pages at their English URLs.

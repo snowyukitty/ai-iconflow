@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Fits the Square</title>
+  <desc id="desc">A cat pours itself into a blue square.</desc>
+  <path data-lod="glyph mark plate" fill="#FF7A1A" d="M64 640C40 470 120 330 200 300L196 92C196 62 228 52 250 74L372 196C460 176 564 176 652 196L774 74C796 52 828 62 828 92L824 300C904 330 984 470 960 640Z"/>
+  <path data-lod="glyph mark plate" fill="#2F62E8" d="M128 576H896V1024H128Z"/>
+  <ellipse data-lod="glyph mark plate" cx="360" cy="400" rx="62" ry="66" fill="#2B1740"/>
+  <ellipse data-lod="glyph mark plate" cx="664" cy="400" rx="62" ry="66" fill="#2B1740"/>
+  <path data-lod="glyph mark plate" fill="#FF7A1A" d="M230 540H390V650C390 750 230 750 230 650ZM634 540H794V650C794 750 634 750 634 650Z"/>
+  <g data-lod="mark plate">
+  <circle cx="382" cy="376" r="20" fill="#fff"/>
+  <circle cx="686" cy="376" r="20" fill="#fff"/>
+  <path fill="#2B1740" d="M478 470H546L512 506Z"/>
+  <path fill="#E2540A" d="M482 188H542V262Q512 292 482 262ZM392 192Q410 236 444 246L444 182ZM632 192Q614 236 580 246L580 182Z"/>
+  <path fill="none" stroke="#E2540A" stroke-width="14" stroke-linecap="round" d="M284 660V690M336 660V690M688 660V690M740 660V690"/></g>
+</svg>

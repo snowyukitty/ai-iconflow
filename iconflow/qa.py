@@ -596,6 +596,13 @@ _PLATE_ASPECT = 1.25
 #: "mark" under this share of the plate in either direction is read as a
 #: counter, and the shape is compared by its outline only (as in 0.7).
 _PLATE_MARK_SPAN = 0.5
+#: The linked composition is the master itself when no more than this share of
+#: its pixels has a colour the other drawing lacks there, by more than this much
+#: in any channel, at the same proportions. Measured on IconFlow's own mark at 0.625:
+#: a true copy half a pixel off strays by 1.0%, with its large-size details by 1.3%,
+#: without one eye by 2.7%.
+_PICTURE_STRAYS, _PICTURE_COLOUR = 0.02, 24
+_PICTURE_ASPECT = 0.05
 
 
 def _fitted(figure: Image.Image) -> tuple[Image.Image | None, float]:
@@ -721,6 +728,71 @@ def _mask_iou(a: Image.Image, b: Image.Image) -> float:
     return both / either if either else 1.0
 
 
+def _off_field(image: Image.Image) -> Image.Image | None:
+    """What is drawn on one flat field, as a mask; None without such a field."""
+    from PIL import ImageDraw
+
+    width, height = image.size
+    corners = ((0, 0), (width - 1, 0), (0, height - 1), (width - 1, height - 1))
+    field = image.getpixel(corners[0])
+    if any(not _same_colour(image.getpixel(corner), field) for corner in corners):
+        return None
+    sentinel = (1, 254, 3, 7)
+    marked = image.copy()
+    # A mark that reaches an edge cuts the field into pieces, such as the notch
+    # between two ears, so every stretch of field along the border is a start.
+    border = [(x, y) for x in range(width) for y in (0, height - 1)]
+    border += [(x, y) for y in range(height) for x in (0, width - 1)]
+    for start in border:
+        pixel = marked.getpixel(start)
+        if pixel != sentinel and _same_colour(pixel, field):
+            ImageDraw.floodfill(marked, start, sentinel, thresh=24)
+    drawn = Image.new("L", image.size, 0)
+    drawn.putdata([0 if pixel == sentinel else 255 for pixel in _pixels(marked)])
+    return drawn
+
+
+def _same_picture(master_png: bytes, maskable_png: bytes) -> bool:
+    """Is the linked composition the master itself, moved and scaled on its field?
+
+    The figure readings split an image by light and dark. A free-standing mark
+    in two mid tones has no such split: its figure is its eyes, and at another
+    scale it is something else again, so an exact copy read as another mark.
+    Here both drawings are cropped to their own outline and compared colour by
+    colour, the empty field included. A pixel agrees when its colour lies within
+    the range its neighbours have in the other drawing, which forgives the soft
+    edge of another scale. A missing eye, another outline and another colour are
+    refused; a change smaller than ``_PICTURE_STRAYS`` of the picture is not seen.
+    """
+    from PIL import ImageChops, ImageFilter
+
+    drawings, aspects = [], []
+    for png in (master_png, maskable_png):
+        image = Image.open(io.BytesIO(png)).convert("RGBA")
+        drawn = _off_field(image)
+        box = drawn.getbbox() if drawn and drawn.getextrema()[0] == 0 else None
+        if not box:
+            return False
+        clean = Image.new("RGB", image.size)
+        clean.paste(image.convert("RGB"), mask=drawn)
+        size = (_IDENTITY_GRID, _IDENTITY_GRID)
+        drawings.append([channel.crop(box).resize(size, Image.Resampling.BOX)
+                         for channel in (*clean.split(), drawn)])
+        aspects.append((box[2] - box[0]) / (box[3] - box[1]))
+    if abs(math.log(aspects[1] / aspects[0])) > _PICTURE_ASPECT:
+        return False
+    for one, other in (drawings, drawings[::-1]):
+        strays = Image.new("L", one[0].size, 0)
+        for channel, against in zip(one, other):
+            for out in (ImageChops.subtract(channel, against.filter(ImageFilter.MaxFilter(3))),
+                        ImageChops.subtract(against.filter(ImageFilter.MinFilter(3)), channel)):
+                strays = ImageChops.lighter(strays, out.point(
+                    lambda value: 255 if value > _PICTURE_COLOUR else 0))
+        if strays.histogram()[255] > _PICTURE_STRAYS * _IDENTITY_GRID ** 2:
+            return False
+    return True
+
+
 def maskable_identity_findings(
     master_png: bytes, maskable_png: bytes, *, source_label: str,
 ) -> list[Finding]:
@@ -731,6 +803,8 @@ def maskable_identity_findings(
     are cropped to their own bounds, so scale and padding are free, and then
     compared by overlap and aspect.
     """
+    if _same_picture(master_png, maskable_png):
+        return []
     best = None
     # Pairs: outline with outline, or one side's mark-on-plate with the other
     # side's outline — and only when that other side sits on the plate's own

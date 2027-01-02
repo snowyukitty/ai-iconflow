@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Off the Desk</title>
+  <desc id="desc">A cat looks at you and pushes one blue pixel off the edge.</desc>
+  <g transform="translate(-4 56) scale(.95)">
+  <path data-lod="glyph mark plate" fill="none" stroke="#FF7A1A" stroke-width="88" stroke-linecap="round" d="M190 800C40 800 20 620 92 520"/>
+  <path data-lod="glyph mark plate" fill="#FF7A1A" d="M150 844C120 640 190 500 300 440L300 250L640 250L620 470C640 500 650 540 652 580L800 568C856 566 860 648 806 656L650 680L650 844Z"/>
+  <path data-lod="glyph mark plate" fill="#FF7A1A" d="M212 300L206 92C206 62 236 54 256 74L352 164C420 148 520 148 588 164L684 74C704 54 734 62 734 92L728 300C740 440 640 520 470 520C300 520 200 440 212 300Z"/>
+  <ellipse data-lod="glyph mark plate" cx="372" cy="318" rx="44" ry="50" fill="#2B1740"/>
+  <ellipse data-lod="glyph mark plate" cx="568" cy="318" rx="44" ry="50" fill="#2B1740"/>
+  <path data-lod="glyph mark plate" fill="#2F62E8" d="M832 512h192v192h-192z" transform="rotate(14 928 640)"/>
+  <path data-lod="glyph mark plate" fill="#7B4DF0" d="M64 844H800V960H64Z"/>
+  <g data-lod="mark plate">
+  <path fill="#FFF3E0" d="M470 392C420 392 388 414 388 444C388 478 424 494 470 494C516 494 552 478 552 444C552 414 516 392 470 392Z"/>
+  <path fill="#2B1740" d="M442 396H498L470 426Z"/>
+  <path fill="none" stroke="#2B1740" stroke-width="14" stroke-linecap="round" d="M470 426V446M436 452H504"/>
+  <path fill="#FF7A1A" d="M320 250H424V300H320ZM516 250H620V300H516Z"/>
+  <path stroke="#2B1740" stroke-width="18" stroke-linecap="round" d="M326 300H420M520 300H616"/>
+  <path fill="#E2540A" d="M446 156H494V214Q470 240 446 214ZM372 162Q386 196 412 204L414 152ZM568 162Q554 196 528 204L526 152Z"/>
+  <path fill="none" stroke="#E2540A" stroke-width="30" stroke-linecap="round" d="M176 640Q230 650 270 636M170 730Q230 744 290 728"/></g></g>
+</svg>

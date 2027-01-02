@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "2d2dfb87c6aa4fce1c3595ea98330bae2fe44a21517eba42d02c0493a2c6b567",
-  "contract_sha256": "36ba495e98d29e322fe83b1aacdcf15a73d5d94c395dc53f49ea5c4f343cbca2",
+  "source_sha256": "7649c2398e07eb19caff548728ddd391680d952edeb834809be44cb51c722b5e",
+  "contract_sha256": "97a55c8a34779868459723db361359a2c5965a4e4d26f8429695052fcab831de",
   "project": "IconFlow",
   "user_job": "turn app intent into a proven, target-ready icon family",
   "essence": "proof",
   "personality": "curious, warm, exact, a little unexpected",
-  "signature_device": "a flamingo stands on one small block and bends to look at it; inside the block is its own 16px icon",
+  "signature_device": "one cat in two halves: the left is smooth, the right is its own 16px icon drawn cell for cell",
   "cliches": [
     "generic flow arrow",
     "AI sparkles",
@@ -23,37 +23,37 @@
   ],
   "build": {
     "theme_color": "#191A20",
-    "background_color": "#FFDB61",
+    "background_color": "#24123F",
     "electron_radius": 0.0,
     "tray_template_mode": "alpha",
     "color_scheme": "light",
-    "tray_source_sha256": "8635fd4f2503f1621bacde0dace478ee56bb28a78a9d1610a93e5ef75023ac12",
+    "tray_source_sha256": "345ed3b7f968b1f1532dfdafcc57d02d42f7798bc225c2151daaf3a6eca7cff8",
     "maskable_scale": 1.0,
-    "maskable_source_sha256": "60cc9763318041f2ea347c8fef11d76085ca1bb8e973715f84b3a14ef496869c"
+    "maskable_source_sha256": "d1a86048ce2a821225fa3233f32b07dd9188645bbf3af3781c5c3ca30edee0c9"
   },
   "warnings": [],
   "scores": {
-    "legibility": 4,
+    "legibility": 5,
     "distinctiveness": 4,
     "balance": 4,
     "color": 4,
-    "scalability": 4,
+    "scalability": 5,
     "craft": 4
   },
-  "notes": "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement and not the owner's choice. This pass answers an independent review of the previous drawing: the cream bill base that vanished on white and yellow is gone, the pixel drawing sits inside a one-cell blue frame, the bill and the launcher field are lighter, and the launcher drawing is smaller. Weakest axis: balance. Not bound to one machine's render plan, because this receipt also ships in the packaged demo.",
+  "notes": "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement. The owner chose this direction on 2027-01-02. Weakest axis: distinctiveness in one colour. Not bound to one machine's render plan, because this receipt also ships in the packaged demo.",
   "status": "ready",
   "rationale": {
-    "legibility": "contact-sheet 16px zoom: arch, head, one-pixel leg and four-pixel block stay apart on white and near-black. The bill is still only about three pixels, so not a 5",
-    "distinctiveness": "neighbours sheet: apart from its own published copy the nearest mark is at 0.370 against a 0.12 radius. The 32px silhouette is one nameable animal doing one thing, but flamingos are a common subject",
-    "balance": "targets sheet: the maskable drawing now clears the safe circle on every side. The unpadded apple-touch tile from the engine is tight at top, left and bottom, and the tail pulls left",
-    "color": "contact sheet: body, block and bill each measure at least 3 to 1 on white, on a dark tab and on the launcher yellow. Violet and pink are close in lightness, so the bill is told apart by hue",
-    "scalability": "ladder sheet: glyph and mark share 90 percent of their shape. The block grows by one cell per side above 48px, and the inner drawing is invisible at 16px by design",
-    "craft": "visual silhouette row: the bill has no bite at 64, 128 or 256px and the block keeps a whole edge on white. The smooth bird beside hard pixels remains a deliberate clash"
+    "legibility": "contact sheet, 16px on white, black and grey: ears, two eyes, grin and tongue are whole pixels; an outside blind reader named a split orange and purple cat at 0.92 from the 16px file, before the seam patch, which changes no pixel at 16px",
+    "distinctiveness": "the split face is the idea and it shows at 16px, but a cat head is a common subject and the one-colour silhouette strip shows only a cat; neighbours sheet: two house marks sit inside the radius as blocky outlines and look nothing like it, the other two inside it are this mark and its own first drawing",
+    "balance": "targets sheet: the face sits level across the seam; the mark is wider than tall, so it leaves one empty row at the bottom of the favicon",
+    "color": "two mid tones hold on white, black and grey; on the night launcher field orange is 5.4:1 and violet 3.4:1; orange on a yellow page is only 2.4:1",
+    "scalability": "ladder sheet: the violet half is the same drawing at every size and the orange half keeps the same face; the joke is present at 16px and explained at 64px",
+    "craft": "nose, tongue and forehead stripe meet at the seam, and the hairline that showed there at odd scales is closed; the smooth lip is heavier than the line it answers"
   },
   "reviewer": {
     "kind": "agent",
     "name": "Claude Code (agent, also the designer)",
-    "declared_at": "2027-01-02T03:09:13+00:00"
+    "declared_at": "2027-01-02T04:06:54+00:00"
   },
   "toolchain": {
     "iconflow": "0.11.0",
@@ -61,15 +61,15 @@
     "pillow": "13.0.0"
   },
   "artifacts": {
-    "contact_sheet_sha256": "c86010579a25e60ec92352a024401ee6915087e08ea6b634d145b87b92793863",
-    "ladder_sha256": "79a0d8bf278fa31f40e21e8d53303c1cdc57b28f2c586b20201010b4fe7988dd",
-    "neighbours_sha256": "16001d2ed2032ae60c9ce80b5da6c6837f8ecfadb316b1581fde616d5502ee20",
-    "targets_sha256": "d8b8cfae2afa800711cc74b97ffacb12673b7e94e2b6e849f9a6cdc7f7a63f1e"
+    "contact_sheet_sha256": "89defea6580987bfc72d443a9223719336450081be0eb43e3ef80843565080b3",
+    "ladder_sha256": "6ced40b2c2701d86132fa85be6d7a6dd435c83ae9084b8fa9a71516e43be816d",
+    "neighbours_sha256": "fe09bb22db98139447a96b42e45f9065047ddd3932bf76e09c22e13f882d80e7",
+    "targets_sha256": "d4210adf15237521d9c67f90b2759b3534f9a3bf60176393104cf6a7f78a96af"
   },
   "review_surface": {
     "kind": "headless-evidence",
     "interactive_lab": false,
-    "findings_sha256": "3c16e07e269a8cf6b68ee2cd2774f4e724dbbb523b196d02e2b5a609e54fd0ae",
+    "findings_sha256": "052bddddde5d15fdf92b2258910b3fe716a6a2dea6c16c8ef2e60095a958bdb6",
     "audited_plan": true,
     "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
   }

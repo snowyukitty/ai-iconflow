@@ -1996,6 +1996,160 @@
    }
   },
   {
+   "id": "house/archive/one-tab/bigger-bouquet",
+   "set": "house",
+   "title": "Bigger Bouquet",
+   "source": "website/assets/archive/one-tab/bigger-bouquet.svg",
+   "source_sha256": "1655e00a9fcb297799a7d788115200986e68dbb7611a731192ad465f50c9d0ac",
+   "field": {
+    "grid": "001660000006610001fggd3443dggf1007gggggggggggg7008gggggggggggg7001eggggggggggd10001gggggggggg100004gggggggggg400004gggggggggg400008gggggggggg91009ggggggggggggg67gggggggggggggggeggggggggggggggfgegegggggggggggb4894gggggggggggg02006fggggffgegd0000016886101040",
+    "components": 1,
+    "holes": 0,
+    "coverage": 0.6929,
+    "aspect": 1.067
+   }
+  },
+  {
+   "id": "house/archive/one-tab/first-half-cat",
+   "set": "house",
+   "title": "First Half Cat",
+   "source": "website/assets/archive/one-tab/first-half-cat.svg",
+   "source_sha256": "19a7af500829bca393e4ecbc7734c09fb43a24a0860651da8f57c7e41c68ce72",
+   "field": {
+    "grid": "04f9000000000gg008gga0000000ggg00cggga00000gggg00eggggggggggggg00gggggggggggggg05gggggggggggggg0agggggggggggggggegggggggggggggggggggggggggggggggggggggggggggggggfgggggggggggggggaggggggggggggggg1fggggggggggggg002cgggggggggggg00004aeggggggg0000000000000000000",
+    "components": 1,
+    "holes": 0,
+    "coverage": 0.7466,
+    "aspect": 1.067
+   }
+  },
+  {
+   "id": "house/archive/one-tab/fits-the-square",
+   "set": "house",
+   "title": "Fits the Square",
+   "source": "website/assets/archive/one-tab/fits-the-square.svg",
+   "source_sha256": "642c9db6550fd7b9d0b27f1e31d9411a3dc64d4b805eeb3f874fb15cbf5fcb30",
+   "field": {
+    "grid": "0000000000000000000g60000006g000000gg634436gg000000gggggggggg000002gggggggggg20002fggggggggggf100agggggggggggga00gggggggggggggf03gggggggggggggg23gggggggggggggg200gggggggggggg0000gggggggggggg0000gggggggggggg0000gggggggggggg0000gggggggggggg0000gggggggggggg00",
+    "components": 1,
+    "holes": 0,
+    "coverage": 0.6582,
+    "aspect": 0.967
+   }
+  },
+  {
+   "id": "house/archive/one-tab/folded-to-fit",
+   "set": "house",
+   "title": "Folded to Fit",
+   "source": "website/assets/archive/one-tab/folded-to-fit.svg",
+   "source_sha256": "0cda66e0f90431ff9b29988b12df43eefacca6b760db5fbe6d9282baefe67bc6",
+   "field": {
+    "grid": "0000000344100000000005fgggf8000000006ggggggga0000005fgg847dgg500004ggg70001fgb00000cgg56000agg00005eggg80008gg1009gggf410009gg402gggg700001egg404ggg900247eggga008ggggggggggggf10dggggggggggggg63gggggggggggggg80gggggggggggggg809ggggggggggggf20038888888888510",
+    "components": 1,
+    "holes": 1,
+    "coverage": 0.5557,
+    "aspect": 1.0
+   }
+  },
+  {
+   "id": "house/archive/one-tab/last-pixel",
+   "set": "house",
+   "title": "last-pixel",
+   "source": "website/assets/archive/one-tab/last-pixel.svg",
+   "source_sha256": "081d1553e839180c7f2990b50419ce67e2ca7dcfefbe89f3c8fe5fae314b0a02",
+   "field": {
+    "grid": "00000000000004440000000000000ggg0000000485000ggg000268cgggd10ccc00agggggggg7038508gggggggggc08gc0fgggggggggc08gc0ggggggggggc08gc0gggggggggge09gc0gggggggggggfgg70gggggggggggggf10ggggggggg69c7200ggg000ggg4000000ggg000ggg4000000ggg000ggg4000000000000000000000",
+    "components": 2,
+    "holes": 0,
+    "coverage": 0.5303,
+    "aspect": 1.053
+   }
+  },
+  {
+   "id": "house/archive/one-tab/nose-job",
+   "set": "house",
+   "title": "nose-job",
+   "source": "website/assets/archive/one-tab/nose-job.svg",
+   "source_sha256": "8fc3b6c4af4e12a8054c3abf39ce9cab73146a639584b316aee77919daafb89e",
+   "field": {
+    "grid": "00000000000ggg0000000000000ggg0000000000000ggg0000000000029cc500000000003fggge2000000000agggg10000000000fgggg00000000005ggggg0000000000aggggg000009a003gggggf00047g905fgggggc000fggdeggggggge1006gggggggggggga000dggggggggggggc203fggggggga7cgg70000000000000000",
+    "components": 2,
+    "holes": 0,
+    "coverage": 0.4116,
+    "aspect": 1.033
+   }
+  },
+  {
+   "id": "house/archive/one-tab/off-the-desk",
+   "set": "house",
+   "title": "Off the Desk",
+   "source": "website/assets/archive/one-tab/off-the-desk.svg",
+   "source_sha256": "04a2ec310512bde957fb90513389accfedf59d6850c59fb8c45da2babe1b4062",
+   "field": {
+    "grid": "00000000000000000003000000300000000g60000ag00000000ggdggdgg00000000gggggggd00000000gggggggc00000000eggggggb000000208gggggf3000008g1fggggg8006c82fa8ggggggeccdgg8g8eggggggggcggg4ecgggggggc0026a06ggggggggc0000003fgggggggfcc00004ggggggggggg00001444444444440000",
+    "components": 1,
+    "holes": 0,
+    "coverage": 0.4805,
+    "aspect": 1.148
+   }
+  },
+  {
+   "id": "house/archive/one-tab/one-pixel-summit",
+   "set": "house",
+   "title": "One-Pixel Summit",
+   "source": "website/assets/archive/one-tab/one-pixel-summit.svg",
+   "source_sha256": "8d6b17a9c2dd4b7337c001fe4adb2b84874098a8fd4e22c15d8d32501d97d083",
+   "field": {
+    "grid": "00000000130000000000003cgggb1000000003fgccggc00000000b60001eg1000000020002cge7000097ccb88agggf90009ggggggggggd30008ggggggggg9600004gggefggge10000005fg8002g4000000003fa006c00000000007f21e500000000000abb6000000000000000000000000000000000000000000000000000000",
+    "components": 1,
+    "holes": 2,
+    "coverage": 0.2739,
+    "aspect": 1.02
+   }
+  },
+  {
+   "id": "house/archive/one-tab/same-all-through",
+   "set": "house",
+   "title": "same-all-through",
+   "source": "website/assets/archive/one-tab/same-all-through.svg",
+   "source_sha256": "dee196f76ad6f031532d158f8cb17471f4bb331ceebbfa493db5864bb1f51724",
+   "field": {
+    "grid": "000000000000000000000000000000000000029cc810000000008f944ae100000007d200008c0000001f2000000f2000007a000000098000005200000005c000006d9b300003e000059405f20000g0000a0170190000d0000f27g30a000184600d0030b900040362038531b100071653003ac910000166600000000000000000",
+    "components": 4,
+    "holes": 1,
+    "coverage": 0.1541,
+    "aspect": 1.118
+   }
+  },
+  {
+   "id": "house/archive/one-tab/sixteen",
+   "set": "house",
+   "title": "IconFlow — Sixteen",
+   "source": "website/assets/archive/one-tab/sixteen.svg",
+   "source_sha256": "8e6a4282111e7e581efce48724181a17dd26a58a0e64d5b8982bdb9f12a9ba7e",
+   "field": {
+    "grid": "000000005egge50000000004gggggg400000000cgf43dgd00000000gg7005gg00000345gg4004gg0027eggggg2000gg3cgggggggg0000gg41dggggggf0002gg601aggggg6008ggg80002686g002gggg80000000g00dgggg40000000g04gggg9000000gggg1ge300000000gggg030000000000gggg000000000000gggg0000000",
+    "components": 1,
+    "holes": 1,
+    "coverage": 0.406,
+    "aspect": 0.969
+   }
+  },
+  {
+   "id": "house/archive/one-tab/tail-dot",
+   "set": "house",
+   "title": "Tail Dot",
+   "source": "website/assets/archive/one-tab/tail-dot.svg",
+   "source_sha256": "4a01ee6ec232919497b2c16eeedfc0df119e9b822839274f650c3d32d21323ba",
+   "field": {
+    "grid": "0000000000000000000000000008gg80000000000008gg80000000000008gg8000069000690000000008gdccgc00gg000008gggggc00gg000007gggggb00gg000009gggggc10gg00009gggggggd0gg0002ggggggggg6gg0007gggggggggbgg0008gggggggggcgg0008gggggggggegg0007gggggggggggg0002cccccccccccc00",
+    "components": 2,
+    "holes": 0,
+    "coverage": 0.4819,
+    "aspect": 0.881
+   }
+  },
+  {
    "id": "house/archive/orchard-garden/artichoke-nest",
    "set": "house",
    "title": "Artichoke Nest",
@@ -2474,15 +2628,15 @@
   {
    "id": "house/brand/brand",
    "set": "house",
-   "title": "IconFlow — Sixteen",
+   "title": "IconFlow — Half Cat",
    "source": "brand/master.svg",
-   "source_sha256": "2d2dfb87c6aa4fce1c3595ea98330bae2fe44a21517eba42d02c0493a2c6b567",
+   "source_sha256": "7649c2398e07eb19caff548728ddd391680d952edeb834809be44cb51c722b5e",
    "field": {
-    "grid": "000000005egge50000000004gggggg400000000cgf43dgd00000000gg7005gg00000345gg4004gg0027eggggg2000gg3cgggggggg0000gg41dggggggf0002gg601aggggg6008ggg80002686g002gggg80000000g00dgggg40000000g04gggg9000000gggg1ge300000000gggg030000000000gggg000000000000gggg0000000",
+    "grid": "0df3000000000gg00gge10000000ggg01gggc000000gggg04ggggfggggggggg04gggggggggggggg06gggggggggggggggcgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggdggggggggggggggg6ggggggggggggggg0cgggggggggggggg01aggggggggggg000003aeggggggg0000000000000000000",
     "components": 1,
-    "holes": 1,
-    "coverage": 0.406,
-    "aspect": 0.969
+    "holes": 0,
+    "coverage": 0.7483,
+    "aspect": 1.067
    }
   },
   {
@@ -9964,15 +10118,15 @@
   {
    "id": "house/site/iconflow-mark",
    "set": "house",
-   "title": "IconFlow — Sixteen",
+   "title": "IconFlow — Half Cat",
    "source": "website/assets/iconflow-mark.svg",
-   "source_sha256": "bbcaf9ca68dac6c22aed1349f08aabff3cddca82ffa0abdc41b1539860714d6c",
+   "source_sha256": "f1c2585afeb063d3c6f2464955252588a5eee72bb001de5e7f8c56bf5a84fe9a",
    "field": {
-    "grid": "000000005egge50000000004gggggg400000000cgf43dgd00000000gg7005gg00000345gg4004gg0027eggggg2000gg3cgggggggg0000gg41dggggggf0002gg601aggggg6008ggg80002686g002gggg80000000g00dgggg40000000g04gggg9000000gggg1ge300000000gggg030000000000gggg000000000000gggg0000000",
+    "grid": "0df3000000000gg00gge10000000ggg01gggc000000gggg04ggggfggggggggg04gggggggggggggg06gggggggggggggggcgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggdggggggggggggggg6ggggggggggggggg0cgggggggggggggg01aggggggggggg000003aeggggggg0000000000000000000",
     "components": 1,
-    "holes": 1,
-    "coverage": 0.406,
-    "aspect": 0.969
+    "holes": 0,
+    "coverage": 0.7483,
+    "aspect": 1.067
    }
   },
   {

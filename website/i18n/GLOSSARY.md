@@ -41,8 +41,8 @@ The site also serves `ja` (日本語), `zh-Hant` (中文, Taiwan usage),
 
 The site never overclaims. Translate the hedge, do not smooth it away:
 
-- **"former product mark"** — Petal Haypile was the product mark before the
-  flamingo. It is still a character of the site. Do not call it the current mark.
+- **"former product mark"** — Petal Haypile was the product mark before
+  Half Cat. It is still a character of the site. Do not call it the current mark.
 - **PyPI availability** — `iconflow` has been on PyPI since 0.5.0
   (2026-08-22). Earlier catalogs carried a "not published on PyPI yet"
   string; it is gone, and no language should reintroduce a claim that the
@@ -61,7 +61,7 @@ The site never overclaims. Translate the hedge, do not smooth it away:
 Product and interface names, because that is what the visitor types and sees:
 
 `IconFlow`, `Remix Lab`, `Proof Lab`, `Flow Gate`, `Theme Worlds`,
-`Getting Started` (as the page name in a link), `Petal Haypile` and every other
+`Getting Started` (as the page name in a link), `Half Cat`, `Petal Haypile` and every other
 mark name (`Koi Heart`, `Leaf Ferry`, `Deep Canopy`, …), `Apache-2.0`,
 `GitHub`, `PyPI`, `Python`, `Git`, `PowerShell`, `Chromium`, `macOS`, `SVG`,
 `PNG`, `WebP`, `JSON`, `PWA`, `CLI`, `SHA-256`, `favicon`, `16px`, and every

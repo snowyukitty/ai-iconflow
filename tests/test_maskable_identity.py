@@ -8,7 +8,10 @@ refused a correct maskable source. The check now also reads the mark drawn on
 the plate; a different mark still fails.
 """
 import io
+import os
+import re
 import unittest
+from pathlib import Path
 
 from PIL import Image, ImageDraw
 
@@ -52,6 +55,126 @@ def full_bleed(shape="blob", scale=0.8):
     _mark(draw, (40 * scale + inset, 50 * scale + inset,
                  (SIZE - 30) * scale + inset, (SIZE - 50) * scale + inset), shape)
     return _png(image)
+
+
+ORANGE, VIOLET, NIGHT, ROSE = (244, 98, 11, 255), (123, 77, 240, 255), (36, 18, 63, 255), (255, 61, 119, 255)
+
+
+def two_tone(scale=1.0, *, face="eyes", left=ORANGE, right=VIOLET, ears=True, field=NIGHT):
+    """A free-standing head in two mid tones: no light and dark half to split."""
+    image = Image.new("RGBA", (SIZE, SIZE), field)
+    draw = ImageDraw.Draw(image)
+    inset = (1 - scale) / 2 * SIZE
+
+    def at(*box):
+        return [value * scale + inset for value in box]
+
+    if ears:
+        draw.polygon(at(10, 90, 10, 2, 100, 60), fill=left)
+        draw.polygon(at(246, 90, 246, 2, 156, 60), fill=right)
+    draw.rectangle(at(4, 56, 128, 240), fill=left)
+    draw.rectangle(at(128, 56, 252, 240), fill=right)
+    if face == "eyes":
+        draw.rectangle(at(50, 100, 80, 150), fill=NIGHT)
+        draw.rectangle(at(176, 100, 206, 150), fill=NIGHT)
+        draw.rectangle(at(112, 190, 144, 226), fill=ROSE)
+    elif face == "band":
+        draw.rectangle(at(30, 130, 226, 190), fill=NIGHT)
+    return _png(image)
+
+
+class SamePictureTests(unittest.TestCase):
+    def found(self, linked):
+        return [f.code for f in qa.maskable_identity_findings(
+            two_tone(), linked, source_label="maskable.svg")]
+
+    def test_a_scaled_copy_in_two_mid_tones_is_the_same_mark(self):
+        for scale in (0.8, 0.625, 0.5):
+            self.assertEqual(self.found(two_tone(scale)), [])
+
+    def test_another_face_or_colour_or_outline_is_not_the_same_picture(self):
+        for other in (two_tone(0.625, face="band"), two_tone(0.625, left=VIOLET, right=ORANGE),
+                      two_tone(0.625, left=VIOLET), two_tone(0.625, ears=False)):
+            self.assertFalse(qa._same_picture(two_tone(), other))
+
+    def test_field_cut_off_between_two_ears_is_still_field(self):
+        def eared(scale):
+            image = Image.new("RGBA", (SIZE, SIZE), NIGHT)
+            draw = ImageDraw.Draw(image)
+            inset = (1 - scale) / 2 * SIZE
+            for box, fill in (((8, 0, 88, 120), ORANGE), ((168, 0, 248, 120), VIOLET),
+                              ((8, 80, 128, 240), ORANGE), ((128, 80, 248, 240), VIOLET)):
+                draw.rectangle([v * scale + inset for v in box], fill=fill)
+            return _png(image)
+
+        self.assertTrue(qa._same_picture(eared(1), eared(0.625)))
+
+    def test_a_small_missing_or_swapped_detail_is_another_picture(self):
+        """An outside reviewer passed a head without a face through the first version."""
+        self.assertFalse(qa._same_picture(two_tone(), two_tone(0.625, face="none")))
+
+        def badge(upright, scale=1.0):
+            image = Image.new("RGBA", (SIZE, SIZE), PAPER)
+            draw = ImageDraw.Draw(image)
+            inset = (1 - scale) / 2 * SIZE
+            bar = (118, 70, 138, 186) if upright else (70, 118, 186, 138)
+            draw.ellipse([v * scale + inset for v in (8, 8, 248, 248)], fill=VIOLET)
+            draw.rectangle([v * scale + inset for v in bar], fill=ORANGE)
+            return _png(image)
+
+        self.assertTrue(qa._same_picture(badge(True), badge(True, 0.625)))
+        self.assertFalse(qa._same_picture(badge(True), badge(False, 0.625)))
+
+    def test_a_dark_shape_is_not_every_dark_shape(self):
+        def dark(shape):
+            image = Image.new("RGBA", (SIZE, SIZE))
+            draw = ImageDraw.Draw(image)
+            if shape == "cross":
+                draw.line([40, 40, 216, 216], fill=(0, 0, 0, 255), width=30)
+                draw.line([216, 40, 40, 216], fill=(0, 0, 0, 255), width=30)
+            else:
+                draw.rectangle([32, 32, 224, 224], fill=(0, 0, 0, 255))
+            return _png(image)
+
+        self.assertTrue(qa._same_picture(dark("cross"), dark("cross")))
+        self.assertFalse(qa._same_picture(dark("cross"), dark("square")))
+
+    def test_a_mark_that_touches_all_four_edges_can_be_compared(self):
+        def disc(inset):
+            image = Image.new("RGBA", (SIZE, SIZE), NIGHT)
+            draw = ImageDraw.Draw(image)
+            box = [inset, inset, SIZE - 1 - inset, SIZE - 1 - inset]
+            draw.pieslice(box, 90, 270, fill=ORANGE)
+            draw.pieslice(box, 270, 90, fill=VIOLET)
+            return _png(image)
+
+        self.assertTrue(qa._same_picture(disc(0), disc(48)))
+
+    def test_another_face_in_two_mid_tones_is_still_refused(self):
+        self.assertEqual(self.found(two_tone(0.625, face="band")), ["maskable-drift"])
+
+    def test_a_drawing_without_a_flat_field_has_no_picture_to_compare(self):
+        image = Image.new("RGBA", (SIZE, SIZE), ORANGE)
+        image.paste(VIOLET, (SIZE // 2, 0, SIZE, SIZE))
+        self.assertFalse(qa._same_picture(_png(image), _png(image)))
+
+
+@unittest.skipUnless(os.environ.get("ICONFLOW_BROWSER_TESTS") == "1", "needs Chromium")
+class OwnMarkTests(unittest.TestCase):
+    def test_iconflows_launcher_source_is_its_mark_and_needs_both_eyes(self):
+        from iconflow import ladder
+        from iconflow.rasterize import Rasterizer
+
+        brand = Path(__file__).resolve().parents[1] / "brand"
+        master = (brand / "master.svg").read_text(encoding="utf-8")
+        linked = (brand / "maskable.svg").read_text(encoding="utf-8")
+        blind = re.sub(r'<(ellipse cx="256"|circle cx="2(30|84)")[^>]*/>', "", linked)
+        self.assertNotEqual(blind, linked)
+        with Rasterizer() as rasterizer:
+            whole, same, other = (rasterizer.render(ladder.reduce_svg(svg, "plate"), SIZE, bg="#24123F")
+                                  for svg in (master, linked, blind))
+        self.assertTrue(qa._same_picture(whole, same))
+        self.assertFalse(qa._same_picture(whole, other))
 
 
 class PlateIdentityTests(unittest.TestCase):

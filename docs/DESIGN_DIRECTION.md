@@ -36,7 +36,7 @@ a destination and the photographer an empty seat. If a visitor misses the
 joke, the big whale and its tiny proof should still explain the tool.
 
 1. The camera's screen counts down in icon sizes, 64, 32, 16.
-2. The flamingo from the product mark jumps over the dog and into the picture. On a phone the
+2. The cat from the product mark, who was sitting on the camera, jumps over the dog and into the picture. On a phone the
    photographer jumps up from the floor. Reduced motion goes straight to the
    finished shot.
 3. The print sits beside the stage on a laptop and below the camera on a
@@ -90,8 +90,8 @@ opens the product. They are not customers and the copy must not suggest it.
 
 ## Where it comes from
 
-The photographer is one of the 137 marks drawn in the search for IconFlow's
-own identity. Its archive cut-out and the four gallery vectors appear at very
+The photographer is IconFlow's own mark with a body drawn by the same rule,
+smooth on the left and whole cells on the right. It and the four gallery vectors appear at very
 different sizes, then meet on one strip of film. The proof files come from
 the same two collections. `scripts/build_picture_day.py` records their
 hashes. `docs/promo/picture-day/backdrop.html` paints the paper. The tear,

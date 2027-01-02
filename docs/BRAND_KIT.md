@@ -85,6 +85,10 @@ every side; the horizontal wordmark is `wordmark_scale` × the mark's height,
 centred on it. The minimum lockup height is the one at which the wordmark is
 still 10px tall, and is recorded in the manifest.
 
+A master with a detail ladder is drawn from one rung in each file, the one its
+pixel size calls for. A vector lockup carries the rung of its 512px-tall PNG, so
+at header size use the favicon beside the wordmark, not a shrunken lockup.
+
 Dark lockups render the mark with `prefers-color-scheme: dark`, so a source
 with a dark-scheme layer shows it there.
 

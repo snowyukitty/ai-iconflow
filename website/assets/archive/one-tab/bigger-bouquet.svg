@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <metadata id="iconflow:provenance">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="https://ai-iconflow.com/archive/#one-tab-bigger-bouquet">
+        <dc:title>Bigger Bouquet</dc:title>
+        <dc:creator><cc:Agent><dc:title>snowyukitty</dc:title></cc:Agent></dc:creator>
+        <dc:source>https://ai-iconflow.com/archive/</dc:source>
+        <dc:rights>Copyright 2026 snowyukitty. IconFlow Living Archive.</dc:rights>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/by-nc-nd/4.0/"/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <title id="title">Bigger Bouquet</title>
+  <desc id="desc">A pika with a whole bouquet in its mouth.</desc>
+  
+<circle cx="250" cy="190" r="150" fill="#A85F2C"/>
+  <circle cx="774" cy="190" r="150" fill="#A85F2C"/>
+  <circle cx="262" cy="208" r="84" fill="#F7B9A0"/>
+  <circle cx="762" cy="208" r="84" fill="#F7B9A0"/>
+<path fill="#E8994C" d="M512 110C760 110 850 300 850 560C850 830 740 990 512 990C284 990 174 830 174 560C174 300 264 110 512 110Z"/>
+<path fill="#FFE9CB" d="M512 700C640 700 710 760 710 850C710 940 620 990 512 990C404 990 314 940 314 850C314 760 384 700 512 700Z"/>
+<rect x="284" y="320" width="116" height="140" rx="58" fill="#1d1a24"/>
+  <rect x="624" y="320" width="116" height="140" rx="58" fill="#1d1a24"/>
+  <path d="M456 430H568L512 494Z" fill="#7a3b22"/>
+<path fill="#17805A" d="M512 520C400 470 180 480 20 700L0 860L96 800L110 910L210 800L260 880C300 760 420 700 512 690C604 700 700 760 740 860C800 900 980 860 1010 720C900 500 640 470 512 520Z"/>
+<path stroke="#5CC48B" stroke-width="30" fill="none" d="M110 800C180 660 360 590 512 600C640 600 760 650 830 740"/>
+<circle cx="890" cy="700" r="130" fill="#FF5A4F"/>
+  <circle cx="770" cy="850" r="112" fill="#845EC2"/>
+  <circle cx="930" cy="876" r="92" fill="#FFC93C"/>
+  <circle cx="890" cy="700" r="46" fill="#FFE9CB"/>
+  <circle cx="770" cy="850" r="40" fill="#FFE9CB"/>
+</svg>

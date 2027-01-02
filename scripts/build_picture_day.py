@@ -3,8 +3,8 @@
 """Stage the homepage photograph and its native 16px proof sheet.
 
 The four gallery sitters use their published vectors directly. The photographer
-is the flamingo from brand/master.svg without its block: here it stands on the
-camera and bends to look at that. Run scripts/build_site_mark.py first. CSS placement and the WebP scenery
+is the cat from brand/master.svg with a body drawn by the same rule: it sits on
+the camera, as cats do. Run scripts/build_site_mark.py first. CSS placement and the WebP scenery
 come from this script. The paper, props, camera and lamp are hand-drawn SVGs
 in website/assets/picture-day/. Run scripts/build_i18n.py after changes.
 """
@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from iconflow.ladder import reduce_svg  # noqa: E402
 from scripts.site_chrome import write_text  # noqa: E402
 
 SITE = ROOT / "website"
@@ -45,10 +46,10 @@ WHALE = "whale-breach"
 PENGUINS = "shared-umbrella"
 CAT = "sourdough-score"
 DOG = "corgi-bound"
-PHOTOGRAPHER = "iconflow-flamingo"
+PHOTOGRAPHER = "iconflow-half-cat"
 BRAND = ROOT / "brand" / "master.svg"
 PHOTOGRAPHER_ROW = {
-    "name": "IconFlow’s flamingo",
+    "name": "IconFlow’s half cat",
     "svg": "/assets/iconflow-mark.svg", "proof16": "/assets/proof/icon-16.png",
 }
 ABSENT = "hidden-brand-tapir-ford"  # The empty seat on the 404 still needs its sitter.
@@ -70,10 +71,10 @@ SCENE = {
     PENGUINS: ((255, 352, 216, 0), (55, 344, 163, 0)),
     CAT: ((636, 416, 158, 0), (311, 385, 124, 0)),
     DOG: ((940, 293, 245, 0), (526, 292, 192, 0)),
-    PHOTOGRAPHER: ((1226, 161, 216, 0), (52, 548, 234, 0)),
+    PHOTOGRAPHER: ((1258, 118, 168, 0), (94, 556, 146, 0)),
 }
 # The timer leaves one seat free. The photographer runs to it before the flash.
-SEAT = ((814, 443, 144, 0), (434, 407, 112, 0))
+SEAT = ((822, 404, 116, 0), (438, 374, 94, 0))
 
 
 def esc(value: str) -> str:
@@ -98,25 +99,41 @@ def entries() -> dict[str, dict]:
 
 
 
+#: The cat sits up for the picture. Same rule as the mark: smooth on the left,
+#: whole 64-unit cells on the right, one drawing across the seam at x = 512.
+BODY = "M524 940H262C196 1010 132 1110 120 1236C84 1262 58 1306 58 1360C58 1424 84 1472 130 1472H524Z"
+BODY_CELLS = ("ddddo...", "ooooo...", "mooooo..", "mmoooooo", "mmooddoo", "mooooooo", "ooooooo.", "oodoodo.")
+INK, ORANGE, RUST, VIOLET, DEEP, MILK = "#1B1C22", "#F4620B", "#BF3F00", "#7B4DF0", "#5527C4", "#FFF3E0"
+
+
+def cells(letters: str, rows: tuple[str, ...] = BODY_CELLS, top: int = 15) -> str:
+    path = ""
+    for y, row in enumerate(rows, start=top):
+        for run in re.finditer(f"[{letters}]+", row):
+            path += f"M{512 + run.start() * 64} {y * 64}h{len(run[0]) * 64}v64h-{len(run[0]) * 64}z"
+    return path
+
+
 def photographer() -> str:
-    """The brand mark as a cast member: no block, and the cast's dark outline."""
-    source = BRAND.read_text(encoding="utf-8")
-    source = re.sub(r'  <path id="iconflow-block".*?\n', "", source)
-    source, framed = re.subn(r'    <!-- 18 cells.*?</g>\n', "", source, flags=re.S)
-    leg = "M448 560H512V768H448Z"
-    if framed != 1 or leg not in source:
+    """The brand mark as a cast member: a body to sit on, and the cast's dark outline."""
+    source = reduce_svg(BRAND.read_text(encoding="utf-8"), "mark")
+    smooth = re.search(r'id="iconflow-smooth"[^>]* d="([^"]+)"', source)
+    pixels = re.search(r'id="iconflow-pixels".*?<path fill="#7B4DF0" d="([^"]+)"', source, flags=re.S)
+    face = re.search(r'</desc>(.*)</svg>', source, flags=re.S)
+    if not (smooth and pixels and face and 'd="M524 192' in source):
         raise ValueError("brand/master.svg changed shape: redraw the photographer")
-    source = source.replace(leg, "M448 560H512V730H448Z")
-    shapes = re.findall(r'<path (?:id="[^"]+" )?data-lod="glyph mark plate" fill="[^"]+" (d="[^"]+")/>', source)
-    foot = re.search(r'd="M448 684H512V696[^"]+"', source)[0]
-    rim = "".join(f"<path {shape}/>" for shape in (*shapes, foot))
-    source = source.replace(
-        'width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc"',
-        'width="1056" height="872" viewBox="-16 -16 1056 872"')
-    source = re.sub(r'  <(title|desc) .*?</\1>\n', "", source)
-    source = re.sub(r' data-lod="[^"]+"', "", source)
-    return source.replace('  <g id="iconflow-mark">', f'  <g fill="#1B1C22" stroke="#1B1C22" stroke-width="30" '
-                          f'stroke-linejoin="round">{rim}</g>\n  <g>')
+    rim = "".join(f'<path d="{shape}"/>' for shape in (smooth[1], pixels[1], BODY, cells("omd")))
+    body = (
+        f'<path fill="{ORANGE}" d="{BODY}"/>'
+        f'<path fill="{RUST}" d="M512 960C430 960 340 940 262 890V948C340 1000 430 1024 512 1024Z"/>'
+        f'<path fill="{MILK}" d="M512 1088C440 1088 392 1140 396 1216C400 1296 450 1344 512 1344Z"/>'
+        f'<path fill="none" stroke="{RUST}" stroke-width="26" stroke-linecap="round" '
+        'd="M352 1414V1456M160 1414V1456M170 1226Q200 1248 246 1246"/>'
+        f'<path fill="{VIOLET}" d="{cells("omd")}"/><path fill="{DEEP}" d="{cells("d")}"/>'
+        f'<path fill="{MILK}" d="{cells("m")}M500 1088h24v256h-24z"/>')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="1064" height="1512" viewBox="-20 -20 1064 1512">\n'
+            f'  <g fill="{INK}" stroke="{INK}" stroke-width="40" stroke-linejoin="round">{rim}</g>\n'
+            f'  <g>{body}</g>\n  <g>{face[1].rstrip()}\n  </g>\n</svg>\n')
 
 
 def lift_tile(svg: str) -> tuple[str, str]:
@@ -329,7 +346,7 @@ CARDS = {
       .studio #s-corgi-bound { left: 56.2%; top: 41.3%; }
       .studio .shutter { font-size: 22px; }
       .studio .camera img { clip-path: none !important; }
-      .studio #s-iconflow-flamingo { top: 39%; left: 72.4%; width: 18%; }
+      .studio #s-iconflow-half-cat { top: 27.5%; left: 74.5%; width: 14%; }
       .card-name { position: absolute; z-index: 9; left: 64px; bottom: 31px; font: 700 36px/1.2 var(--sans); }""",
 }
 

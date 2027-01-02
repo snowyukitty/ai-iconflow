@@ -6,7 +6,7 @@
 # IconFlow brand system
 
 > **Product mark:** `brand/master.svg`, `brand/tray.svg` and `brand/maskable.svg`
-> draw **Sixteen**, a flamingo looking down at its own 16px icon. Petal Haypile,
+> draw **Half Cat**, smooth on the left and its own 16px icon on the right. Petal Haypile,
 > the mark before it, is frozen in `brand/history/petal-haypile/`, and the
 > website darkroom still bends it. The Flow Gate material below remains historical
 > design rationale and a controlled technique specimen.
@@ -27,35 +27,32 @@ Use `AI-authored` or `agent-native` as a descriptor when useful. Do not put
 `AI` into the mark or represent it with brains, robots, sparkles, magic wands,
 neural nodes, or the default blue-purple gradient.
 
-## Current mark anatomy: Sixteen
+## Current mark anatomy: Half Cat
 
-One animal, one leg, one block. It is bending to look at the block, and the
-block holds its own 16px icon.
+One face with a straight seam down the middle, at x = 512.
 
 | Part | Product reading |
 |---|---|
-| Arched neck and lowered head | looking closely at something small |
-| One leg, one pixel wide at 16px | everything rests on the small file |
-| Blue block, 256 units square | exactly 4 by 4 pixels at 16px |
-| One-cell frame above 48px, 288 units | 18 by 18 at 64px: the 16px icon and a blue rim, so its pale cells never cut the edge |
-| Pixel flamingo in the block | the real 16px glyph, one cell per pixel |
+| Smooth orange half | the editable drawing |
+| Violet half, whole 64-unit cells | the 16px icon, one cell per pixel |
+| Nose, tongue and forehead stripe meet at the seam | one animal, not two |
+| Two colours | the split still shows at 16px, where both halves are pixels |
 
 Source anatomy in `brand/master.svg`, a detail ladder (`docs/DETAIL_LADDER.md`):
 
 ```text
-iconflow-mark
-  iconflow-block       every size
-  iconflow-bill        every size
-  iconflow-core        every size
-  iconflow-signature   above 48px: the 16px icon, with eye, wing and foot
+iconflow-smooth   every size: the left outline
+  glyph group     to 48px: the other half's face, mirrored
+  mark group      from 49px: the smooth face
+  plate group     from 257px: a second glint and three whisker dots
+iconflow-pixels   every size, unchanged
+  mark group      from 49px: closes the nose, muzzle and tongue over the seam
 ```
 
-What must survive at 16px is the gap between the neck and the leg. `tray.svg`
-is the glyph rung alone, so its alpha is already a silhouette and needs no halo.
-`maskable.svg` puts the mark on a sun-yellow field for launchers.
-
-If the outline changes, redraw the block: `tests/test_brand_mark.py` compares
-its cells with a fresh 16px render.
+`tests/test_brand_mark.py` holds the rule: the right half of every shipped size
+is the right half of the 16px icon, colour for colour. `tray.svg` cuts the eyes
+and the grin out. `maskable.svg` puts the mark on a night field for launchers,
+the one field where both colours pass 3:1.
 
 ## Historical mark anatomy: Flow Gate
 
@@ -92,11 +89,10 @@ case evidence remains in `casebook/2026-07-13-iconflow-brand.md`.
 | Graphite | `#191A20` | primary field, text on light surfaces |
 | Signal Coral | `#FF5A4F` | proof gate, active selection, primary action |
 | Warm Paper | `#FFF4E8` | master rail, light proof surfaces |
-| Flamingo | `#F21A6C` | the bird |
-| Plume | `#B30F4E` | wing and foot, above 48px |
-| Block Blue | `#2F62E8` | the block |
-| Bill Violet | `#7450EE` | the bill |
-| Sun | `#FFDB61` | launcher and home-screen field |
+| Tabby Orange, Rust | `#F4620B` `#BF3F00` | the smooth half and its stripes |
+| Pixel Violet, Deep Violet | `#7B4DF0` `#5527C4` | the pixel half and its stripes |
+| Night | `#24123F` | eyes, nose and grin; launcher and home-screen field |
+| Ear Pink, Tongue, Milk | `#FF9DB8` `#FF3D77` `#FFF3E0` | ears, tongue, muzzle |
 | Lagoon, Petal Gold, Petal Violet | `#59C7C1` `#F2B84B` `#845EC2` | the pika and its petals, in illustrations |
 
 QA colors (`pass`, `warning`, `failure`) are semantic interface states, not
@@ -128,7 +124,7 @@ the brand.
 ## Target use
 
 - **Favicon/app:** use `brand/master.svg`. It has no container; do not add one.
-- **Tray/menu bar:** use `brand/tray.svg`; the arch, the leg and the block
+- **Tray/menu bar:** use `brand/tray.svg`; both ears, both eyes and the grin
   must survive monochrome template conversion.
 - **Review artifacts:** keep evaluation backgrounds white, dark and neutral
   gray. Brand the header, stage rail, typography and decision gate only.
@@ -137,12 +133,12 @@ the brand.
 
 ## Clear space and minimum size
 
-- Keep at least one block width of clear space around the standalone mark in
+- Keep at least one ear width of clear space around the standalone mark in
   editorial layouts.
 - Do not reproduce the full mark below 16px.
 - At 16px, do not add text, shadows, extra nodes or a second accent.
-- Do not recolor the bird or the block separately, and do not mirror the mark:
-  the pixel icon inside would no longer match.
+- Do not recolor one half alone, and do not mirror the mark: smooth is on the
+  left, pixels are on the right.
 
 ## Promotion contract
 
@@ -170,7 +166,7 @@ brand/iconflow.toml       portable product brief and build contract
 brand/master-review.json  source/target-bound approved decision receipt
 brand/build/              deterministic web/Tauri/Electron/tray outputs
 docs/assets/hero-flow.svg functional product overview
-docs/assets/concept-bake.png the flamingo beside the earlier pika and three finalists
+docs/assets/concept-bake.png Half Cat beside four drawings it beat
 docs/assets/review-proof.png review sheet of the current mark
 docs/assets/social-preview.svg editable website link-preview source
 docs/assets/social-preview.png 1280×640 website link-preview (og:image)

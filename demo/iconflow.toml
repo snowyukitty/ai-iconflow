@@ -15,30 +15,30 @@ essence = "proof"
 personality = ["curious", "warm", "exact", "a little unexpected"]
 
 [design]
-palette = ["flamingo pink #F21A6C", "deep plume #B30F4E", "block blue #2F62E8", "beak violet #7450EE", "eye indigo #2A1A6E", "sun #FFDB61", "small sky #B8D4FF", "warm paper #FFF4E8"]
+palette = ["tabby orange #F4620B", "stripe rust #BF3F00", "pixel violet #7B4DF0", "deep violet #5527C4", "night #24123F", "ear pink #FF9DB8", "tongue #FF3D77", "milk #FFF3E0"]
 cliches = ["generic flow arrow", "AI sparkles", "robot or brain", "magnifying glass", "stack of export sizes"]
-signature_device = "a flamingo stands on one small block and bends to look at it; inside the block is its own 16px icon"
-device_family = "character-silhouette"
-device_detail = "arched neck with a four-pixel void, head lowered beside a solid square block, the block holding the 16px glyph, one cell per pixel, inside a one-cell frame"
+signature_device = "one cat in two halves: the left is smooth, the right is its own 16px icon drawn cell for cell"
+device_family = "dual-reading"
+device_detail = "cat face split down the middle in two colours; smooth curves on one side, sixteen-cell stairs on the other, one grin and one tongue across the seam"
 concept_lens = "story"
 
 [build]
 targets = ["web", "tauri", "electron", "tray"]
 theme_color = "#191A20"
-background_color = "#FFDB61"
+background_color = "#24123F"
 electron_radius = 0
 tray_ts = true
 tray_svg = "tray.svg"
 tray_template_mode = "alpha"
-# The mark on a full-bleed sun field, for launchers that cut their own shape.
+# The mark on a full-bleed night field, for launchers that cut their own shape.
 maskable_svg = "maskable.svg"
 color_scheme = "light"
 optimize_png = true
 
 [review]
 status = "approved"
-source_sha256 = "2d2dfb87c6aa4fce1c3595ea98330bae2fe44a21517eba42d02c0493a2c6b567"
-contract_sha256 = "36ba495e98d29e322fe83b1aacdcf15a73d5d94c395dc53f49ea5c4f343cbca2"
+source_sha256 = "7649c2398e07eb19caff548728ddd391680d952edeb834809be44cb51c722b5e"
+contract_sha256 = "97a55c8a34779868459723db361359a2c5965a4e4d26f8429695052fcab831de"
 # Written by scripts/build_site_mark.py --bind from master-review.json.
-scores = {legibility = 4, distinctiveness = 4, balance = 4, color = 4, scalability = 4, craft = 4}
-notes = "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement and not the owner's choice. This pass answers an independent review of the previous drawing: the cream bill base that vanished on white and yellow is gone, the pixel drawing sits inside a one-cell blue frame, the bill and the launcher field are lighter, and the launcher drawing is smaller. Weakest axis: balance. Not bound to one machine's render plan, because this receipt also ships in the packaged demo."
+scores = {legibility = 5, distinctiveness = 4, balance = 4, color = 4, scalability = 5, craft = 4}
+notes = "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement. The owner chose this direction on 2027-01-02. Weakest axis: distinctiveness in one colour. Not bound to one machine's render plan, because this receipt also ships in the packaged demo."

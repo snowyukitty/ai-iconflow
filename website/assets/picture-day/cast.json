@@ -38,13 +38,13 @@
       "sprite": "/assets/gallery/corgi-bound/master.svg",
       "sprite_sha256": "de6b6b23c89cb3fdc1e8a78277254bc334a7157e655f67182d5d173b3622a8ef"
     },
-    "iconflow-flamingo": {
+    "iconflow-half-cat": {
       "source": "/assets/iconflow-mark.svg",
-      "source_sha256": "bbcaf9ca68dac6c22aed1349f08aabff3cddca82ffa0abdc41b1539860714d6c",
+      "source_sha256": "f1c2585afeb063d3c6f2464955252588a5eee72bb001de5e7f8c56bf5a84fe9a",
       "proof16": "/assets/proof/icon-16.png",
-      "proof16_sha256": "f69aefcd769314dc64107f73004642b3d9f3f76c52aeff423247dcd40a706c58",
+      "proof16_sha256": "a5783468065545a3bb8d9fdc210ffa0d2ff52ac611c5c89e31d11064d504b606",
       "sprite": "/assets/picture-day/photographer.svg",
-      "sprite_sha256": "d2e63fd37f12e46bd78307ba26f4f73074d440162a2d5a24da6b387166eb9a39"
+      "sprite_sha256": "27896ca86a61fee841573a2362991dffe78b5a9dbfa98db50af4a7f605a36152"
     }
   }
 }

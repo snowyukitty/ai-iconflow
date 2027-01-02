@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <metadata id="iconflow:provenance">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="https://ai-iconflow.com/archive/#one-tab-same-all-through">
+        <dc:title>Same All Through</dc:title>
+        <dc:creator><cc:Agent><dc:title>snowyukitty</dc:title></cc:Agent></dc:creator>
+        <dc:source>https://ai-iconflow.com/archive/</dc:source>
+        <dc:rights>Copyright 2026 snowyukitty. IconFlow Living Archive.</dc:rights>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/by-nc-nd/4.0/"/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+<path fill="#12998C" d="M24 720C24 300 220 40 540 40C840 40 1000 300 1000 832H704C704 560 680 352 592 352C520 352 536 560 536 720Z"/>
+<path fill="#0B6E66" d="M540 40C840 40 1000 300 1000 832H916C920 400 800 120 540 40Z"/>
+<path fill="none" stroke="#FFF4E8" stroke-width="64" d="M180 480C220 280 360 176 520 176C720 176 800 400 806 740"/>
+<circle cx="280" cy="728" r="272" fill="#0B6E66"/><circle cx="280" cy="728" r="216" fill="#FFF4E8"/><circle cx="295" cy="622" r="78" fill="#F4503F"/><circle cx="385" cy="709" r="78" fill="#F4503F"/><circle cx="330" cy="823" r="78" fill="#F4503F"/><circle cx="206" cy="805" r="78" fill="#F4503F"/><circle cx="184" cy="681" r="78" fill="#F4503F"/><circle cx="280" cy="728" r="54" fill="#FFC93C"/>
+<circle cx="852" cy="840" r="160" fill="#0B6E66"/><circle cx="852" cy="840" r="124" fill="#FFF4E8"/><circle cx="861" cy="778" r="46" fill="#F4503F"/><circle cx="913" cy="829" r="46" fill="#F4503F"/><circle cx="881" cy="895" r="46" fill="#F4503F"/><circle cx="809" cy="885" r="46" fill="#F4503F"/><circle cx="796" cy="813" r="46" fill="#F4503F"/><circle cx="852" cy="840" r="31" fill="#FFC93C"/></svg>

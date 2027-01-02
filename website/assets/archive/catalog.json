@@ -3,9 +3,9 @@
  "title": "IconFlow living archive",
  "note": "Identity-exploration directions authored with IconFlow. 'gated' passed the complete draft-local target gate; 'study' directions were drawn, rendered, and compared but not promoted. None of this is a claim of trademark clearance.",
  "counts": {
-  "directions": 137,
-  "gated": 19,
-  "rounds": 7
+  "directions": 148,
+  "gated": 20,
+  "rounds": 8
  },
  "rounds": [
   {
@@ -49,6 +49,12 @@
    "label": "Organic neko",
    "lede": "A cat, a tomato, and a leaf drawn as one gesture; motion from anatomy, never from cords.",
    "count": 6
+  },
+  {
+   "id": "one-tab",
+   "label": "One browser tab",
+   "lede": "The sitting that found Half Cat. Ten animals and a stick of candy each tried to live on a 16px tab, most of them with one loose pixel for company.",
+   "count": 11
   }
  ],
  "entries": [
@@ -1965,6 +1971,156 @@
    "scores": null,
    "svg": "/assets/archive/organic-neko/chomp-orbit.svg",
    "proof16": "/assets/archive/organic-neko/chomp-orbit-16.png"
+  },
+  {
+   "id": "one-tab-sixteen",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "sixteen",
+   "name": "Sixteen",
+   "story": "A flamingo stands on one small block and bends to look at it: inside is its own 16px icon. It held the place until the cat arrived.",
+   "status": "gated",
+   "scores": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "svg": "/assets/archive/one-tab/sixteen.svg",
+   "proof16": "/assets/archive/one-tab/sixteen-16.png"
+  },
+  {
+   "id": "one-tab-first-half-cat",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "first-half-cat",
+   "name": "First Half Cat",
+   "story": "Smooth on the left, its own pixels on the right, and orange all over. The joke was already here; two colours let it reach 16px.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/first-half-cat.svg",
+   "proof16": "/assets/archive/one-tab/first-half-cat-16.png"
+  },
+  {
+   "id": "one-tab-off-the-desk",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "off-the-desk",
+   "name": "Off the Desk",
+   "story": "A cat looks you in the eye and pushes one blue pixel off the edge. The funniest drawing of the sitting; too many small parts for a tab.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/off-the-desk.svg",
+   "proof16": "/assets/archive/one-tab/off-the-desk-16.png"
+  },
+  {
+   "id": "one-tab-fits-the-square",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "fits-the-square",
+   "name": "Fits the Square",
+   "story": "A cat is a liquid, so it pours itself into a blue square. Clear at every size, and it would suit any product at all.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/fits-the-square.svg",
+   "proof16": "/assets/archive/one-tab/fits-the-square-16.png"
+  },
+  {
+   "id": "one-tab-tail-dot",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "tail-dot",
+   "name": "Tail Dot",
+   "story": "Seen from behind, a striped tail stands up as the letter i and a loose pixel makes the dot.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/tail-dot.svg",
+   "proof16": "/assets/archive/one-tab/tail-dot-16.png"
+  },
+  {
+   "id": "one-tab-last-pixel",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "last-pixel",
+   "name": "Last Pixel",
+   "story": "An elephant tosses the square that is missing from between its own legs. The fastest of all to read.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/last-pixel.svg",
+   "proof16": "/assets/archive/one-tab/last-pixel-16.png"
+  },
+  {
+   "id": "one-tab-nose-job",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "nose-job",
+   "name": "Nose Job",
+   "story": "A seal balances one coral pixel and takes it very seriously.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/nose-job.svg",
+   "proof16": "/assets/archive/one-tab/nose-job-16.png"
+  },
+  {
+   "id": "one-tab-one-pixel-summit",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "one-pixel-summit",
+   "name": "One-Pixel Summit",
+   "story": "An ibex stands with all four feet on a single pixel. Sixteen rings on the horn; at 16px only the horn was left.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/one-pixel-summit.svg",
+   "proof16": "/assets/archive/one-tab/one-pixel-summit-16.png"
+  },
+  {
+   "id": "one-tab-same-all-through",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "same-all-through",
+   "name": "Same All Through",
+   "story": "Flower candy, pulled thin: the same picture at the thick end and the thin one. The exact metaphor, and nobody could name it.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/same-all-through.svg",
+   "proof16": "/assets/archive/one-tab/same-all-through-16.png"
+  },
+  {
+   "id": "one-tab-folded-to-fit",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "folded-to-fit",
+   "name": "Folded to Fit",
+   "story": "A giraffe folds itself up to fit the square and falls asleep there.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/folded-to-fit.svg",
+   "proof16": "/assets/archive/one-tab/folded-to-fit-16.png"
+  },
+  {
+   "id": "one-tab-bigger-bouquet",
+   "round": "one-tab",
+   "roundIndex": 8,
+   "roundLabel": "One browser tab",
+   "slug": "bigger-bouquet",
+   "name": "Bigger Bouquet",
+   "story": "The pika from the earlier mark comes home with the whole bouquet in its mouth. Blind readers met a hamster.",
+   "status": "study",
+   "scores": null,
+   "svg": "/assets/archive/one-tab/bigger-bouquet.svg",
+   "proof16": "/assets/archive/one-tab/bigger-bouquet-16.png"
   }
  ]
 }

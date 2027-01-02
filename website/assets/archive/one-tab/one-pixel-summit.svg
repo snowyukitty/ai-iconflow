@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <metadata id="iconflow:provenance">
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#">
+      <cc:Work rdf:about="https://ai-iconflow.com/archive/#one-tab-one-pixel-summit">
+        <dc:title>One-Pixel Summit</dc:title>
+        <dc:creator><cc:Agent><dc:title>snowyukitty</dc:title></cc:Agent></dc:creator>
+        <dc:source>https://ai-iconflow.com/archive/</dc:source>
+        <dc:rights>Copyright 2026 snowyukitty. IconFlow Living Archive.</dc:rights>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/by-nc-nd/4.0/"/>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <title id="title">One-Pixel Summit</title>
+  <desc id="desc">An ibex stands with four feet on one pixel.</desc>
+  <rect width="1024" height="1024" rx="224" fill="#FFC93C"/>
+  <rect x="448" y="832" width="128" height="128" fill="#FF5A4F"/>
+  <path fill="#2E1A4F" d="M196 366C178 352 160 332 148 304C126 342 134 386 164 414C144 480 162 548 220 592C280 636 330 672 352 712L352 736L448 832H500L496 800L432 704C412 660 408 606 422 552C490 580 566 584 636 566C636 612 626 664 604 706L528 800L524 832H576L668 728L672 700C690 654 712 618 740 580C776 534 796 484 798 424L838 524L878 418C916 412 940 392 940 364C940 342 920 328 892 314L830 232L728 214C704 270 668 332 586 352C510 370 430 334 346 336C286 338 236 346 196 366Z"/>
+  <path fill="#2E1A4F" d="M836 242C838 124 726 52 590 56C448 60 348 150 312 292C400 206 492 172 584 176C670 180 716 204 734 240Z"/>
+  <path fill="#845EC2" d="M422 552C408 606 412 660 432 704L496 800L500 832H480L474 806L400 716C380 668 376 600 392 536ZM636 566C636 612 626 664 604 706L528 800L524 832H546L552 806L640 712C660 664 672 610 672 552Z"/>
+  <path fill="#845EC2" d="M836 242C838 124 726 52 590 56C448 60 348 150 312 292C376 178 474 116 588 114C700 112 776 150 786 241Z"/>
+  <path d="M835 225L784 228M828 189L776 201M814 156L764 178M793 128L747 159M766 104L726 143M734 85L702 131M697 70L673 122M657 60L642 117M614 56L608 114M568 57L570 115M524 65L533 120M483 78L498 129M446 97L464 143M412 122L432 161M382 151L402 183M357 186L373 209" stroke="#2E1A4F" stroke-width="11" fill="none"/>
+  <path d="M760 262C706 238 646 262 606 318C676 342 744 326 774 286Z" fill="#845EC2"/>
+  <path d="M816 298Q846 336 882 314" fill="none" stroke="#FFC93C" stroke-width="18" stroke-linecap="round"/>
+</svg>

@@ -20,7 +20,7 @@
     }
   ],
   "theme_color": "#191A20",
-  "background_color": "#FFDB61",
+  "background_color": "#24123F",
   "display": "standalone",
   "start_url": "/",
   "scope": "/"

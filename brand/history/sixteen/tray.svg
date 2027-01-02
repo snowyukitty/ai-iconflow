@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">IconFlow — Sixteen, tray mark</title>
+  <desc id="desc">The same flamingo, block and gaze without the inner drawing, for system bars and one-colour templates.</desc>
+  <g id="iconflow-mark">
+  <path id="iconflow-block" fill="#2F62E8" d="M320 768H576V1024H320Z"/>
+  <!-- The bill runs under the head, so no seam opens between them. -->
+  <g>
+    <path fill="#F21A6C" d="M780 540C724 588 678 640 652 686L660 712L760 750L820 640Z"/>
+  </g>
+  <path id="iconflow-bill" fill="#7450EE" d="M643 678C631 714 636 776 646 838C722 838 776 808 800 764L820 740L744 714C704 710 672 698 643 678Z"/>
+  <path id="iconflow-core" fill="#F21A6C" d="M448 560H512V768H448ZM576 424C576 532 500 600 360 600C216 600 80 526 8 388C96 394 160 364 232 332C300 302 372 298 412 308C434 313 447 300 448 272C456 96 560 0 704 0C864 0 960 112 960 280C960 370 968 444 984 520C1008 640 960 760 840 768C764 768 704 716 704 640C704 566 756 516 832 500C832 430 832 362 830 296C826 194 792 128 704 128C616 128 576 236 576 424Z"/>
+  </g>
+</svg>

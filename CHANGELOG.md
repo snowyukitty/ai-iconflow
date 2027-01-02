@@ -6,11 +6,20 @@ first published release remains under `Unreleased`.
 
 ## Unreleased
 
-- IconFlow has a new mark of its own: a flamingo standing on one small block and
-  looking down at it. From 64px up, the block shows the flamingo's real 16px
-  icon. `iconflow demo` now carries this family. The earlier pika stays in
-  `brand/history/` and the archive. On the homepage the flamingo is now the
-  photographer, and the camera takes the place of its block.
+- IconFlow has a new mark of its own. Half Cat is smooth on the left and its own
+  16px icon on the right, drawn cell for cell. `iconflow demo` now carries this
+  family. On the homepage the cat sits on the camera and jumps into the photo.
+  The earlier pika stays in `brand/history/` and the archive.
+- The Living Archive has an eighth round: eleven drawings from the search for
+  this mark, among them a flamingo, a cat that pushes a pixel off a desk and a
+  giraffe folded into a square. There are 148 studies now.
+- `brand build` draws a laddered master from the one rung each size calls for.
+  Lockups, tiles and social cards used to paint every rung on top of each other.
+- `check`, `review` and `ship` no longer report `maskable-drift` for an exact
+  copy of a free-standing mark drawn in two mid tones. The old reading split the
+  picture by light and dark and lost the outline. A linked source now also passes
+  when it is the same picture, colour by colour, at another size. A missing eye
+  is still refused; a change under 2% of the picture is not seen.
 
 ## 0.11.0 - 2027-01-02
 

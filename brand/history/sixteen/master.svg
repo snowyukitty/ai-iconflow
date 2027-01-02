@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">IconFlow — Sixteen</title>
+  <desc id="desc">A flamingo stands on one small block and bends to look at it. Inside the block is its own 16px icon.</desc>
+  <g id="iconflow-mark">
+  <path id="iconflow-block" data-lod="glyph mark plate" fill="#2F62E8" d="M320 768H576V1024H320Z"/>
+  <!-- The bill runs under the head, so no seam opens between them. -->
+  <path data-lod="glyph mark plate" fill="#F21A6C" d="M780 540C724 588 678 640 652 686L660 712L760 750L820 640Z"/>
+  <path id="iconflow-bill" data-lod="glyph mark plate" fill="#7450EE" d="M643 678C631 714 636 776 646 838C722 838 776 808 800 764L820 740L744 714C704 710 672 698 643 678Z"/>
+  <path id="iconflow-core" data-lod="glyph mark plate" fill="#F21A6C" d="M448 560H512V768H448ZM576 424C576 532 500 600 360 600C216 600 80 526 8 388C96 394 160 364 232 332C300 302 372 298 412 308C434 313 447 300 448 272C456 96 560 0 704 0C864 0 960 112 960 280C960 370 968 444 984 520C1008 640 960 760 840 768C764 768 704 716 704 640C704 566 756 516 832 500C832 430 832 362 830 296C826 194 792 128 704 128C616 128 576 236 576 424Z"/>
+  <g data-lod="mark plate">
+    <path fill="#B30F4E" d="M98 424C208 414 284 366 386 366C474 366 522 420 510 480C496 548 404 568 316 546C228 524 156 484 98 424Z"/>
+    <path fill="none" stroke="#F21A6C" stroke-width="22" stroke-linecap="round" d="M188 446Q300 500 422 448M270 504Q368 532 466 486"/>
+    <path fill="#B30F4E" d="M448 592Q480 586 512 570V610Q480 630 448 622Z"/>
+    <path fill="#B30F4E" d="M448 684H512V696C520 712 540 720 564 736H396C420 720 440 712 448 696Z"/>
+    <circle cx="852" cy="632" r="38" fill="#2A1A6E"/>
+    <circle cx="836" cy="648" r="12" fill="#FFFFFF"/>
+    <!-- 18 cells of 16: a one-cell frame around the 16 by 16 pixels of the 16px icon. -->
+    <path fill="#2F62E8" d="M304 736H592V1024H304Z"/>
+    <g id="iconflow-signature">
+      <path fill="#FFB3CD" d="M464 752h64v16h-64zM448 768h96v16h-96zM432 784h48v16h-48zM512 784h48v16h-48zM432 800h32v16h-32zM528 800h32v16h-32zM432 816h32v16h-32zM528 816h32v16h-32zM368 832h96v16h-96zM528 832h32v16h-32zM320 848h144v16h-144zM528 848h32v16h-32zM336 864h128v16h-128zM528 864h32v16h-32zM368 880h80v16h-80zM512 880h48v16h-48zM416 896h32v16h-32zM496 896h64v16h-64zM432 912h16v16h-16zM480 912h80v16h-80zM432 928h16v16h-16zM496 928h48v16h-48z"/>
+      <path fill="#B8D4FF" d="M480 928h16v16h-16zM400 944h64v16h-64zM480 944h32v16h-32zM400 960h64v16h-64zM400 976h64v16h-64zM400 992h64v16h-64z"/>
+    </g>
+  </g>
+  </g>
+</svg>

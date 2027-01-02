@@ -1,25 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">IconFlow — Sixteen</title>
-  <desc id="desc">A flamingo stands on one small block and bends to look at it. Inside the block is its own 16px icon.</desc>
-  <g id="iconflow-mark">
-  <path id="iconflow-block" data-lod="glyph mark plate" fill="#2F62E8" d="M320 768H576V1024H320Z"/>
-  <!-- The bill runs under the head, so no seam opens between them. -->
-  <path data-lod="glyph mark plate" fill="#F21A6C" d="M780 540C724 588 678 640 652 686L660 712L760 750L820 640Z"/>
-  <path id="iconflow-bill" data-lod="glyph mark plate" fill="#7450EE" d="M643 678C631 714 636 776 646 838C722 838 776 808 800 764L820 740L744 714C704 710 672 698 643 678Z"/>
-  <path id="iconflow-core" data-lod="glyph mark plate" fill="#F21A6C" d="M448 560H512V768H448ZM576 424C576 532 500 600 360 600C216 600 80 526 8 388C96 394 160 364 232 332C300 302 372 298 412 308C434 313 447 300 448 272C456 96 560 0 704 0C864 0 960 112 960 280C960 370 968 444 984 520C1008 640 960 760 840 768C764 768 704 716 704 640C704 566 756 516 832 500C832 430 832 362 830 296C826 194 792 128 704 128C616 128 576 236 576 424Z"/>
+  <title id="title">IconFlow — Half Cat</title>
+  <desc id="desc">One cat in two halves. The left is smooth; the right is its own 16px icon, drawn cell for cell. At 16px the two sides match.</desc>
+  <path id="iconflow-smooth" data-lod="glyph mark plate" fill="#F4620B" d="M524 192H512C460 192 400 194 336 206L182 20C148 -14 78 -2 70 54C60 140 62 220 62 316C24 380 4 470 4 560C4 800 200 960 512 960H524Z"/>
+  <!-- The smooth face, from 49px. The seam is x = 512. -->
   <g data-lod="mark plate">
-    <path fill="#B30F4E" d="M98 424C208 414 284 366 386 366C474 366 522 420 510 480C496 548 404 568 316 546C228 524 156 484 98 424Z"/>
-    <path fill="none" stroke="#F21A6C" stroke-width="22" stroke-linecap="round" d="M188 446Q300 500 422 448M270 504Q368 532 466 486"/>
-    <path fill="#B30F4E" d="M448 592Q480 586 512 570V610Q480 630 448 622Z"/>
-    <path fill="#B30F4E" d="M448 684H512V696C520 712 540 720 564 736H396C420 720 440 712 448 696Z"/>
-    <circle cx="852" cy="632" r="38" fill="#2A1A6E"/>
-    <circle cx="836" cy="648" r="12" fill="#FFFFFF"/>
-    <!-- 18 cells of 16: a one-cell frame around the 16 by 16 pixels of the 16px icon. -->
-    <path fill="#2F62E8" d="M304 736H592V1024H304Z"/>
-    <g id="iconflow-signature">
-      <path fill="#FFB3CD" d="M464 752h64v16h-64zM448 768h96v16h-96zM432 784h48v16h-48zM512 784h48v16h-48zM432 800h32v16h-32zM528 800h32v16h-32zM432 816h32v16h-32zM528 816h32v16h-32zM368 832h96v16h-96zM528 832h32v16h-32zM320 848h144v16h-144zM528 848h32v16h-32zM336 864h128v16h-128zM528 864h32v16h-32zM368 880h80v16h-80zM512 880h48v16h-48zM416 896h32v16h-32zM496 896h64v16h-64zM432 912h16v16h-16zM480 912h80v16h-80zM432 928h16v16h-16zM496 928h48v16h-48z"/>
-      <path fill="#B8D4FF" d="M480 928h16v16h-16zM400 944h64v16h-64zM480 944h32v16h-32zM400 960h64v16h-64zM400 976h64v16h-64zM400 992h64v16h-64z"/>
-    </g>
+    <path fill="#FF9DB8" d="M136 104C172 146 232 216 268 262C212 276 166 296 128 326C124 252 126 178 136 104Z"/>
+    <path fill="#BF3F00" d="M512 192H452C448 290 462 356 512 384ZM330 207C306 211 284 217 262 225C262 262 270 300 284 326C296 340 312 338 318 322C330 284 334 246 330 207Z"/>
+    <ellipse cx="256" cy="546" rx="74" ry="100" fill="#24123F"/>
+    <circle cx="230" cy="500" r="32" fill="#FFFFFF"/>
+    <path fill="#FFF3E0" d="M512 640C420 612 330 656 336 728C340 772 384 800 440 796C470 794 494 784 512 768Z"/>
+    <path fill="#FF3D77" d="M512 768H448V832C448 874 476 896 512 896Z"/>
+    <path fill="none" stroke="#24123F" stroke-width="42" stroke-linecap="round" d="M336 712C338 768 380 800 440 794"/>
+    <path fill="#24123F" d="M512 640H466C438 640 428 662 446 680C462 696 486 704 512 704Z"/>
   </g>
+  <g data-lod="plate">
+    <circle cx="284" cy="592" r="14" fill="#FFFFFF"/>
+    <path fill="#BF3F00" d="M383 712a9 9 0 1 0 18 0a9 9 0 1 0-18 0ZM415 736a9 9 0 1 0 18 0a9 9 0 1 0-18 0ZM375 746a9 9 0 1 0 18 0a9 9 0 1 0-18 0Z"/>
+  </g>
+  <!-- To 48px the smooth side borrows the other face, mirrored cell by cell. -->
+  <g data-lod="glyph">
+    <path fill="#FF9DB8" d="M128 128h128v64h-128zM128 192h128v64h-128z"/>
+    <path fill="#BF3F00" d="M448 192h64v64h-64zM256 256h64v64h-64zM448 256h64v64h-64zM256 320h64v64h-64zM448 320h64v64h-64z"/>
+    <path fill="#24123F" d="M192 448h128v64h-128zM192 512h128v64h-128zM192 576h128v64h-128z"/>
+    <path fill="#FFF3E0" d="M384 640h64v64h-64zM384 704h128v64h-128z"/>
+    <path fill="#24123F" d="M448 640h64v64h-64zM320 704h64v64h-64zM384 768h64v64h-64z"/>
+    <path fill="#FF3D77" d="M448 768h64v64h-64zM448 832h64v64h-64z"/>
+    <path fill="#FFFFFF" d="M192 448h64v64h-64z"/>
+  </g>
+  <!-- The right half of the 16px icon, one cell per pixel. It never changes with size. -->
+  <g id="iconflow-pixels" data-lod="glyph mark plate">
+    <path fill="#7B4DF0" d="M832 0h128v64h-128zM768 64h192v64h-192zM704 128h256v64h-256zM512 192h448v64h-448zM512 256h448v64h-448zM512 320h512v64h-512zM512 384h512v64h-512zM512 448h512v64h-512zM512 512h512v64h-512zM512 576h512v64h-512zM512 640h512v64h-512zM512 704h512v64h-512zM512 768h512v64h-512zM512 832h384v64h-384zM512 896h320v64h-320z"/>
+    <path fill="#FF9DB8" d="M768 128h128v64h-128zM768 192h128v64h-128z"/>
+    <path fill="#5527C4" d="M512 192h64v64h-64zM512 256h64v64h-64zM704 256h64v64h-64zM512 320h64v64h-64zM704 320h64v64h-64z"/>
+    <path fill="#24123F" d="M768 448h64v64h-64zM704 512h128v64h-128zM704 576h128v64h-128z"/>
+    <path fill="#FFFFFF" d="M704 448h64v64h-64z"/>
+    <path fill="#FFF3E0" d="M576 640h64v64h-64zM512 704h128v64h-128z"/>
+    <path fill="#24123F" d="M512 640h64v64h-64zM640 704h64v64h-64zM576 768h64v64h-64z"/>
+    <path fill="#FF3D77" d="M512 768h64v64h-64zM512 832h64v64h-64z"/>
+  </g>
+  <!-- Nose, muzzle and tongue cross the seam: one patch each, so no hairline shows between halves. -->
+  <g data-lod="mark plate">
+    <path fill="#24123F" d="M500 640h24v60h-24z"/>
+    <path fill="#FFF3E0" d="M500 704h24v64h-24z"/>
+    <path fill="#FF3D77" d="M500 768h24v124h-24z"/>
   </g>
 </svg>

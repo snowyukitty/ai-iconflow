@@ -14,7 +14,7 @@ English under ``website/`` stays the source of truth. This script
   ``_headers`` revalidation stanzas in sync with the route table.
 
 Evidence is never translated: SVGs, PNG proofs, receipts, catalog JSON, code
-blocks, command lines, file names, and the archive's 137 entry readings stay
+blocks, command lines, file names, and the archive's 148 entry readings stay
 exactly as they ship. Only prose, labels, and metadata move.
 
 Run it from the repository root::
@@ -111,10 +111,10 @@ SKIP_CLASSES = frozenset({
     "signature-sizes",
     "signature-name",
     "signature-mail",
-    "archive-track",        # homepage marquee tiles (137 aria-labels)
+    "archive-track",        # homepage marquee tiles (148 aria-labels)
     "archive-hero-visual",  # archive mosaic tiles
     "finalist-strip",       # finalist cards, names and scores
-    "archive-card",         # the 137 entry readings
+    "archive-card",         # the 148 entry readings
 })
 SKIP_TAGS = frozenset({"script", "style", "pre", "textarea", "svg", "template"})
 INLINE_WRAPPER = frozenset({
