@@ -36,7 +36,7 @@ a destination and the photographer an empty seat. If a visitor misses the
 joke, the big whale and its tiny proof should still explain the tool.
 
 1. The camera's screen counts down in icon sizes, 64, 32, 16.
-2. Petal Haypile jumps over the dog and into the picture. On a phone the
+2. The flamingo from the product mark jumps over the dog and into the picture. On a phone the
    photographer jumps up from the floor. Reduced motion goes straight to the
    finished shot.
 3. The print sits beside the stage on a laptop and below the camera on a

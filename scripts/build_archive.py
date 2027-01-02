@@ -64,9 +64,9 @@ ROUNDS = [
 PROMOTED = {
     "organic-neko/taildraft-pounce": {"status": "promoted", "scores": [4, 5, 4, 5, 4, 4],
                                       "name": "Tailwind Chomp", "note": "Promoted locally from the organic-neko round."},
-    "expanded-living/petal-haypile": {"status": "production", "scores": [4, 5, 4, 5, 4, 4],
-                                      "source": ROOT / "brand" / "master.svg",
-                                      "note": "The temporary IconFlow product mark since 2026-08-14: a low-eared pika returns to its hay store carrying three oversized petals."},
+    "expanded-living/petal-haypile": {"status": "former", "scores": [4, 5, 4, 5, 4, 4],
+                                      "source": ROOT / "brand" / "history" / "petal-haypile" / "master.svg",
+                                      "note": "IconFlow's previous product mark, from 2026-08-14: a low-eared pika returns to its hay store carrying three oversized petals. It still takes the photograph on the homepage."},
 }
 
 # Hand-written readings for redraws whose concept notes live elsewhere.
@@ -256,8 +256,8 @@ def provenance_block(entry: dict) -> str:
 def strip_provenance(svg: str) -> str:
     """Inverse of :func:`stamp_provenance`.
 
-    The production entry is hash-bound to ``brand/master.svg`` so the site can
-    never show a mark the brand receipt did not approve. That binding is about
+    The former product mark is bound to its frozen source in ``brand/history`` so
+    the archive can never show a drawing its receipt did not approve. That binding is about
     the drawing, not the licence block, so a comparison strips this first.
     """
 
@@ -314,7 +314,7 @@ def write_catalog(entries: list[dict]) -> dict:
         "title": "IconFlow living archive",
         "note": "Identity-exploration directions authored with IconFlow. 'gated' passed the complete draft-local target gate; 'study' directions were drawn, rendered, and compared but not promoted. None of this is a claim of trademark clearance.",
         "counts": {"directions": len(public),
-                   "gated": sum(1 for e in public if e["status"] in ("gated", "promoted", "production")),
+                   "gated": sum(1 for e in public if e["status"] in ("gated", "promoted", "former")),
                    "rounds": len(rounds)},
         "rounds": rounds,
         "entries": public,
@@ -331,13 +331,13 @@ def esc(text: str) -> str:
 
 
 def finalists_html(catalog: dict) -> str:
-    picks = [e for e in catalog["entries"] if e["status"] in ("production", "gated", "promoted")]
-    order = {"production": 0, "gated": 1, "promoted": 1}
+    picks = [e for e in catalog["entries"] if e["status"] in ("former", "gated", "promoted")]
+    order = {"former": 0, "gated": 1, "promoted": 1}
     picks.sort(key=lambda e: (order[e["status"]], e["roundIndex"], e["name"]))
     cards = []
     for e in picks:
         scores = "/".join(str(s) for s in e["scores"]) if e["scores"] else ""
-        badge = {"production": "current mark, temporary", "gated": "passed review", "promoted": "promoted"}[e["status"]]
+        badge = {"former": "former product mark", "gated": "passed review", "promoted": "promoted"}[e["status"]]
         cards.append(
             f'<a class="finalist-card finalist-{esc(e["status"])}" href="/archive/#{esc(e["id"])}">'
             f'<img src="{esc(e["svg"])}" width="128" height="128" alt="{esc(e["name"])}" loading="lazy">'
@@ -346,7 +346,7 @@ def finalists_html(catalog: dict) -> str:
         )
     counts = catalog["counts"]
     tally = (f'<p class="archive-tally">{counts["directions"]} directions · {counts["rounds"]} rounds · '
-             f'{counts["gated"]} passed review or were promoted, including the current temporary mark</p>')
+             f'{counts["gated"]} passed review or were promoted, including the former product mark</p>')
     return "\n".join([tally, '<div class="finalist-strip">', *cards, "</div>"])
 
 
@@ -379,7 +379,7 @@ def archive_page(catalog: dict) -> str:
     cards = []
     for e in entries:
         scores = "/".join(str(s) for s in e["scores"]) if e["scores"] else ""
-        status_label = {"production": "Current mark (temporary)", "gated": "Passed review", "promoted": "Promoted locally", "study": "Study"}[e["status"]]
+        status_label = {"former": "Former product mark", "gated": "Passed review", "promoted": "Promoted locally", "study": "Study"}[e["status"]]
         gated_attr = "true" if e["status"] != "study" else "false"
         story = f'<p>{esc(e["story"])}</p>' if e["story"] else ""
         score_html = f'<span class="card-scores" title="legibility / distinctiveness / balance / color / scalability / craft">{esc(scores)}</span>' if scores else ""
@@ -410,7 +410,7 @@ def archive_page(catalog: dict) -> str:
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="IconFlow Living Archive">
-  <meta property="og:description" content="{counts["directions"]} original identity directions, {counts["gated"]} gated, one temporary mark — all drawn, rendered, and compared with the IconFlow method.">
+  <meta property="og:description" content="{counts["directions"]} original identity directions, {counts["gated"]} gated, one former product mark — all drawn, rendered, and compared with the IconFlow method.">
   <meta property="og:url" content="https://ai-iconflow.com/archive/">
   <meta property="og:image" content="https://ai-iconflow.com/assets/marketing/many-worlds-1200x630.png?v=20260825">
   <meta property="og:image:width" content="1200">
@@ -465,7 +465,7 @@ def archive_page(catalog: dict) -> str:
         <dl class="hero-stats" aria-label="Archive facts">
           <div><dt>{counts["directions"]}</dt><dd>directions drawn</dd></div>
           <div><dt>{counts["gated"]}</dt><dd>passed review</dd></div>
-          <div><dt>1</dt><dd>temporary product mark</dd></div>
+          <div><dt>1</dt><dd>former product mark</dd></div>
         </dl>
       </div>
       <div class="archive-hero-visual reveal" aria-hidden="true">
@@ -500,7 +500,7 @@ def archive_page(catalog: dict) -> str:
         <h2 data-dialog-name></h2>
         <p data-dialog-story></p>
         <p class="dialog-meta"><span data-dialog-status></span> <span data-dialog-scores data-label-axes="(legibility / distinctiveness / balance / color / scalability / craft)"></span></p>
-        <p class="dialog-native"><img data-dialog-proof src="/assets/proof/icon-16.png?v=petal" width="16" height="16" alt="">exact 16px · <a data-dialog-source href="/assets/iconflow-mark.svg">download the SVG</a></p>
+        <p class="dialog-native"><img data-dialog-proof src="/assets/proof/icon-16.png?v=sixteen" width="16" height="16" alt="">exact 16px · <a data-dialog-source href="/assets/iconflow-mark.svg">download the SVG</a></p>
       </div>
     </div>
   </dialog>
@@ -544,12 +544,12 @@ def verify() -> int:
                 problems.append(f"{e['id']} is missing its provenance metadata")
         if e["status"] != "study" and (not e["scores"] or len(e["scores"]) != 6 or min(e["scores"]) < 4):
             problems.append(f"{e['id']} is {e['status']} without six scores >= 4")
-        if e["status"] not in ("study", "gated", "promoted", "production"):
+        if e["status"] not in ("study", "gated", "promoted", "former"):
             problems.append(f"{e['id']} has unknown status {e['status']}")
     if catalog["counts"]["directions"] != len(entries):
         problems.append("counts.directions disagrees with entries")
-    if sum(1 for e in entries if e["status"] == "production") != 1:
-        problems.append("exactly one production entry expected")
+    if sum(1 for e in entries if e["status"] == "former") != 1:
+        problems.append("exactly one former product mark expected")
     page = ARCHIVE_PAGE.read_text(encoding="utf-8") if ARCHIVE_PAGE.is_file() else ""
     for e in entries:
         if f'id="{e["id"]}"' not in page:
@@ -566,10 +566,18 @@ def verify() -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n", 1)[0])
     parser.add_argument("--verify-only", action="store_true", help="check tracked outputs without reading work/")
-    parser.add_argument("--html-only", action="store_true", help="refresh pages from the tracked catalog without touching artwork")
+    parser.add_argument("--html-only", action="store_true", help="refresh statuses and pages from the tracked catalog without touching artwork")
     args = parser.parse_args()
     if args.html_only:
-        write_html(json.loads(CATALOG.read_text(encoding="utf-8")))
+        catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+        # A promotion is decided here, not in the exploration folder, so a change
+        # of status must not need the artwork to be drawn again.
+        for entry in catalog["entries"]:
+            decided = PROMOTED.get(f"{entry['round']}/{entry['slug']}")
+            if decided:
+                entry.update(status=decided["status"], scores=decided["scores"], story=decided["note"])
+        CATALOG.write_text(json.dumps(catalog, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        write_html(catalog)
         return 0
     if args.verify_only:
         return verify()

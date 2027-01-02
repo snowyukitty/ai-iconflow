@@ -64,7 +64,7 @@ EXIT_CODE_EPILOG = """exit codes (every command; docs/AGENT_CONTRACT.md):
 # directory the user chose, so the directory has to say what it is holding.
 DEMO_NOTICE = """# What is in this directory
 
-This is **IconFlow's own product mark** — the Petal Haypile family — copied here
+This is **IconFlow's own product mark** — Sixteen, the flamingo — copied here
 so `iconflow demo` can prove the engine end to end against a real, source-bound
 review receipt. A green run means the whole pipeline works on a design that
 genuinely passed the quality gate.

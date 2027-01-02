@@ -122,17 +122,17 @@ by someone who read it.
 
 ### Tier 3a — brand and packaged imagery, `CC-BY-4.0` + trademark
 
-The Petal / Balloon / Canopy Haypile masters and the documentation imagery ship
-**inside the `iconflow` package**, because `iconflow demo` has to carry a
-real reviewed family and the playbook is not useful without its images.
+The Sixteen master (the flamingo) and the documentation imagery ship
+**inside the `iconflow` package**, because `iconflow demo` has to carry a real
+reviewed family and the playbook is not useful without its images.
 Attribution-only, deliberately: a noncommercial or no-derivatives term on
 anything in the package would make the whole distribution non-free —
 unpackageable by Linux distributions, blocked by many corporate legal reviews —
 and would cost IconFlow the adoption it exists for.
 
 It costs almost nothing to give up, because copyright is the wrong instrument
-for what is actually being protected here. What stops someone adopting Petal
-Haypile as their product's identity is [`TRADEMARKS.md`](TRADEMARKS.md), and a
+for what is actually being protected here. What stops someone adopting the
+flamingo as their product's identity is [`TRADEMARKS.md`](TRADEMARKS.md), and a
 trademark is not licensed by Apache-2.0 §6 or by any Creative Commons license.
 That protection is unchanged.
 
@@ -188,13 +188,13 @@ Two consequences worth stating plainly:
   16px — not a way to obtain a logo. **If you want a mark that is yours with no
   conditions at all, start from `iconflow new`**: the scaffolds are CC0 and
   §1 applies in full.
-- However far you bend it, adopting IconFlow's identity — an unmodified Petal
-  Haypile, or a mark confusingly similar to it, as *your* product's identity —
+- However far you bend it, adopting IconFlow's identity — the flamingo,
+  the earlier Petal Haypile, or a mark confusingly similar to either, as *your* product's identity —
   is a trademark question that no copyright license answers.
 
 ## 6. `iconflow demo` copies IconFlow's own mark
 
-`iconflow demo --out DIR` materializes the **Petal Haypile brand family** —
+`iconflow demo --out DIR` materializes the **Sixteen brand family** —
 IconFlow's real product mark — and ships it against a real receipt. That is the
 point: it proves the engine end to end with a design that genuinely passed the
 gate. It is **not** a starting point for your icon.

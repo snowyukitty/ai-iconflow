@@ -218,14 +218,13 @@ class WebsiteContractTests(unittest.TestCase):
     def test_paper_tear_is_scenery_and_every_sitter_keeps_its_own_pixels(self) -> None:
         photo = SITE / "assets/picture-day"
         data = json.loads((photo / "cast.json").read_text(encoding="utf-8"))
-        photographer = "expanded-living-petal-haypile"
+        photographer = "iconflow-flamingo"
         actors = ("whale-breach", "shared-umbrella", "sourdough-score", "corgi-bound", photographer)
         self.assertEqual(actors, tuple(data["sitters"]))
         for who, sitter in data["sitters"].items():
             if who == photographer:
-                prefix = "/assets/archive/expanded-living/petal-haypile"
-                self.assertEqual(prefix + "-16.png", sitter["proof16"])
-                self.assertEqual(prefix + ".svg", sitter["source"])
+                self.assertEqual("/assets/proof/icon-16.png", sitter["proof16"])
+                self.assertEqual("/assets/iconflow-mark.svg", sitter["source"])
             else:
                 directory = "/assets/gallery/" + who
                 self.assertEqual(directory + "/16.png", sitter["proof16"])
@@ -1015,26 +1014,40 @@ class WebsiteContractTests(unittest.TestCase):
         self.assertEqual(0, module.verify())
         catalog = json.loads((SITE / "assets" / "archive" / "catalog.json").read_text(encoding="utf-8"))
         self.assertGreaterEqual(catalog["counts"]["directions"], 100)
-        production = [e for e in catalog["entries"] if e["status"] == "production"]
-        self.assertEqual(1, len(production))
-        # The published copy carries a provenance block the brand master does
+        former = [e for e in catalog["entries"] if e["status"] == "former"]
+        self.assertEqual(["expanded-living-petal-haypile"], [e["id"] for e in former])
+        # The published copy carries a provenance block the frozen source does
         # not (docs/PROVENANCE.md); the binding is about the drawing, so compare
         # the mark itself.
-        published = SITE / production[0]["svg"].lstrip("/")
+        published = SITE / former[0]["svg"].lstrip("/")
         self.assertIn(module.PROVENANCE_MARK, published.read_text(encoding="utf-8"))
         with tempfile.TemporaryDirectory() as tmp:
-            bare = Path(tmp) / "production.svg"
+            bare = Path(tmp) / "former.svg"
             bare.write_text(
                 module.strip_provenance(published.read_text(encoding="utf-8")),
                 encoding="utf-8", newline="\n",
             )
-            self.assertEqual(svg_sha256(ROOT / "brand" / "master.svg"), svg_sha256(bare))
+            self.assertEqual(svg_sha256(ROOT / "brand/history/petal-haypile/master.svg"), svg_sha256(bare))
         for entry in random.Random(7).sample(catalog["entries"], 12):
             self.assertEqual((16, 16), png_size(SITE / entry["proof16"].lstrip("/")))
         home = (SITE / "index.html").read_text(encoding="utf-8")
         self.assertIn('href="/archive/"', home)
         sitemap = (SITE / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn(f"{CANONICAL_ORIGIN}/archive/", sitemap)
+
+    def test_every_copy_of_the_product_mark_is_current(self) -> None:
+        import importlib.util
+
+        spec = importlib.util.spec_from_file_location("build_site_mark", ROOT / "scripts" / "build_site_mark.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        for path, payload in module.copies().items():
+            with self.subTest(path=path.relative_to(ROOT).as_posix()):
+                self.assertTrue(module.same(path, payload))
+        # The photographer is the product mark. The darkroom still bends the pika.
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        self.assertIn('data-sheet-caller src="/assets/iconflow-mark.svg"', home)
+        self.assertIn('data-remix-preview src="/assets/archive/expanded-living/petal-haypile.svg"', home)
 
     def test_collection_routes_are_in_sitemap_and_gallery_navigation(self) -> None:
         sitemap = (SITE / "sitemap.xml").read_text(encoding="utf-8")
@@ -1506,7 +1519,7 @@ class InternationalisationContractTests(unittest.TestCase):
             archive = (SITE / language.directory / "archive" / "index.html").read_text(encoding="utf-8")
             guide = (SITE / language.directory / "getting-started" / "index.html").read_text(encoding="utf-8")
             with self.subTest(language=language.code):
-                self.assertIn("Petal Haypile", home)
+                self.assertIn('data-face="iconflow-flamingo"', home)
                 self.assertIn("<code>check</code>", archive)
                 self.assertIn("<code>ship</code>", archive)
                 self.assertIn("pip install iconflow", guide)
@@ -1514,7 +1527,7 @@ class InternationalisationContractTests(unittest.TestCase):
                 self.assertIn("--out iconflow-demo", guide)
                 self.assertIn("iconflow review", guide)
                 self.assertIn("favicon.ico", home)
-                self.assertIn("/assets/archive/expanded-living/petal-haypile-16.png", home)
+                self.assertIn("/assets/proof/icon-16.png", home)
                 # The 137 archive readings stay English until a later phase.
                 self.assertIn('id="expanded-living-petal-haypile"', archive)
                 # The hedge itself is translated; what must survive verbatim is

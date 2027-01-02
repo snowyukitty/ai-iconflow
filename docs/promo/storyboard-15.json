@@ -16,8 +16,8 @@
     "humanPreview": "pending"
   },
   "mediaBindings": [
-    {"slide": "slide-01", "source": "website/assets/proof/icon-16.png", "target": "assets/images/slide-01-native-16.png", "sha256": "9d69f707633fb25485efa71d185d99251a72115b56084d62304ad10b2ff0c564"},
-    {"slide": "slide-03", "source": "docs/assets/marketing/proof-at-16-1200x630.png", "target": "assets/images/slide-03-proof-at-16.png", "sha256": "c7ca49f1434d210eff3af9c27569cdcd8656596e14ae2554435d48787a071da0"}
+    {"slide": "slide-01", "source": "website/assets/proof/icon-16.png", "target": "assets/images/slide-01-native-16.png", "sha256": "f69aefcd769314dc64107f73004642b3d9f3f76c52aeff423247dcd40a706c58"},
+    {"slide": "slide-03", "source": "docs/assets/marketing/proof-at-16-1200x630.png", "target": "assets/images/slide-03-proof-at-16.png", "sha256": "cbd33261dda6d074416681c32e8617f74667b517f7504630476105bfe44aa61f"}
   ],
   "slides": [
     {"id": "slide-01", "title": "Prove it at 16", "chapter": "native-proof", "durationTarget": 4, "image": "assets/images/slide-01-native-16.png", "subtitle": "Exact native pixels. No smoothing. No redraw.", "narration": "", "blocks": [{"type": "lead", "text": "PROVE IT AT 16"}], "motion": "focus"},

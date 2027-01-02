@@ -41,8 +41,8 @@ The site also serves `ja` (日本語), `zh-Hant` (中文, Taiwan usage),
 
 The site never overclaims. Translate the hedge, do not smooth it away:
 
-- **"temporary mark"** — Petal Haypile is explicitly the current, intentionally
-  revisable mark. Keep "temporary" in every language.
+- **"former product mark"** — Petal Haypile was the product mark before the
+  flamingo. It is still a character of the site. Do not call it the current mark.
 - **PyPI availability** — `iconflow` has been on PyPI since 0.5.0
   (2026-08-22). Earlier catalogs carried a "not published on PyPI yet"
   string; it is gone, and no language should reintroduce a claim that the

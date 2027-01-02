@@ -5,13 +5,11 @@
      with IconFlow are entirely yours. See LICENSES.md section 1. -->
 # IconFlow brand system
 
-> **Temporary product-mark status (2026-08-14):** the owner selected
-> **Petal Haypile** from Round 3 as the current product logo while the permanent
-> identity decision remains open. `brand/master.svg`, `brand/tray.svg`, and the
-> website mark now use the low-eared pika carrying three petals. The Flow Gate
-> material below remains historical design rationale and a controlled technique
-> specimen; it is not the current product mark. This temporary promotion is
-> intentionally reversible.
+> **Product mark:** `brand/master.svg`, `brand/tray.svg` and `brand/maskable.svg`
+> draw **Sixteen**, a flamingo looking down at its own 16px icon. Petal Haypile,
+> the mark before it, is frozen in `brand/history/petal-haypile/`, and the
+> website darkroom still bends it. The Flow Gate material below remains historical
+> design rationale and a controlled technique specimen.
 
 IconFlow is an agent-native icon production system. Its identity is derived
 from the product job—turn app intent into a proven, target-ready icon family—
@@ -29,30 +27,35 @@ Use `AI-authored` or `agent-native` as a descriptor when useful. Do not put
 `AI` into the mark or represent it with brains, robots, sparkles, magic wands,
 neural nodes, or the default blue-purple gradient.
 
-## Current mark anatomy: Petal Haypile
+## Current mark anatomy: Sixteen
 
-The temporary mark keeps one specific living subject rather than a diagram:
+One animal, one leg, one block. It is bending to look at the block, and the
+block holds its own 16px icon.
 
 | Part | Product reading |
 |---|---|
-| Low paired ears and broad warm body | one memorable semantic source |
-| Lagoon hay cove | careful gathering and provision |
-| Three carried petals | a related output family with distinct target character |
-| Graphite field | continuity with the established product surface |
+| Arched neck and lowered head | looking closely at something small |
+| One leg, one pixel wide at 16px | everything rests on the small file |
+| Blue block, 256 units square | exactly 4 by 4 pixels at 16px |
+| One-cell frame above 48px, 288 units | 18 by 18 at 64px: the 16px icon and a blue rim, so its pale cells never cut the edge |
+| Pixel flamingo in the block | the real 16px glyph, one cell per pixel |
 
-Current source anatomy in `brand/master.svg`:
+Source anatomy in `brand/master.svg`, a detail ladder (`docs/DETAIL_LADDER.md`):
 
 ```text
-iconflow-background
 iconflow-mark
-  iconflow-core
-  iconflow-signature
+  iconflow-block       every size
+  iconflow-bill        every size
+  iconflow-core        every size
+  iconflow-signature   above 48px: the 16px icon, with eye, wing and foot
 ```
 
-`brand/tray.svg` reuses that geometry without the app card and adds a graphite
-contrast halo for light system bars and one broad transparent eye cut. Its alpha
-footprint preserves the pika, the right-side petal punctuation, and the eye as a
-monochrome template (`iconflow check --tray-svg` reports no featureless template).
+What must survive at 16px is the gap between the neck and the leg. `tray.svg`
+is the glyph rung alone, so its alpha is already a silhouette and needs no halo.
+`maskable.svg` puts the mark on a sun-yellow field for launchers.
+
+If the outline changes, redraw the block: `tests/test_brand_mark.py` compares
+its cells with a fresh 16px render.
 
 ## Historical mark anatomy: Flow Gate
 
@@ -89,9 +92,12 @@ case evidence remains in `casebook/2026-07-13-iconflow-brand.md`.
 | Graphite | `#191A20` | primary field, text on light surfaces |
 | Signal Coral | `#FF5A4F` | proof gate, active selection, primary action |
 | Warm Paper | `#FFF4E8` | master rail, light proof surfaces |
-| Lagoon | `#59C7C1` | current temporary mark's hay cove |
-| Petal Gold | `#F2B84B` | current carried-petal accent |
-| Petal Violet | `#845EC2` | current carried-petal accent |
+| Flamingo | `#F21A6C` | the bird |
+| Plume | `#B30F4E` | wing and foot, above 48px |
+| Block Blue | `#2F62E8` | the block |
+| Bill Violet | `#7450EE` | the bill |
+| Sun | `#FFDB61` | launcher and home-screen field |
+| Lagoon, Petal Gold, Petal Violet | `#59C7C1` `#F2B84B` `#845EC2` | the pika and its petals, in illustrations |
 
 QA colors (`pass`, `warning`, `failure`) are semantic interface states, not
 brand colors. Keep neutral review cells genuinely neutral so the product chrome
@@ -121,8 +127,8 @@ the brand.
 
 ## Target use
 
-- **Favicon/app:** use `brand/master.svg`; keep the full graphite container.
-- **Tray/menu bar:** use `brand/tray.svg`; the pika body and right-side petals
+- **Favicon/app:** use `brand/master.svg`. It has no container; do not add one.
+- **Tray/menu bar:** use `brand/tray.svg`; the arch, the leg and the block
   must survive monochrome template conversion.
 - **Review artifacts:** keep evaluation backgrounds white, dark and neutral
   gray. Brand the header, stage rail, typography and decision gate only.
@@ -131,12 +137,12 @@ the brand.
 
 ## Clear space and minimum size
 
-- Keep at least one ear width of clear space around the standalone mark in
+- Keep at least one block width of clear space around the standalone mark in
   editorial layouts.
 - Do not reproduce the full mark below 16px.
 - At 16px, do not add text, shadows, extra nodes or a second accent.
-- Do not reorder or independently recolor the three carried petals during the
-  temporary-mark period; they are one signature group.
+- Do not recolor the bird or the block separately, and do not mirror the mark:
+  the pixel icon inside would no longer match.
 
 ## Promotion contract
 
@@ -164,8 +170,8 @@ brand/iconflow.toml       portable product brief and build contract
 brand/master-review.json  source/target-bound approved decision receipt
 brand/build/              deterministic web/Tauri/Electron/tray outputs
 docs/assets/hero-flow.svg functional product overview
-docs/assets/concept-bake.png Petal Haypile beside four gated Round 3 finalists
-docs/assets/review-proof.png current Petal Haypile review sheet
+docs/assets/concept-bake.png the flamingo beside the earlier pika and three finalists
+docs/assets/review-proof.png review sheet of the current mark
 docs/assets/social-preview.svg editable website link-preview source
 docs/assets/social-preview.png 1280×640 website link-preview (og:image)
 docs/assets/github-social-preview.png the GitHub repository's social preview

@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "source": "master.svg",
-  "source_sha256": "789de5f7ea1241c4e92939d968ad6cc7720af6549a058febac525b64cbae82d6",
-  "contract_sha256": "d97024b95eea219afdecc47df2ed56f920185a941b88ac69351ccfd80ca5ce41",
+  "source_sha256": "2d2dfb87c6aa4fce1c3595ea98330bae2fe44a21517eba42d02c0493a2c6b567",
+  "contract_sha256": "36ba495e98d29e322fe83b1aacdcf15a73d5d94c395dc53f49ea5c4f343cbca2",
   "project": "IconFlow",
   "user_job": "turn app intent into a proven, target-ready icon family",
-  "essence": "gather",
-  "personality": "alive, gentle, curious, precise",
-  "signature_device": "a low-eared pika returns to its hay store carrying three oversized petals",
+  "essence": "proof",
+  "personality": "curious, warm, exact, a little unexpected",
+  "signature_device": "a flamingo stands on one small block and bends to look at it; inside the block is its own 16px icon",
   "cliches": [
     "generic flow arrow",
     "AI sparkles",
     "robot or brain",
-    "blue-purple SaaS monogram"
+    "magnifying glass",
+    "stack of export sizes"
   ],
   "targets": [
     "web",
@@ -22,51 +23,54 @@
   ],
   "build": {
     "theme_color": "#191A20",
-    "background_color": "#FFF4E8",
+    "background_color": "#FFDB61",
     "electron_radius": 0.0,
     "tray_template_mode": "alpha",
     "color_scheme": "light",
-    "tray_source_sha256": "354c4061cc5f8170cacfe2239800748f7563fb9a5153bb2781e21a6a165397c3",
+    "tray_source_sha256": "8635fd4f2503f1621bacde0dace478ee56bb28a78a9d1610a93e5ef75023ac12",
     "maskable_scale": 1.0,
-    "maskable_source_sha256": "c8bc14e1054274cfd688aa88a5961ba182a81a49e69c2a950e5e68a5557d84d1"
+    "maskable_source_sha256": "60cc9763318041f2ea347c8fef11d76085ca1bb8e973715f84b3a14ef496869c"
   },
   "warnings": [],
   "scores": {
     "legibility": 4,
-    "distinctiveness": 5,
+    "distinctiveness": 4,
     "balance": 4,
-    "color": 5,
+    "color": 4,
     "scalability": 4,
     "craft": 4
   },
-  "notes": "Re-review for the linked maskable source (2026-10-19): the card now fills Android and PWA launcher shapes instead of sitting inside a paper ring. Weakest: legibility at 16px (petals fuse). Master unchanged; scores carried from the owner's static review after re-reading every sheet. Deliberately not plan-bound: this receipt is shipped on every contributor's machine and by the packaged demo, where another renderer may differ by a pixel; a project that ships from one place should keep the plan (docs/RENDER_PLAN.md).",
+  "notes": "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement and not the owner's choice. This pass answers an independent review of the previous drawing: the cream bill base that vanished on white and yellow is gone, the pixel drawing sits inside a one-cell blue frame, the bill and the launcher field are lighter, and the launcher drawing is smaller. Weakest axis: balance. Not bound to one machine's render plan, because this receipt also ships in the packaged demo.",
   "status": "ready",
   "rationale": {
-    "legibility": "contact-sheet 16px zoom: one paper body with ears and the lagoon cove on graphite; petals fuse to a warm fleck, as before",
-    "distinctiveness": "the 256px visual silhouette names a pika carrying petals; no monogram, no generic tile glyph",
-    "balance": "targets.png maskable row: re-centred mark sits inside the 40% safe circle with even room in circle, squircle and rounded crops",
-    "color": "graphite field with paper, lagoon and three petal accents holds on light, dark and grey grounds on both sheets",
-    "scalability": "contact-sheet 16 to 256px: the same body-plus-petals idea at every size; master geometry unchanged",
-    "craft": "128/256px silhouette strips are clean; the maskable reuses the master paths exactly, only scale and field change"
+    "legibility": "contact-sheet 16px zoom: arch, head, one-pixel leg and four-pixel block stay apart on white and near-black. The bill is still only about three pixels, so not a 5",
+    "distinctiveness": "neighbours sheet: apart from its own published copy the nearest mark is at 0.370 against a 0.12 radius. The 32px silhouette is one nameable animal doing one thing, but flamingos are a common subject",
+    "balance": "targets sheet: the maskable drawing now clears the safe circle on every side. The unpadded apple-touch tile from the engine is tight at top, left and bottom, and the tail pulls left",
+    "color": "contact sheet: body, block and bill each measure at least 3 to 1 on white, on a dark tab and on the launcher yellow. Violet and pink are close in lightness, so the bill is told apart by hue",
+    "scalability": "ladder sheet: glyph and mark share 90 percent of their shape. The block grows by one cell per side above 48px, and the inner drawing is invisible at 16px by design",
+    "craft": "visual silhouette row: the bill has no bite at 64, 128 or 256px and the block keeps a whole edge on white. The smooth bird beside hard pixels remains a deliberate clash"
   },
   "reviewer": {
     "kind": "agent",
-    "name": "Claude Code (agent)",
-    "declared_at": "2026-10-19T00:27:19+00:00"
+    "name": "Claude Code (agent, also the designer)",
+    "declared_at": "2027-01-02T03:09:13+00:00"
   },
   "toolchain": {
-    "iconflow": "0.7.0",
-    "chromium": "149.0.7827.55",
-    "pillow": "12.3.0"
+    "iconflow": "0.11.0",
+    "chromium": "161.0.8219.4",
+    "pillow": "13.0.0"
   },
   "artifacts": {
-    "contact_sheet_sha256": "c7542f1384dac97fd74633b1e404caaf800ed0c71258ea69f7714287af898870",
-    "targets_sha256": "244ee596f8c3a90d04812fdb342e9c94e594e583b042b02bf06d01f81e24de50"
+    "contact_sheet_sha256": "c86010579a25e60ec92352a024401ee6915087e08ea6b634d145b87b92793863",
+    "ladder_sha256": "79a0d8bf278fa31f40e21e8d53303c1cdc57b28f2c586b20201010b4fe7988dd",
+    "neighbours_sha256": "16001d2ed2032ae60c9ce80b5da6c6837f8ecfadb316b1581fde616d5502ee20",
+    "targets_sha256": "d8b8cfae2afa800711cc74b97ffacb12673b7e94e2b6e849f9a6cdc7f7a63f1e"
   },
   "review_surface": {
     "kind": "headless-evidence",
     "interactive_lab": false,
-    "findings_sha256": "6da547f1db80b4307630de012e81871e90a3aff0cacc13eb1c61ad97414886a6",
+    "findings_sha256": "3c16e07e269a8cf6b68ee2cd2774f4e724dbbb523b196d02e2b5a609e54fd0ae",
+    "audited_plan": true,
     "note": "Scored from IconFlow's deterministic evidence sheets; the interactive Review Lab was not opened."
   }
 }

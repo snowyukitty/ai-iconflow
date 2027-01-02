@@ -129,7 +129,8 @@ class HeadlessFlowTests(unittest.TestCase):
         self.assertEqual(code, 0, envelope)
         findings = json.loads((self.evidence / "findings.json").read_text(encoding="utf-8"))
         self.assertFalse(findings["interactive_lab"])
-        self.assertEqual({"contact_sheet", "targets"}, set(findings["evidence"]))
+        # The packaged mark is a detail ladder, so its evidence has a ladder sheet.
+        self.assertEqual({"contact_sheet", "targets", "ladder"}, set(findings["evidence"]))
         self.assertEqual([axis["axis"] for axis in findings["axes"]], list(AXES))
         # Envelope paths are absolute but unresolved (links are refused, not
         # followed), so compare canonical forms: 8.3 names, /private on macOS.

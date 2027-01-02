@@ -6,6 +6,12 @@ first published release remains under `Unreleased`.
 
 ## Unreleased
 
+- IconFlow has a new mark of its own: a flamingo standing on one small block and
+  looking down at it. From 64px up, the block shows the flamingo's real 16px
+  icon. `iconflow demo` now carries this family. The earlier pika stays in
+  `brand/history/` and the archive. On the homepage the flamingo is now the
+  photographer, and the camera takes the place of its block.
+
 ## 0.11.0 - 2027-01-02
 
 ### Twenty new starting points

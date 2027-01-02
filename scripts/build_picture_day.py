@@ -2,8 +2,9 @@
 # SPDX-FileCopyrightText: 2026 snowyukitty · https://ai-iconflow.com
 """Stage the homepage photograph and its native 16px proof sheet.
 
-The four gallery sitters use their published vectors directly. The original
-photographer keeps its archive cut-out. CSS placement and the WebP scenery
+The four gallery sitters use their published vectors directly. The photographer
+is the flamingo from brand/master.svg without its block: here it stands on the
+camera and bends to look at that. Run scripts/build_site_mark.py first. CSS placement and the WebP scenery
 come from this script. The paper, props, camera and lamp are hand-drawn SVGs
 in website/assets/picture-day/. Run scripts/build_i18n.py after changes.
 """
@@ -44,7 +45,12 @@ WHALE = "whale-breach"
 PENGUINS = "shared-umbrella"
 CAT = "sourdough-score"
 DOG = "corgi-bound"
-PHOTOGRAPHER = "expanded-living-petal-haypile"
+PHOTOGRAPHER = "iconflow-flamingo"
+BRAND = ROOT / "brand" / "master.svg"
+PHOTOGRAPHER_ROW = {
+    "name": "IconFlow’s flamingo",
+    "svg": "/assets/iconflow-mark.svg", "proof16": "/assets/proof/icon-16.png",
+}
 ABSENT = "hidden-brand-tapir-ford"  # The empty seat on the 404 still needs its sitter.
 CAST = (WHALE, PENGUINS, CAT, DOG, PHOTOGRAPHER)
 LABELS = {
@@ -64,10 +70,10 @@ SCENE = {
     PENGUINS: ((255, 352, 216, 0), (55, 344, 163, 0)),
     CAT: ((636, 416, 158, 0), (311, 385, 124, 0)),
     DOG: ((940, 293, 245, 0), (526, 292, 192, 0)),
-    PHOTOGRAPHER: ((1267, 187, 207, -9), (129, 580, 213, -3)),
+    PHOTOGRAPHER: ((1226, 161, 216, 0), (52, 548, 234, 0)),
 }
 # The timer leaves one seat free. The photographer runs to it before the flash.
-SEAT = ((802, 459, 126, 0), (429, 425, 97, 0))
+SEAT = ((814, 443, 144, 0), (434, 407, 112, 0))
 
 
 def esc(value: str) -> str:
@@ -86,9 +92,31 @@ def entries() -> dict[str, dict]:
         for row in gallery if row["id"] in CAST
     }
     archive = json.loads(CATALOG.read_text(encoding="utf-8"))["entries"]
-    known.update({row["id"]: row for row in archive if row["id"] in (PHOTOGRAPHER, ABSENT)})
+    known.update({row["id"]: row for row in archive if row["id"] == ABSENT})
+    known[PHOTOGRAPHER] = PHOTOGRAPHER_ROW
     return known
 
+
+
+def photographer() -> str:
+    """The brand mark as a cast member: no block, and the cast's dark outline."""
+    source = BRAND.read_text(encoding="utf-8")
+    source = re.sub(r'  <path id="iconflow-block".*?\n', "", source)
+    source, framed = re.subn(r'    <!-- 18 cells.*?</g>\n', "", source, flags=re.S)
+    leg = "M448 560H512V768H448Z"
+    if framed != 1 or leg not in source:
+        raise ValueError("brand/master.svg changed shape: redraw the photographer")
+    source = source.replace(leg, "M448 560H512V730H448Z")
+    shapes = re.findall(r'<path (?:id="[^"]+" )?data-lod="glyph mark plate" fill="[^"]+" (d="[^"]+")/>', source)
+    foot = re.search(r'd="M448 684H512V696[^"]+"', source)[0]
+    rim = "".join(f"<path {shape}/>" for shape in (*shapes, foot))
+    source = source.replace(
+        'width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc"',
+        'width="1056" height="872" viewBox="-16 -16 1056 872"')
+    source = re.sub(r'  <(title|desc) .*?</\1>\n', "", source)
+    source = re.sub(r' data-lod="[^"]+"', "", source)
+    return source.replace('  <g id="iconflow-mark">', f'  <g fill="#1B1C22" stroke="#1B1C22" stroke-width="30" '
+                          f'stroke-linejoin="round">{rim}</g>\n  <g>')
 
 
 def lift_tile(svg: str) -> tuple[str, str]:
@@ -148,7 +176,7 @@ def render() -> None:
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(viewport={"width": 800, "height": 800})
-        for who in (PHOTOGRAPHER, ABSENT):
+        for who in (ABSENT,):
             svg, tile = lift_tile((SITE / known[who]["svg"].lstrip("/")).read_text(encoding="utf-8"))
             save_webp(cut_out(page, svg, tile), OUT / f"{who}.webp", 88)
         page.set_viewport_size({"width": 1280, "height": 760})
@@ -181,7 +209,7 @@ def register() -> dict:
         with Image.open(SITE / small.lstrip("/")) as proof:
             if proof.size != (16, 16) or proof.format != "PNG":
                 raise ValueError(f"{who} needs a native 16px PNG")
-        sprite = f"/assets/picture-day/{who}.webp" if who == PHOTOGRAPHER else entry["svg"]
+        sprite = "/assets/picture-day/photographer.svg" if who == PHOTOGRAPHER else entry["svg"]
         sitters[who] = {
             "source": entry["svg"], "source_sha256": digest(entry["svg"]),
             "proof16": small, "proof16_sha256": digest(small),
@@ -264,6 +292,8 @@ def expected(text: str, record: dict) -> str:
 
 def verify() -> list[str]:
     problems = []
+    if (OUT / "photographer.svg").read_text(encoding="utf-8") != photographer():
+        problems.append("the photographer is not the current brand mark")
     record = register()
     if tuple(name for name in SCENE if name in CAST) != CAST or len(set(CAST)) != len(CAST):
         problems.append("the stage and the proof strip disagree")
@@ -299,7 +329,7 @@ CARDS = {
       .studio #s-corgi-bound { left: 56.2%; top: 41.3%; }
       .studio .shutter { font-size: 22px; }
       .studio .camera img { clip-path: none !important; }
-      .studio #s-expanded-living-petal-haypile { top: 48%; left: 77.4%; width: 17%; }
+      .studio #s-iconflow-flamingo { top: 39%; left: 72.4%; width: 18%; }
       .card-name { position: absolute; z-index: 9; left: 64px; bottom: 31px; font: 700 36px/1.2 var(--sans); }""",
 }
 
@@ -357,6 +387,7 @@ def main() -> int:
         return bool(problems)
     if not args.layout_only:
         render()
+    write_text(OUT / "photographer.svg", photographer())
     record = register()
     write_text(OUT / "cast.json", json.dumps(record, indent=2) + "\n")
     write_text(CSS, css())

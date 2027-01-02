@@ -38,13 +38,13 @@
       "sprite": "/assets/gallery/corgi-bound/master.svg",
       "sprite_sha256": "de6b6b23c89cb3fdc1e8a78277254bc334a7157e655f67182d5d173b3622a8ef"
     },
-    "expanded-living-petal-haypile": {
-      "source": "/assets/archive/expanded-living/petal-haypile.svg",
-      "source_sha256": "bd335319bd129bcfa4a158fcad62edd55f1474d9a3bc7cd82c4a7c11676ea97e",
-      "proof16": "/assets/archive/expanded-living/petal-haypile-16.png",
-      "proof16_sha256": "9d69f707633fb25485efa71d185d99251a72115b56084d62304ad10b2ff0c564",
-      "sprite": "/assets/picture-day/expanded-living-petal-haypile.webp",
-      "sprite_sha256": "e0cc6bd63912be358ff03abaac6fa3e1f993a3be9c4d6ee324f1149cfc6c89a7"
+    "iconflow-flamingo": {
+      "source": "/assets/iconflow-mark.svg",
+      "source_sha256": "bbcaf9ca68dac6c22aed1349f08aabff3cddca82ffa0abdc41b1539860714d6c",
+      "proof16": "/assets/proof/icon-16.png",
+      "proof16_sha256": "f69aefcd769314dc64107f73004642b3d9f3f76c52aeff423247dcd40a706c58",
+      "sprite": "/assets/picture-day/photographer.svg",
+      "sprite_sha256": "d2e63fd37f12e46bd78307ba26f4f73074d440162a2d5a24da6b387166eb9a39"
     }
   }
 }

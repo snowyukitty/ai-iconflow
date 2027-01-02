@@ -16,7 +16,7 @@
 .prop { pointer-events: none; }
 .sitter { cursor: pointer; aspect-ratio: 1; }
 .sitter img { display: block; width: 100%; height: auto; transform-origin: 50% 85%; filter: drop-shadow(1px 3px 0 rgb(22 38 65 / .12)); }
-.sitter[data-photographer] { aspect-ratio: 340 / 271; scale: -1 1; }
+.sitter[data-photographer] { aspect-ratio: 1056 / 872; scale: -1 1; }
 #s-whale-breach img { filter: drop-shadow(.5vw .85vw 0 rgb(18 44 77 / .3)); transform-origin: 65% 45%; }
 #s-splash { filter: drop-shadow(2px 4px 0 rgb(15 58 110 / .36)); }
 .sitter.is-called { z-index: 5; }

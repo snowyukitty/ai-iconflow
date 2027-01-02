@@ -11,26 +11,26 @@ casebook = "../casebook"
 [brief]
 app_intent = "turn app intent and one semantic SVG into a reviewed, platform-ready icon family"
 user_job = "turn app intent into a proven, target-ready icon family"
-essence = "gather"
-personality = ["alive", "gentle", "curious", "precise"]
+essence = "proof"
+personality = ["curious", "warm", "exact", "a little unexpected"]
 
 [design]
-palette = ["graphite #191A20", "warm paper #FFF4E8", "lagoon #59C7C1", "petal coral #FF5A4F", "petal gold #F2B84B", "petal violet #845EC2"]
-cliches = ["generic flow arrow", "AI sparkles", "robot or brain", "blue-purple SaaS monogram"]
-signature_device = "a low-eared pika returns to its hay store carrying three oversized petals"
+palette = ["flamingo pink #F21A6C", "deep plume #B30F4E", "block blue #2F62E8", "beak violet #7450EE", "eye indigo #2A1A6E", "sun #FFDB61", "small sky #B8D4FF", "warm paper #FFF4E8"]
+cliches = ["generic flow arrow", "AI sparkles", "robot or brain", "magnifying glass", "stack of export sizes"]
+signature_device = "a flamingo stands on one small block and bends to look at it; inside the block is its own 16px icon"
 device_family = "character-silhouette"
-device_detail = "low paired ears, broad warm-paper body, lagoon hay cove, and three off-axis carried petals"
-concept_lens = "object-mascot"
+device_detail = "arched neck with a four-pixel void, head lowered beside a solid square block, the block holding the 16px glyph, one cell per pixel, inside a one-cell frame"
+concept_lens = "story"
 
 [build]
 targets = ["web", "tauri", "electron", "tray"]
 theme_color = "#191A20"
-background_color = "#FFF4E8"
+background_color = "#FFDB61"
 electron_radius = 0
 tray_ts = true
 tray_svg = "tray.svg"
 tray_template_mode = "alpha"
-# The card on a full-bleed field, for launchers that cut their own shape (2026-10-19).
+# The mark on a full-bleed sun field, for launchers that cut their own shape.
 maskable_svg = "maskable.svg"
 color_scheme = "light"
 optimize_png = true
@@ -44,13 +44,14 @@ dark = "#191A20"
 light = "#FFF4E8"
 output = "../work/brand-kit"
 
+[neighbours]
+# Generic forms this mark must never be mistaken for.
+avoid = ["@collision"]
+
 [review]
 status = "approved"
-source_sha256 = "789de5f7ea1241c4e92939d968ad6cc7720af6549a058febac525b64cbae82d6"
-# Re-bound 2026-10-19 for the linked maskable source (the master is unchanged);
-# the re-review is master-review.json.
-contract_sha256 = "d97024b95eea219afdecc47df2ed56f920185a941b88ac69351ccfd80ca5ce41"
-# Review Lab receipt is preferred. For this manual fallback, set status to
-# "approved" and copy both reviewed hashes; `ship` requires every score >= 4.
-scores = {legibility = 4, distinctiveness = 5, balance = 4, color = 5, scalability = 4, craft = 4}
-notes = "Owner-selected temporary product mark. Static review confirms the low-eared pika, lagoon hay cove, and right-side petal punctuation survive actual sizes and adaptive crops. The linked tray source adds a graphite halo; exact 16px color assets were inspected on white, gray, and dark, and the 16/32px alpha templates keep the pika-plus-petals footprint and, since 2026-08-21, one broad transparent eye cut so the template keeps a face (L48; check --tray-svg reports no featureless template). Interactive Review Lab remains blocked by the established managed-browser runtime failure, so this uses the documented source-bound fallback."
+source_sha256 = "2d2dfb87c6aa4fce1c3595ea98330bae2fe44a21517eba42d02c0493a2c6b567"
+contract_sha256 = "36ba495e98d29e322fe83b1aacdcf15a73d5d94c395dc53f49ea5c4f343cbca2"
+# Written by scripts/build_site_mark.py --bind from master-review.json.
+scores = {legibility = 4, distinctiveness = 4, balance = 4, color = 4, scalability = 4, craft = 4}
+notes = "Scored by the designer of the mark after reading all four sheets: a technical gate, not an independent judgement and not the owner's choice. This pass answers an independent review of the previous drawing: the cream bill base that vanished on white and yellow is gone, the pixel drawing sits inside a one-cell blue frame, the bill and the launcher field are lighter, and the launcher drawing is smaller. Weakest axis: balance. Not bound to one machine's render plan, because this receipt also ships in the packaged demo."

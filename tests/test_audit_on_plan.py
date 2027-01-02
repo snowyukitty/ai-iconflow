@@ -1211,15 +1211,15 @@ class LazySurfaceTests(unittest.TestCase):
 
 @NEEDS_CHROMIUM
 class RealChromiumTests(unittest.TestCase):
-    DEMO = ROOT / "demo"
+    CARD = ROOT / "brand" / "history" / "petal-haypile"  # a full-card source, no linked tray
 
     def test_D04_plan_and_render_findings_agree_under_chromium(self):
         for kwargs in (
-            dict(master=self.DEMO / "master.svg", targets=("web", "tauri"), background_color="#FFF4E8"),
-            dict(master=self.DEMO / "master.svg", targets=("web", "android"),
-                 maskable_svg=self.DEMO / "maskable.svg", background_color="#FFF4E8"),
+            dict(master=self.CARD / "master.svg", targets=("web", "tauri"), background_color="#FFF4E8"),
+            dict(master=self.CARD / "master.svg", targets=("web", "android"),
+                 maskable_svg=self.CARD / "maskable.svg", background_color="#FFF4E8"),
             dict(master=ROOT / "examples" / "detail-ladder" / "master.svg", targets=("web",)),
-            dict(master=self.DEMO / "master.svg", targets=("web",), color_scheme="dark"),
+            dict(master=self.CARD / "master.svg", targets=("web",), color_scheme="dark"),
         ):
             with self.subTest(kwargs=kwargs):
                 inputs = AuditInputs(**kwargs)

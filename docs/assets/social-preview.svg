@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
   <title id="title">IconFlow — design, review, and ship one icon family</title>
-  <desc id="desc">IconFlow's Petal Haypile mark beside a brief-to-proof-to-platform workflow and evidence labels for 16-pixel review, target previews, and bound receipts.</desc>
+  <desc id="desc">IconFlow's flamingo mark beside a brief-to-proof-to-platform workflow and evidence labels for 16-pixel review, target previews, and bound receipts.</desc>
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#FFF4E8" stroke-opacity=".055"/>
@@ -28,31 +28,38 @@
     <g transform="translate(72 408)">
       <text x="0" y="0" fill="#FF5A4F" font-size="15" font-weight="700" letter-spacing="2">BRIEF</text>
       <path d="M0 32H382" fill="none" stroke="#FFF4E8" stroke-width="8" stroke-linecap="round"/>
-      <g transform="translate(2 -82) scale(.3)">
-        <path d="M820 454C758 390 774 304 858 276C904 346 886 420 820 454Z" fill="#FF5A4F" stroke="#191A20" stroke-width="36"/>
-        <path d="M856 502C818 432 854 356 942 356C964 434 930 492 856 502Z" fill="#F2B84B" stroke="#191A20" stroke-width="36"/>
-        <path d="M790 426C726 382 724 300 794 254C854 310 850 382 790 426Z" fill="#845EC2" stroke="#191A20" stroke-width="36"/>
-      </g>
+      <!-- The same mark at 64 units, standing on the line. -->
+      <g transform="translate(296 -36) scale(.0625)"><g>
+  <path fill="#2F62E8" d="M320 768H576V1024H320Z" />
+  <path fill="#F21A6C" d="M780 540C724 588 678 640 652 686L660 712L760 750L820 640Z" />
+  <path fill="#7450EE" d="M643 678C631 714 636 776 646 838C722 838 776 808 800 764L820 740L744 714C704 710 672 698 643 678Z" />
+  <path fill="#F21A6C" d="M448 560H512V768H448ZM576 424C576 532 500 600 360 600C216 600 80 526 8 388C96 394 160 364 232 332C300 302 372 298 412 308C434 313 447 300 448 272C456 96 560 0 704 0C864 0 960 112 960 280C960 370 968 444 984 520C1008 640 960 760 840 768C764 768 704 716 704 640C704 566 756 516 832 500C832 430 832 362 830 296C826 194 792 128 704 128C616 128 576 236 576 424Z" />
+  </g></g>
       <text x="410" y="34" fill="#D8CFC7" font-size="18">WEB · TAURI · ELECTRON · TRAY</text>
     </g>
   </g>
 
   <g transform="translate(824 92)">
-    <rect width="384" height="384" rx="88" fill="#FFF4E8"/>
-    <g transform="translate(40 40) scale(.296875)">
-        <rect x="40" y="40" width="944" height="944" rx="212" fill="#191A20"/>
+    <rect width="384" height="384" rx="88" fill="#FFDB61"/>
+    <g transform="translate(192 192) scale(.28) translate(-504 -532)">
+<g>
+  <path fill="#2F62E8" d="M320 768H576V1024H320Z" />
+  <path fill="#F21A6C" d="M780 540C724 588 678 640 652 686L660 712L760 750L820 640Z" />
+  <path fill="#7450EE" d="M643 678C631 714 636 776 646 838C722 838 776 808 800 764L820 740L744 714C704 710 672 698 643 678Z" />
+  <path fill="#F21A6C" d="M448 560H512V768H448ZM576 424C576 532 500 600 360 600C216 600 80 526 8 388C96 394 160 364 232 332C300 302 372 298 412 308C434 313 447 300 448 272C456 96 560 0 704 0C864 0 960 112 960 280C960 370 968 444 984 520C1008 640 960 760 840 768C764 768 704 716 704 640C704 566 756 516 832 500C832 430 832 362 830 296C826 194 792 128 704 128C616 128 576 236 576 424Z" />
   <g>
-    <path d="M212 628C212 454 334 338 512 342C680 346 790 448 786 604C782 734 678 806 508 806C338 806 212 752 212 628Z" fill="#FFF4E8" stroke="#FFF4E8" stroke-width="44"/>
-    <ellipse cx="340" cy="332" rx="76" ry="108" fill="#FFF4E8" transform="rotate(-18 340 332)"/>
-    <ellipse cx="454" cy="322" rx="72" ry="104" fill="#FFF4E8" transform="rotate(10 454 322)"/>
-    <path d="M266 658C334 602 410 588 488 618C550 642 592 688 616 748C532 790 418 796 326 760Z" fill="#59C7C1"/>
-    <circle cx="658" cy="486" r="28" fill="#191A20"/>
-    <path d="M760 548L842 468" stroke="#FFF4E8" stroke-width="60" stroke-linecap="round"/>
+    <path fill="#B30F4E" d="M98 424C208 414 284 366 386 366C474 366 522 420 510 480C496 548 404 568 316 546C228 524 156 484 98 424Z" />
+    <path fill="none" stroke="#F21A6C" stroke-width="22" stroke-linecap="round" d="M188 446Q300 500 422 448M270 504Q368 532 466 486" />
+    <path fill="#B30F4E" d="M448 592Q480 586 512 570V610Q480 630 448 622Z" />
+    <path fill="#B30F4E" d="M448 684H512V696C520 712 540 720 564 736H396C420 720 440 712 448 696Z" />
+    <circle cx="852" cy="632" r="38" fill="#2A1A6E" />
+    <circle cx="836" cy="648" r="12" fill="#FFFFFF" />
+    <path fill="#2F62E8" d="M304 736H592V1024H304Z" />
     <g>
-      <path d="M820 454C758 390 774 304 858 276C904 346 886 420 820 454Z" fill="#FF5A4F" stroke="#FFF4E8" stroke-width="28"/>
-      <path d="M856 502C818 432 854 356 942 356C964 434 930 492 856 502Z" fill="#F2B84B" stroke="#FFF4E8" stroke-width="28"/>
-      <path d="M790 426C726 382 724 300 794 254C854 310 850 382 790 426Z" fill="#845EC2" stroke="#FFF4E8" stroke-width="28"/>
+      <path fill="#FFB3CD" d="M464 752h64v16h-64zM448 768h96v16h-96zM432 784h48v16h-48zM512 784h48v16h-48zM432 800h32v16h-32zM528 800h32v16h-32zM432 816h32v16h-32zM528 816h32v16h-32zM368 832h96v16h-96zM528 832h32v16h-32zM320 848h144v16h-144zM528 848h32v16h-32zM336 864h128v16h-128zM528 864h32v16h-32zM368 880h80v16h-80zM512 880h48v16h-48zM416 896h32v16h-32zM496 896h64v16h-64zM432 912h16v16h-16zM480 912h80v16h-80zM432 928h16v16h-16zM496 928h48v16h-48z" />
+      <path fill="#B8D4FF" d="M480 928h16v16h-16zM400 944h64v16h-64zM480 944h32v16h-32zM400 960h64v16h-64zM400 976h64v16h-64zM400 992h64v16h-64z" />
     </g>
+  </g>
   </g>
     </g>
     <g transform="translate(24 410)" font-family="Segoe UI, Arial, sans-serif">

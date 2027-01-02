@@ -9,8 +9,8 @@
 .finalist-card img { width: 104px; height: 104px; }
 .finalist-name { font-weight: var(--weight-ui); font-size: .9rem; letter-spacing: var(--track-head); }
 .finalist-meta { display: grid; gap: 3px; color: var(--text-tertiary); font-size: .8125rem; }
-.finalist-production { border-color: rgba(255,90,79,.55); }
-.finalist-production .finalist-meta span:last-child { color: var(--signal-text); }
+.finalist-former { border-color: rgba(255,90,79,.55); }
+.finalist-former .finalist-meta span:last-child { color: var(--signal-text); }
 
 /* /archive/ page */
 .archive-hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); grid-template-areas: "copy visual" "filters filters"; gap: 40px 60px; align-items: center; padding: 150px 0 40px; }
@@ -53,7 +53,7 @@
 .card-copy p { margin: 0; color: var(--text-tertiary); font-size: .8rem; line-height: 1.45; }
 .card-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 8px; padding-top: 10px; border-top: 1px solid var(--line); color: var(--text-tertiary); font-size: .8125rem; }
 .card-status { color: var(--text-primary); }
-.status-gated .card-status, .status-promoted .card-status, .status-production .card-status { color: var(--pass-text); }
+.status-gated .card-status, .status-promoted .card-status, .status-former .card-status { color: var(--pass-text); }
 .card-native { display: inline-flex; align-items: center; gap: 6px; }
 .card-native img { width: 16px; height: 16px; image-rendering: pixelated; }
 .card-source { margin-left: auto; color: var(--text-primary); text-underline-offset: 3px; }

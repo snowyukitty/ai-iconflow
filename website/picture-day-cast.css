@@ -11,8 +11,8 @@
 #s-shared-umbrella{left:15.9375%;top:53.3333%;width:13.5000%;rotate:0deg}
 #s-sourdough-score{left:39.7500%;top:63.0303%;width:9.8750%;rotate:0deg}
 #s-corgi-bound{left:58.7500%;top:44.3939%;width:15.3125%;rotate:0deg}
-#s-expanded-living-petal-haypile{left:79.1875%;top:28.3333%;width:12.9375%;rotate:-9deg}
-.stage.is-shot #s-expanded-living-petal-haypile{left:50.1250%;top:69.5455%;width:7.8750%;rotate:0deg}
+#s-iconflow-flamingo{left:76.6250%;top:24.3939%;width:13.5000%;rotate:0deg}
+.stage.is-shot #s-iconflow-flamingo{left:50.8750%;top:67.1212%;width:9.0000%;rotate:0deg}
 @media (max-width:900px){
 #s-clip-l{left:3.5897%;top:0.5195%;width:9.7436%;rotate:-8deg}
 #s-clip-r{left:84.7436%;top:0.5195%;width:9.7436%;rotate:4deg}
@@ -25,6 +25,6 @@
 #s-shared-umbrella{left:7.0513%;top:44.6753%;width:20.8974%;rotate:0deg}
 #s-sourdough-score{left:39.8718%;top:50.0000%;width:15.8974%;rotate:0deg}
 #s-corgi-bound{left:67.4359%;top:37.9221%;width:24.6154%;rotate:0deg}
-#s-expanded-living-petal-haypile{left:16.5385%;top:75.3247%;width:27.3077%;rotate:-3deg}
-.stage.is-shot #s-expanded-living-petal-haypile{left:55.0000%;top:55.1948%;width:12.4359%;rotate:0deg}
+#s-iconflow-flamingo{left:6.6667%;top:71.1688%;width:30.0000%;rotate:0deg}
+.stage.is-shot #s-iconflow-flamingo{left:55.6410%;top:52.8571%;width:14.3590%;rotate:0deg}
 }

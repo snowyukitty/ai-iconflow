@@ -16,7 +16,7 @@ from iconflow import ladder
 
 REPO = Path(__file__).resolve().parents[1]
 EXAMPLE = REPO / "examples" / "detail-ladder" / "master.svg"
-FLAT = REPO / "demo" / "master.svg"
+FLAT = REPO / "brand" / "history" / "petal-haypile" / "master.svg"
 
 LADDERED = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
 <rect width="100" height="100" fill="#1b6"/>

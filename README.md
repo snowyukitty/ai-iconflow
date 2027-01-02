@@ -310,27 +310,27 @@ python -m iconflow case stats
 
 ## The proof is visible
 
-IconFlow currently uses **Petal Haypile** as an explicitly temporary product
-mark while the permanent identity decision remains open. The owner selected it
-from the Round 3 living exploration: a low-eared pika returns to its hay store
-with three oversized petals. Its editable master, linked tray source,
-source-bound receipt, and checked-in target build live in [`brand/`](brand/).
+IconFlow's own mark is **Sixteen**, a flamingo standing on one small block and
+bending down to look at it. From 64px up you can see what it is looking at: its
+own 16px icon, one cell for each pixel. Its editable master, linked tray and
+launcher sources, receipt and built files live in [`brand/`](brand/).
 
-Petal Haypile came out of a 28-direction living exploration. The bake-off
-sheet below places it beside the four Round 3 finalists that also passed the
-full target gate, at every native size, in silhouette, and on dark:
+The bake-off below puts it beside the pika it replaces and three other finished
+ideas, at every native size, in silhouette and on dark:
 
-![IconFlow brand bake-off: Petal Haypile beside four gated Round 3 finalists](docs/assets/concept-bake.png)
+![IconFlow brand bake-off: the flamingo beside the earlier pika, an elephant, a seal and a stick of candy](docs/assets/concept-bake.png)
 
 Its review sheet is the same artifact every consuming project gets from
 `iconflow review`: actual-size renders on three surfaces, pixel zoom, alpha
-footprint, visual silhouette, and adaptive crops. The case is preserved in
-[`casebook/2026-08-14-iconflow-petal-haypile-temporary.md`](casebook/2026-08-14-iconflow-petal-haypile-temporary.md).
+footprint, visual silhouette, and adaptive crops. What failed on the way is in
+[`casebook/2027-01-02-iconflow-sixteen.md`](casebook/2027-01-02-iconflow-sixteen.md).
 
-<img src="docs/assets/review-proof.png" width="760" alt="IconFlow review sheet for Petal Haypile with actual-size, pixel, alpha, silhouette, and adaptive-crop evidence">
+<img src="docs/assets/review-proof.png" width="760" alt="IconFlow review sheet for the flamingo mark with actual-size, pixel, alpha, silhouette, and adaptive-crop evidence">
 
-Current Petal Haypile rubric: legibility 4, distinctiveness 5, balance 4,
-color 5, scalability 4, craft 4, `check` clean. The earlier **Flow Gate /
+Its rubric, scored by the designer: 4 on all six axes, `check` clean. The
+previous mark, **Petal Haypile**, is kept in
+[`brand/history/`](brand/history/petal-haypile/) and in the archive; the homepage
+photographer is now the flamingo, looking down at the camera. The earlier **Flow Gate /
 Proofed Flow** identity remains historical evidence and the fixed specimen used
 for controlled technique comparisons; its case is
 [`casebook/2026-07-13-iconflow-brand.md`](casebook/2026-07-13-iconflow-brand.md)
@@ -728,7 +728,7 @@ open too. The 137 Living Archive studies and the rest of IconFlow's finished
 artwork are published as evidence, not as a free icon pack.
 
 One thing IconFlow deliberately copies out is its **own** identity:
-`iconflow demo` materializes the Petal Haypile family to prove the engine
+`iconflow demo` materializes IconFlow's own flamingo family to prove the engine
 against a real receipt, and writes a `LICENSE-NOTICE.md` beside it saying so. To
 start your own design, use `iconflow init` and `iconflow new <preset>`.
 

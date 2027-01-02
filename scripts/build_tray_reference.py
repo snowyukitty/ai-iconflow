@@ -50,9 +50,12 @@ ORIGIN = "https://ai-iconflow.com"
 ROUTE = "/reference/tray-icons/"
 ASSET_VERSION = "20270102a"
 
-APP_SOURCE = ROOT / "brand" / "build" / "icons" / "32x32.png"
-TRAY_SOURCE = ROOT / "brand" / "build" / "tray" / "tray.png"
-SHIPPED_TEMPLATE = ROOT / "brand" / "build" / "tray" / "trayTemplate@2x.png"
+# The lesson needs an opaque app card. IconFlow's previous mark was one, and its
+# built files are frozen with its sources.
+CARD = ROOT / "brand" / "history" / "petal-haypile" / "build"
+APP_SOURCE = CARD / "32x32.png"
+TRAY_SOURCE = CARD / "tray.png"
+SHIPPED_TEMPLATE = CARD / "trayTemplate@2x.png"
 
 TITLE = "macOS menu bar icon black square — template images fixed"
 DESCRIPTION = (
@@ -124,8 +127,8 @@ def artifacts() -> dict[str, bytes]:
     shipped = SHIPPED_TEMPLATE.read_bytes()
     if tray_template != shipped:
         raise SystemExit(
-            "brand/build/tray/trayTemplate@2x.png no longer matches "
-            "assemble.to_template(tray.png, 'auto'); rebuild the brand target"
+            "the archived trayTemplate@2x.png no longer matches "
+            "assemble.to_template(tray.png, 'auto'); the frozen card was edited"
         )
     return {
         "full-card.png": app,
@@ -320,7 +323,7 @@ def render(files: dict[str, bytes] | None = None) -> str:
           <p>A sparse source keeps intentional transparency and a legible silhouette.</p>
         </article>
       </div>
-      <p class="ref-evidence-note">These are not illustrative redraws. The five PNGs on this page are rebuilt from <code>brand/build</code> by <code>iconflow.assemble.to_template</code>; CI compares every byte.</p>
+      <p class="ref-evidence-note">These are not illustrative redraws. The five PNGs on this page are rebuilt from the files IconFlow's previous mark shipped, by <code>iconflow.assemble.to_template</code>; CI compares every byte.</p>
     </section>
 
     <section class="ref-section section-shell" id="template">

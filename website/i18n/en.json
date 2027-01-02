@@ -342,8 +342,8 @@
         "index.html"
       ]
     },
-    "petal-haypile.fd718e1d": {
-      "text": "Petal Haypile",
+    "iconflow-s-flamingo.468425bd": {
+      "text": "IconFlow’s flamingo",
       "kind": "attr:aria-label",
       "where": "div.studio div.sheet div.sheet-faces",
       "pages": [
@@ -1182,8 +1182,8 @@
         "index.html"
       ]
     },
-    "live-preview-of-the-remixed-iconflow-mark.be345502": {
-      "text": "Live preview of the remixed IconFlow mark",
+    "live-preview-of-the-remixed-pika.1e19c2d6": {
+      "text": "Live preview of the remixed pika",
       "kind": "attr:alt",
       "where": "div.remix-lab div.remix-stage div.remix-hero",
       "pages": [
@@ -1350,8 +1350,8 @@
         "index.html"
       ]
     },
-    "this-bends-iconflow-s-own-mark-so-your-remix.9618649e": {
-      "text": "This bends IconFlow's own mark, so your remix carries its licence: CC BY 4.0 — change it, use it commercially, credit IconFlow. For a mark with no conditions at all, start from a public-domain scaffold with <0/>.",
+    "this-bends-iconflow-s-pika-so-your-remix-car.a98dafb8": {
+      "text": "This bends IconFlow's pika, so your remix carries its licence: CC BY 4.0 — change it, use it commercially, credit IconFlow. For a mark with no conditions at all, start from a public-domain scaffold with <0/>.",
       "kind": "text",
       "where": "div.section-shell div.remix-lab div.remix-actions",
       "pages": [
@@ -1438,8 +1438,8 @@
         "index.html"
       ]
     },
-    "iconflow-bake-off-sheet-comparing-petal-hayp.24661969": {
-      "text": "IconFlow bake-off sheet comparing Petal Haypile with four gated Round 3 finalists across native sizes, silhouettes, and a dark surface",
+    "iconflow-bake-off-sheet-comparing-the-flamin.278a26a9": {
+      "text": "IconFlow bake-off sheet comparing the flamingo with the earlier pika, an elephant, a seal and a stick of candy across native sizes, silhouettes, and a dark surface",
       "kind": "attr:alt",
       "where": "div.section-shell div.review-grid figure.review-compare",
       "pages": [
@@ -1463,8 +1463,8 @@
         "index.html"
       ]
     },
-    "iconflow-review-sheet-for-petal-haypile-show.6f85dcf6": {
-      "text": "IconFlow review sheet for Petal Haypile showing native sizes on three surfaces, pixel zoom, alpha footprint, silhouettes, and adaptive crops",
+    "iconflow-review-sheet-for-its-own-flamingo-m.dc41fe28": {
+      "text": "IconFlow review sheet for its own flamingo mark showing native sizes on three surfaces, pixel zoom, alpha footprint, silhouettes, and adaptive crops",
       "kind": "attr:alt",
       "where": "div.review-grid figure.review-inspect div",
       "pages": [
@@ -3179,16 +3179,16 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "0-specimen-petal-haypile-0-1-current-mark-1.6057400e": {
-      "text": "<0>Specimen · Petal Haypile</0><1>current mark</1>",
+    "0-specimen-sixteen-0-1-our-own-mark-1.d6864127": {
+      "text": "<0>Specimen · Sixteen</0><1>our own mark</1>",
       "kind": "text",
       "where": "main#main section.method-hero div.specimen-card",
       "pages": [
         "how-icons-are-made/index.html"
       ]
     },
-    "iconflow-mark-from-its-editable-svg-a-low-ea.511d5d18": {
-      "text": "IconFlow mark from its editable SVG: a low-eared pika returning to its hay store with three petals",
+    "iconflow-mark-from-its-editable-svg-a-flamin.9105875a": {
+      "text": "IconFlow mark from its editable SVG: a flamingo on a small blue block, bending to look at its own 16px icon",
       "kind": "attr:alt",
       "where": "div.specimen-card div.specimen-stage figure",
       "pages": [
@@ -4491,8 +4491,8 @@
         "how-icons-are-made/index.html"
       ]
     },
-    "0-about-iconflow-s-own-mark-0-petal-haypile.0d709a63": {
-      "text": "<0>About IconFlow’s own mark.</0> Petal Haypile — the low-eared pika returning to its hay store with three petals — is the current, intentionally reversible product mark selected while the permanent identity decision stays open. The code is Apache-2.0; the IconFlow name and mark are subject to the project’s <1>trademark policy</1>. Documents: <2>SOCIAL_SIGNALS.md</2>, <3>EMOJI_MATRIX.md</3>, <4>GALLERY.md</4>.",
+    "0-about-iconflow-s-own-mark-0-it-is-called-s.a597537f": {
+      "text": "<0>About IconFlow’s own mark.</0> It is called Sixteen: a flamingo that stands on one small block and bends to look at its own 16px icon. Petal Haypile, the pika before it, stays in the archive. The code is Apache-2.0; the IconFlow name and mark are subject to the project’s <1>trademark policy</1>. Documents: <2>SOCIAL_SIGNALS.md</2>, <3>EMOJI_MATRIX.md</3>, <4>GALLERY.md</4>.",
       "kind": "text",
       "where": "body.method-body main#main section#clean-room",
       "pages": [
@@ -10021,8 +10021,8 @@
         "archive/index.html"
       ]
     },
-    "137-original-identity-directions-19-gated-on.25421a77": {
-      "text": "137 original identity directions, 19 gated, one temporary mark — all drawn, rendered, and compared with the IconFlow method.",
+    "137-original-identity-directions-19-gated-on.87fa88cb": {
+      "text": "137 original identity directions, 19 gated, one former product mark — all drawn, rendered, and compared with the IconFlow method.",
       "kind": "meta:og:description",
       "where": "html head",
       "pages": [
@@ -10109,8 +10109,8 @@
         "archive/index.html"
       ]
     },
-    "temporary-product-mark.f390abac": {
-      "text": "temporary product mark",
+    "former-product-mark.3cb10173": {
+      "text": "former product mark",
       "kind": "text",
       "where": "div.archive-hero-copy dl.hero-stats div",
       "pages": [
@@ -10221,8 +10221,8 @@
         "archive/index.html"
       ]
     },
-    "137-directions-7-rounds-19-passed-review-or.b7ac5830": {
-      "text": "137 directions · 7 rounds · 19 passed review or were promoted, including the current temporary mark",
+    "137-directions-7-rounds-19-passed-review-or.c46d0b6c": {
+      "text": "137 directions · 7 rounds · 19 passed review or were promoted, including the former product mark",
       "kind": "text",
       "where": "body.archive-body main#main section#finalists",
       "pages": [

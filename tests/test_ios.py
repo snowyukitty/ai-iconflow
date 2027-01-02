@@ -1131,11 +1131,11 @@ class RealChromiumTests(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.dir = Path(self.tmp.name)
 
-    def test_the_brand_master_derives_three_legible_appearances(self):
-        plan = compute_plan(ROOT / "brand" / "master.svg", ["ios"], bg_color="#191A20")
+    def test_a_declared_card_master_derives_three_legible_appearances(self):
+        plan = compute_plan(ROOT / "brand" / "history" / "petal-haypile" / "master.svg", ["ios"], bg_color="#191A20")
         files = files_of(plan)
         ios.validate_files(files, ios.APPEARANCES)
-        layers = ios.resolve((ROOT / "brand" / "master.svg").read_text(encoding="utf-8"))
+        layers = ios.resolve((ROOT / "brand" / "history" / "petal-haypile" / "master.svg").read_text(encoding="utf-8"))
         metrics = ios.measure(files, ios.APPEARANCES, counter=ios.counter_colour(layers.fill))
         self.assertGreater(metrics["dark_legible_share"], 0.9)
         self.assertGreater(metrics["tinted_mean"], 150)

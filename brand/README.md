@@ -5,31 +5,26 @@ target-ready icon family.
 
 **One master. Every surface. Proven at 16px.**
 
-## Current temporary mark
+## The mark: Sixteen
 
-The owner selected **Petal Haypile** from the Round 3 living exploration as the
-temporary IconFlow product logo on 2026-08-14. A low-eared pika returns to its
-hay store carrying three oversized petals. The mark brings the living, gentle,
-slightly unexpected character of the Round 3 family into the product surface.
+A flamingo stands on one small block and bends down to look at it. Inside the
+block is its own 16px icon, one cell for each pixel.
 
-This is an explicit temporary promotion, not a permanent identity conclusion.
-The earlier Flow Gate remains part of IconFlow's historical case evidence and
-same-object technique demonstrations.
+Drawn on 2027-01-02. It becomes the product mark when the owner says so.
 
 | Element | Product reading |
 |---|---|
-| Low paired ears and broad warm body | one specific, memorable living source |
-| Lagoon hay cove | careful provision and a gathered family |
-| Three carried petals | related outputs with distinct target character |
-| Graphite app card | continuity with the existing product surface |
+| Arched neck, lowered head | looking closely at something small |
+| One leg on one block | the whole family stands on its smallest file |
+| The pixel flamingo | the proof is the icon itself |
 
 ## Source files
 
-- `master.svg` is the canonical full app/favicon source.
-- `tray.svg` is a geometry-linked transparent variant with a graphite contrast
-  halo so the warm pika survives light, dark, and neutral system bars, and one
-  broad transparent eye cut so the macOS alpha template keeps a face instead of
-  a featureless lozenge (`docs/LEARNINGS.md` L48).
+- `master.svg` is the canonical source. It is a detail ladder: up to 48px it is
+  a bird, a block and a bill; above that it gains an eye, a wing, a foot and the
+  drawing in the block.
+- `tray.svg` is the small drawing alone, for system bars. Its alpha is already
+  the silhouette, so the macOS template needs no halo and no added cut.
 - `iconflow.toml` is the complete brief and target build contract.
 - `master-review.json` is the source/target-bound review receipt.
 - `build/` contains deterministic web, Tauri, Electron, and tray outputs.
@@ -64,20 +59,26 @@ the kit's `social/github-social-1280x640.png`, committed as
 `docs/assets/github-social-preview.png`. The website's link-preview image is
 a separate, richer card (`scripts/render_social_preview.py`).
 
-`maskable.svg` (also 2026-10-19) is the master's own paths on a full-bleed
-graphite field, so the card fills Android and PWA launcher shapes instead of
-sitting inside a paper ring.
+`maskable.svg` is the same drawing on a full-bleed sun-yellow field, inside the
+safe circle, for Android and PWA launchers. The website's `apple-touch-icon.png`
+is cropped from it, because the bare mark fills its canvas to the edge.
+
+`python scripts/build_site_mark.py` copies the built files to the website and to
+the packaged `demo/` family; `--check` reports any copy left behind. The marks
+before this one are in `history/`.
 
 ## Palette
 
 | Token | Value | Role |
 |---|---:|---|
-| Graphite | `#191A20` | app card and tray contrast halo |
-| Warm Paper | `#FFF4E8` | pika body and semantic separation |
-| Lagoon | `#59C7C1` | hay store |
-| Petal Coral | `#FF5A4F` | first carried petal |
-| Petal Gold | `#F2B84B` | second carried petal |
-| Petal Violet | `#845EC2` | third carried petal |
+| Flamingo | `#F21A6C` | the bird |
+| Plume | `#B30F4E` | wing and foot |
+| Block Blue | `#2F62E8` | the block |
+| Bill Violet | `#7450EE` | the bill |
+| Eye Indigo | `#2A1A6E` | the eye |
+| Small Pink, Small Sky | `#FFB3CD` `#B8D4FF` | the 16px icon in the block |
+| Sun | `#FFDB61` | launcher field |
+| Graphite, Warm Paper | `#191A20` `#FFF4E8` | grounds for the lockups |
 
 Keep the source geometry editable and rebuild outputs rather than hand-editing
 generated PNG, ICO, ICNS, or manifest assets.

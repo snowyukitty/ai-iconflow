@@ -129,7 +129,8 @@ class KitTests(unittest.TestCase):
         for entry in manifest["files"]:
             data = (self.dir / "brand-kit" / entry["path"]).read_bytes()
             self.assertEqual(hashlib.sha256(data).hexdigest(), entry["sha256"], entry["path"])
-        self.assertEqual(manifest["approval"]["scores"]["distinctiveness"], 5)
+        receipt = json.loads((self.dir / "master-review.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["approval"]["scores"], receipt["scores"])
         self.assertEqual(manifest["retired"], [])
 
     def test_an_unapproved_mark_gets_no_brand_kit(self):

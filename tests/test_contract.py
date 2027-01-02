@@ -386,7 +386,7 @@ class ShipEnvelopeTests(DemoFamilyFixture):
         self.assertEqual(_real(outputs["receipt"]), _real(self.receipt))
         self.assertEqual(outputs["source_sha256"], svg_sha256(self.master))
         self.assertEqual(outputs["contract_sha256"], load_config(self.config).review_contract_sha256)
-        self.assertEqual(outputs["scores"]["distinctiveness"], 5)
+        self.assertEqual(outputs["scores"], json.loads(self.receipt.read_text(encoding="utf-8"))["scores"])
         self.assertEqual(list(outputs["toolchain"]), ["iconflow", "chromium", "pillow"])
         self.assertTrue(outputs["toolchain"]["iconflow"])
         # The bundled receipt is a headless re-review (2026-10-19): its packet
