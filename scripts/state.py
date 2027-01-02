@@ -47,6 +47,7 @@ import hashlib
 import json
 import os
 import subprocess
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -301,7 +302,9 @@ def check_deployment() -> list[Check]:
         if status != 200:
             checks.append(Check(key, title, FAIL, f"HTTP {status}"))
             continue
-        want, got = digest(local.read_bytes()), digest(body)
+        # Cloudflare takes the email_off comments out of the page it serves, by design.
+        tracked_bytes = re.sub(rb"<!--/?email_off-->", b"", local.read_bytes())
+        want, got = digest(tracked_bytes), digest(re.sub(rb"<!--/?email_off-->", b"", body))
         if want == got:
             checks.append(Check(key, title, PASS, "byte-identical to the checkout",
                                 evidence={"repo_sha256": want}))

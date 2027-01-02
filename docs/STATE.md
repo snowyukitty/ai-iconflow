@@ -7,7 +7,7 @@
 > remembered — which is the whole point, because the checklist this
 > replaces spent three days insisting the PyPI name was still free.
 
-Observed 2027-01-01 17:41 UTC.
+Observed 2027-01-02 06:53 UTC.
 
 `25 pass · 0 fail · 0 open gates · 0 unknown`
 
@@ -21,7 +21,7 @@ is worse than no tick at all.
 | | Check | Detail |
 |---|---|---|
 | `PASS` | Five-language site is current | five-language build byte-identical to a fresh render |
-| `PASS` | Living archive is current | 137 directions, catalog and page agree |
+| `PASS` | Living archive is current | 149 directions, catalog and page agree |
 | `PASS` | Icon-size reference is current | icon-size tables match iconflow/build.py |
 | `PASS` | Tray-icon reference is current | tray guide and five evidence PNGs match assemble.to_template |
 | `PASS` | First-proof commands are current | README and site first-proof commands share one install-and-demo contract |
@@ -59,7 +59,7 @@ is worse than no tick at all.
 | `PASS` | Discovery topics are set | 20 of GitHub's 20 topic slots used |
 | `PASS` | Repository social preview is uploaded | custom Open Graph image set |
 | `PASS` | Discussions decision | enabled |
-| `PASS` | CI is green on main | latest main run: success (102a228) |
+| `PASS` | CI is green on main | latest main run: success (e61ae2c) |
 
 ## Waiting on a person
 
