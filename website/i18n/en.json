@@ -2,7 +2,7 @@
   "language": "en",
   "generated_by": "scripts/build_i18n.py",
   "note": "English source strings. Keys are slug.hash(text); a copy edit makes a new key, which makes every translation fail closed.",
-  "count": 1280,
+  "count": 1282,
   "strings": {
     "iconflow-free-app-icon-and-favicon-toolkit-o.2f4787a6": {
       "text": "IconFlow: free app icon and favicon toolkit, one SVG to every size",
@@ -1763,6 +1763,32 @@
       "pages": [
         "index.html",
         "archive/index.html"
+      ]
+    },
+    "signed-at-64-32-and-16-still-snowy.49599746": {
+      "text": "Signed at 64, 32 and 16. Still Snowy.",
+      "kind": "text",
+      "where": "div.site-signature div.signature-label div.signature-words",
+      "pages": [
+        "index.html",
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
+        "gallery/index.html",
+        "archive/index.html",
+        "404.html"
+      ]
+    },
+    "snowy-on-github.fcd4d043": {
+      "text": "Snowy on GitHub",
+      "kind": "text",
+      "where": "div.site-signature div.signature-label div.signature-links",
+      "pages": [
+        "index.html",
+        "getting-started/index.html",
+        "how-icons-are-made/index.html",
+        "gallery/index.html",
+        "archive/index.html",
+        "404.html"
       ]
     },
     "getting-started-design-and-ship-an-icon-with.514e4ffa": {

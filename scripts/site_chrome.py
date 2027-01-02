@@ -39,10 +39,18 @@ PROOFS = {
     "/gallery/emoji-matrix/all/": "initiative-abacus",
 }
 SIGNATURE = ("<!-- site:signature -->", "<!-- /site:signature -->")
+MAKER = "https://github.com/snowyukitty"
+# Cloudflare rewrites an address at the edge and adds a script to undo it. The entity keeps it off
+# the text, and the email_off comments in signature() keep it off the link.
+ADDRESS = "ethosnowy&#64;gmail.com"
 
 
 def signature(route: str) -> str:
-    """Mirror actual 32 and 16 pixel specimens across a change of ground."""
+    """The page's own drawing at 32 and 16 pixels on both grounds, and the maker's label.
+
+    The label passes the test the site sets for icons: one paw at 64, 32 and 16 pixels.
+    The name has no year, and the address is written out for readers without a mail program.
+    """
     slug = PROOFS[route]
 
     def specimen(size: int) -> str:
@@ -53,11 +61,16 @@ def signature(route: str) -> str:
                 ' alt="" loading="lazy" decoding="async">')
 
     big, small = specimen(32), specimen(16)
-    return (f'{SIGNATURE[0]}<div class="site-signature" translate="no">'
+    sizes = "".join(f'<i class="paw-{size}">{size}</i>' for size in (64, 32, 16))
+    written = ADDRESS.replace("&", "<wbr>&")
+    return (f'{SIGNATURE[0]}<div class="site-signature">'
             f'<span class="signature-proof" aria-hidden="true">'
             f'<span>{big}{small}</span><span>{small}{big}</span></span>'
-            '<span class="signature-name">© Snowy</span>'
-            '<a href="https://github.com/snowyukitty" rel="me noopener">GitHub</a>'
+            f'<div class="signature-label"><div class="signature-sizes" aria-hidden="true">{sizes}</div>'
+            '<div class="signature-words"><div class="signature-name" translate="no">© Snowy</div>'
+            '<p>Signed at 64, 32 and 16. Still Snowy.</p></div>'
+            f'<div class="signature-links"><a href="{MAKER}" rel="me noopener">Snowy on GitHub</a>'
+            f'<!--email_off--><a class="signature-mail" href="mailto:{ADDRESS}?subject=IconFlow" translate="no">{written}</a><!--/email_off--></div></div>'
             f'</div>{SIGNATURE[1]}')
 
 

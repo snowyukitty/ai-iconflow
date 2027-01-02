@@ -172,6 +172,9 @@ in `scripts/site_chrome.py`. For gallery marks run `scripts/build_retakes.py`
 before the page builders. It copies the approved 16px PNG to `assets/proof/`
 and renders the 32px file from the same SVG. The archive and emote pages
 use the existing product proofs. Preserve the surrounding license notices.
+Below it stands the maker's label: one paw at 64, 32 and 16 pixels, the name, GitHub
+and an address written out. `signature()` builds both; the two sentences are
+translated like any other.
 Run the language build and inspect both backgrounds at native size.
 
 ## Retakes and badges

@@ -46,7 +46,7 @@ SITE = ROOT / "website"
 PAGE = SITE / "reference" / "icon-sizes" / "index.html"
 ORIGIN = "https://ai-iconflow.com"
 ROUTE = "/reference/icon-sizes/"
-ASSET_VERSION = "20270101g"
+ASSET_VERSION = "20270102a"
 
 TITLE = "App icon and favicon sizes — every file each platform needs (2026)"
 DESCRIPTION = (

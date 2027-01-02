@@ -48,7 +48,7 @@ PAGE = SITE / "reference" / "tray-icons" / "index.html"
 ASSET_DIR = SITE / "assets" / "reference" / "tray-icons"
 ORIGIN = "https://ai-iconflow.com"
 ROUTE = "/reference/tray-icons/"
-ASSET_VERSION = "20270101g"
+ASSET_VERSION = "20270102a"
 
 APP_SOURCE = ROOT / "brand" / "build" / "icons" / "32x32.png"
 TRAY_SOURCE = ROOT / "brand" / "build" / "tray" / "tray.png"

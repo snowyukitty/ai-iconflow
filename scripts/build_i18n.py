@@ -107,7 +107,10 @@ LINKED_ROUTES = {page.route: page for page in PAGES if page.linked}
 # Generated evidence blocks: the marks, their names, and their readings are the
 # artefact itself and stay English until a later phase.
 SKIP_CLASSES = frozenset({
-    "site-signature",       # the attribution is constant across locales
+    "signature-proof",      # the footer's drawings, name and address are the same everywhere
+    "signature-sizes",
+    "signature-name",
+    "signature-mail",
     "archive-track",        # homepage marquee tiles (137 aria-labels)
     "archive-hero-visual",  # archive mosaic tiles
     "finalist-strip",       # finalist cards, names and scores
@@ -172,7 +175,8 @@ def has_letters(text: str) -> bool:
 
 
 def escape_text(text: str) -> str:
-    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    """An @ stays an entity: the CDN rewrites literal addresses (see build_reference.text)."""
+    return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("@", "&#64;")
 
 
 def escape_attr(value: str) -> str:

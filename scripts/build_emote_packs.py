@@ -207,7 +207,7 @@ def render_page(published: dict) -> str:
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="/styles.css?v=20270101g">
+  <link rel="stylesheet" href="/styles.css?v=20270102a">
   <link rel="stylesheet" href="/emotes/emotes.css?v=20261231a">
   <script src="/app.js?v=20270101g" defer></script>
   <script type="application/ld+json">{jsonld}</script>

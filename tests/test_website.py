@@ -261,8 +261,11 @@ class WebsiteContractTests(unittest.TestCase):
                 signature = footer.group(1)
                 self.assertEqual(signature.count("© Snowy"), 1)
                 self.assertEqual(re.findall(r'<a href="([^"]+)"', signature), ["https://github.com/snowyukitty"])
-                self.assertNotIn("mailto:", signature)
+                # The one public address. A literal @ would be rewritten by the CDN; see build_reference.text().
+                self.assertEqual(signature.count("mailto:"), 1)
+                self.assertRegex(signature, r'<!--email_off--><a [^>]*href="mailto:ethosnowy&#64;gmail\.com\?subject=IconFlow"')
                 self.assertNotIn("@", signature)
+                self.assertEqual(re.findall(r'class="paw-(\d+)"', signature), ["64", "32", "16"])
                 samples = re.findall(
                     r'<img src="(/assets/[^"]+)\?v=([a-f0-9]+)" width="(\d+)" height="(\d+)" alt=""',
                     signature,
